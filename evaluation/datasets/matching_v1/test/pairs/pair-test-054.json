@@ -1,0 +1,1447 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": true,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [],
+   "education": [
+    {
+     "completion_status": "incomplete",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "BSc (Hons) in English Language | Westbrook University | 2012 - 2014 (not completed)",
+       "span": {
+        "end": 549,
+        "start": 466
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": "English Language",
+     "grade": null,
+     "institution": "Westbrook University",
+     "period": null,
+     "qualification": "BSc (Hons) in English Language",
+     "qualification_type": "bachelor",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Sunrise College",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "English Teacher",
+       "span": {
+        "end": 307,
+        "start": 292
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": true,
+     "is_remote": null,
+     "job_title": "English Teacher",
+     "location": null,
+     "period": {
+      "end": null,
+      "is_current": true,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "Aug 2024 - Present",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 8,
+       "original_text": "Aug 2024",
+       "precision": "month",
+       "year": 2024
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Relied on MS PowerPoint to complete monthly targets.",
+      "Prepared weekly status updates for the department."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Japanese (Basic)",
+       "span": {
+        "end": 583,
+        "start": 567
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "Japanese",
+     "normalized_proficiency": "basic",
+     "proficiency_text": "Basic",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "teamwork",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "teamwork",
+        "span": {
+         "end": 133,
+         "start": 125
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "teamwork",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "teamwork"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:teamwork",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "curriculum development",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "curriculum development",
+        "span": {
+         "end": 170,
+         "start": 148
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "curriculum development",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "curriculum development"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:curriculum_development",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Moodle",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "negated_only",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "negated",
+       "context_cue": "No practical knowledge of Moodle yet.",
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Moodle",
+        "span": {
+         "end": 219,
+         "start": 213
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Moodle",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Moodle"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:moodle",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "lesson planning",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "negated_only",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "negated",
+       "context_cue": "No practical knowledge of lesson planning yet.",
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "lesson planning",
+        "span": {
+         "end": 266,
+         "start": 251
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "lesson planning",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "lesson planning"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:lesson_planning",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "MS PowerPoint",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "MS PowerPoint",
+        "span": {
+         "end": 372,
+         "start": 359
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "MS PowerPoint",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "MS PowerPoint"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:powerpoint",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "cv_text": "Sahan Haddad\nsahan54@example.com | +94 77 524 9528 | London\n\nProfessional Summary\nDependable english teacher offering strong teamwork.\n\nCore Skills\ncurriculum development, record keeping\nNo practical knowledge of Moodle yet.\nNo practical knowledge of lesson planning yet.\n\nEmployment History\nEnglish Teacher | Sunrise College | Aug 2024 - Present\n• Relied on MS PowerPoint to complete monthly targets.\n• Prepared weekly status updates for the department.\n\nEducation\nBSc (Hons) in English Language | Westbrook University | 2012 - 2014 (not completed)\n\nLanguage Skills\nJapanese (Basic)\n",
+ "domain": "education",
+ "groups": [
+  {
+   "expected": "partial",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:kubernetes",
+     false
+    ],
+    [
+     "skill",
+     "skill:powerpoint",
+     false
+    ]
+   ],
+   "min": null,
+   "relation": "all_of"
+  }
+ ],
+ "id": "pair-test-054",
+ "incomplete_cv": false,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Working knowledge of Kubernetes and PowerPoint.",
+       "span": {
+        "end": 278,
+        "start": 231
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-005",
+      "req-006"
+     ],
+     "min_count": null,
+     "priority": "required",
+     "relation": "all_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "curriculum development",
+     "canonical_skill_id": "skill:curriculum_development",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Contribute to curriculum development work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "curriculum development",
+       "span": {
+        "end": 72,
+        "start": 50
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "curriculum development",
+     "original_text": "curriculum development",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Contribute to curriculum development work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Contribute to curriculum development work across the team.",
+       "span": {
+        "end": 94,
+        "start": 36
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "contribute to curriculum development work across the team.",
+     "original_text": "Contribute to curriculum development work across the team.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Keep stakeholders informed about progress.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Keep stakeholders informed about progress.",
+       "span": {
+        "end": 139,
+        "start": 97
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "keep stakeholders informed about progress.",
+     "original_text": "Keep stakeholders informed about progress.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "Postgraduate Certificate in Education",
+     "clause_text": "Postgraduate Certificate in Education certification is expected.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Postgraduate Certificate in Education",
+       "span": {
+        "end": 201,
+        "start": 164
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "postgraduate certificate in education",
+     "original_text": "Postgraduate Certificate in Education",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Kubernetes",
+     "canonical_skill_id": "skill:kubernetes",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Kubernetes and PowerPoint.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Kubernetes",
+       "span": {
+        "end": 262,
+        "start": 252
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "kubernetes",
+     "original_text": "Kubernetes",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "PowerPoint",
+     "canonical_skill_id": "skill:powerpoint",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Kubernetes and PowerPoint.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "PowerPoint",
+       "span": {
+        "end": 277,
+        "start": 267
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "powerpoint",
+     "original_text": "PowerPoint",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum 3 years of professional experience using MS Office.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum 3 years of professional experience using MS Office",
+       "span": {
+        "end": 339,
+        "start": 281
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [
+       "skill:ms_office"
+      ],
+      "experience_type": "skill_specific",
+      "max_years": null,
+      "min_years": 3.0,
+      "original_text": "Minimum 3 years of professional experience using MS Office"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum 3 years of professional experience using ms office",
+     "original_text": "Minimum 3 years of professional experience using MS Office",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "MS Office",
+     "canonical_skill_id": "skill:ms_office",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Minimum 3 years of professional experience using MS Office.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "MS Office",
+       "span": {
+        "end": 339,
+        "start": 330
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "ms office",
+     "original_text": "MS Office",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "SolidWorks",
+     "canonical_skill_id": "skill:solidworks",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of SolidWorks.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "SolidWorks",
+       "span": {
+        "end": 374,
+        "start": 364
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "solidworks",
+     "original_text": "SolidWorks",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "teamwork",
+     "canonical_skill_id": "skill:teamwork",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Proven teamwork skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "teamwork",
+       "span": {
+        "end": 393,
+        "start": 385
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "teamwork",
+     "original_text": "teamwork",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "Bachelor's degree in English Language.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor's degree in English Language",
+       "span": {
+        "end": 441,
+        "start": 404
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bachelor's degree in english language",
+     "original_text": "Bachelor's degree in English Language",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "Bachelor's degree in English Language",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent English is needed.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "English",
+       "span": {
+        "end": 459,
+        "start": 452
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "English",
+     "normalized_text": "english",
+     "original_text": "English",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum of 1 years' experience in a teaching role.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum of 1 years' experience in a teaching role",
+       "span": {
+        "end": 522,
+        "start": 473
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": "a teaching role",
+      "associated_skill_ids": [],
+      "experience_type": "general",
+      "max_years": null,
+      "min_years": 1.0,
+      "original_text": "Minimum of 1 years' experience in a teaching role"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum of 1 years' experience in a teaching role",
+     "original_text": "Minimum of 1 years' experience in a teaching role",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Moodle",
+     "canonical_skill_id": "skill:moodle",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Moodle.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Moodle",
+       "span": {
+        "end": 564,
+        "start": 558
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "moodle",
+     "original_text": "Moodle",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "lesson planning",
+     "canonical_skill_id": "skill:lesson_planning",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of lesson planning.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "lesson planning",
+       "span": {
+        "end": 604,
+        "start": 589
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "lesson planning",
+     "original_text": "lesson planning",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-015",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "English Teacher"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "English Teacher\n\nWhat You Will Do\n- Contribute to curriculum development work across the team.\n- Keep stakeholders informed about progress.\n\nMinimum Requirements\n- Postgraduate Certificate in Education certification is expected.\n- Working knowledge of Kubernetes and PowerPoint.\n- Minimum 3 years of professional experience using MS Office.\n- Working knowledge of SolidWorks.\n- Proven teamwork skills.\n- Bachelor's degree in English Language.\n- Fluent English is needed.\n- Minimum of 1 years' experience in a teaching role.\n\nDesirable\n- Working knowledge of Moodle.\n- Working knowledge of lesson planning.\n",
+ "keyword_stuffing": false,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:curriculum_development",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "curriculum development"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Contribute to curriculum development work across the team"
+   ],
+   "priority": "unspecified",
+   "text": "Contribute to curriculum development work across the team."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Keep stakeholders informed about progress"
+   ],
+   "priority": "unspecified",
+   "text": "Keep stakeholders informed about progress."
+  },
+  {
+   "category": "certification",
+   "expected": "not_evidenced",
+   "facets": [
+    "case:absent"
+   ],
+   "id": "req-004",
+   "key": [
+    "certification"
+   ],
+   "priority": "required",
+   "text": "Postgraduate Certificate in Education"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:kubernetes",
+    false
+   ],
+   "priority": "required",
+   "text": "Kubernetes"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated",
+    "alias"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:powerpoint",
+    false
+   ],
+   "priority": "required",
+   "text": "PowerPoint"
+  },
+  {
+   "category": "work_experience",
+   "expected": "not_evidenced",
+   "facets": [
+    "skill_specific",
+    "case:absent"
+   ],
+   "id": "req-007",
+   "key": [
+    "experience",
+    3.0,
+    [
+     "skill:ms_office"
+    ]
+   ],
+   "priority": "required",
+   "text": "Minimum 3 years of professional experience using MS Office"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-008",
+   "key": [
+    "skill",
+    "skill:ms_office",
+    false
+   ],
+   "priority": "required",
+   "text": "MS Office"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-009",
+   "key": [
+    "skill",
+    "skill:solidworks",
+    false
+   ],
+   "priority": "required",
+   "text": "SolidWorks"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-010",
+   "key": [
+    "skill",
+    "skill:teamwork",
+    false
+   ],
+   "priority": "required",
+   "text": "teamwork"
+  },
+  {
+   "category": "education",
+   "expected": "not_evidenced",
+   "facets": [
+    "case:discontinued"
+   ],
+   "id": "req-011",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "Bachelor's degree in English Language"
+  },
+  {
+   "category": "language",
+   "expected": "not_evidenced",
+   "facets": [],
+   "id": "req-012",
+   "key": [
+    "language",
+    "English"
+   ],
+   "priority": "required",
+   "text": "English"
+  },
+  {
+   "category": "work_experience",
+   "expected": "confirmed",
+   "facets": [
+    "general"
+   ],
+   "id": "req-013",
+   "key": [
+    "experience",
+    1.0,
+    []
+   ],
+   "priority": "required",
+   "text": "Minimum of 1 years' experience in a teaching role"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:negated"
+   ],
+   "id": "req-014",
+   "key": [
+    "skill",
+    "skill:moodle",
+    false
+   ],
+   "priority": "preferred",
+   "text": "Moodle"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:negated"
+   ],
+   "id": "req-015",
+   "key": [
+    "skill",
+    "skill:lesson_planning",
+    false
+   ],
+   "priority": "preferred",
+   "text": "lesson planning"
+  }
+ ],
+ "tags": []
+}

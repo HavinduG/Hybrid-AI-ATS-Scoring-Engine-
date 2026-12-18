@@ -1,0 +1,199 @@
+{
+ "doc_id": "jd-test-013",
+ "kind": "jd",
+ "split": "test",
+ "domain": "data",
+ "title": "Data Analyst",
+ "difficult_cases": [
+  "alternative_qualification",
+  "embedded_instruction",
+  "mixed_priority_line",
+  "negated_requirement",
+  "requirements_without_heading",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "About the Company"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Your Role"
+  },
+  {
+   "type": "preferred",
+   "heading": "Desirable Criteria"
+  },
+  {
+   "type": "benefits",
+   "heading": "Perks and Benefits"
+  },
+  {
+   "type": "application",
+   "heading": "To Apply"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:5:-:skill_specific:skill:snowflake",
+   "priority": "unspecified",
+   "min_years": 5,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:snowflake",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:tensorflow",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:scikit_learn",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:statistics",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:numpy",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:python",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:a_b_testing",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:bachelor",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "work_experience",
+   "key": "exp:-:-:equivalent:",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:teamwork",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "work_experience",
+   "key": "exp:none",
+   "priority": "unspecified",
+   "polarity": "negated",
+   "in_taxonomy": true
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:data_visualization",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:microsoft certified: power bi data analyst associate",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:tensorflow",
+    "skill:scikit_learn"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:statistics",
+    "skill:numpy"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "alternative_qualification",
+   "members": [
+    "edu:bachelor",
+    "exp:-:-:equivalent:"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:communication",
+    "skill:teamwork"
+   ],
+   "min_count": null
+  }
+ ],
+ "not_requirements": [
+  "skill:airflow",
+  "skill:sql"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:pytorch"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

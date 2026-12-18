@@ -1,0 +1,182 @@
+{
+  "doc_id": "test2-012-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-012-v1.pdf",
+  "sha256": "982440ae91a3614b4946960e64777554aed3a245ebe5cdd6c77699a01557b1ea",
+  "format": "pdf",
+  "template": "rl_sidebar_left_grid",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "test2-012",
+  "candidate_id": "fin05",
+  "domain": "finance",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "sidebar",
+    "unruled_table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Priya Lindqvist",
+    "Financial Analyst",
+    "priya.lindqvist@example.net  •  +44 20 7946 0866  •  New York, NY",
+    "linkedin.com/in/priya-lindqvist-example",
+    "priya-lindqvist.example.net",
+    "SKILLS",
+    "Power BI",
+    "Python",
+    "IFRS",
+    "Excel/VBA",
+    "SAP S/4HANA",
+    "Financial modelling",
+    "SQL",
+    "CERTIFICATIONS",
+    "• CFA Level II Candidate",
+    "• ACCA Affiliate",
+    "• Financial Modelling & Valuation Analyst (FMVA)",
+    "LANGUAGES",
+    "English (fluent), Polish (native)",
+    "EDUCATION",
+    "BSc Economics",
+    "University of Elmsworth, 2018 – 2021",
+    "MSc Finance",
+    "Kestrel Business School, 2015 – 2018",
+    "SUMMARY",
+    "Finance professional specialising in forecasting, financial modelling and management reporting.",
+    "EXPERIENCE",
+    "Financial Analyst, Greyfield Capital Partners",
+    "New York, NY | May 2023 – Present",
+    "• Analysed capex proposals using NPV, IRR and payback.",
+    "• Built a 3-statement model in Excel/VBA used for the annual budget of $420M.",
+    "• Prepared board packs and KPI dashboards for the CFO.",
+    "Investment Operations Analyst, Lumen Retail Holdings",
+    "Edinburgh, UK | Jun 2021 – Dec 2023",
+    "• Reconciled intercompany balances across 7 legal entities under IFRS 16.",
+    "• Led a reforecast that identified $3.1M of cost savings."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Priya Lindqvist"
+    },
+    {
+      "type": "email",
+      "value": "priya.lindqvist@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0866"
+    },
+    {
+      "type": "skill",
+      "value": "Power BI"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS"
+    },
+    {
+      "type": "skill",
+      "value": "Excel/VBA"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "Financial modelling"
+    },
+    {
+      "type": "skill",
+      "value": "SQL"
+    },
+    {
+      "type": "certification",
+      "value": "CFA Level II Candidate"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA Affiliate"
+    },
+    {
+      "type": "certification",
+      "value": "Financial Modelling & Valuation Analyst (FMVA)"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Economics"
+    },
+    {
+      "type": "institution",
+      "value": "University of Elmsworth"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Finance"
+    },
+    {
+      "type": "institution",
+      "value": "Kestrel Business School"
+    },
+    {
+      "type": "job_title",
+      "value": "Financial Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Greyfield Capital Partners"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Investment Operations Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Lumen Retail Holdings"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2021 – Dec 2023"
+    }
+  ],
+  "technical_terms": [
+    "Excel/VBA",
+    "IFRS 16",
+    "SAP S/4HANA",
+    "NPV"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/priya-lindqvist-example",
+    "https://priya-lindqvist.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

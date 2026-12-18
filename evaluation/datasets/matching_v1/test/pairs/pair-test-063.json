@@ -1,0 +1,1873 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": true,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [
+    {
+     "certification_status": "training_course",
+     "credential_id": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Certified Information Systems Security Professional (CISSP) preparation course | ISC2 | 2023",
+       "span": {
+        "end": 878,
+        "start": 786
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "expiry_date": null,
+     "issue_date": null,
+     "issuer": "ISC2",
+     "name": "Certified Information Systems Security Professional (CISSP) preparation course",
+     "record_id": "cert-001",
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": [],
+     "verified": false
+    }
+   ],
+   "education": [
+    {
+     "completion_status": "incomplete",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "BSc (Hons) in Computer Science | Royal Hill University | 2012 - 2014 (not completed)",
+       "span": {
+        "end": 759,
+        "start": 675
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": "Computer Science",
+     "grade": null,
+     "institution": "Royal Hill University",
+     "period": null,
+     "qualification": "BSc (Hons) in Computer Science",
+     "qualification_type": "bachelor",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Harbourgate Bank PLC",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Cybersecurity Engineer",
+       "span": {
+        "end": 342,
+        "start": 320
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Cybersecurity Engineer",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 3,
+       "original_text": "Mar 2026",
+       "precision": "month",
+       "year": 2026
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "Nov 2022 - Mar 2026",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 11,
+       "original_text": "Nov 2022",
+       "precision": "month",
+       "year": 2022
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Relied on Windows Server to complete monthly targets.",
+      "Prepared weekly status updates for the department."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Ocean Breeze Resort",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Front Office Executive",
+       "span": {
+        "end": 520,
+        "start": 498
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Front Office Executive",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 10,
+       "original_text": "Oct 2022",
+       "precision": "month",
+       "year": 2022
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "Jun 2019 - Oct 2022",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 6,
+       "original_text": "Jun 2019",
+       "precision": "month",
+       "year": 2019
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-002",
+     "responsibilities": [
+      "Carried out shell scripting tasks for key clients.",
+      "Attended planning sessions with colleagues."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "German (Fluent)",
+       "span": {
+        "end": 911,
+        "start": 896
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "German",
+     "normalized_proficiency": "fluent",
+     "proficiency_text": "Fluent",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "communication",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "communication",
+        "span": {
+         "end": 144,
+         "start": 131
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "communication",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "communication"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:communication",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Microsoft Azure",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Microsoft Azure",
+        "span": {
+         "end": 174,
+         "start": 159
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Microsoft Azure",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Microsoft Azure"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:azure",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Python 3",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Python 3",
+        "span": {
+         "end": 184,
+         "start": 176
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Python 3",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Python 3"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:python",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "risk management",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "conflicting",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "risk management",
+        "span": {
+         "end": 201,
+         "start": 186
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "risk management",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "risk management"
+      },
+      {
+       "context": "negated",
+       "context_cue": "No practical knowledge of risk management yet.",
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "risk management",
+        "span": {
+         "end": 294,
+         "start": 279
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "risk management",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "risk management"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:risk_management",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "TCP/IP",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "learning_only",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "learning",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "TCP/IP",
+        "span": {
+         "end": 241,
+         "start": 235
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "TCP/IP",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "TCP/IP"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:tcp_ip",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Windows Server",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Windows Server",
+        "span": {
+         "end": 414,
+         "start": 400
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Windows Server",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "Windows Server"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:windows_server",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "shell scripting",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-002"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "shell scripting",
+        "span": {
+         "end": 594,
+         "start": 579
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "shell scripting",
+       "proficiency_text": null,
+       "record_id": "emp-002",
+       "section_type": "unclassified",
+       "surface_form": "shell scripting"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:bash",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "cyber security",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "education_or_training",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "training",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Certified Information Systems Security Professional (CISSP) preparation course | ISC2 | 2023",
+        "span": {
+         "end": 878,
+         "start": 786
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Certified Information Systems Security Professional (CISSP) preparation course | ISC2 | 2023",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Certified Information Systems Security Professional (CISSP) preparation course | ISC2 | 2023"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:cybersecurity",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "cv_text": "Omar Castillo\nomar63@example.com | +94 77 717 8763 | Galle\n\nProfessional Summary\nDependable cybersecurity engineer offering strong communication.\n\nCore Skills\nMicrosoft Azure, Python 3, risk management, record keeping\nStarted learning TCP/IP this year.\nNo practical knowledge of risk management yet.\n\nEmployment History\nCybersecurity Engineer | Harbourgate Bank PLC | Nov 2022 - Mar 2026\n• Relied on Windows Server to complete monthly targets.\n• Prepared weekly status updates for the department.\n\nFront Office Executive | Ocean Breeze Resort | Jun 2019 - Oct 2022\n• Carried out shell scripting tasks for key clients.\n• Attended planning sessions with colleagues.\n\nEducation\nBSc (Hons) in Computer Science | Royal Hill University | 2012 - 2014 (not completed)\n\nCourses & Certifications\nCertified Information Systems Security Professional (CISSP) preparation course | ISC2 | 2023\n\nLanguage Skills\nGerman (Fluent)\n",
+ "domain": "security",
+ "groups": [
+  {
+   "expected": "not_evidenced",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:taxation",
+     false
+    ],
+    [
+     "skill",
+     "skill:curriculum_development",
+     false
+    ]
+   ],
+   "min": 1,
+   "relation": "any_of"
+  },
+  {
+   "expected": "partial",
+   "id": "grp-002",
+   "members": [
+    [
+     "skill",
+     "skill:communication",
+     false
+    ],
+    [
+     "skill",
+     "skill:problem_solving",
+     false
+    ]
+   ],
+   "min": null,
+   "relation": "all_of"
+  }
+ ],
+ "id": "pair-test-063",
+ "incomplete_cv": false,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Familiarity with tax compliance or curriculum development.",
+       "span": {
+        "end": 294,
+        "start": 236
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-006",
+      "req-007"
+     ],
+     "min_count": 1,
+     "priority": "required",
+     "relation": "any_of",
+     "status": "clear"
+    },
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Good communication and problem-solving skills.",
+       "span": {
+        "end": 400,
+        "start": 354
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-002",
+     "member_ids": [
+      "req-010",
+      "req-011"
+     ],
+     "min_count": null,
+     "priority": "required",
+     "relation": "all_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "Python",
+     "canonical_skill_id": "skill:python",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Contribute to Python work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Python",
+       "span": {
+        "end": 63,
+        "start": 57
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "python",
+     "original_text": "Python",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Contribute to Python work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Contribute to Python work across the team.",
+       "span": {
+        "end": 85,
+        "start": 43
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "contribute to python work across the team.",
+     "original_text": "Contribute to Python work across the team.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Keep stakeholders informed about progress.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Keep stakeholders informed about progress.",
+       "span": {
+        "end": 130,
+        "start": 88
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "keep stakeholders informed about progress.",
+     "original_text": "Keep stakeholders informed about progress.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Amazon Web Services",
+     "canonical_skill_id": "skill:aws",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Amazon Web Services.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Amazon Web Services",
+       "span": {
+        "end": 195,
+        "start": 176
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "amazon web services",
+     "original_text": "Amazon Web Services",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "TCP/IP",
+     "canonical_skill_id": "skill:tcp_ip",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Practical experience using TCP/IP.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "TCP/IP",
+       "span": {
+        "end": 232,
+        "start": 226
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "tcp/ip",
+     "original_text": "TCP/IP",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "tax compliance",
+     "canonical_skill_id": "skill:taxation",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Familiarity with tax compliance or curriculum development.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "tax compliance",
+       "span": {
+        "end": 267,
+        "start": 253
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "tax compliance",
+     "original_text": "tax compliance",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "curriculum development",
+     "canonical_skill_id": "skill:curriculum_development",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Familiarity with tax compliance or curriculum development.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "curriculum development",
+       "span": {
+        "end": 293,
+        "start": 271
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "curriculum development",
+     "original_text": "curriculum development",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum 3 years of professional experience using Bash.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum 3 years of professional experience using Bash",
+       "span": {
+        "end": 350,
+        "start": 297
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [
+       "skill:bash"
+      ],
+      "experience_type": "skill_specific",
+      "max_years": null,
+      "min_years": 3.0,
+      "original_text": "Minimum 3 years of professional experience using Bash"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum 3 years of professional experience using bash",
+     "original_text": "Minimum 3 years of professional experience using Bash",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Bash",
+     "canonical_skill_id": "skill:bash",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Minimum 3 years of professional experience using Bash.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bash",
+       "span": {
+        "end": 350,
+        "start": 346
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bash",
+     "original_text": "Bash",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "communication",
+     "canonical_skill_id": "skill:communication",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Good communication and problem-solving skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "communication",
+       "span": {
+        "end": 372,
+        "start": 359
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "communication",
+     "original_text": "communication",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "problem-solving",
+     "canonical_skill_id": "skill:problem_solving",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Good communication and problem-solving skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "problem-solving",
+       "span": {
+        "end": 392,
+        "start": 377
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "problem-solving",
+     "original_text": "problem-solving",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "Bachelor's degree in Computer Science.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor's degree in Computer Science",
+       "span": {
+        "end": 440,
+        "start": 403
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bachelor's degree in computer science",
+     "original_text": "Bachelor's degree in Computer Science",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "Bachelor's degree in Computer Science",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum of 3 years' experience in security operations.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum of 3 years' experience in security operations",
+       "span": {
+        "end": 497,
+        "start": 444
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": "security operations",
+      "associated_skill_ids": [],
+      "experience_type": "general",
+      "max_years": null,
+      "min_years": 3.0,
+      "original_text": "Minimum of 3 years' experience in security operations"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum of 3 years' experience in security operations",
+     "original_text": "Minimum of 3 years' experience in security operations",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "CISSP",
+     "clause_text": "CISSP certification is expected.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "CISSP",
+       "span": {
+        "end": 517,
+        "start": 512
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "cissp",
+     "original_text": "CISSP",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "risk management",
+     "canonical_skill_id": "skill:risk_management",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of risk management.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "risk management",
+       "span": {
+        "end": 583,
+        "start": 568
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "risk management",
+     "original_text": "risk management",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-015",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent German is needed.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "German",
+       "span": {
+        "end": 600,
+        "start": 594
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "German",
+     "normalized_text": "german",
+     "original_text": "German",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-016",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "Cybersecurity Engineer"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "Cybersecurity Engineer\n\nWhat You Will Do\n- Contribute to Python work across the team.\n- Keep stakeholders informed about progress.\n\nMinimum Requirements\n- Working knowledge of Amazon Web Services.\n- Practical experience using TCP/IP.\n- Familiarity with tax compliance or curriculum development.\n- Minimum 3 years of professional experience using Bash.\n- Good communication and problem-solving skills.\n- Bachelor's degree in Computer Science.\n- Minimum of 3 years' experience in security operations.\n\nDesirable\n- CISSP certification is expected.\n- Working knowledge of risk management.\n- Fluent German is needed.\n",
+ "keyword_stuffing": false,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:listed",
+    "alias"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:python",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "Python"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Contribute to Python work across the team"
+   ],
+   "priority": "unspecified",
+   "text": "Contribute to Python work across the team."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Keep stakeholders informed about progress"
+   ],
+   "priority": "unspecified",
+   "text": "Keep stakeholders informed about progress."
+  },
+  {
+   "category": "technical_skill",
+   "expected": "related",
+   "facets": [
+    "state:absent",
+    "alias"
+   ],
+   "id": "req-004",
+   "key": [
+    "skill",
+    "skill:aws",
+    false
+   ],
+   "priority": "required",
+   "text": "Amazon Web Services"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:learning"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:tcp_ip",
+    false
+   ],
+   "priority": "required",
+   "text": "TCP/IP"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:taxation",
+    false
+   ],
+   "priority": "required",
+   "text": "tax compliance"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-007",
+   "key": [
+    "skill",
+    "skill:curriculum_development",
+    false
+   ],
+   "priority": "required",
+   "text": "curriculum development"
+  },
+  {
+   "category": "work_experience",
+   "expected": "partial",
+   "facets": [
+    "skill_specific",
+    "case:role_only"
+   ],
+   "id": "req-008",
+   "key": [
+    "experience",
+    3.0,
+    [
+     "skill:bash"
+    ]
+   ],
+   "priority": "required",
+   "text": "Minimum 3 years of professional experience using Bash"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated",
+    "alias"
+   ],
+   "id": "req-009",
+   "key": [
+    "skill",
+    "skill:bash",
+    false
+   ],
+   "priority": "required",
+   "text": "Bash"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-010",
+   "key": [
+    "skill",
+    "skill:communication",
+    false
+   ],
+   "priority": "required",
+   "text": "communication"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-011",
+   "key": [
+    "skill",
+    "skill:problem_solving",
+    false
+   ],
+   "priority": "required",
+   "text": "problem-solving"
+  },
+  {
+   "category": "education",
+   "expected": "not_evidenced",
+   "facets": [
+    "case:discontinued"
+   ],
+   "id": "req-012",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "Bachelor's degree in Computer Science"
+  },
+  {
+   "category": "work_experience",
+   "expected": "confirmed",
+   "facets": [
+    "general"
+   ],
+   "id": "req-013",
+   "key": [
+    "experience",
+    3.0,
+    []
+   ],
+   "priority": "required",
+   "text": "Minimum of 3 years' experience in security operations"
+  },
+  {
+   "category": "certification",
+   "expected": "related",
+   "facets": [
+    "case:course"
+   ],
+   "id": "req-014",
+   "key": [
+    "certification"
+   ],
+   "priority": "preferred",
+   "text": "CISSP"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "contradiction",
+   "facets": [
+    "state:conflict"
+   ],
+   "id": "req-015",
+   "key": [
+    "skill",
+    "skill:risk_management",
+    false
+   ],
+   "priority": "preferred",
+   "text": "risk management"
+  },
+  {
+   "category": "language",
+   "expected": "confirmed",
+   "facets": [],
+   "id": "req-016",
+   "key": [
+    "language",
+    "German"
+   ],
+   "priority": "preferred",
+   "text": "German"
+  }
+ ],
+ "tags": [
+  "irrelevant_role",
+  "related_skill"
+ ]
+}

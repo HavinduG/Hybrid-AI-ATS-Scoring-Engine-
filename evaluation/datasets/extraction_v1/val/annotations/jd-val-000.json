@@ -1,0 +1,224 @@
+{
+ "doc_id": "jd-val-000",
+ "kind": "jd",
+ "split": "val",
+ "domain": "software",
+ "title": "Software Developer",
+ "difficult_cases": [
+  "embedded_instruction",
+  "min_count_group",
+  "mixed_priority_line",
+  "out_of_taxonomy_requirement",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "Who We Are"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "What You'll Do"
+  },
+  {
+   "type": "requirements",
+   "heading": "Essential Criteria"
+  },
+  {
+   "type": "preferred",
+   "heading": "Bonus Points"
+  },
+  {
+   "type": "benefits",
+   "heading": "What We Offer"
+  },
+  {
+   "type": "application",
+   "heading": "Application Process"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:5:-:skill_specific:skill:django",
+   "priority": "required",
+   "min_years": 5,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:django",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:git",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:aws",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:python",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:kubernetes",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:typescript",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:postgresql",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:graphql",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:ci_cd",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:javascript",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:degree",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:teamwork",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:sinhala",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "oot:quarkus",
+   "priority": "required",
+   "in_taxonomy": false,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:spring_boot",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:aws certified developer – associate",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:git",
+    "skill:aws"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:python",
+    "skill:kubernetes"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:typescript",
+    "skill:postgresql",
+    "skill:graphql"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:communication",
+    "skill:teamwork"
+   ],
+   "min_count": null
+  }
+ ],
+ "not_requirements": [
+  "skill:microservices",
+  "skill:react"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:nodejs"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

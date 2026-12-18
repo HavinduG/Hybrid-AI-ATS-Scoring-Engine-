@@ -1,0 +1,156 @@
+{
+  "doc_id": "ocr-003",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/ocr-003.pdf",
+  "sha256": "1c9030a71db7cfb7a3e9e6d8ba2099d88cf01c5bb674865c153019d7da7b25b7",
+  "format": "pdf",
+  "template": "ocr_rotated_2deg",
+  "split": "ocr",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "social06",
+  "domain": "social_care",
+  "categories": [
+    "ocr_rotated",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Oskar Delacroix",
+    "Family Support Worker",
+    "oskar.delacroix@example.com  •  +1 555-0158  •  Cardiff, UK",
+    "linkedin.com/in/oskar-delacroix-example",
+    "SUMMARY",
+    "Registered social worker experienced in child protection, family support and multi-agency practice.",
+    "EXPERIENCE",
+    "Family Support Worker",
+    "Apr 2022 – Present",
+    "Harbour Lane Trust",
+    "Cardiff, UK",
+    "• Chaired multi-agency child-protection conferences.",
+    "• Held a caseload of 22 children and families under Section 17 and Section 47.",
+    "• Delivered safeguarding training to 60 school staff.",
+    "Social Worker",
+    "May 2020 – Mar 2022",
+    "Fernhill County Council",
+    "Portland, OR",
+    "• Wrote court reports and care plans for public-law proceedings.",
+    "• Introduced a strengths-based assessment template adopted by the team.",
+    "EDUCATION",
+    "BA (Hons) Social Work",
+    "2015 – 2018",
+    "University of Ellesmere",
+    "SKILLS",
+    "Court reports, Care planning, Multi-agency working, Trauma-informed practice, Mosaic case system, Risk assessment, Safeguarding",
+    "CERTIFICATIONS",
+    "• Social Work England Registration",
+    "• Practice Educator Stage 1",
+    "LANGUAGES",
+    "Italian (B2), Turkish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Oskar Delacroix"
+    },
+    {
+      "type": "email",
+      "value": "oskar.delacroix@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0158"
+    },
+    {
+      "type": "job_title",
+      "value": "Family Support Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Harbour Lane Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Social Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Fernhill County Council"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2020 – Mar 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ellesmere"
+    },
+    {
+      "type": "skill",
+      "value": "Court reports"
+    },
+    {
+      "type": "skill",
+      "value": "Care planning"
+    },
+    {
+      "type": "skill",
+      "value": "Multi-agency working"
+    },
+    {
+      "type": "skill",
+      "value": "Trauma-informed practice"
+    },
+    {
+      "type": "skill",
+      "value": "Mosaic case system"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "Safeguarding"
+    },
+    {
+      "type": "certification",
+      "value": "Social Work England Registration"
+    },
+    {
+      "type": "certification",
+      "value": "Practice Educator Stage 1"
+    }
+  ],
+  "technical_terms": [
+    "Section 47",
+    "Mosaic"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

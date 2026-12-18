@@ -1,0 +1,307 @@
+{
+ "doc_id": "cv-test-027",
+ "kind": "cv",
+ "split": "test",
+ "domain": "customer_service",
+ "level": "senior",
+ "difficult_cases": [
+  "date_first_layout",
+  "keyword_stuffing",
+  "numeric_dates",
+  "numeric_distractors",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "date_first",
+ "date_style": "numeric_dot",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills Summary"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Background"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages Spoken"
+  }
+ ],
+ "contact": {
+  "name": "Tomas Tanaka",
+  "emails": [
+   "tomas.tanaka27@example.com"
+  ],
+  "phones": [
+   "+94 76 740 2081"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:hootsuite",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Hootsuite"
+   ]
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "call center operations"
+   ]
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "complaint handling"
+   ]
+  },
+  {
+   "skill_id": "skill:crm",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "CRM software"
+   ]
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "cert",
+    "customer service"
+   ]
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "data entry"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Office"
+   ]
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Salesforce"
+   ]
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Zendesk"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:complaint_handling",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior Customer Support Executive",
+   "employer": "Union Telecom PLC",
+   "start": {
+    "year": 2023,
+    "month": 5
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Customer Support Executive",
+   "employer": "Brightcall Contact Centre",
+   "start": {
+    "year": 2020,
+    "month": 6
+   },
+   "end": {
+    "year": 2023,
+    "month": 3
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Customer Support Executive",
+   "employer": "Swiftserve Solutions",
+   "start": {
+    "year": 2018,
+    "month": 5
+   },
+   "end": {
+    "year": 2020,
+    "month": 5
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 97,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Marketing",
+   "institution": "Lakeside University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Westbrook University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Customer Service Excellence Certificate",
+   "issuer": "Institute of Customer Service",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "count"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "German",
+   "level_text": "Native"
+  },
+  {
+   "language": "Hindi",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

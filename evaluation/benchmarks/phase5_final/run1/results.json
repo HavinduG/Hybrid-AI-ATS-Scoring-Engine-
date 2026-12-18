@@ -1,0 +1,587 @@
+{
+ "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+ "python": "3.13.1",
+ "warm_runs": 10,
+ "timing": {
+  "pdf_deterministic": {
+   "machine_before": {
+    "mains_power": true,
+    "battery_percent": 95,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 8872,
+    "cpu_busy_percent_before": 2.2
+   },
+   "first_request_small": {
+    "parsing": 1157.64,
+    "analysis": 45.92,
+    "requirements": 9,
+    "pages": 1,
+    "total": 1203.56
+   },
+   "warm_median": {
+    "existing": {
+     "parsing": 1105.44,
+     "analysis": 10.31,
+     "requirements": 16.0,
+     "pages": 1.0,
+     "total": 1115.67,
+     "total_max": 1139.39
+    },
+    "small": {
+     "parsing": 1087.81,
+     "analysis": 7.11,
+     "requirements": 9.0,
+     "pages": 1.0,
+     "total": 1094.8,
+     "total_max": 1121.45
+    },
+    "medium": {
+     "parsing": 1276.55,
+     "analysis": 14.74,
+     "requirements": 25.0,
+     "pages": 1.0,
+     "total": 1291.48,
+     "total_max": 1418.26
+    },
+    "large": {
+     "parsing": 1539.7,
+     "analysis": 28.34,
+     "requirements": 50.0,
+     "pages": 2.0,
+     "total": 1568.35,
+     "total_max": 1652.0
+    }
+   },
+   "memory_end": {
+    "working_set": 68.2,
+    "peak": 68.2
+   },
+   "network_attempts": []
+  },
+  "pdf_semantic_advisory": {
+   "machine_before": {
+    "mains_power": true,
+    "battery_percent": 95,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 8887,
+    "cpu_busy_percent_before": 2.2
+   },
+   "first_request_small": {
+    "parsing": 1093.41,
+    "analysis": 11138.31,
+    "cv_extraction": 44.48,
+    "jd_extraction": 1.35,
+    "deterministic_matching": 0.8,
+    "model_load": 11023.41,
+    "segmentation": 3.73,
+    "embed_evidence": 45.5,
+    "embed_requirements": 17.17,
+    "retrieval": 0.39,
+    "merge": 1.25,
+    "evidence_units": 20,
+    "requirements": 9,
+    "pages": 1,
+    "total": 12231.72
+   },
+   "warm_median": {
+    "existing": {
+     "parsing": 1120.29,
+     "analysis": 89.21,
+     "cv_extraction": 7.04,
+     "jd_extraction": 1.84,
+     "deterministic_matching": 1.99,
+     "model_load": 0.01,
+     "segmentation": 3.07,
+     "embed_evidence": 43.53,
+     "embed_requirements": 29.61,
+     "retrieval": 0.45,
+     "merge": 2.77,
+     "evidence_units": 14.0,
+     "requirements": 16.0,
+     "pages": 1.0,
+     "total": 1215.75,
+     "total_max": 1236.07
+    },
+    "small": {
+     "parsing": 1111.38,
+     "analysis": 77.6,
+     "cv_extraction": 5.1,
+     "jd_extraction": 1.03,
+     "deterministic_matching": 0.65,
+     "model_load": 0.01,
+     "segmentation": 3.01,
+     "embed_evidence": 49.48,
+     "embed_requirements": 18.13,
+     "retrieval": 0.42,
+     "merge": 1.42,
+     "evidence_units": 20.0,
+     "requirements": 9.0,
+     "pages": 1.0,
+     "total": 1190.48,
+     "total_max": 1221.82
+    },
+    "medium": {
+     "parsing": 1279.4,
+     "analysis": 183.76,
+     "cv_extraction": 11.85,
+     "jd_extraction": 2.25,
+     "deterministic_matching": 1.25,
+     "model_load": 0.01,
+     "segmentation": 6.94,
+     "embed_evidence": 115.53,
+     "embed_requirements": 40.4,
+     "retrieval": 1.88,
+     "merge": 4.34,
+     "evidence_units": 50.0,
+     "requirements": 25.0,
+     "pages": 1.0,
+     "total": 1468.75,
+     "total_max": 1547.08
+    },
+    "large": {
+     "parsing": 1549.97,
+     "analysis": 364.27,
+     "cv_extraction": 22.19,
+     "jd_extraction": 4.47,
+     "deterministic_matching": 2.56,
+     "model_load": 0.01,
+     "segmentation": 13.61,
+     "embed_evidence": 236.15,
+     "embed_requirements": 73.75,
+     "retrieval": 4.75,
+     "merge": 8.76,
+     "evidence_units": 100.0,
+     "requirements": 50.0,
+     "pages": 2.0,
+     "total": 1916.16,
+     "total_max": 2042.81
+    }
+   },
+   "memory_end": {
+    "working_set": 546.6,
+    "peak": 546.6
+   },
+   "network_attempts": []
+  },
+  "docx_deterministic": {
+   "machine_before": {
+    "mains_power": true,
+    "battery_percent": 95,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 8894,
+    "cpu_busy_percent_before": 7.7
+   },
+   "first_request_small": {
+    "parsing": 1035.88,
+    "analysis": 44.38,
+    "requirements": 9,
+    "pages": 0,
+    "total": 1080.25
+   },
+   "warm_median": {
+    "existing": {
+     "parsing": 1031.34,
+     "analysis": 10.87,
+     "requirements": 16.0,
+     "pages": 0.0,
+     "total": 1041.86,
+     "total_max": 1072.01
+    },
+    "small": {
+     "parsing": 1048.02,
+     "analysis": 6.59,
+     "requirements": 9.0,
+     "pages": 0.0,
+     "total": 1054.85,
+     "total_max": 1086.08
+    },
+    "medium": {
+     "parsing": 1047.9,
+     "analysis": 15.83,
+     "requirements": 25.0,
+     "pages": 0.0,
+     "total": 1063.18,
+     "total_max": 1219.89
+    },
+    "large": {
+     "parsing": 1027.86,
+     "analysis": 28.5,
+     "requirements": 50.0,
+     "pages": 0.0,
+     "total": 1057.92,
+     "total_max": 1094.36
+    }
+   },
+   "memory_end": {
+    "working_set": 66.7,
+    "peak": 75.7
+   },
+   "network_attempts": []
+  },
+  "docx_semantic_advisory": {
+   "machine_before": {
+    "mains_power": true,
+    "battery_percent": 96,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 8816,
+    "cpu_busy_percent_before": 2.0
+   },
+   "first_request_small": {
+    "parsing": 1036.17,
+    "analysis": 10272.11,
+    "cv_extraction": 40.9,
+    "jd_extraction": 1.37,
+    "deterministic_matching": 0.86,
+    "model_load": 10151.02,
+    "segmentation": 3.93,
+    "embed_evidence": 58.22,
+    "embed_requirements": 13.65,
+    "retrieval": 0.48,
+    "merge": 1.45,
+    "evidence_units": 20,
+    "requirements": 9,
+    "pages": 0,
+    "total": 11308.28
+   },
+   "warm_median": {
+    "existing": {
+     "parsing": 1044.46,
+     "analysis": 91.32,
+     "cv_extraction": 6.31,
+     "jd_extraction": 1.82,
+     "deterministic_matching": 1.94,
+     "model_load": 0.01,
+     "segmentation": 3.04,
+     "embed_evidence": 46.11,
+     "embed_requirements": 29.4,
+     "retrieval": 0.45,
+     "merge": 2.88,
+     "evidence_units": 14.0,
+     "requirements": 16.0,
+     "pages": 0.0,
+     "total": 1135.77,
+     "total_max": 1183.88
+    },
+    "small": {
+     "parsing": 1037.97,
+     "analysis": 73.24,
+     "cv_extraction": 4.96,
+     "jd_extraction": 1.02,
+     "deterministic_matching": 0.78,
+     "model_load": 0.01,
+     "segmentation": 3.22,
+     "embed_evidence": 44.1,
+     "embed_requirements": 15.71,
+     "retrieval": 0.36,
+     "merge": 1.47,
+     "evidence_units": 20.0,
+     "requirements": 9.0,
+     "pages": 0.0,
+     "total": 1110.1,
+     "total_max": 1132.34
+    },
+    "medium": {
+     "parsing": 1049.48,
+     "analysis": 188.81,
+     "cv_extraction": 11.98,
+     "jd_extraction": 2.29,
+     "deterministic_matching": 1.25,
+     "model_load": 0.01,
+     "segmentation": 7.06,
+     "embed_evidence": 123.38,
+     "embed_requirements": 39.18,
+     "retrieval": 1.52,
+     "merge": 4.74,
+     "evidence_units": 50.0,
+     "requirements": 25.0,
+     "pages": 0.0,
+     "total": 1238.7,
+     "total_max": 1334.57
+    },
+    "large": {
+     "parsing": 1052.33,
+     "analysis": 359.05,
+     "cv_extraction": 21.88,
+     "jd_extraction": 4.66,
+     "deterministic_matching": 2.47,
+     "model_load": 0.01,
+     "segmentation": 13.81,
+     "embed_evidence": 230.66,
+     "embed_requirements": 70.87,
+     "retrieval": 5.08,
+     "merge": 9.36,
+     "evidence_units": 100.0,
+     "requirements": 50.0,
+     "pages": 0.0,
+     "total": 1410.89,
+     "total_max": 1448.85
+    }
+   },
+   "memory_end": {
+    "working_set": 542.7,
+    "peak": 545.8
+   },
+   "network_attempts": []
+  }
+ },
+ "parallel": {
+  "machine_before": {
+   "mains_power": true,
+   "battery_percent": 96,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 9020,
+   "cpu_busy_percent_before": 2.3
+  },
+  "first_load_two_semantic_one_rules": {
+   "deterministic": {
+    "requests": 1,
+    "median_ms": 1200.3,
+    "max_ms": 1200.3,
+    "http": {
+     "200": 1
+    },
+    "semantic": {
+     "None": 1
+    },
+    "reasons": {}
+   },
+   "semantic_advisory": {
+    "requests": 2,
+    "median_ms": 9509.9,
+    "max_ms": 9689.1,
+    "http": {
+     "200": 2
+    },
+    "semantic": {
+     "completed": 2
+    },
+    "reasons": {}
+   }
+  },
+  "model_loads_after_parallel_start": 1,
+  "one_rules": {
+   "deterministic": {
+    "requests": 8,
+    "median_ms": 1084.5,
+    "max_ms": 1113.5,
+    "http": {
+     "200": 8
+    },
+    "semantic": {
+     "None": 8
+    },
+    "reasons": {}
+   }
+  },
+  "one_semantic": {
+   "semantic_advisory": {
+    "requests": 8,
+    "median_ms": 1427.1,
+    "max_ms": 1442.0,
+    "http": {
+     "200": 8
+    },
+    "semantic": {
+     "completed": 8
+    },
+    "reasons": {}
+   }
+  },
+  "two_rules": {
+   "deterministic": {
+    "requests": 16,
+    "median_ms": 1224.0,
+    "max_ms": 1311.4,
+    "http": {
+     "200": 16
+    },
+    "semantic": {
+     "None": 16
+    },
+    "reasons": {}
+   }
+  },
+  "two_semantic": {
+   "semantic_advisory": {
+    "requests": 16,
+    "median_ms": 1796.7,
+    "max_ms": 2115.6,
+    "http": {
+     "200": 16
+    },
+    "semantic": {
+     "completed": 16
+    },
+    "reasons": {}
+   }
+  },
+  "one_rules_one_semantic": {
+   "deterministic": {
+    "requests": 8,
+    "median_ms": 1241.1,
+    "max_ms": 1261.0,
+    "http": {
+     "200": 8
+    },
+    "semantic": {
+     "None": 8
+    },
+    "reasons": {}
+   },
+   "semantic_advisory": {
+    "requests": 8,
+    "median_ms": 1603.5,
+    "max_ms": 1623.3,
+    "http": {
+     "200": 8
+    },
+    "semantic": {
+     "completed": 8
+    },
+    "reasons": {}
+   }
+  },
+  "one_rules_seven_semantic": {
+   "deterministic": {
+    "requests": 4,
+    "median_ms": 1256.8,
+    "max_ms": 1287.3,
+    "http": {
+     "200": 4
+    },
+    "semantic": {
+     "None": 4
+    },
+    "reasons": {}
+   },
+   "semantic_advisory": {
+    "requests": 28,
+    "median_ms": 4928.0,
+    "max_ms": 6743.1,
+    "http": {
+     "200": 28
+    },
+    "semantic": {
+     "completed": 28
+    },
+    "reasons": {}
+   }
+  },
+  "seven_semantic_then_one_rules": {
+   "semantic_advisory": {
+    "requests": 28,
+    "median_ms": 3924.8,
+    "max_ms": 6691.8,
+    "http": {
+     "200": 28
+    },
+    "semantic": {
+     "completed": 28
+    },
+    "reasons": {}
+   },
+   "deterministic": {
+    "requests": 4,
+    "median_ms": 5998.3,
+    "max_ms": 6270.4,
+    "http": {
+     "200": 4
+    },
+    "semantic": {
+     "None": 4
+    },
+    "reasons": {}
+   }
+  },
+  "seven_rules_then_one_rules": {
+   "deterministic": {
+    "requests": 32,
+    "median_ms": 3138.8,
+    "max_ms": 5071.7,
+    "http": {
+     "200": 32
+    },
+    "semantic": {
+     "None": 32
+    },
+    "reasons": {}
+   }
+  },
+  "model_loads": 1,
+  "model_files_unchanged": true,
+  "job_text_over_the_limit": {
+   "semantic_advisory": {
+    "requests": 1,
+    "median_ms": 2.6,
+    "max_ms": 2.6,
+    "http": {
+     "413": 1
+    },
+    "semantic": {
+     "None": 1
+    },
+    "reasons": {}
+   }
+  },
+  "analysis_only": {
+   "rules_alone": {
+    "median_ms": 37.3,
+    "max_ms": 45.9
+   },
+   "rules_during_semantic_inference": {
+    "median_ms": 42.0,
+    "max_ms": 53.0
+   },
+   "semantic_analyses_meanwhile": 2
+  },
+  "overload_with_tight_limits": {
+   "semantic_advisory": {
+    "requests": 16,
+    "median_ms": 1878.3,
+    "max_ms": 2406.2,
+    "http": {
+     "200": 16
+    },
+    "semantic": {
+     "unavailable": 12,
+     "completed": 4
+    },
+    "reasons": {
+     "Too many semantic requests are running.": 12
+    }
+   }
+  },
+  "model_missing": {
+   "semantic_advisory": {
+    "requests": 4,
+    "median_ms": 1265.7,
+    "max_ms": 1293.5,
+    "http": {
+     "200": 4
+    },
+    "semantic": {
+     "unavailable": 4
+    },
+    "reasons": {
+     "sentence-transformers/all-MiniLM-L6-v2 is missing or damaged in the local model folder (1_Pooling/config.json, config.json, config_sentence_transformers.json, model.safetensors, modules.json, sentence_bert_config.json, special_tokens_map.json, tokenizer.json, tokenizer_config.json). Nothing was downloaded. Run: python scripts/embedding_model.py install --model all-MiniLM-L6-v2": 4
+    }
+   }
+  },
+  "files_created_in_the_empty_model_folder": 0,
+  "all_rule_decisions_equal": true,
+  "log": {
+   "records": 510,
+   "with_private_text": 0
+  }
+ }
+}

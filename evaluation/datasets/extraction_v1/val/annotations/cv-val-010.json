@@ -1,0 +1,245 @@
+{
+ "doc_id": "cv-val-010",
+ "kind": "cv",
+ "split": "val",
+ "domain": "logistics",
+ "level": "entry",
+ "difficult_cases": [
+  "negated_skill",
+  "ongoing_degree",
+  "sri_lankan_qualification"
+ ],
+ "layout": "at_paren",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "About Me"
+  },
+  {
+   "type": "skills",
+   "heading": "SKILLS"
+  },
+  {
+   "type": "experience",
+   "heading": "Employment History"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certificates"
+  }
+ ],
+ "contact": {
+  "name": "Malik Wickramasinghe",
+  "emails": [
+   "malik.wickramasinghe10@example.com"
+  ],
+  "phones": [
+   "+94 71 501 3920"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:demand_planning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "demand planning"
+   ]
+  },
+  {
+   "skill_id": "skill:excel",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MS Excel"
+   ]
+  },
+  {
+   "skill_id": "skill:fleet_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "fleet management"
+   ]
+  },
+  {
+   "skill_id": "skill:inventory_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "inventory control"
+   ]
+  },
+  {
+   "skill_id": "skill:procurement",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "procurement"
+   ]
+  },
+  {
+   "skill_id": "skill:supply_chain_management",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "cert",
+    "supply chain management"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  },
+  {
+   "skill_id": "skill:warehouse_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "warehouse management"
+   ]
+  },
+  {
+   "skill_id": "skill:wms",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "warehouse management systems"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:warehouse_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:inventory_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:inventory_management",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Supply Chain Executive",
+   "employer": "Swiftline Freight (Pvt) Ltd",
+   "start": {
+    "year": 2024,
+    "month": 3
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 28,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Business Management",
+   "institution": "Westbrook University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Business Management",
+   "institution": "Royal Hill University",
+   "status": "expected"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Visakha Vidyalaya",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "CIPS Level 4 Diploma in Procurement and Supply",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Certified Supply Chain Professional (CSCP)",
+   "issuer": "ASCM",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "count"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

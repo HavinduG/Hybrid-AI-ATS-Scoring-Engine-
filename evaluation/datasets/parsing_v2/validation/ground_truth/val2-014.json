@@ -1,0 +1,153 @@
+{
+  "doc_id": "val2-014",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-014.docx",
+  "sha256": "288e893e393d7c7c0b7325dec2bac8fb3f201ce26762e08ce1a255d6473047c9",
+  "format": "docx",
+  "template": "docx_table_rows",
+  "split": "validation",
+  "producer": "python-docx",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "arch04",
+  "domain": "architecture",
+  "categories": [
+    "clean",
+    "docx",
+    "header_footer",
+    "table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {},
+  "expected_segments": [
+    "Farid Underwood – Curriculum Vitae",
+    "Farid Underwood",
+    "Architectural Assistant (Part II)",
+    "farid.underwood@example.org | +1 555-0164 | Rotterdam, NL | linkedin.com/in/farid-underwood-example",
+    "Profile",
+    "Architect delivering residential and heritage projects from concept to completion with a focus on low-carbon design.",
+    "Experience",
+    "Aug 2023 – Present",
+    "Architectural Assistant (Part II)",
+    "Studio Kessling, Rotterdam, NL",
+    "• Led RIBA Stages 2–5 for a 48-unit Passivhaus residential scheme.",
+    "• Specified CLT structures and low-carbon façades.",
+    "• Prepared fee proposals and programmes for projects up to £12M.",
+    "Nov 2020 – Mar 2023",
+    "Architect",
+    "Marlow Partnership, Copenhagen, DK",
+    "• Ran design workshops with clients and community groups.",
+    "• Produced construction drawings in Revit and coordinated BIM models with engineers.",
+    "Education",
+    "MArch Architecture (RIBA Part II), Ravensworth School of Architecture (2017–2020)",
+    "Skills",
+    "Revit, BIM coordination, Rhino, Passivhaus, Planning applications, SketchUp, Adobe InDesign",
+    "Certifications",
+    "• ARB Registered Architect",
+    "• Certified Passivhaus Designer",
+    "Languages",
+    "Arabic (conversational), Japanese (N3)",
+    "References available on request"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Farid Underwood"
+    },
+    {
+      "type": "email",
+      "value": "farid.underwood@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0164"
+    },
+    {
+      "type": "job_title",
+      "value": "Architectural Assistant (Part II)"
+    },
+    {
+      "type": "organisation",
+      "value": "Studio Kessling"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Marlow Partnership"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2020 – Mar 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MArch Architecture (RIBA Part II)"
+    },
+    {
+      "type": "institution",
+      "value": "Ravensworth School of Architecture"
+    },
+    {
+      "type": "skill",
+      "value": "Revit"
+    },
+    {
+      "type": "skill",
+      "value": "BIM coordination"
+    },
+    {
+      "type": "skill",
+      "value": "Rhino"
+    },
+    {
+      "type": "skill",
+      "value": "Passivhaus"
+    },
+    {
+      "type": "skill",
+      "value": "Planning applications"
+    },
+    {
+      "type": "skill",
+      "value": "SketchUp"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe InDesign"
+    },
+    {
+      "type": "certification",
+      "value": "ARB Registered Architect"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Passivhaus Designer"
+    }
+  ],
+  "technical_terms": [
+    "Revit",
+    "BIM",
+    "Passivhaus",
+    "RIBA Stages 2–5"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/farid-underwood-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

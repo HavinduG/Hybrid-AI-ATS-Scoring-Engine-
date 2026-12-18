@@ -1,0 +1,1805 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": true,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [
+    {
+     "certification_status": "training_course",
+     "credential_id": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Basic Life Support (BLS) preparation course | American Heart Association | 2023",
+       "span": {
+        "end": 1007,
+        "start": 928
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "expiry_date": null,
+     "issue_date": null,
+     "issuer": "American Heart Association",
+     "name": "Basic Life Support (BLS) preparation course",
+     "record_id": "cert-001",
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": [],
+     "verified": false
+    }
+   ],
+   "education": [
+    {
+     "completion_status": "completed",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor of Science | Colombo Institute of Technology | 2012 - 2016",
+       "span": {
+        "end": 913,
+        "start": 846
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": null,
+     "grade": null,
+     "institution": "Colombo Institute of Technology",
+     "period": null,
+     "qualification": "Bachelor of Science",
+     "qualification_type": "bachelor",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "St. Aurelia Nursing Home",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Staff Nurse",
+       "span": {
+        "end": 234,
+        "start": 223
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Staff Nurse",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 5,
+       "original_text": "05/2026",
+       "precision": "month",
+       "year": 2026
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "06/2024 - 05/2026",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 6,
+       "original_text": "06/2024",
+       "precision": "month",
+       "year": 2024
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Applied medication administration on several assignments.",
+      "Kept accurate records of completed work."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Lakeside Medical Centre",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Staff Nurse",
+       "span": {
+        "end": 397,
+        "start": 386
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Staff Nurse",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 5,
+       "original_text": "05/2024",
+       "precision": "month",
+       "year": 2024
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "11/2022 - 05/2024",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 11,
+       "original_text": "11/2022",
+       "precision": "month",
+       "year": 2022
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-002",
+     "responsibilities": [
+      "Responsible for patient care within the unit.",
+      "Prepared weekly status updates for the department."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Greenleaf General Hospital",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Staff Nurse",
+       "span": {
+        "end": 557,
+        "start": 546
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Staff Nurse",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 10,
+       "original_text": "10/2022",
+       "precision": "month",
+       "year": 2022
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "09/2019 - 10/2022",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 9,
+       "original_text": "09/2019",
+       "precision": "month",
+       "year": 2019
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-003",
+     "responsibilities": [
+      "Applied clinical documentation on several assignments.",
+      "Attended planning sessions with colleagues."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Greenleaf General Hospital",
+     "employment_type": "part_time",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Part-time Staff Nurse",
+       "span": {
+        "end": 732,
+        "start": 711
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Part-time Staff Nurse",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 6,
+       "original_text": "06/2020",
+       "precision": "month",
+       "year": 2020
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "09/2019 - 06/2020",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 9,
+       "original_text": "09/2019",
+       "precision": "month",
+       "year": 2019
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-004",
+     "responsibilities": [
+      "Kept accurate records of completed work."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Japanese (Basic)",
+       "span": {
+        "end": 1035,
+        "start": 1019
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "Japanese",
+     "normalized_proficiency": "basic",
+     "proficiency_text": "Basic",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "time management",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "time management",
+        "span": {
+         "end": 118,
+         "start": 103
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "time management",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "time management"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:time_management",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "infection control",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "infection control",
+        "span": {
+         "end": 149,
+         "start": 132
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "infection control",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "infection control"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:infection_control",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "phlebotomy",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "conflicting",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "phlebotomy",
+        "span": {
+         "end": 161,
+         "start": 151
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "phlebotomy",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "phlebotomy"
+      },
+      {
+       "context": "negated",
+       "context_cue": "I have not used phlebotomy.",
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "phlebotomy",
+        "span": {
+         "end": 204,
+         "start": 194
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "phlebotomy",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "phlebotomy"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:phlebotomy",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "medication administration",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "medication administration",
+        "span": {
+         "end": 317,
+         "start": 292
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "medication administration",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "medication administration"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:medication_administration",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "patient care",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-002"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "patient care",
+        "span": {
+         "end": 474,
+         "start": 462
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "patient care",
+       "proficiency_text": null,
+       "record_id": "emp-002",
+       "section_type": "unclassified",
+       "surface_form": "patient care"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:patient_care",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "clinical documentation",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-003"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "clinical documentation",
+        "span": {
+         "end": 639,
+         "start": 617
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "clinical documentation",
+       "proficiency_text": null,
+       "record_id": "emp-003",
+       "section_type": "unclassified",
+       "surface_form": "clinical documentation"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:clinical_documentation",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "cv_text": "Dilan Tanaka\ndilan8@example.com | +94 77 358 9123 | Singapore\n\nProfile\nMotivated staff nurse known for time management.\n\nKey Skills\ninfection control, phlebotomy, record keeping\nI have not used phlebotomy.\n\nWork Experience\nStaff Nurse | St. Aurelia Nursing Home | 06/2024 - 05/2026\n• Applied medication administration on several assignments.\n• Kept accurate records of completed work.\n\nStaff Nurse | Lakeside Medical Centre | 11/2022 - 05/2024\n• Responsible for patient care within the unit.\n• Prepared weekly status updates for the department.\n\nStaff Nurse | Greenleaf General Hospital | 09/2019 - 10/2022\n• Applied clinical documentation on several assignments.\n• Attended planning sessions with colleagues.\n\nPart-time Staff Nurse | Greenleaf General Hospital | 09/2019 - 06/2020\n• Kept accurate records of completed work.\n\nAcademic Background\nBachelor of Science | Colombo Institute of Technology | 2012 - 2016\n\nCertificates\nBasic Life Support (BLS) preparation course | American Heart Association | 2023\n\nLanguages\nJapanese (Basic)\n",
+ "domain": "healthcare",
+ "groups": [
+  {
+   "expected": "partial",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:tensorflow",
+     false
+    ],
+    [
+     "skill",
+     "skill:patient_care",
+     false
+    ]
+   ],
+   "min": null,
+   "relation": "all_of"
+  }
+ ],
+ "id": "pair-val-008",
+ "incomplete_cv": false,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Knowledge of TensorFlow and patient care.",
+       "span": {
+        "end": 522,
+        "start": 481
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-012",
+      "req-013"
+     ],
+     "min_count": null,
+     "priority": "preferred",
+     "relation": "all_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "infection control",
+     "canonical_skill_id": "skill:infection_control",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Take ownership of infection control activities.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "infection control",
+       "span": {
+        "end": 71,
+        "start": 54
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "infection control",
+     "original_text": "infection control",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Take ownership of infection control activities.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Take ownership of infection control activities.",
+       "span": {
+        "end": 83,
+        "start": 36
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "take ownership of infection control activities.",
+     "original_text": "Take ownership of infection control activities.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Prepare summaries for senior staff.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Prepare summaries for senior staff.",
+       "span": {
+        "end": 121,
+        "start": 86
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "prepare summaries for senior staff.",
+     "original_text": "Prepare summaries for senior staff.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "medication administration",
+     "canonical_skill_id": "skill:medication_administration",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Good understanding of medication administration.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "medication administration",
+       "span": {
+        "end": 196,
+        "start": 171
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "medication administration",
+     "original_text": "medication administration",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "phlebotomy",
+     "canonical_skill_id": "skill:phlebotomy",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Good understanding of phlebotomy.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "phlebotomy",
+       "span": {
+        "end": 232,
+        "start": 222
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "phlebotomy",
+     "original_text": "phlebotomy",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Kubernetes",
+     "canonical_skill_id": "skill:kubernetes",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Good understanding of Kubernetes.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Kubernetes",
+       "span": {
+        "end": 268,
+        "start": 258
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "kubernetes",
+     "original_text": "Kubernetes",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "time management",
+     "canonical_skill_id": "skill:time_management",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Excellent time management abilities.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "time management",
+       "span": {
+        "end": 297,
+        "start": 282
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "time management",
+     "original_text": "time management",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "BSc in Nursing Science.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "BSc in Nursing Science",
+       "span": {
+        "end": 333,
+        "start": 311
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bsc in nursing science",
+     "original_text": "BSc in Nursing Science",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "BSc in Nursing Science",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent in German.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "German",
+       "span": {
+        "end": 353,
+        "start": 347
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "German",
+     "normalized_text": "german",
+     "original_text": "German",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "6+ years of experience in clinical nursing.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "6+ years of experience in clinical nursing",
+       "span": {
+        "end": 399,
+        "start": 357
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": "clinical nursing",
+      "associated_skill_ids": [],
+      "experience_type": "general",
+      "max_years": null,
+      "min_years": 6.0,
+      "original_text": "6+ years of experience in clinical nursing"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "6+ years of experience in clinical nursing",
+     "original_text": "6+ years of experience in clinical nursing",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "Basic Life Support (BLS)",
+     "clause_text": "Must hold Basic Life Support (BLS) certification.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Basic Life Support (BLS)",
+       "span": {
+        "end": 463,
+        "start": 439
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "basic life support (bls)",
+     "original_text": "Basic Life Support (BLS)",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "TensorFlow",
+     "canonical_skill_id": "skill:tensorflow",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Knowledge of TensorFlow and patient care.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "TensorFlow",
+       "span": {
+        "end": 504,
+        "start": 494
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "tensorflow",
+     "original_text": "TensorFlow",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "patient care",
+     "canonical_skill_id": "skill:patient_care",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Knowledge of TensorFlow and patient care.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "patient care",
+       "span": {
+        "end": 521,
+        "start": 509
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "patient care",
+     "original_text": "patient care",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "At least 3 years of hands-on experience with clinical documentation.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "At least 3 years of hands-on experience with clinical documentation",
+       "span": {
+        "end": 592,
+        "start": 525
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [
+       "skill:clinical_documentation"
+      ],
+      "experience_type": "skill_specific",
+      "max_years": null,
+      "min_years": 3.0,
+      "original_text": "At least 3 years of hands-on experience with clinical documentation"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "at least 3 years of hands-on experience with clinical documentation",
+     "original_text": "At least 3 years of hands-on experience with clinical documentation",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "clinical documentation",
+     "canonical_skill_id": "skill:clinical_documentation",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "At least 3 years of hands-on experience with clinical documentation.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "clinical documentation",
+       "span": {
+        "end": 592,
+        "start": 570
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "clinical documentation",
+     "original_text": "clinical documentation",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-015",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "Staff Nurse"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "Staff Nurse\n\nKey Responsibilities\n- Take ownership of infection control activities.\n- Prepare summaries for senior staff.\n\nRequired Qualifications\n- Good understanding of medication administration.\n- Good understanding of phlebotomy.\n- Good understanding of Kubernetes.\n- Excellent time management abilities.\n- BSc in Nursing Science.\n- Fluent in German.\n- 6+ years of experience in clinical nursing.\n\nPreferred Qualifications\n- Must hold Basic Life Support (BLS) certification.\n- Knowledge of TensorFlow and patient care.\n- At least 3 years of hands-on experience with clinical documentation.\n",
+ "keyword_stuffing": false,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:infection_control",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "infection control"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Take ownership of infection control activities"
+   ],
+   "priority": "unspecified",
+   "text": "Take ownership of infection control activities."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Prepare summaries for senior staff"
+   ],
+   "priority": "unspecified",
+   "text": "Prepare summaries for senior staff."
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-004",
+   "key": [
+    "skill",
+    "skill:medication_administration",
+    false
+   ],
+   "priority": "required",
+   "text": "medication administration"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "contradiction",
+   "facets": [
+    "state:conflict"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:phlebotomy",
+    false
+   ],
+   "priority": "required",
+   "text": "phlebotomy"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:kubernetes",
+    false
+   ],
+   "priority": "required",
+   "text": "Kubernetes"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-007",
+   "key": [
+    "skill",
+    "skill:time_management",
+    false
+   ],
+   "priority": "required",
+   "text": "time management"
+  },
+  {
+   "category": "education",
+   "expected": "ambiguous",
+   "facets": [
+    "case:no_field"
+   ],
+   "id": "req-008",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "BSc in Nursing Science"
+  },
+  {
+   "category": "language",
+   "expected": "not_evidenced",
+   "facets": [],
+   "id": "req-009",
+   "key": [
+    "language",
+    "German"
+   ],
+   "priority": "required",
+   "text": "German"
+  },
+  {
+   "category": "work_experience",
+   "expected": "confirmed",
+   "facets": [
+    "general"
+   ],
+   "id": "req-010",
+   "key": [
+    "experience",
+    6.0,
+    []
+   ],
+   "priority": "required",
+   "text": "6+ years of experience in clinical nursing"
+  },
+  {
+   "category": "certification",
+   "expected": "related",
+   "facets": [
+    "case:course"
+   ],
+   "id": "req-011",
+   "key": [
+    "certification"
+   ],
+   "priority": "preferred",
+   "text": "Basic Life Support (BLS)"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-012",
+   "key": [
+    "skill",
+    "skill:tensorflow",
+    false
+   ],
+   "priority": "preferred",
+   "text": "TensorFlow"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-013",
+   "key": [
+    "skill",
+    "skill:patient_care",
+    false
+   ],
+   "priority": "preferred",
+   "text": "patient care"
+  },
+  {
+   "category": "work_experience",
+   "expected": "partial",
+   "facets": [
+    "skill_specific",
+    "case:role_only"
+   ],
+   "id": "req-014",
+   "key": [
+    "experience",
+    3.0,
+    [
+     "skill:clinical_documentation"
+    ]
+   ],
+   "priority": "preferred",
+   "text": "At least 3 years of hands-on experience with clinical documentation"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-015",
+   "key": [
+    "skill",
+    "skill:clinical_documentation",
+    false
+   ],
+   "priority": "preferred",
+   "text": "clinical documentation"
+  }
+ ],
+ "tags": [
+  "overlapping_roles"
+ ]
+}

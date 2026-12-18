@@ -1,0 +1,156 @@
+{
+  "doc_id": "dev-021",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-021.docx",
+  "sha256": "812ecc46e59069c15b06ad89c3d356e662e24b7499f21bd56baa25d36df5e743",
+  "format": "docx",
+  "template": "docx_textbox_side",
+  "split": "development",
+  "producer": "python-docx",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "research02",
+  "domain": "research_science",
+  "categories": [
+    "clean",
+    "docx",
+    "header_footer",
+    "text_box"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {},
+  "expected_segments": [
+    "Dmitri Delacroix – Curriculum Vitae",
+    "Dmitri Delacroix",
+    "Laboratory Manager",
+    "+44 20 7946 0599 | Cambridge, UK | dmitri.delacroix@example.net",
+    "Profile",
+    "Molecular biologist combining wet-lab genetics with computational analysis of sequencing data.",
+    "Core skills",
+    "Flow cytometry",
+    "Grant writing",
+    "Western blotting",
+    "R",
+    "qPCR",
+    "CRISPR-Cas9",
+    "Cell culture",
+    "Experience",
+    "Laboratory Manager – Institute for Molecular Ecology",
+    "Cambridge, UK | Dec 2021 – Present",
+    "• Designed CRISPR-Cas9 knockout screens in human cell lines.",
+    "• Published 7 peer-reviewed papers, including 2 as first author.",
+    "• Presented at 5 international conferences.",
+    "Postdoctoral Researcher – Ashcombe Research Centre",
+    "Heidelberg, DE | Feb 2017 – Aug 2021",
+    "• Analysed RNA-seq data in R (DESeq2) and Python (scikit-learn).",
+    "• Managed a £450k grant and a lab of 6 researchers.",
+    "Education",
+    "PhD Molecular Biology, University of Fenwick (2013–2016)",
+    "Certifications",
+    "• Home Office PIL (Category A–D)",
+    "• GCP Certification",
+    "Languages",
+    "Turkish (native), Spanish (B2)",
+    "References available on request"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Dmitri Delacroix"
+    },
+    {
+      "type": "email",
+      "value": "dmitri.delacroix@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0599"
+    },
+    {
+      "type": "job_title",
+      "value": "Laboratory Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Institute for Molecular Ecology"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Postdoctoral Researcher"
+    },
+    {
+      "type": "organisation",
+      "value": "Ashcombe Research Centre"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2017 – Aug 2021"
+    },
+    {
+      "type": "degree",
+      "value": "PhD Molecular Biology"
+    },
+    {
+      "type": "institution",
+      "value": "University of Fenwick"
+    },
+    {
+      "type": "skill",
+      "value": "Flow cytometry"
+    },
+    {
+      "type": "skill",
+      "value": "Grant writing"
+    },
+    {
+      "type": "skill",
+      "value": "Western blotting"
+    },
+    {
+      "type": "skill",
+      "value": "R"
+    },
+    {
+      "type": "skill",
+      "value": "qPCR"
+    },
+    {
+      "type": "skill",
+      "value": "CRISPR-Cas9"
+    },
+    {
+      "type": "skill",
+      "value": "Cell culture"
+    },
+    {
+      "type": "certification",
+      "value": "Home Office PIL (Category A–D)"
+    },
+    {
+      "type": "certification",
+      "value": "GCP Certification"
+    }
+  ],
+  "technical_terms": [
+    "CRISPR-Cas9",
+    "RNA-seq",
+    "qPCR"
+  ],
+  "expected_hyperlinks": [
+    "mailto:dmitri.delacroix@example.net"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "text_boxes"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

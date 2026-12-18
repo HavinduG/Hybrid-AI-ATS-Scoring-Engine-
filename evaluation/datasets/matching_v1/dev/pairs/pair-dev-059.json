@@ -1,0 +1,1645 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": true,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [],
+   "education": [
+    {
+     "completion_status": "completed",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Higher National Diploma in Mechanical Engineering | Royal Hill University | 2012 - 2016",
+       "span": {
+        "end": 575,
+        "start": 488
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": "Mechanical Engineering",
+     "grade": null,
+     "institution": "Royal Hill University",
+     "period": null,
+     "qualification": "Higher National Diploma in Mechanical Engineering",
+     "qualification_type": "higher_diploma",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Voltline Engineering",
+     "employment_type": "internship",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Maintenance Engineer Intern",
+       "span": {
+        "end": 248,
+        "start": 221
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Maintenance Engineer Intern",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 8,
+       "original_text": "08/2025",
+       "precision": "month",
+       "year": 2025
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "01/2025 - 08/2025",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 1,
+       "original_text": "01/2025",
+       "precision": "month",
+       "year": 2025
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Used AutoCAD every day to support project delivery.",
+      "Delivered client work with HVAC.",
+      "Used MATLAB every day to support project delivery.",
+      "Kept accurate records of completed work."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Sinhala (Fluent)",
+       "span": {
+        "end": 603,
+        "start": 587
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "Sinhala",
+     "normalized_proficiency": "fluent",
+     "proficiency_text": "Fluent",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "teamwork",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "teamwork",
+        "span": {
+         "end": 103,
+         "start": 95
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "teamwork",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "teamwork"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:teamwork",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "project management",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "project management",
+        "span": {
+         "end": 138,
+         "start": 120
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "project management",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "project management"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:project_management",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "PLC programming",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": {
+      "basis": "explicit_statement",
+      "months_estimate": 48,
+      "months_max": null,
+      "months_min": 48,
+      "notes": [],
+      "precision": "approximate",
+      "record_ids": []
+     },
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "PLC programming",
+        "span": {
+         "end": 170,
+         "start": 155
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "PLC programming",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "PLC programming"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:plc_programming",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Six Sigma",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "uncertain",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "uncertain",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Six Sigma",
+        "span": {
+         "end": 207,
+         "start": 198
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Six Sigma",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Six Sigma"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:six_sigma",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "AutoCAD",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "AutoCAD",
+        "span": {
+         "end": 306,
+         "start": 299
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "AutoCAD",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "AutoCAD"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:autocad",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "HVAC",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "HVAC",
+        "span": {
+         "end": 379,
+         "start": 375
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "HVAC",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "HVAC"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:hvac",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "MATLAB",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "MATLAB",
+        "span": {
+         "end": 394,
+         "start": 388
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "MATLAB",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "MATLAB"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:matlab",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "cv_text": "Amaya Moreau\namaya59@example.com | +94 77 816 6969 | London\n\nSummary\nMaintenance engineer with teamwork skills.\n\nSkills\nproject management, record keeping\nPLC programming (4 years)\nSome exposure to Six Sigma.\n\nExperience\nMaintenance Engineer Intern | Voltline Engineering | 01/2025 - 08/2025\n• Used AutoCAD every day to support project delivery.\n• Delivered client work with HVAC.\n• Used MATLAB every day to support project delivery.\n• Kept accurate records of completed work.\n\nEducation\nHigher National Diploma in Mechanical Engineering | Royal Hill University | 2012 - 2016\n\nLanguages\nSinhala (Fluent)\n",
+ "domain": "engineering",
+ "groups": [
+  {
+   "expected": "confirmed",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:hvac",
+     false
+    ],
+    [
+     "skill",
+     "skill:project_management",
+     false
+    ]
+   ],
+   "min": null,
+   "relation": "all_of"
+  },
+  {
+   "expected": "partial",
+   "id": "grp-002",
+   "members": [
+    [
+     "skill",
+     "skill:teamwork",
+     false
+    ],
+    [
+     "skill",
+     "skill:communication",
+     false
+    ]
+   ],
+   "min": null,
+   "relation": "all_of"
+  }
+ ],
+ "id": "pair-dev-059",
+ "incomplete_cv": false,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Experience with HVAC and project management.",
+       "span": {
+        "end": 217,
+        "start": 173
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-005",
+      "req-006"
+     ],
+     "min_count": null,
+     "priority": "required",
+     "relation": "all_of",
+     "status": "clear"
+    },
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Strong teamwork and communication skills.",
+       "span": {
+        "end": 308,
+        "start": 267
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-002",
+     "member_ids": [
+      "req-009",
+      "req-010"
+     ],
+     "min_count": null,
+     "priority": "required",
+     "relation": "all_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "MATLAB",
+     "canonical_skill_id": "skill:matlab",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Use MATLAB to support daily operations.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "MATLAB",
+       "span": {
+        "end": 51,
+        "start": 45
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "matlab",
+     "original_text": "MATLAB",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Use MATLAB to support daily operations.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Use MATLAB to support daily operations.",
+       "span": {
+        "end": 80,
+        "start": 41
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "use matlab to support daily operations.",
+     "original_text": "Use MATLAB to support daily operations.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Attend weekly planning sessions with the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Attend weekly planning sessions with the team.",
+       "span": {
+        "end": 129,
+        "start": 83
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "attend weekly planning sessions with the team.",
+     "original_text": "Attend weekly planning sessions with the team.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "AutoCAD",
+     "canonical_skill_id": "skill:autocad",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Experience with AutoCAD.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "AutoCAD",
+       "span": {
+        "end": 169,
+        "start": 162
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "autocad",
+     "original_text": "AutoCAD",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "HVAC",
+     "canonical_skill_id": "skill:hvac",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Experience with HVAC and project management.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "HVAC",
+       "span": {
+        "end": 193,
+        "start": 189
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "hvac",
+     "original_text": "HVAC",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "project management",
+     "canonical_skill_id": "skill:project_management",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Experience with HVAC and project management.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "project management",
+       "span": {
+        "end": 216,
+        "start": 198
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "project management",
+     "original_text": "project management",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "5+ years of experience with PLC programming.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "5+ years of experience with PLC programming",
+       "span": {
+        "end": 263,
+        "start": 220
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [
+       "skill:plc_programming"
+      ],
+      "experience_type": "skill_specific",
+      "max_years": null,
+      "min_years": 5.0,
+      "original_text": "5+ years of experience with PLC programming"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "5+ years of experience with plc programming",
+     "original_text": "5+ years of experience with PLC programming",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "PLC programming",
+     "canonical_skill_id": "skill:plc_programming",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "5+ years of experience with PLC programming.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "PLC programming",
+       "span": {
+        "end": 263,
+        "start": 248
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "plc programming",
+     "original_text": "PLC programming",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "teamwork",
+     "canonical_skill_id": "skill:teamwork",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Strong teamwork and communication skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "teamwork",
+       "span": {
+        "end": 282,
+        "start": 274
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "teamwork",
+     "original_text": "teamwork",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "communication",
+     "canonical_skill_id": "skill:communication",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Strong teamwork and communication skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "communication",
+       "span": {
+        "end": 300,
+        "start": 287
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "communication",
+     "original_text": "communication",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "Bachelor's degree in Mechanical Engineering.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor's degree in Mechanical Engineering",
+       "span": {
+        "end": 354,
+        "start": 311
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bachelor's degree in mechanical engineering",
+     "original_text": "Bachelor's degree in Mechanical Engineering",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "Bachelor's degree in Mechanical Engineering",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent Sinhala.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Sinhala",
+       "span": {
+        "end": 372,
+        "start": 365
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "Sinhala",
+     "normalized_text": "sinhala",
+     "original_text": "Sinhala",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "At least 2 years of experience in mechanical engineering.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "At least 2 years of experience in mechanical engineering",
+       "span": {
+        "end": 432,
+        "start": 376
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": "mechanical engineering",
+      "associated_skill_ids": [],
+      "experience_type": "general",
+      "max_years": null,
+      "min_years": 2.0,
+      "original_text": "At least 2 years of experience in mechanical engineering"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "at least 2 years of experience in mechanical engineering",
+     "original_text": "At least 2 years of experience in mechanical engineering",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "NEBOSH International General",
+     "clause_text": "NEBOSH International General certification.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "NEBOSH International General",
+       "span": {
+        "end": 478,
+        "start": 450
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "nebosh international general",
+     "original_text": "NEBOSH International General",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Six Sigma",
+     "canonical_skill_id": "skill:six_sigma",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Knowledge of Six Sigma.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Six Sigma",
+       "span": {
+        "end": 518,
+        "start": 509
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "six sigma",
+     "original_text": "Six Sigma",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-015",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "Maintenance Engineer"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "Maintenance Engineer\n\nResponsibilities\n- Use MATLAB to support daily operations.\n- Attend weekly planning sessions with the team.\n\nRequirements\n- Experience with AutoCAD.\n- Experience with HVAC and project management.\n- 5+ years of experience with PLC programming.\n- Strong teamwork and communication skills.\n- Bachelor's degree in Mechanical Engineering.\n- Fluent Sinhala.\n- At least 2 years of experience in mechanical engineering.\n\nNice to have\n- NEBOSH International General certification.\n- Knowledge of Six Sigma.\n",
+ "keyword_stuffing": false,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:matlab",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "MATLAB"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Use MATLAB to support daily operations"
+   ],
+   "priority": "unspecified",
+   "text": "Use MATLAB to support daily operations."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Attend weekly planning sessions with the team"
+   ],
+   "priority": "unspecified",
+   "text": "Attend weekly planning sessions with the team."
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-004",
+   "key": [
+    "skill",
+    "skill:autocad",
+    false
+   ],
+   "priority": "required",
+   "text": "AutoCAD"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:hvac",
+    false
+   ],
+   "priority": "required",
+   "text": "HVAC"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:project_management",
+    false
+   ],
+   "priority": "required",
+   "text": "project management"
+  },
+  {
+   "category": "work_experience",
+   "expected": "partial",
+   "facets": [
+    "skill_specific",
+    "case:short"
+   ],
+   "id": "req-007",
+   "key": [
+    "experience",
+    5.0,
+    [
+     "skill:plc_programming"
+    ]
+   ],
+   "priority": "required",
+   "text": "5+ years of experience with PLC programming"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-008",
+   "key": [
+    "skill",
+    "skill:plc_programming",
+    false
+   ],
+   "priority": "required",
+   "text": "PLC programming"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-009",
+   "key": [
+    "skill",
+    "skill:teamwork",
+    false
+   ],
+   "priority": "required",
+   "text": "teamwork"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-010",
+   "key": [
+    "skill",
+    "skill:communication",
+    false
+   ],
+   "priority": "required",
+   "text": "communication"
+  },
+  {
+   "category": "education",
+   "expected": "partial",
+   "facets": [
+    "case:lower"
+   ],
+   "id": "req-011",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "Bachelor's degree in Mechanical Engineering"
+  },
+  {
+   "category": "language",
+   "expected": "confirmed",
+   "facets": [],
+   "id": "req-012",
+   "key": [
+    "language",
+    "Sinhala"
+   ],
+   "priority": "required",
+   "text": "Sinhala"
+  },
+  {
+   "category": "work_experience",
+   "expected": "not_evidenced",
+   "facets": [
+    "general"
+   ],
+   "id": "req-013",
+   "key": [
+    "experience",
+    2.0,
+    []
+   ],
+   "priority": "required",
+   "text": "At least 2 years of experience in mechanical engineering"
+  },
+  {
+   "category": "certification",
+   "expected": "not_evidenced",
+   "facets": [
+    "case:absent"
+   ],
+   "id": "req-014",
+   "key": [
+    "certification"
+   ],
+   "priority": "preferred",
+   "text": "NEBOSH International General"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:uncertain"
+   ],
+   "id": "req-015",
+   "key": [
+    "skill",
+    "skill:six_sigma",
+    false
+   ],
+   "priority": "preferred",
+   "text": "Six Sigma"
+  }
+ ],
+ "tags": [
+  "internship_only"
+ ]
+}

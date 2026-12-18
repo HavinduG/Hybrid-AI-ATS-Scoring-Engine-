@@ -1,0 +1,113 @@
+# ATS Engine scoring configuration v1.0.0
+#
+# IMMUTABLE once released: change weights/thresholds/rules only by adding a new version
+# file (e.g. v1.1.0.yaml) so historical reports stay reproducible.
+#
+# All weights and thresholds below are UNCALIBRATED expert defaults. They must be fitted
+# on the human-labelled validation split (see evaluation/) before any accuracy claim.
+
+config_version: "1.0.0"
+algorithm_version: "1.0.0"
+released: 2026-12-14
+description: >-
+  Initial scoring configuration. Two independent scores: ATS compatibility (no job
+  description needed) and job match (job description required).
+
+calibration:
+  status: uncalibrated
+  notes: Expert defaults. Calibrate on evaluation/datasets/validation before release.
+
+ats_compatibility:
+  components:
+    parseability:
+      weight: 0.30
+      description: Text can be extracted natively, in a sensible reading order, without OCR.
+    section_structure:
+      weight: 0.25
+      description: Standard, recognisable sections (experience, education, skills).
+    formatting:
+      weight: 0.20
+      description: Absence of ATS-hostile layout (multi-column, tables, text boxes, header/footer text).
+    contact_presence:
+      weight: 0.10
+      description: Presence (not content) of an email and phone number in the body text.
+    readability:
+      weight: 0.15
+      description: Length, bullet usage, sentence length, date consistency.
+  deduction_rules:
+    - { rule_id: ATS-001, component: parseability, max_points: 30, description: Document appears to be scanned / image-only. }
+    - { rule_id: ATS-002, component: parseability, max_points: 10, description: Reading order is ambiguous (e.g. interleaved columns). }
+    - { rule_id: ATS-010, component: section_structure, max_points: 10, description: No identifiable experience section. }
+    - { rule_id: ATS-011, component: section_structure, max_points: 8, description: No identifiable education section. }
+    - { rule_id: ATS-012, component: section_structure, max_points: 7, description: No identifiable skills section. }
+    - { rule_id: ATS-020, component: formatting, max_points: 8, description: Multi-column layout detected. }
+    - { rule_id: ATS-021, component: formatting, max_points: 6, description: Tables used for core content. }
+    - { rule_id: ATS-022, component: formatting, max_points: 6, description: Important text placed in header or footer. }
+    - { rule_id: ATS-030, component: contact_presence, max_points: 5, description: No email address found in body text. }
+    - { rule_id: ATS-031, component: contact_presence, max_points: 5, description: No phone number found in body text. }
+    - { rule_id: ATS-040, component: readability, max_points: 5, description: Document exceeds recommended length. }
+    - { rule_id: ATS-041, component: readability, max_points: 5, description: Inconsistent or unparseable dates. }
+  min_chars_per_page_for_native_text: 100
+  max_recommended_pages: 3
+
+job_match:
+  components:
+    required_requirements:
+      weight: 0.50
+      description: Coverage of requirements the job description marks as required.
+    preferred_requirements:
+      weight: 0.15
+      description: Coverage of requirements marked as preferred / nice-to-have.
+    experience:
+      weight: 0.20
+      description: Years and relevance of experience against stated minimums.
+    education:
+      weight: 0.15
+      description: Degree level / field against stated education requirements.
+  deduction_rules:
+    - { rule_id: JOB-001, component: required_requirements, max_points: 50, description: Required requirement not evidenced in the CV. }
+    - { rule_id: JOB-002, component: required_requirements, max_points: 50, description: Required requirement only partially evidenced. }
+    - { rule_id: JOB-010, component: preferred_requirements, max_points: 15, description: Preferred requirement not evidenced in the CV. }
+    - { rule_id: JOB-020, component: experience, max_points: 20, description: Fewer years of experience than the stated minimum. }
+    - { rule_id: JOB-030, component: education, max_points: 15, description: Education level below the stated requirement. }
+    - { rule_id: JOB-040, component: required_requirements, max_points: 10, description: Skill appears only in a keyword list without supporting context. }
+  requirement_credit:
+    confirmed: 1.0
+    partial: 0.5
+    missing: 0.0
+  unspecified_priority_policy: required
+  min_requirements: 3
+  max_insufficient_evidence_fraction: 0.3
+
+matching:
+  fuzzy_min_ratio: 0.90
+  semantic_confirmed_min_similarity: 0.75
+  semantic_partial_min_similarity: 0.60
+  cross_encoder_min_probability: 0.50
+
+anti_stuffing:
+  max_counted_mentions_per_skill: 1
+  keyword_list_only_credit_cap: 0.5
+  keyword_density_warning_threshold: 0.08
+
+# Characteristics that must never influence any score.
+excluded_attributes:
+  - age
+  - date_of_birth
+  - gender
+  - sex
+  - marital_status
+  - family_status
+  - pregnancy
+  - nationality
+  - ethnicity
+  - race
+  - religion
+  - political_opinion
+  - sexual_orientation
+  - disability
+  - health
+  - photo
+  - name
+  - address
+  - union_membership

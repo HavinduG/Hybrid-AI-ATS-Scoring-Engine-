@@ -1,0 +1,246 @@
+{
+ "split": "development",
+ "summary": {
+  "documents": 6,
+  "all": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  "concrete": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "concrete_supported": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "false_failures": [],
+  "false_warnings": [],
+  "missed_supported": [],
+  "missed_unsupported": [],
+  "side_effects": [],
+  "answers": "10/10",
+  "answers_wrong": [],
+  "eligibility": "6/6",
+  "eligible_unjustified": [],
+  "eligible_missing": [],
+  "evidence": {
+   "pieces": 2,
+   "errors": 0
+  },
+  "repeatable": "6/6",
+  "equivalent_pairs": "0/0"
+ },
+ "documents": [
+  {
+   "doc_id": "pharm-plain",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 3,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-bar-chart-page",
+   "status": "incomplete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 4,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "picture"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-dots-page",
+   "status": "incomplete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 2,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "picture"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-scan-second-page",
+   "status": "incomplete",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "correct": [
+    "scanned_page"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "scan"
+   ],
+   "eligible": [
+    "scanned_pages"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-overlap",
+   "status": "complete",
+   "found": {
+    "overlap": "warning"
+   },
+   "correct": [
+    "overlap"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "overlapping_text"
+   ],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-typography",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  }
+ ],
+ "python": "3.13.1"
+}

@@ -1,0 +1,168 @@
+{
+  "doc_id": "val2-016",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-016.pdf",
+  "sha256": "da6ab490e8e571ea10b2bd70b2d65e5da2a1cde2ac49a89834e5523f1b7beddb",
+  "format": "pdf",
+  "template": "raster_mixed_page2",
+  "split": "validation",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "fin04",
+  "domain": "finance",
+  "categories": [
+    "mixed_scanned",
+    "multi_page",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Hiroshi Yilmaz – Curriculum Vitae",
+    "Hiroshi Yilmaz",
+    "Financial Analyst",
+    "hiroshi.yilmaz@example.org  •  +44 20 7946 0396  •  Singapore",
+    "linkedin.com/in/hiroshi-yilmaz-example",
+    "SUMMARY",
+    "Finance professional specialising in forecasting, financial modelling and management reporting.",
+    "EXPERIENCE",
+    "Financial Analyst",
+    "Jan 2022 – Present",
+    "Greyfield Capital Partners",
+    "Singapore",
+    "• Analysed capex proposals using NPV, IRR and payback.",
+    "• Automated month-end variance reporting with Python and Power BI, saving 3 days.",
+    "• Built a 3-statement model in Excel/VBA used for the annual budget of $420M.",
+    "Investment Operations Analyst",
+    "Jan 2018 – Oct 2022",
+    "Lumen Retail Holdings",
+    "Edinburgh, UK",
+    "• Led a reforecast that identified $3.1M of cost savings.",
+    "• Reconciled intercompany balances across 7 legal entities under IFRS 16.",
+    "Page 1 of 2",
+    "Hiroshi Yilmaz – Curriculum Vitae",
+    "EDUCATION",
+    "BSc Economics",
+    "2015 – 2018",
+    "University of Elmsworth",
+    "SKILLS",
+    "Financial modelling, Power BI, Excel/VBA, SAP S/4HANA, Python, Variance analysis, IFRS",
+    "CERTIFICATIONS",
+    "• CFA Level II Candidate",
+    "• ACCA Affiliate",
+    "LANGUAGES",
+    "English (native), Spanish (B2)",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Hiroshi Yilmaz"
+    },
+    {
+      "type": "email",
+      "value": "hiroshi.yilmaz@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0396"
+    },
+    {
+      "type": "job_title",
+      "value": "Financial Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Greyfield Capital Partners"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Investment Operations Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Lumen Retail Holdings"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2018 – Oct 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Economics"
+    },
+    {
+      "type": "institution",
+      "value": "University of Elmsworth"
+    },
+    {
+      "type": "skill",
+      "value": "Financial modelling"
+    },
+    {
+      "type": "skill",
+      "value": "Power BI"
+    },
+    {
+      "type": "skill",
+      "value": "Excel/VBA"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "Variance analysis"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS"
+    },
+    {
+      "type": "certification",
+      "value": "CFA Level II Candidate"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA Affiliate"
+    }
+  ],
+  "technical_terms": [
+    "Excel/VBA",
+    "IFRS 16",
+    "SAP S/4HANA",
+    "NPV"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/hiroshi-yilmaz-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "images",
+    "mixed_content",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "scanned"
+  },
+  "ocr_required_pages": [
+    2
+  ],
+  "expected_status_without_ocr": "partial"
+}

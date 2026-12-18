@@ -1,0 +1,1663 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": true,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [
+    {
+     "certification_status": "training_course",
+     "credential_id": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Basic Life Support (BLS) preparation course | American Heart Association | 2023",
+       "span": {
+        "end": 807,
+        "start": 728
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "expiry_date": null,
+     "issue_date": null,
+     "issuer": "American Heart Association",
+     "name": "Basic Life Support (BLS) preparation course",
+     "record_id": "cert-001",
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": [],
+     "verified": false
+    }
+   ],
+   "education": [
+    {
+     "completion_status": "completed",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor of Science | Westbrook University | 2012 - 2016",
+       "span": {
+        "end": 701,
+        "start": 645
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": null,
+     "grade": null,
+     "institution": "Westbrook University",
+     "period": null,
+     "qualification": "Bachelor of Science",
+     "qualification_type": "bachelor",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Greenleaf General Hospital",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Staff Nurse",
+       "span": {
+        "end": 265,
+        "start": 254
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": true,
+     "is_remote": null,
+     "job_title": "Staff Nurse",
+     "location": null,
+     "period": {
+      "end": null,
+      "is_current": true,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "08/2024 - Present",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 8,
+       "original_text": "08/2024",
+       "precision": "month",
+       "year": 2024
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Relied on phlebotomy to complete monthly targets.",
+      "Relied on patient care to complete monthly targets.",
+      "Kept accurate records of completed work."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Lakeside Medical Centre",
+     "employment_type": "part_time",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Part-time Staff Nurse",
+       "span": {
+        "end": 486,
+        "start": 465
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Part-time Staff Nurse",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 5,
+       "original_text": "05/2025",
+       "precision": "month",
+       "year": 2025
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "08/2024 - 05/2025",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 8,
+       "original_text": "08/2024",
+       "precision": "month",
+       "year": 2024
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-002",
+     "responsibilities": [
+      "Carried out wound care tasks for key clients.",
+      "Prepared weekly status updates for the department."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Japanese (Basic)",
+       "span": {
+        "end": 841,
+        "start": 825
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "Japanese",
+     "normalized_proficiency": "basic",
+     "proficiency_text": "Basic",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "teamwork",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "teamwork",
+        "span": {
+         "end": 134,
+         "start": 126
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "teamwork",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "teamwork"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:teamwork",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "clinical documentation",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "clinical documentation",
+        "span": {
+         "end": 171,
+         "start": 149
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "clinical documentation",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "clinical documentation"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:clinical_documentation",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "triage",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "conflicting",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "triage",
+        "span": {
+         "end": 179,
+         "start": 173
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "triage",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "triage"
+      },
+      {
+       "context": "negated",
+       "context_cue": "No practical knowledge of triage yet.",
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "triage",
+        "span": {
+         "end": 228,
+         "start": 222
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "triage",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "triage"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:triage",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "phlebotomy",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "phlebotomy",
+        "span": {
+         "end": 337,
+         "start": 327
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "phlebotomy",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "phlebotomy"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:phlebotomy",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "patient care",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "patient care",
+        "span": {
+         "end": 391,
+         "start": 379
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "patient care",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "patient care"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:patient_care",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "wound care",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-002"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "wound care",
+        "span": {
+         "end": 557,
+         "start": 547
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "wound care",
+       "proficiency_text": null,
+       "record_id": "emp-002",
+       "section_type": "unclassified",
+       "surface_form": "wound care"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:wound_care",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "cv_text": "Malik Kowalski\nmalik8@example.com | +94 77 197 5692 | Kurunegala\n\nProfessional Summary\nDependable staff nurse offering strong teamwork.\n\nCore Skills\nclinical documentation, triage, record keeping\nNo practical knowledge of triage yet.\n\nEmployment History\nStaff Nurse | Greenleaf General Hospital | 08/2024 - Present\n• Relied on phlebotomy to complete monthly targets.\n• Relied on patient care to complete monthly targets.\n• Kept accurate records of completed work.\n\nPart-time Staff Nurse | Lakeside Medical Centre | 08/2024 - 05/2025\n• Carried out wound care tasks for key clients.\n• Prepared weekly status updates for the department.\n\nEducation\nBachelor of Science | Westbrook University | 2012 - 2016\n\nCourses & Certifications\nBasic Life Support (BLS) preparation course | American Heart Association | 2023\n\nLanguage Skills\nJapanese (Basic)\n",
+ "domain": "healthcare",
+ "groups": [
+  {
+   "expected": "partial",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:spring_boot",
+     false
+    ],
+    [
+     "skill",
+     "skill:wound_care",
+     false
+    ]
+   ],
+   "min": null,
+   "relation": "all_of"
+  }
+ ],
+ "id": "pair-test-008",
+ "incomplete_cv": false,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Working knowledge of Spring Boot and wound care.",
+       "span": {
+        "end": 303,
+        "start": 255
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-006",
+      "req-007"
+     ],
+     "min_count": null,
+     "priority": "required",
+     "relation": "all_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "clinical documentation",
+     "canonical_skill_id": "skill:clinical_documentation",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Contribute to clinical documentation work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "clinical documentation",
+       "span": {
+        "end": 68,
+        "start": 46
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "clinical documentation",
+     "original_text": "clinical documentation",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Contribute to clinical documentation work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Contribute to clinical documentation work across the team.",
+       "span": {
+        "end": 90,
+        "start": 32
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "contribute to clinical documentation work across the team.",
+     "original_text": "Contribute to clinical documentation work across the team.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Keep stakeholders informed about progress.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Keep stakeholders informed about progress.",
+       "span": {
+        "end": 135,
+        "start": 93
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "keep stakeholders informed about progress.",
+     "original_text": "Keep stakeholders informed about progress.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "Basic Life Support (BLS)",
+     "clause_text": "Basic Life Support (BLS) certification is expected.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Basic Life Support (BLS)",
+       "span": {
+        "end": 184,
+        "start": 160
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "basic life support (bls)",
+     "original_text": "Basic Life Support (BLS)",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "phlebotomy",
+     "canonical_skill_id": "skill:phlebotomy",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Practical experience using phlebotomy.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "phlebotomy",
+       "span": {
+        "end": 251,
+        "start": 241
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "phlebotomy",
+     "original_text": "phlebotomy",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Spring Boot",
+     "canonical_skill_id": "skill:spring_boot",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Spring Boot and wound care.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Spring Boot",
+       "span": {
+        "end": 287,
+        "start": 276
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "spring boot",
+     "original_text": "Spring Boot",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "wound care",
+     "canonical_skill_id": "skill:wound_care",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Spring Boot and wound care.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "wound care",
+       "span": {
+        "end": 302,
+        "start": 292
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "wound care",
+     "original_text": "wound care",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "SolidWorks",
+     "canonical_skill_id": "skill:solidworks",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of SolidWorks.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "SolidWorks",
+       "span": {
+        "end": 337,
+        "start": 327
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "solidworks",
+     "original_text": "SolidWorks",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "Bachelor's degree in Health Sciences.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor's degree in Health Sciences",
+       "span": {
+        "end": 377,
+        "start": 341
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bachelor's degree in health sciences",
+     "original_text": "Bachelor's degree in Health Sciences",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "Bachelor's degree in Health Sciences",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent Tamil is needed.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Tamil",
+       "span": {
+        "end": 393,
+        "start": 388
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "Tamil",
+     "normalized_text": "tamil",
+     "original_text": "Tamil",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum of 1 years' experience in a nursing role.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum of 1 years' experience in a nursing role",
+       "span": {
+        "end": 455,
+        "start": 407
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": "a nursing role",
+      "associated_skill_ids": [],
+      "experience_type": "general",
+      "max_years": null,
+      "min_years": 1.0,
+      "original_text": "Minimum of 1 years' experience in a nursing role"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum of 1 years' experience in a nursing role",
+     "original_text": "Minimum of 1 years' experience in a nursing role",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "triage",
+     "canonical_skill_id": "skill:triage",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Practical experience using triage.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "triage",
+       "span": {
+        "end": 503,
+        "start": 497
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "triage",
+     "original_text": "triage",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum 5 years of professional experience using patient care.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum 5 years of professional experience using patient care",
+       "span": {
+        "end": 568,
+        "start": 507
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [
+       "skill:patient_care"
+      ],
+      "experience_type": "skill_specific",
+      "max_years": null,
+      "min_years": 5.0,
+      "original_text": "Minimum 5 years of professional experience using patient care"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum 5 years of professional experience using patient care",
+     "original_text": "Minimum 5 years of professional experience using patient care",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "patient care",
+     "canonical_skill_id": "skill:patient_care",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Minimum 5 years of professional experience using patient care.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "patient care",
+       "span": {
+        "end": 568,
+        "start": 556
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "patient care",
+     "original_text": "patient care",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "teamwork",
+     "canonical_skill_id": "skill:teamwork",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Proven teamwork skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "teamwork",
+       "span": {
+        "end": 587,
+        "start": 579
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "teamwork",
+     "original_text": "teamwork",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-015",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "Staff Nurse"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "Staff Nurse\n\nWhat You Will Do\n- Contribute to clinical documentation work across the team.\n- Keep stakeholders informed about progress.\n\nMinimum Requirements\n- Basic Life Support (BLS) certification is expected.\n- Practical experience using phlebotomy.\n- Working knowledge of Spring Boot and wound care.\n- Working knowledge of SolidWorks.\n- Bachelor's degree in Health Sciences.\n- Fluent Tamil is needed.\n- Minimum of 1 years' experience in a nursing role.\n\nDesirable\n- Practical experience using triage.\n- Minimum 5 years of professional experience using patient care.\n- Proven teamwork skills.\n",
+ "keyword_stuffing": false,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:clinical_documentation",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "clinical documentation"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Contribute to clinical documentation work across the team"
+   ],
+   "priority": "unspecified",
+   "text": "Contribute to clinical documentation work across the team."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Keep stakeholders informed about progress"
+   ],
+   "priority": "unspecified",
+   "text": "Keep stakeholders informed about progress."
+  },
+  {
+   "category": "certification",
+   "expected": "related",
+   "facets": [
+    "case:course"
+   ],
+   "id": "req-004",
+   "key": [
+    "certification"
+   ],
+   "priority": "required",
+   "text": "Basic Life Support (BLS)"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:phlebotomy",
+    false
+   ],
+   "priority": "required",
+   "text": "phlebotomy"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:spring_boot",
+    false
+   ],
+   "priority": "required",
+   "text": "Spring Boot"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-007",
+   "key": [
+    "skill",
+    "skill:wound_care",
+    false
+   ],
+   "priority": "required",
+   "text": "wound care"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-008",
+   "key": [
+    "skill",
+    "skill:solidworks",
+    false
+   ],
+   "priority": "required",
+   "text": "SolidWorks"
+  },
+  {
+   "category": "education",
+   "expected": "ambiguous",
+   "facets": [
+    "case:no_field"
+   ],
+   "id": "req-009",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "Bachelor's degree in Health Sciences"
+  },
+  {
+   "category": "language",
+   "expected": "not_evidenced",
+   "facets": [],
+   "id": "req-010",
+   "key": [
+    "language",
+    "Tamil"
+   ],
+   "priority": "required",
+   "text": "Tamil"
+  },
+  {
+   "category": "work_experience",
+   "expected": "confirmed",
+   "facets": [
+    "general"
+   ],
+   "id": "req-011",
+   "key": [
+    "experience",
+    1.0,
+    []
+   ],
+   "priority": "required",
+   "text": "Minimum of 1 years' experience in a nursing role"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "contradiction",
+   "facets": [
+    "state:conflict"
+   ],
+   "id": "req-012",
+   "key": [
+    "skill",
+    "skill:triage",
+    false
+   ],
+   "priority": "preferred",
+   "text": "triage"
+  },
+  {
+   "category": "work_experience",
+   "expected": "partial",
+   "facets": [
+    "skill_specific",
+    "case:role_only"
+   ],
+   "id": "req-013",
+   "key": [
+    "experience",
+    5.0,
+    [
+     "skill:patient_care"
+    ]
+   ],
+   "priority": "preferred",
+   "text": "Minimum 5 years of professional experience using patient care"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-014",
+   "key": [
+    "skill",
+    "skill:patient_care",
+    false
+   ],
+   "priority": "preferred",
+   "text": "patient care"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-015",
+   "key": [
+    "skill",
+    "skill:teamwork",
+    false
+   ],
+   "priority": "preferred",
+   "text": "teamwork"
+  }
+ ],
+ "tags": [
+  "overlapping_roles"
+ ]
+}

@@ -1,0 +1,180 @@
+{
+  "doc_id": "val2-010",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-010.pdf",
+  "sha256": "34358e51f395a88c7d96e86b0463d5073dbb2e7da0f464c23a7365317a4ae011",
+  "format": "pdf",
+  "template": "html_two_equal_datecol",
+  "split": "validation",
+  "producer": "chromium",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pm03",
+  "domain": "project_management",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 0.9936,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Lucía Okonkwo",
+    "Project Coordinator",
+    "lucia.okonkwo@example.com  •  +1 555-0114  •  Sydney, NSW",
+    "linkedin.com/in/lucia-okonkwo-example",
+    "lucia-okonkwo.example.com",
+    "SUMMARY",
+    "Project manager delivering technology and infrastructure programmes using PRINCE2 and Agile/Scrum.",
+    "EXPERIENCE",
+    "Apr 2023 – Present",
+    "Project Coordinator",
+    "Halcyon Infrastructure Group, Sydney, NSW",
+    "• Introduced Scrum ceremonies and Jira dashboards for 3 delivery teams.",
+    "• Ran PRINCE2 governance for a portfolio of 9 projects.",
+    "• Reduced change-request turnaround from 15 to 6 days.",
+    "Oct 2020 – Apr 2023",
+    "Senior Programme Manager",
+    "Brennick Consulting, London, UK",
+    "• Managed RAID logs and weekly reporting to a steering committee.",
+    "• Delivered a £6.5M hospital IT rollout on time and 4% under budget.",
+    "SKILLS",
+    "• MS Project",
+    "• Budget control",
+    "• Stakeholder management",
+    "• PRINCE2",
+    "• Risk management",
+    "• Jira",
+    "• Vendor management",
+    "CERTIFICATIONS",
+    "• PMP",
+    "• PRINCE2 Practitioner",
+    "• Certified ScrumMaster (CSM)",
+    "LANGUAGES",
+    "Swedish (native), French (C1)",
+    "EDUCATION",
+    "MSc Project Management",
+    "Calderwood University, 2017 – 2020",
+    "BEng Civil Engineering",
+    "University of Ravensholt, 2014 – 2017"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Lucía Okonkwo"
+    },
+    {
+      "type": "email",
+      "value": "lucia.okonkwo@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0114"
+    },
+    {
+      "type": "skill",
+      "value": "MS Project"
+    },
+    {
+      "type": "skill",
+      "value": "Budget control"
+    },
+    {
+      "type": "skill",
+      "value": "Stakeholder management"
+    },
+    {
+      "type": "skill",
+      "value": "PRINCE2"
+    },
+    {
+      "type": "skill",
+      "value": "Risk management"
+    },
+    {
+      "type": "skill",
+      "value": "Jira"
+    },
+    {
+      "type": "skill",
+      "value": "Vendor management"
+    },
+    {
+      "type": "certification",
+      "value": "PMP"
+    },
+    {
+      "type": "certification",
+      "value": "PRINCE2 Practitioner"
+    },
+    {
+      "type": "certification",
+      "value": "Certified ScrumMaster (CSM)"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Coordinator"
+    },
+    {
+      "type": "organisation",
+      "value": "Halcyon Infrastructure Group"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Programme Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Brennick Consulting"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2020 – Apr 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Project Management"
+    },
+    {
+      "type": "institution",
+      "value": "Calderwood University"
+    },
+    {
+      "type": "degree",
+      "value": "BEng Civil Engineering"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ravensholt"
+    }
+  ],
+  "technical_terms": [
+    "PRINCE2",
+    "Agile/Scrum",
+    "PMP",
+    "£6.5M"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/lucia-okonkwo-example",
+    "https://lucia-okonkwo.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

@@ -1,0 +1,1684 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": true,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [
+    {
+     "certification_status": "expired",
+     "credential_id": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Certified Kubernetes Administrator (CKA) | The Linux Foundation | Expired 2021",
+       "span": {
+        "end": 633,
+        "start": 555
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "expiry_date": null,
+     "issue_date": null,
+     "issuer": "The Linux Foundation",
+     "name": "Certified Kubernetes Administrator (CKA)",
+     "record_id": "cert-001",
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": [],
+     "verified": false
+    }
+   ],
+   "education": [
+    {
+     "completion_status": "completed",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor of Science | Westbrook University | 2012 - 2016",
+       "span": {
+        "end": 528,
+        "start": 472
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": null,
+     "grade": null,
+     "institution": "Westbrook University",
+     "period": null,
+     "qualification": "Bachelor of Science",
+     "qualification_type": "bachelor",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Ironclad Infrastructure Ltd",
+     "employment_type": "internship",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Site Reliability Engineer Intern",
+       "span": {
+        "end": 318,
+        "start": 286
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Site Reliability Engineer Intern",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 8,
+       "original_text": "08/2025",
+       "precision": "month",
+       "year": 2025
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "01/2025 - 08/2025",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 1,
+       "original_text": "01/2025",
+       "precision": "month",
+       "year": 2025
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Relied on Jenkins to complete monthly targets.",
+      "Kept accurate records of completed work."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "English (Fluent)",
+       "span": {
+        "end": 667,
+        "start": 651
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "English",
+     "normalized_proficiency": "fluent",
+     "proficiency_text": "Fluent",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "communication",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "communication",
+        "span": {
+         "end": 149,
+         "start": 136
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "communication",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "communication"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:communication",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Azure",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Azure",
+        "span": {
+         "end": 169,
+         "start": 164
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Azure",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Azure"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:azure",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Ansible",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Ansible",
+        "span": {
+         "end": 178,
+         "start": 171
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Ansible",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Ansible"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:ansible",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Grafana",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": {
+      "basis": "explicit_statement",
+      "months_estimate": 48,
+      "months_max": null,
+      "months_min": 48,
+      "notes": [],
+      "precision": "approximate",
+      "record_ids": []
+     },
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Grafana",
+        "span": {
+         "end": 187,
+         "start": 180
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Grafana",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Grafana"
+      },
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Grafana",
+        "span": {
+         "end": 222,
+         "start": 215
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Grafana",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Grafana"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:grafana",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Linux",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "uncertain",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "uncertain",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Linux",
+        "span": {
+         "end": 264,
+         "start": 259
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Linux",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Linux"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:linux",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Jenkins",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Jenkins",
+        "span": {
+         "end": 388,
+         "start": 381
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Jenkins",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "Jenkins"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:jenkins",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Kubernetes",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "certified",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "certification",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Kubernetes",
+        "span": {
+         "end": 575,
+         "start": 565
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Kubernetes",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Kubernetes"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:kubernetes",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "cv_text": "Dilan Tanaka\ndilan17@example.com | +94 77 428 9167 | Colombo\n\nProfessional Summary\nDependable site reliability engineer offering strong communication.\n\nCore Skills\nAzure, Ansible, Grafana, record keeping\n4 years of Grafana experience.\nLimited experience with Linux.\n\nEmployment History\nSite Reliability Engineer Intern | Ironclad Infrastructure Ltd | 01/2025 - 08/2025\n• Relied on Jenkins to complete monthly targets.\n• Kept accurate records of completed work.\n\nEducation\nBachelor of Science | Westbrook University | 2012 - 2016\n\nCourses & Certifications\nCertified Kubernetes Administrator (CKA) | The Linux Foundation | Expired 2021\n\nLanguage Skills\nEnglish (Fluent)\n",
+ "domain": "devops",
+ "groups": [
+  {
+   "expected": "partial",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:communication",
+     false
+    ],
+    [
+     "skill",
+     "skill:teamwork",
+     false
+    ]
+   ],
+   "min": null,
+   "relation": "all_of"
+  },
+  {
+   "expected": "not_evidenced",
+   "id": "grp-002",
+   "members": [
+    [
+     "skill",
+     "skill:wound_care",
+     false
+    ],
+    [
+     "skill",
+     "skill:curriculum_development",
+     false
+    ]
+   ],
+   "min": 1,
+   "relation": "any_of"
+  }
+ ],
+ "id": "pair-test-017",
+ "incomplete_cv": false,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Good communication and teamwork skills.",
+       "span": {
+        "end": 228,
+        "start": 189
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-005",
+      "req-006"
+     ],
+     "min_count": null,
+     "priority": "required",
+     "relation": "all_of",
+     "status": "clear"
+    },
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Familiarity with wound care or curriculum development.",
+       "span": {
+        "end": 455,
+        "start": 401
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-002",
+     "member_ids": [
+      "req-012",
+      "req-013"
+     ],
+     "min_count": 1,
+     "priority": "preferred",
+     "relation": "any_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "Jenkins",
+     "canonical_skill_id": "skill:jenkins",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Contribute to Jenkins work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Jenkins",
+       "span": {
+        "end": 67,
+        "start": 60
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "jenkins",
+     "original_text": "Jenkins",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Contribute to Jenkins work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Contribute to Jenkins work across the team.",
+       "span": {
+        "end": 89,
+        "start": 46
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "contribute to jenkins work across the team.",
+     "original_text": "Contribute to Jenkins work across the team.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Keep stakeholders informed about progress.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Keep stakeholders informed about progress.",
+       "span": {
+        "end": 134,
+        "start": 92
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "keep stakeholders informed about progress.",
+     "original_text": "Keep stakeholders informed about progress.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Azure",
+     "canonical_skill_id": "skill:azure",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Azure.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Azure",
+       "span": {
+        "end": 185,
+        "start": 180
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "azure",
+     "original_text": "Azure",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "communication",
+     "canonical_skill_id": "skill:communication",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Good communication and teamwork skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "communication",
+       "span": {
+        "end": 207,
+        "start": 194
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "communication",
+     "original_text": "communication",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "teamwork",
+     "canonical_skill_id": "skill:teamwork",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Good communication and teamwork skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "teamwork",
+       "span": {
+        "end": 220,
+        "start": 212
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "teamwork",
+     "original_text": "teamwork",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "Bachelor's degree in Computer Science.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor's degree in Computer Science",
+       "span": {
+        "end": 268,
+        "start": 231
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bachelor's degree in computer science",
+     "original_text": "Bachelor's degree in Computer Science",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "Bachelor's degree in Computer Science",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent English is needed.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "English",
+       "span": {
+        "end": 286,
+        "start": 279
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "English",
+     "normalized_text": "english",
+     "original_text": "English",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "No experience necessary.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "No experience necessary",
+       "span": {
+        "end": 323,
+        "start": 300
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [],
+      "experience_type": "none_required",
+      "max_years": null,
+      "min_years": 0.0,
+      "original_text": "No experience necessary."
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "no experience necessary",
+     "original_text": "No experience necessary",
+     "polarity": "negated",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "CKA",
+     "clause_text": "CKA certification is expected.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "CKA",
+       "span": {
+        "end": 341,
+        "start": 338
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "cka",
+     "original_text": "CKA",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Linux",
+     "canonical_skill_id": "skill:linux",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of Linux.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Linux",
+       "span": {
+        "end": 397,
+        "start": 392
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "linux",
+     "original_text": "Linux",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "wound care",
+     "canonical_skill_id": "skill:wound_care",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Familiarity with wound care or curriculum development.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "wound care",
+       "span": {
+        "end": 428,
+        "start": 418
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "wound care",
+     "original_text": "wound care",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "curriculum development",
+     "canonical_skill_id": "skill:curriculum_development",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Familiarity with wound care or curriculum development.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "curriculum development",
+       "span": {
+        "end": 454,
+        "start": 432
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "curriculum development",
+     "original_text": "curriculum development",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum 5 years of professional experience using Grafana.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum 5 years of professional experience using Grafana",
+       "span": {
+        "end": 514,
+        "start": 458
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [
+       "skill:grafana"
+      ],
+      "experience_type": "skill_specific",
+      "max_years": null,
+      "min_years": 5.0,
+      "original_text": "Minimum 5 years of professional experience using Grafana"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum 5 years of professional experience using grafana",
+     "original_text": "Minimum 5 years of professional experience using Grafana",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Grafana",
+     "canonical_skill_id": "skill:grafana",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Minimum 5 years of professional experience using Grafana.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Grafana",
+       "span": {
+        "end": 514,
+        "start": 507
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "grafana",
+     "original_text": "Grafana",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-015",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "Site Reliability Engineer"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "Site Reliability Engineer\n\nWhat You Will Do\n- Contribute to Jenkins work across the team.\n- Keep stakeholders informed about progress.\n\nMinimum Requirements\n- Working knowledge of Azure.\n- Good communication and teamwork skills.\n- Bachelor's degree in Computer Science.\n- Fluent English is needed.\n- No experience necessary.\n\nDesirable\n- CKA certification is expected.\n- Working knowledge of Linux.\n- Familiarity with wound care or curriculum development.\n- Minimum 5 years of professional experience using Grafana.\n",
+ "keyword_stuffing": false,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:jenkins",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "Jenkins"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Contribute to Jenkins work across the team"
+   ],
+   "priority": "unspecified",
+   "text": "Contribute to Jenkins work across the team."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Keep stakeholders informed about progress"
+   ],
+   "priority": "unspecified",
+   "text": "Keep stakeholders informed about progress."
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-004",
+   "key": [
+    "skill",
+    "skill:azure",
+    false
+   ],
+   "priority": "required",
+   "text": "Azure"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:communication",
+    false
+   ],
+   "priority": "required",
+   "text": "communication"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:teamwork",
+    false
+   ],
+   "priority": "required",
+   "text": "teamwork"
+  },
+  {
+   "category": "education",
+   "expected": "ambiguous",
+   "facets": [
+    "case:no_field"
+   ],
+   "id": "req-007",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "Bachelor's degree in Computer Science"
+  },
+  {
+   "category": "language",
+   "expected": "confirmed",
+   "facets": [],
+   "id": "req-008",
+   "key": [
+    "language",
+    "English"
+   ],
+   "priority": "required",
+   "text": "English"
+  },
+  {
+   "category": "work_experience",
+   "expected": "not_applicable",
+   "facets": [
+    "none_required"
+   ],
+   "id": "req-009",
+   "key": [
+    "experience",
+    0.0,
+    []
+   ],
+   "priority": "required",
+   "text": "No experience necessary"
+  },
+  {
+   "category": "certification",
+   "expected": "partial",
+   "facets": [
+    "case:expired"
+   ],
+   "id": "req-010",
+   "key": [
+    "certification"
+   ],
+   "priority": "preferred",
+   "text": "CKA"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:uncertain"
+   ],
+   "id": "req-011",
+   "key": [
+    "skill",
+    "skill:linux",
+    false
+   ],
+   "priority": "preferred",
+   "text": "Linux"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-012",
+   "key": [
+    "skill",
+    "skill:wound_care",
+    false
+   ],
+   "priority": "preferred",
+   "text": "wound care"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-013",
+   "key": [
+    "skill",
+    "skill:curriculum_development",
+    false
+   ],
+   "priority": "preferred",
+   "text": "curriculum development"
+  },
+  {
+   "category": "work_experience",
+   "expected": "partial",
+   "facets": [
+    "skill_specific",
+    "case:short"
+   ],
+   "id": "req-014",
+   "key": [
+    "experience",
+    5.0,
+    [
+     "skill:grafana"
+    ]
+   ],
+   "priority": "preferred",
+   "text": "Minimum 5 years of professional experience using Grafana"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-015",
+   "key": [
+    "skill",
+    "skill:grafana",
+    false
+   ],
+   "priority": "preferred",
+   "text": "Grafana"
+  }
+ ],
+ "tags": [
+  "internship_only"
+ ]
+}

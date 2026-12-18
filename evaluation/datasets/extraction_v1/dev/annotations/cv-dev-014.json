@@ -1,0 +1,334 @@
+{
+ "doc_id": "cv-dev-014",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "engineering",
+ "level": "lead",
+ "difficult_cases": [
+  "negated_skill",
+  "ongoing_degree"
+ ],
+ "layout": "pipe",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Key Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "Work Experience"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "projects",
+   "heading": "Personal Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Kasun Mensah",
+  "emails": [
+   "kasun.mensah14@example.com"
+  ],
+  "phones": [
+   "+94 76 509 4162"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:health_and_safety",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "health and safety"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:lean_manufacturing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "lean manufacturing"
+   ]
+  },
+  {
+   "skill_id": "skill:matlab",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "MATLAB"
+   ]
+  },
+  {
+   "skill_id": "skill:plc_programming",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "PLC programming"
+   ]
+  },
+  {
+   "skill_id": "skill:preventive_maintenance",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "preventive maintenance"
+   ]
+  },
+  {
+   "skill_id": "skill:project_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "project management"
+   ]
+  },
+  {
+   "skill_id": "skill:quality_control",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "quality control"
+   ]
+  },
+  {
+   "skill_id": "skill:six_sigma",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Six Sigma"
+   ]
+  },
+  {
+   "skill_id": "skill:solidworks",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "SolidWorks"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:plc_programming",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:quality_control",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:quality_control",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:plc_programming",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:project_management",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:six_sigma",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:six_sigma",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:project_management",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:health_and_safety",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:solidworks",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:solidworks",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Mechanical Engineer",
+   "employer": "Ceylon Steelworks PLC",
+   "start": {
+    "year": 2024,
+    "month": 9
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Mechanical Engineer",
+   "employer": "Titan Manufacturing (Pvt) Ltd",
+   "start": {
+    "year": 2022,
+    "month": 7
+   },
+   "end": {
+    "year": 2024,
+    "month": 8
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Mechanical Engineer",
+   "employer": "Voltline Engineering",
+   "start": {
+    "year": 2019,
+    "month": 4
+   },
+   "end": {
+    "year": 2022,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 87,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mechatronics",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Mechatronics",
+   "institution": "Lakeside University",
+   "status": "expected"
+  }
+ ],
+ "certifications": [],
+ "projects": [
+  {
+   "name": "Sales Insight Dashboard"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "percentage_change"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "B2"
+  },
+  {
+   "language": "German",
+   "level_text": "B2"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

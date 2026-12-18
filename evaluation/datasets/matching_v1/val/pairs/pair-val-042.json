@@ -1,0 +1,1706 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": true,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [
+    {
+     "certification_status": "expired",
+     "credential_id": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Customer Service Excellence Certificate | Institute of Customer Service | Expired 2021",
+       "span": {
+        "end": 799,
+        "start": 713
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "expiry_date": null,
+     "issue_date": null,
+     "issuer": "Institute of Customer Service",
+     "name": "Customer Service Excellence Certificate",
+     "record_id": "cert-001",
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": [],
+     "verified": false
+    }
+   ],
+   "education": [
+    {
+     "completion_status": "completed",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "MSc in Management | Southern Institute of Management | 2012 - 2016",
+       "span": {
+        "end": 698,
+        "start": 632
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": "Management",
+     "grade": null,
+     "institution": "Southern Institute of Management",
+     "period": null,
+     "qualification": "MSc in Management",
+     "qualification_type": "master",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Union Telecom PLC",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Client Service Officer",
+       "span": {
+        "end": 320,
+        "start": 298
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": true,
+     "is_remote": null,
+     "job_title": "Client Service Officer",
+     "location": null,
+     "period": {
+      "end": null,
+      "is_current": true,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "Jan 2023 - Present",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 1,
+       "original_text": "Jan 2023",
+       "precision": "month",
+       "year": 2023
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Applied CRM on several assignments.",
+      "Prepared weekly status updates for the department."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Swiftserve Solutions",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Client Service Officer",
+       "span": {
+        "end": 476,
+        "start": 454
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Client Service Officer",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 12,
+       "original_text": "Dec 2022",
+       "precision": "month",
+       "year": 2022
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "Aug 2020 - Dec 2022",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 8,
+       "original_text": "Aug 2020",
+       "precision": "month",
+       "year": 2020
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-002",
+     "responsibilities": [
+      "Responsible for Zendesk within the unit.",
+      "Attended planning sessions with colleagues."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Tamil (Fluent)",
+       "span": {
+        "end": 825,
+        "start": 811
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "Tamil",
+     "normalized_proficiency": "fluent",
+     "proficiency_text": "Fluent",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "teamwork",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "teamwork",
+        "span": {
+         "end": 122,
+         "start": 114
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "teamwork",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "teamwork"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:teamwork",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Salesforce",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Salesforce",
+        "span": {
+         "end": 146,
+         "start": 136
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Salesforce",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Salesforce"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:salesforce",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "call centre operations",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": {
+      "basis": "explicit_statement",
+      "months_estimate": 60,
+      "months_max": null,
+      "months_min": 60,
+      "notes": [],
+      "precision": "approximate",
+      "record_ids": []
+     },
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "call centre operations",
+        "span": {
+         "end": 170,
+         "start": 148
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "call centre operations",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "call centre operations"
+      },
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "call centre operations",
+        "span": {
+         "end": 236,
+         "start": 214
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "call centre operations",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "call centre operations"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:call_centre",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "complaint handling",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "learning_only",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "learning",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "complaint handling",
+        "span": {
+         "end": 279,
+         "start": 261
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "complaint handling",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "complaint handling"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:complaint_handling",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "CRM",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "CRM",
+        "span": {
+         "end": 375,
+         "start": 372
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "CRM",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "CRM"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:crm",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Zendesk",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-002"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Zendesk",
+        "span": {
+         "end": 547,
+         "start": 540
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Zendesk",
+       "proficiency_text": null,
+       "record_id": "emp-002",
+       "section_type": "unclassified",
+       "surface_form": "Zendesk"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:zendesk",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "customer service",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "certified",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "certification",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Customer Service Excellence Certificate | Institute of Customer Service | Expired 2021",
+        "span": {
+         "end": 799,
+         "start": 713
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Customer Service Excellence Certificate | Institute of Customer Service | Expired 2021",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Customer Service Excellence Certificate | Institute of Customer Service | Expired 2021"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:customer_service",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "cv_text": "Nethmi Okafor\nnethmi42@example.com | +94 77 535 2152 | London\n\nProfile\nMotivated client service officer known for teamwork.\n\nKey Skills\nSalesforce, call centre operations, record keeping\n5 years of experience with call centre operations.\nInterested in learning complaint handling.\n\nWork Experience\nClient Service Officer | Union Telecom PLC | Jan 2023 - Present\n• Applied CRM on several assignments.\n• Prepared weekly status updates for the department.\n\nClient Service Officer | Swiftserve Solutions | Aug 2020 - Dec 2022\n• Responsible for Zendesk within the unit.\n• Attended planning sessions with colleagues.\n\nAcademic Background\nMSc in Management | Southern Institute of Management | 2012 - 2016\n\nCertificates\nCustomer Service Excellence Certificate | Institute of Customer Service | Expired 2021\n\nLanguages\nTamil (Fluent)\n",
+ "domain": "customer_service",
+ "groups": [
+  {
+   "expected": "not_evidenced",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:kubernetes",
+     false
+    ],
+    [
+     "skill",
+     "skill:terraform",
+     false
+    ]
+   ],
+   "min": 1,
+   "relation": "any_of"
+  }
+ ],
+ "id": "pair-val-042",
+ "incomplete_cv": false,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Knowledge of either Kubernetes or Terraform.",
+       "span": {
+        "end": 334,
+        "start": 290
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-007",
+      "req-008"
+     ],
+     "min_count": 1,
+     "priority": "required",
+     "relation": "any_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "Salesforce",
+     "canonical_skill_id": "skill:salesforce",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Take ownership of Salesforce activities.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Salesforce",
+       "span": {
+        "end": 75,
+        "start": 65
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "salesforce",
+     "original_text": "Salesforce",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Take ownership of Salesforce activities.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Take ownership of Salesforce activities.",
+       "span": {
+        "end": 87,
+        "start": 47
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "take ownership of salesforce activities.",
+     "original_text": "Take ownership of Salesforce activities.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Prepare summaries for senior staff.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Prepare summaries for senior staff.",
+       "span": {
+        "end": 125,
+        "start": 90
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "prepare summaries for senior staff.",
+     "original_text": "Prepare summaries for senior staff.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "Customer Service Excellence",
+     "clause_text": "Must hold Customer Service Excellence certification.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Customer Service Excellence",
+       "span": {
+        "end": 190,
+        "start": 163
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "customer service excellence",
+     "original_text": "Customer Service Excellence",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "complaint handling",
+     "canonical_skill_id": "skill:complaint_handling",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Good understanding of complaint handling.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "complaint handling",
+       "span": {
+        "end": 248,
+        "start": 230
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "complaint handling",
+     "original_text": "complaint handling",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "CRM software",
+     "canonical_skill_id": "skill:crm",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Good understanding of CRM software.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "CRM software",
+       "span": {
+        "end": 286,
+        "start": 274
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "crm software",
+     "original_text": "CRM software",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Kubernetes",
+     "canonical_skill_id": "skill:kubernetes",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Knowledge of either Kubernetes or Terraform.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Kubernetes",
+       "span": {
+        "end": 320,
+        "start": 310
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "kubernetes",
+     "original_text": "Kubernetes",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Terraform",
+     "canonical_skill_id": "skill:terraform",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Knowledge of either Kubernetes or Terraform.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Terraform",
+       "span": {
+        "end": 333,
+        "start": 324
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "terraform",
+     "original_text": "Terraform",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "At least 4 years of hands-on experience with call center operations.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "At least 4 years of hands-on experience with call center operations",
+       "span": {
+        "end": 404,
+        "start": 337
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": null,
+      "associated_skill_ids": [
+       "skill:call_centre"
+      ],
+      "experience_type": "skill_specific",
+      "max_years": null,
+      "min_years": 4.0,
+      "original_text": "At least 4 years of hands-on experience with call center operations"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "at least 4 years of hands-on experience with call center operations",
+     "original_text": "At least 4 years of hands-on experience with call center operations",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "call center operations",
+     "canonical_skill_id": "skill:call_centre",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "At least 4 years of hands-on experience with call center operations.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "call center operations",
+       "span": {
+        "end": 404,
+        "start": 382
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "call center operations",
+     "original_text": "call center operations",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "TensorFlow",
+     "canonical_skill_id": "skill:tensorflow",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Proficiency in TensorFlow.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "TensorFlow",
+       "span": {
+        "end": 433,
+        "start": 423
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "tensorflow",
+     "original_text": "TensorFlow",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "teamwork",
+     "canonical_skill_id": "skill:teamwork",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Excellent teamwork abilities.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "teamwork",
+       "span": {
+        "end": 455,
+        "start": 447
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "teamwork",
+     "original_text": "teamwork",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "BSc in Management.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "BSc in Management",
+       "span": {
+        "end": 486,
+        "start": 469
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bsc in management",
+     "original_text": "BSc in Management",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "BSc in Management",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent in Tamil.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Tamil",
+       "span": {
+        "end": 505,
+        "start": 500
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "Tamil",
+     "normalized_text": "tamil",
+     "original_text": "Tamil",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "5+ years of experience in customer support.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "5+ years of experience in customer support",
+       "span": {
+        "end": 551,
+        "start": 509
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": "customer support",
+      "associated_skill_ids": [],
+      "experience_type": "general",
+      "max_years": null,
+      "min_years": 5.0,
+      "original_text": "5+ years of experience in customer support"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "5+ years of experience in customer support",
+     "original_text": "5+ years of experience in customer support",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-015",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "Client Service Officer"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "Client Service Officer\n\nKey Responsibilities\n- Take ownership of Salesforce activities.\n- Prepare summaries for senior staff.\n\nRequired Qualifications\n- Must hold Customer Service Excellence certification.\n- Good understanding of complaint handling.\n- Good understanding of CRM software.\n- Knowledge of either Kubernetes or Terraform.\n- At least 4 years of hands-on experience with call center operations.\n- Proficiency in TensorFlow.\n- Excellent teamwork abilities.\n- BSc in Management.\n- Fluent in Tamil.\n- 5+ years of experience in customer support.\n",
+ "keyword_stuffing": false,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:listed"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:salesforce",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "Salesforce"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Take ownership of Salesforce activities"
+   ],
+   "priority": "unspecified",
+   "text": "Take ownership of Salesforce activities."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Prepare summaries for senior staff"
+   ],
+   "priority": "unspecified",
+   "text": "Prepare summaries for senior staff."
+  },
+  {
+   "category": "certification",
+   "expected": "partial",
+   "facets": [
+    "case:expired"
+   ],
+   "id": "req-004",
+   "key": [
+    "certification"
+   ],
+   "priority": "required",
+   "text": "Customer Service Excellence"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:learning"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:complaint_handling",
+    false
+   ],
+   "priority": "required",
+   "text": "complaint handling"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated",
+    "alias"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:crm",
+    false
+   ],
+   "priority": "required",
+   "text": "CRM software"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent",
+    "alias"
+   ],
+   "id": "req-007",
+   "key": [
+    "skill",
+    "skill:kubernetes",
+    false
+   ],
+   "priority": "required",
+   "text": "Kubernetes"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-008",
+   "key": [
+    "skill",
+    "skill:terraform",
+    false
+   ],
+   "priority": "required",
+   "text": "Terraform"
+  },
+  {
+   "category": "work_experience",
+   "expected": "confirmed",
+   "facets": [
+    "skill_specific",
+    "case:enough"
+   ],
+   "id": "req-009",
+   "key": [
+    "experience",
+    4.0,
+    [
+     "skill:call_centre"
+    ]
+   ],
+   "priority": "required",
+   "text": "At least 4 years of hands-on experience with call center operations"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:listed",
+    "alias"
+   ],
+   "id": "req-010",
+   "key": [
+    "skill",
+    "skill:call_centre",
+    false
+   ],
+   "priority": "required",
+   "text": "call center operations"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "not_evidenced",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-011",
+   "key": [
+    "skill",
+    "skill:tensorflow",
+    false
+   ],
+   "priority": "required",
+   "text": "TensorFlow"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-012",
+   "key": [
+    "skill",
+    "skill:teamwork",
+    false
+   ],
+   "priority": "required",
+   "text": "teamwork"
+  },
+  {
+   "category": "education",
+   "expected": "confirmed",
+   "facets": [
+    "case:higher"
+   ],
+   "id": "req-013",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "BSc in Management"
+  },
+  {
+   "category": "language",
+   "expected": "confirmed",
+   "facets": [],
+   "id": "req-014",
+   "key": [
+    "language",
+    "Tamil"
+   ],
+   "priority": "required",
+   "text": "Tamil"
+  },
+  {
+   "category": "work_experience",
+   "expected": "confirmed",
+   "facets": [
+    "general"
+   ],
+   "id": "req-015",
+   "key": [
+    "experience",
+    5.0,
+    []
+   ],
+   "priority": "required",
+   "text": "5+ years of experience in customer support"
+  }
+ ],
+ "tags": []
+}

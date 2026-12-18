@@ -1,0 +1,173 @@
+{
+ "doc_id": "jd-dev-011",
+ "kind": "jd",
+ "split": "dev",
+ "domain": "devops",
+ "title": "Cloud Engineer",
+ "difficult_cases": [
+  "alternative_qualification",
+  "embedded_instruction",
+  "mixed_priority_line",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "About Us"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Key Responsibilities"
+  },
+  {
+   "type": "requirements",
+   "heading": "Required Qualifications"
+  },
+  {
+   "type": "preferred",
+   "heading": "Preferred Qualifications"
+  },
+  {
+   "type": "benefits",
+   "heading": "Benefits"
+  },
+  {
+   "type": "application",
+   "heading": "How to Apply"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:3:6:general:",
+   "priority": "required",
+   "min_years": 3,
+   "max_years": 6,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:aws",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:kubernetes",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:nginx",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:linux",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:docker",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:prometheus",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:bachelor",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "work_experience",
+   "key": "exp:-:-:equivalent:",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:ansible",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:certified kubernetes administrator (cka)",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:aws",
+    "skill:kubernetes"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:nginx",
+    "skill:linux"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "alternative_qualification",
+   "members": [
+    "edu:bachelor",
+    "exp:-:-:equivalent:"
+   ],
+   "min_count": 1
+  }
+ ],
+ "not_requirements": [
+  "skill:github_actions",
+  "skill:ci_cd"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:helm"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

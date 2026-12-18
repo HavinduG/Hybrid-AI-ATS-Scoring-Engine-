@@ -1,0 +1,176 @@
+{
+  "doc_id": "dev-008-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-008-v1.pdf",
+  "sha256": "d06f1a9da0b5795812c3da6db0a4d058b9e1904639b36bc79eef3dd9a6efd45a",
+  "format": "pdf",
+  "template": "rl_banner_two_equal",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "dev-008",
+  "candidate_id": "arch01",
+  "domain": "architecture",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "stacked_entries"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Jonas Hollister",
+    "Architectural Assistant (Part II)",
+    "jonas.hollister@example.org  •  +1 555-0133  •  Copenhagen, DK",
+    "linkedin.com/in/jonas-hollister-example",
+    "jonas-hollister.example.org",
+    "SUMMARY",
+    "Architect delivering residential and heritage projects from concept to completion with a focus on low-carbon design.",
+    "EXPERIENCE",
+    "Architectural Assistant (Part II)",
+    "Studio Kessling • Copenhagen, DK",
+    "Aug 2024 – Present",
+    "• Specified CLT structures and low-carbon façades.",
+    "• Led RIBA Stages 2–5 for a 48-unit Passivhaus residential scheme.",
+    "• Produced construction drawings in Revit and coordinated BIM models with engineers.",
+    "Project Architect",
+    "Marlow Partnership • Rotterdam, NL",
+    "Jun 2022 – Sep 2024",
+    "• Ran design workshops with clients and community groups.",
+    "• Secured planning consent for a Grade II listed building conversion.",
+    "EDUCATION",
+    "MArch Architecture (RIBA Part II)",
+    "Ravensworth School of Architecture, 2018 – 2021",
+    "BA Architecture (RIBA Part I)",
+    "University of Pellham, 2015 – 2018",
+    "SKILLS",
+    "Rhino, Planning applications, Passivhaus, SketchUp, BIM coordination, AutoCAD, Revit",
+    "CERTIFICATIONS",
+    "• ARB Registered Architect",
+    "• Certified Passivhaus Designer",
+    "• RIBA Chartered Member",
+    "LANGUAGES",
+    "English (native), Polish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Jonas Hollister"
+    },
+    {
+      "type": "email",
+      "value": "jonas.hollister@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0133"
+    },
+    {
+      "type": "job_title",
+      "value": "Architectural Assistant (Part II)"
+    },
+    {
+      "type": "organisation",
+      "value": "Studio Kessling"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Marlow Partnership"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2022 – Sep 2024"
+    },
+    {
+      "type": "degree",
+      "value": "MArch Architecture (RIBA Part II)"
+    },
+    {
+      "type": "institution",
+      "value": "Ravensworth School of Architecture"
+    },
+    {
+      "type": "degree",
+      "value": "BA Architecture (RIBA Part I)"
+    },
+    {
+      "type": "institution",
+      "value": "University of Pellham"
+    },
+    {
+      "type": "skill",
+      "value": "Rhino"
+    },
+    {
+      "type": "skill",
+      "value": "Planning applications"
+    },
+    {
+      "type": "skill",
+      "value": "Passivhaus"
+    },
+    {
+      "type": "skill",
+      "value": "SketchUp"
+    },
+    {
+      "type": "skill",
+      "value": "BIM coordination"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD"
+    },
+    {
+      "type": "skill",
+      "value": "Revit"
+    },
+    {
+      "type": "certification",
+      "value": "ARB Registered Architect"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Passivhaus Designer"
+    },
+    {
+      "type": "certification",
+      "value": "RIBA Chartered Member"
+    }
+  ],
+  "technical_terms": [
+    "Revit",
+    "BIM",
+    "Passivhaus",
+    "RIBA Stages 2–5"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/jonas-hollister-example",
+    "https://jonas-hollister.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

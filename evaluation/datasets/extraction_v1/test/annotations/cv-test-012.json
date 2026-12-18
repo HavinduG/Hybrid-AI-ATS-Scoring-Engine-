@@ -1,0 +1,325 @@
+{
+ "doc_id": "cv-test-012",
+ "kind": "cv",
+ "split": "test",
+ "domain": "customer_service",
+ "level": "mid",
+ "difficult_cases": [
+  "numeric_distractors",
+  "out_of_taxonomy_skill",
+  "overlapping_jobs",
+  "year_only_dates"
+ ],
+ "layout": "grouped",
+ "date_style": "year_only",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "OBJECTIVE"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "experience",
+   "heading": "Relevant Experience"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages Spoken"
+  }
+ ],
+ "contact": {
+  "name": "Elena Bandara",
+  "emails": [
+   "elena.bandara12@example.com"
+  ],
+  "phones": [
+   "+94 70 152 1191"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:hootsuite",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Hootsuite"
+   ]
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "call centre operations"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "complaint handling"
+   ]
+  },
+  {
+   "skill_id": "skill:crm",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "CRM"
+   ]
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "cert",
+    "customer service"
+   ]
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "data entry"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Office"
+   ]
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Salesforce"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Zendesk"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:zendesk",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:crm",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:crm",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Customer Service Representative",
+   "employer": "Union Telecom PLC",
+   "start": {
+    "year": 2023,
+    "month": null
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Customer Service Representative",
+   "employer": "Brightcall Contact Centre",
+   "start": {
+    "year": 2021,
+    "month": null
+   },
+   "end": {
+    "year": 2023,
+    "month": null
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Part-time Customer Service Representative",
+   "employer": "Swiftserve Solutions",
+   "start": {
+    "year": 2021,
+    "month": null
+   },
+   "end": {
+    "year": 2022,
+    "month": null
+   },
+   "is_current": false,
+   "employment_type": "part_time"
+  }
+ ],
+ "total_months": null,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Management",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Customer Service Excellence Certificate",
+   "issuer": "Institute of Customer Service",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to Zendesk",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "count"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "English",
+   "level_text": "Professional working proficiency"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "Professional working proficiency"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "doc_id": "cv-dev-027",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "customer_service",
+ "level": "senior",
+ "difficult_cases": [
+  "keyword_stuffing",
+  "numeric_distractors",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "two_line",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "Professional Experience"
+  },
+  {
+   "type": "skills",
+   "heading": "Key Skills"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Amaya Novak",
+  "emails": [
+   "amaya.novak27@example.com"
+  ],
+  "phones": [
+   "+94 70 811 4655"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:hootsuite",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Hootsuite"
+   ]
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "call centre operations"
+   ]
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "complaint handling"
+   ]
+  },
+  {
+   "skill_id": "skill:crm",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "CRM",
+    "CRM software"
+   ]
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "cert",
+    "customer service"
+   ]
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "data entry"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MS Office"
+   ]
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Salesforce"
+   ]
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Zendesk"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:zendesk",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:crm",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:crm",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior Customer Support Executive",
+   "employer": "Brightcall Contact Centre",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2026,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Customer Support Executive",
+   "employer": "Swiftserve Solutions",
+   "start": {
+    "year": 2020,
+    "month": 3
+   },
+   "end": {
+    "year": 2022,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Customer Support Executive",
+   "employer": "Union Telecom PLC",
+   "start": {
+    "year": 2018,
+    "month": 10
+   },
+   "end": {
+    "year": 2019,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 87,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Marketing",
+   "institution": "Lakeside University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Westbrook University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Customer Service Excellence Certificate",
+   "issuer": "Institute of Customer Service",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 120000.0,
+   "type": "currency"
+  },
+  {
+   "value": 3.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Hindi",
+   "level_text": "B2"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "Fluent"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

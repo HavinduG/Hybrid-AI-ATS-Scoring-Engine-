@@ -1,0 +1,187 @@
+{
+ "doc_id": "jd-test-015",
+ "kind": "jd",
+ "split": "test",
+ "domain": "software",
+ "title": "Full Stack Developer",
+ "difficult_cases": [
+  "alternative_qualification",
+  "embedded_instruction",
+  "mixed_priority_line",
+  "out_of_taxonomy_requirement",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "About the Company"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Main Duties"
+  },
+  {
+   "type": "skills",
+   "heading": "Your Profile"
+  },
+  {
+   "type": "preferred",
+   "heading": "Good to Have"
+  },
+  {
+   "type": "benefits",
+   "heading": "Perks and Benefits"
+  },
+  {
+   "type": "application",
+   "heading": "To Apply"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:2:-:skill_specific:skill:ci_cd",
+   "priority": "required",
+   "min_years": 2,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:ci_cd",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:microservices",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:react",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:mongodb",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:docker",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:rest_api",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:nodejs",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:bachelor",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "work_experience",
+   "key": "exp:-:-:equivalent:",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "oot:quarkus",
+   "priority": "unspecified",
+   "in_taxonomy": false,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:python",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:aws certified developer – associate",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:microservices",
+    "skill:react"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:mongodb",
+    "skill:docker"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "alternative_qualification",
+   "members": [
+    "edu:bachelor",
+    "exp:-:-:equivalent:"
+   ],
+   "min_count": 1
+  }
+ ],
+ "not_requirements": [
+  "skill:javascript",
+  "skill:django"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:kubernetes"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

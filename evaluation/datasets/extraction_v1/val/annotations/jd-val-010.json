@@ -1,0 +1,209 @@
+{
+ "doc_id": "jd-val-010",
+ "kind": "jd",
+ "split": "val",
+ "domain": "logistics",
+ "title": "Procurement Officer",
+ "difficult_cases": [
+  "embedded_instruction",
+  "min_count_group",
+  "mixed_priority_line",
+  "out_of_taxonomy_requirement",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "Who We Are"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Duties"
+  },
+  {
+   "type": "skills",
+   "heading": "About You"
+  },
+  {
+   "type": "preferred",
+   "heading": "Bonus Points"
+  },
+  {
+   "type": "benefits",
+   "heading": "What We Offer"
+  },
+  {
+   "type": "application",
+   "heading": "Application Process"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:3:-:skill_specific:skill:wms",
+   "priority": "unspecified",
+   "min_years": 3,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:wms",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:excel",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:supply_chain_management",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:import_export",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:logistics_planning",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:inventory_management",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:warehouse_management",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:sap",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:project_management",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:jira",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:degree",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:sinhala",
+   "priority": "unspecified",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "oot:odoo",
+   "priority": "unspecified",
+   "in_taxonomy": false,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:agile",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:cips level 4 diploma in procurement and supply",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:excel",
+    "skill:supply_chain_management"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:import_export",
+    "skill:logistics_planning"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:inventory_management",
+    "skill:warehouse_management",
+    "skill:sap"
+   ],
+   "min_count": 1
+  }
+ ],
+ "not_requirements": [
+  "skill:demand_planning",
+  "skill:procurement"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:fleet_management"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,3628 @@
+{
+ "environment": {
+  "command": "python -m evaluation.semantic.compare --out run1 --rounds 4",
+  "python": "3.13.1",
+  "windows": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpus": 8,
+  "threads": 4,
+  "device": "cpu",
+  "packages": {
+   "torch": "2.15.0+cpu",
+   "transformers": "5.24.1",
+   "sentence-transformers": "5.7.0",
+   "tokenizers": "0.23.3",
+   "scikit-learn": "1.9.1",
+   "numpy": "2.5.5"
+  },
+  "dataset_sha256": {
+   "model_comparison_v1/contrast.yaml": "5db04918df1cd9e6c1eb45ec61e78a2283b62c78351d7f1e7a1453a6d5bdde7b",
+   "model_comparison_v1/criteria.yaml": "208b151a4a5736d0b04d59295b65d96cabd55f0667190f76b0340a6a2e3f6819",
+   "model_comparison_v1/groups.yaml": "2fa38132bf20e78b748b2e6889001bcae2babcd8a8525621dfd31de05dfe28a9",
+   "model_comparison_v1/stress.yaml": "e58b72b6d64fd9b294abcf9df11b5d2339b45d5dbd1e276d4663d39162b95212",
+   "semantic_v1/denials.yaml": "d1a0bd955a18ec5265c5f1f1d186793334bababc21f4bd978513eb54e36eea61",
+   "semantic_v1/long_text.yaml": "987e960a749a9610d2ba21ecad0fdd703ba934af38f2a1510212dbd6e373659a",
+   "semantic_v1/pairs.yaml": "658243482ce823c27b5ae9d39d557108739b899203205d0a7f45a7c56908c0b7",
+   "semantic_v1/retrieval.yaml": "89d5b95d2fadd94e5739172008a4ebe027b71adc1da600a86cdd6135dfcede9f"
+  }
+ },
+ "human_reviewed": false,
+ "selection": {
+  "metrics": [
+   {
+    "relevant": "supports",
+    "metric": "recall@5",
+    "minilm": 0.8147,
+    "mpnet": 0.9219,
+    "gain": 0.1072
+   },
+   {
+    "relevant": "supports_or_denies",
+    "metric": "recall@5",
+    "minilm": 0.8681,
+    "mpnet": 0.9583,
+    "gain": 0.0903
+   },
+   {
+    "relevant": "supports",
+    "metric": "mrr",
+    "minilm": 0.7085,
+    "mpnet": 0.6987,
+    "gain": -0.0098
+   },
+   {
+    "relevant": "supports",
+    "metric": "ndcg@5",
+    "minilm": 0.7015,
+    "mpnet": 0.7359,
+    "gain": 0.0344
+   }
+  ],
+  "ndcg_gain_95_interval": [
+   -0.0533,
+   0.122
+  ],
+  "requirements_compared": 45,
+  "hard_negative_failures": {
+   "all-MiniLM-L6-v2": 2,
+   "all-mpnet-base-v2": 5
+  },
+  "checks": {
+   "enough_metrics_gain": false,
+   "no_metric_loses": true,
+   "interval_excludes_zero": false,
+   "no_more_hard_negative_failures": false,
+   "medium_request_fast_enough": true,
+   "memory_acceptable": true
+  },
+  "selected": "all-MiniLM-L6-v2",
+  "provisional": true
+ },
+ "retrieval": {
+  "retrieval_v1": {
+   "tfidf-word": {
+    "requirements": 43,
+    "supports": {
+     "eligible": 29,
+     "mrr": 0.1379,
+     "precision@1": 0.1379,
+     "recall@1": 0.1379,
+     "hit@1": 0.1379,
+     "precision@3": 0.046,
+     "recall@3": 0.1379,
+     "hit@3": 0.1379,
+     "precision@5": 0.0276,
+     "recall@5": 0.1379,
+     "hit@5": 0.1379,
+     "ndcg@5": 0.1379,
+     "precision@10": 0.0138,
+     "recall@10": 0.1379,
+     "hit@10": 0.1379,
+     "ndcg@10": 0.1379
+    },
+    "supports_or_denies": {
+     "eligible": 36,
+     "mrr": 0.25,
+     "precision@1": 0.2222,
+     "recall@1": 0.2222,
+     "hit@1": 0.2222,
+     "precision@3": 0.0926,
+     "recall@3": 0.2778,
+     "hit@3": 0.2778,
+     "precision@5": 0.0556,
+     "recall@5": 0.2778,
+     "hit@5": 0.2778,
+     "ndcg@5": 0.2573,
+     "precision@10": 0.0278,
+     "recall@10": 0.2778,
+     "hit@10": 0.2778,
+     "ndcg@10": 0.2573
+    },
+    "denies": {
+     "eligible": 8,
+     "mrr": 0.625,
+     "precision@1": 0.5,
+     "recall@1": 0.5,
+     "hit@1": 0.5,
+     "precision@3": 0.25,
+     "recall@3": 0.75,
+     "hit@3": 0.75,
+     "precision@5": 0.15,
+     "recall@5": 0.75,
+     "hit@5": 0.75,
+     "ndcg@5": 0.6577,
+     "precision@10": 0.075,
+     "recall@10": 0.75,
+     "hit@10": 0.75,
+     "ndcg@10": 0.6577
+    },
+    "hard_negatives": {
+     "eligible": 20,
+     "in_top_1": 0.25,
+     "in_top_3": 0.45,
+     "in_top_5": 0.5,
+     "in_top_10": 0.5,
+     "compared_with_support": 7,
+     "above_support": 1,
+     "compared_with_denial_only": 6,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "backend-developer",
+       "requirement": "Experience with Kubernetes",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "accountant",
+       "requirement": "External audit experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "marketing-manager",
+       "requirement": "Search engine optimisation",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 7,
+     "top_similarity": [
+      0.3327,
+      0.3327,
+      0.3714,
+      0.3967,
+      0.3536,
+      null,
+      null
+     ]
+    }
+   },
+   "tfidf-word-1-2": {
+    "requirements": 43,
+    "supports": {
+     "eligible": 29,
+     "mrr": 0.1379,
+     "precision@1": 0.1379,
+     "recall@1": 0.1379,
+     "hit@1": 0.1379,
+     "precision@3": 0.046,
+     "recall@3": 0.1379,
+     "hit@3": 0.1379,
+     "precision@5": 0.0276,
+     "recall@5": 0.1379,
+     "hit@5": 0.1379,
+     "ndcg@5": 0.1379,
+     "precision@10": 0.0138,
+     "recall@10": 0.1379,
+     "hit@10": 0.1379,
+     "ndcg@10": 0.1379
+    },
+    "supports_or_denies": {
+     "eligible": 36,
+     "mrr": 0.25,
+     "precision@1": 0.2222,
+     "recall@1": 0.2222,
+     "hit@1": 0.2222,
+     "precision@3": 0.0926,
+     "recall@3": 0.2778,
+     "hit@3": 0.2778,
+     "precision@5": 0.0556,
+     "recall@5": 0.2778,
+     "hit@5": 0.2778,
+     "ndcg@5": 0.2573,
+     "precision@10": 0.0278,
+     "recall@10": 0.2778,
+     "hit@10": 0.2778,
+     "ndcg@10": 0.2573
+    },
+    "denies": {
+     "eligible": 8,
+     "mrr": 0.625,
+     "precision@1": 0.5,
+     "recall@1": 0.5,
+     "hit@1": 0.5,
+     "precision@3": 0.25,
+     "recall@3": 0.75,
+     "hit@3": 0.75,
+     "precision@5": 0.15,
+     "recall@5": 0.75,
+     "hit@5": 0.75,
+     "ndcg@5": 0.6577,
+     "precision@10": 0.075,
+     "recall@10": 0.75,
+     "hit@10": 0.75,
+     "ndcg@10": 0.6577
+    },
+    "hard_negatives": {
+     "eligible": 20,
+     "in_top_1": 0.25,
+     "in_top_3": 0.45,
+     "in_top_5": 0.5,
+     "in_top_10": 0.5,
+     "compared_with_support": 7,
+     "above_support": 1,
+     "compared_with_denial_only": 6,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "backend-developer",
+       "requirement": "Experience with Kubernetes",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "accountant",
+       "requirement": "External audit experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "marketing-manager",
+       "requirement": "Search engine optimisation",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 7,
+     "top_similarity": [
+      0.2355,
+      0.2355,
+      0.2681,
+      0.2845,
+      0.2673,
+      null,
+      null
+     ]
+    }
+   },
+   "tfidf-char-3-5": {
+    "requirements": 43,
+    "supports": {
+     "eligible": 29,
+     "mrr": 0.5196,
+     "precision@1": 0.4138,
+     "recall@1": 0.3966,
+     "hit@1": 0.4138,
+     "precision@3": 0.1839,
+     "recall@3": 0.5345,
+     "hit@3": 0.5517,
+     "precision@5": 0.131,
+     "recall@5": 0.6379,
+     "hit@5": 0.6552,
+     "ndcg@5": 0.526,
+     "precision@10": 0.0828,
+     "recall@10": 0.7931,
+     "hit@10": 0.7931,
+     "ndcg@10": 0.5767
+    },
+    "supports_or_denies": {
+     "eligible": 36,
+     "mrr": 0.5736,
+     "precision@1": 0.4444,
+     "recall@1": 0.4306,
+     "hit@1": 0.4444,
+     "precision@3": 0.213,
+     "recall@3": 0.6111,
+     "hit@3": 0.6389,
+     "precision@5": 0.15,
+     "recall@5": 0.7222,
+     "hit@5": 0.75,
+     "ndcg@5": 0.5904,
+     "precision@10": 0.0889,
+     "recall@10": 0.8472,
+     "hit@10": 0.8611,
+     "ndcg@10": 0.6312
+    },
+    "denies": {
+     "eligible": 8,
+     "mrr": 0.6979,
+     "precision@1": 0.5,
+     "recall@1": 0.5,
+     "hit@1": 0.5,
+     "precision@3": 0.2917,
+     "recall@3": 0.875,
+     "hit@3": 0.875,
+     "precision@5": 0.2,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.7741,
+     "precision@10": 0.1,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.7741
+    },
+    "hard_negatives": {
+     "eligible": 20,
+     "in_top_1": 0.4,
+     "in_top_3": 0.7,
+     "in_top_5": 0.7,
+     "in_top_10": 0.8,
+     "compared_with_support": 7,
+     "above_support": 3,
+     "compared_with_denial_only": 6,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "backend-developer",
+       "requirement": "Experience building REST APIs",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      },
+      {
+       "cv": "backend-developer",
+       "requirement": "Experience with Kubernetes",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "accountant",
+       "requirement": "Credit control",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 6
+      },
+      {
+       "cv": "accountant",
+       "requirement": "External audit experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "marketing-manager",
+       "requirement": "Search engine optimisation",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 7,
+     "top_similarity": [
+      0.157,
+      0.1595,
+      0.1883,
+      0.328,
+      0.2535,
+      0.0832,
+      0.3755
+     ]
+    }
+   },
+   "all-MiniLM-L6-v2": {
+    "requirements": 43,
+    "supports": {
+     "eligible": 29,
+     "mrr": 0.7604,
+     "precision@1": 0.6552,
+     "recall@1": 0.6379,
+     "hit@1": 0.6552,
+     "precision@3": 0.2759,
+     "recall@3": 0.8103,
+     "hit@3": 0.8276,
+     "precision@5": 0.1793,
+     "recall@5": 0.8793,
+     "hit@5": 0.8966,
+     "ndcg@5": 0.7698,
+     "precision@10": 0.1034,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8108
+    },
+    "supports_or_denies": {
+     "eligible": 36,
+     "mrr": 0.7676,
+     "precision@1": 0.6667,
+     "recall@1": 0.6389,
+     "hit@1": 0.6667,
+     "precision@3": 0.287,
+     "recall@3": 0.8194,
+     "hit@3": 0.8333,
+     "precision@5": 0.1889,
+     "recall@5": 0.9028,
+     "hit@5": 0.9167,
+     "ndcg@5": 0.7848,
+     "precision@10": 0.1056,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8179
+    },
+    "denies": {
+     "eligible": 8,
+     "mrr": 0.7604,
+     "precision@1": 0.625,
+     "recall@1": 0.625,
+     "hit@1": 0.625,
+     "precision@3": 0.2917,
+     "recall@3": 0.875,
+     "hit@3": 0.875,
+     "precision@5": 0.2,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.8202,
+     "precision@10": 0.1,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8202
+    },
+    "hard_negatives": {
+     "eligible": 20,
+     "in_top_1": 0.35,
+     "in_top_3": 0.8,
+     "in_top_5": 0.95,
+     "in_top_10": 1,
+     "compared_with_support": 7,
+     "above_support": 1,
+     "compared_with_denial_only": 6,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "accountant",
+       "requirement": "Credit control",
+       "relevant": "supports",
+       "relevant_rank": 6,
+       "hard_rank": 4
+      },
+      {
+       "cv": "accountant",
+       "requirement": "External audit experience",
+       "relevant": "denies",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      },
+      {
+       "cv": "marketing-manager",
+       "requirement": "Pay-per-click campaign management",
+       "relevant": "denies",
+       "relevant_rank": 4,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 7,
+     "top_similarity": [
+      0.3508,
+      0.2807,
+      0.264,
+      0.5258,
+      0.6453,
+      0.2175,
+      0.3778
+     ]
+    }
+   },
+   "all-mpnet-base-v2": {
+    "requirements": 43,
+    "supports": {
+     "eligible": 29,
+     "mrr": 0.7351,
+     "precision@1": 0.5517,
+     "recall@1": 0.5517,
+     "hit@1": 0.5517,
+     "precision@3": 0.2989,
+     "recall@3": 0.8793,
+     "hit@3": 0.8966,
+     "precision@5": 0.2069,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.8033,
+     "precision@10": 0.1034,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8033
+    },
+    "supports_or_denies": {
+     "eligible": 36,
+     "mrr": 0.7458,
+     "precision@1": 0.5833,
+     "recall@1": 0.5694,
+     "hit@1": 0.5833,
+     "precision@3": 0.3056,
+     "recall@3": 0.875,
+     "hit@3": 0.8889,
+     "precision@5": 0.2111,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.8084,
+     "precision@10": 0.1056,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8084
+    },
+    "denies": {
+     "eligible": 8,
+     "mrr": 0.7333,
+     "precision@1": 0.625,
+     "recall@1": 0.625,
+     "hit@1": 0.625,
+     "precision@3": 0.2917,
+     "recall@3": 0.875,
+     "hit@3": 0.875,
+     "precision@5": 0.2,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.7984,
+     "precision@10": 0.1,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.7984
+    },
+    "hard_negatives": {
+     "eligible": 20,
+     "in_top_1": 0.45,
+     "in_top_3": 0.9,
+     "in_top_5": 0.95,
+     "in_top_10": 1,
+     "compared_with_support": 7,
+     "above_support": 2,
+     "compared_with_denial_only": 6,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "accountant",
+       "requirement": "Credit control",
+       "relevant": "supports",
+       "relevant_rank": 5,
+       "hard_rank": 3
+      },
+      {
+       "cv": "accountant",
+       "requirement": "External audit experience",
+       "relevant": "denies",
+       "relevant_rank": 5,
+       "hard_rank": 1
+      },
+      {
+       "cv": "warehouse-supervisor",
+       "requirement": "Health and safety",
+       "relevant": "supports",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "marketing-manager",
+       "requirement": "Pay-per-click campaign management",
+       "relevant": "denies",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 7,
+     "top_similarity": [
+      0.3565,
+      0.3632,
+      0.3931,
+      0.5791,
+      0.5913,
+      0.2953,
+      0.4199
+     ]
+    }
+   }
+  },
+  "stress_25": {
+   "tfidf-word": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.1027,
+     "precision@1": 0.0625,
+     "recall@1": 0.0312,
+     "hit@1": 0.0625,
+     "precision@3": 0.0417,
+     "recall@3": 0.0938,
+     "hit@3": 0.125,
+     "precision@5": 0.025,
+     "recall@5": 0.0938,
+     "hit@5": 0.125,
+     "ndcg@5": 0.0778,
+     "precision@10": 0.0188,
+     "recall@10": 0.1562,
+     "hit@10": 0.1875,
+     "ndcg@10": 0.0986
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.3881,
+     "precision@1": 0.3333,
+     "recall@1": 0.3167,
+     "hit@1": 0.3333,
+     "precision@3": 0.1444,
+     "recall@3": 0.4167,
+     "hit@3": 0.4333,
+     "precision@5": 0.0867,
+     "recall@5": 0.4167,
+     "hit@5": 0.4333,
+     "ndcg@5": 0.3835,
+     "precision@10": 0.0467,
+     "recall@10": 0.45,
+     "hit@10": 0.4667,
+     "ndcg@10": 0.3946
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.7143,
+     "precision@1": 0.6429,
+     "recall@1": 0.6429,
+     "hit@1": 0.6429,
+     "precision@3": 0.2619,
+     "recall@3": 0.7857,
+     "hit@3": 0.7857,
+     "precision@5": 0.1571,
+     "recall@5": 0.7857,
+     "hit@5": 0.7857,
+     "ndcg@5": 0.733,
+     "precision@10": 0.0786,
+     "recall@10": 0.7857,
+     "hit@10": 0.7857,
+     "ndcg@10": 0.733
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.1739,
+     "in_top_3": 0.2609,
+     "in_top_5": 0.3043,
+     "in_top_10": 0.3043,
+     "compared_with_support": 9,
+     "above_support": 2,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-25",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Intensive care experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "tfidf-word-1-2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.1339,
+     "precision@1": 0.125,
+     "recall@1": 0.0938,
+     "hit@1": 0.125,
+     "precision@3": 0.0417,
+     "recall@3": 0.0938,
+     "hit@3": 0.125,
+     "precision@5": 0.025,
+     "recall@5": 0.0938,
+     "hit@5": 0.125,
+     "ndcg@5": 0.1008,
+     "precision@10": 0.0188,
+     "recall@10": 0.1562,
+     "hit@10": 0.1875,
+     "ndcg@10": 0.1217
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.4048,
+     "precision@1": 0.3667,
+     "recall@1": 0.35,
+     "hit@1": 0.3667,
+     "precision@3": 0.1444,
+     "recall@3": 0.4167,
+     "hit@3": 0.4333,
+     "precision@5": 0.0867,
+     "recall@5": 0.4167,
+     "hit@5": 0.4333,
+     "ndcg@5": 0.3958,
+     "precision@10": 0.0467,
+     "recall@10": 0.45,
+     "hit@10": 0.4667,
+     "ndcg@10": 0.4069
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.7143,
+     "precision@1": 0.6429,
+     "recall@1": 0.6429,
+     "hit@1": 0.6429,
+     "precision@3": 0.2619,
+     "recall@3": 0.7857,
+     "hit@3": 0.7857,
+     "precision@5": 0.1571,
+     "recall@5": 0.7857,
+     "hit@5": 0.7857,
+     "ndcg@5": 0.733,
+     "precision@10": 0.0786,
+     "recall@10": 0.7857,
+     "hit@10": 0.7857,
+     "ndcg@10": 0.733
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.1739,
+     "in_top_3": 0.2609,
+     "in_top_5": 0.3043,
+     "in_top_10": 0.3043,
+     "compared_with_support": 9,
+     "above_support": 2,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-25",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Intensive care experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "tfidf-char-3-5": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.2855,
+     "precision@1": 0.125,
+     "recall@1": 0.0938,
+     "hit@1": 0.125,
+     "precision@3": 0.125,
+     "recall@3": 0.2812,
+     "hit@3": 0.375,
+     "precision@5": 0.0875,
+     "recall@5": 0.3125,
+     "hit@5": 0.4375,
+     "ndcg@5": 0.2263,
+     "precision@10": 0.075,
+     "recall@10": 0.5938,
+     "hit@10": 0.6875,
+     "ndcg@10": 0.3262
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.5467,
+     "precision@1": 0.4333,
+     "recall@1": 0.4167,
+     "hit@1": 0.4333,
+     "precision@3": 0.2111,
+     "recall@3": 0.5833,
+     "hit@3": 0.6333,
+     "precision@5": 0.1333,
+     "recall@5": 0.6,
+     "hit@5": 0.6667,
+     "ndcg@5": 0.5251,
+     "precision@10": 0.0833,
+     "recall@10": 0.75,
+     "hit@10": 0.8,
+     "ndcg@10": 0.5783
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8452,
+     "precision@1": 0.7857,
+     "recall@1": 0.7857,
+     "hit@1": 0.7857,
+     "precision@3": 0.3095,
+     "recall@3": 0.9286,
+     "hit@3": 0.9286,
+     "precision@5": 0.1857,
+     "recall@5": 0.9286,
+     "hit@5": 0.9286,
+     "ndcg@5": 0.8665,
+     "precision@10": 0.0929,
+     "recall@10": 0.9286,
+     "hit@10": 0.9286,
+     "ndcg@10": 0.8665
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.087,
+     "in_top_3": 0.3913,
+     "in_top_5": 0.5652,
+     "in_top_10": 0.6522,
+     "compared_with_support": 9,
+     "above_support": 5,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-25",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 19,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-25",
+       "requirement": "Budgeting",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-25",
+       "requirement": "Accounts payable",
+       "relevant": "supports",
+       "relevant_rank": 12,
+       "hard_rank": 4
+      },
+      {
+       "cv": "finance-25",
+       "requirement": "Payroll processing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 9
+      },
+      {
+       "cv": "finance-25",
+       "requirement": "Managing staff",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 5
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": 4,
+       "hard_rank": 2
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": 3,
+       "hard_rank": 2
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "all-MiniLM-L6-v2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.7364,
+     "precision@1": 0.625,
+     "recall@1": 0.5312,
+     "hit@1": 0.625,
+     "precision@3": 0.2917,
+     "recall@3": 0.75,
+     "hit@3": 0.8125,
+     "precision@5": 0.1875,
+     "recall@5": 0.8125,
+     "hit@5": 0.875,
+     "ndcg@5": 0.7137,
+     "precision@10": 0.1063,
+     "recall@10": 0.875,
+     "hit@10": 0.9375,
+     "ndcg@10": 0.7375
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.7798,
+     "precision@1": 0.6667,
+     "recall@1": 0.6167,
+     "hit@1": 0.6667,
+     "precision@3": 0.3,
+     "recall@3": 0.8333,
+     "hit@3": 0.8667,
+     "precision@5": 0.1867,
+     "recall@5": 0.8667,
+     "hit@5": 0.9,
+     "ndcg@5": 0.7771,
+     "precision@10": 0.1033,
+     "recall@10": 0.9333,
+     "hit@10": 0.9667,
+     "ndcg@10": 0.7998
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8294,
+     "precision@1": 0.7143,
+     "recall@1": 0.7143,
+     "hit@1": 0.7143,
+     "precision@3": 0.3095,
+     "recall@3": 0.9286,
+     "hit@3": 0.9286,
+     "precision@5": 0.1857,
+     "recall@5": 0.9286,
+     "hit@5": 0.9286,
+     "ndcg@5": 0.8495,
+     "precision@10": 0.1,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.871
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.2174,
+     "in_top_3": 0.6087,
+     "in_top_5": 0.7391,
+     "in_top_10": 0.8696,
+     "compared_with_support": 9,
+     "above_support": 1,
+     "compared_with_denial_only": 14,
+     "above_denial": 4,
+     "failures": [
+      {
+       "cv": "software-25",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 4,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-25",
+       "requirement": "Payroll processing",
+       "relevant": "denies",
+       "relevant_rank": 9,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Qualified midwife",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Fluent in Dutch",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Valid advanced life support certificate",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "all-mpnet-base-v2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.7438,
+     "precision@1": 0.625,
+     "recall@1": 0.5312,
+     "hit@1": 0.625,
+     "precision@3": 0.3333,
+     "recall@3": 0.8438,
+     "hit@3": 0.9375,
+     "precision@5": 0.2,
+     "recall@5": 0.8438,
+     "hit@5": 0.9375,
+     "ndcg@5": 0.729,
+     "precision@10": 0.1063,
+     "recall@10": 0.875,
+     "hit@10": 0.9375,
+     "ndcg@10": 0.7418
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.7967,
+     "precision@1": 0.6667,
+     "recall@1": 0.6167,
+     "hit@1": 0.6667,
+     "precision@3": 0.3333,
+     "recall@3": 0.9167,
+     "hit@3": 0.9667,
+     "precision@5": 0.2,
+     "recall@5": 0.9167,
+     "hit@5": 0.9667,
+     "ndcg@5": 0.8063,
+     "precision@10": 0.1033,
+     "recall@10": 0.9333,
+     "hit@10": 0.9667,
+     "ndcg@10": 0.8131
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8571,
+     "precision@1": 0.7143,
+     "recall@1": 0.7143,
+     "hit@1": 0.7143,
+     "precision@3": 0.3333,
+     "recall@3": 1.0,
+     "hit@3": 1.0,
+     "precision@5": 0.2,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.8946,
+     "precision@10": 0.1,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8946
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.2174,
+     "in_top_3": 0.6522,
+     "in_top_5": 0.8261,
+     "in_top_10": 0.9565,
+     "compared_with_support": 9,
+     "above_support": 3,
+     "compared_with_denial_only": 14,
+     "above_denial": 3,
+     "failures": [
+      {
+       "cv": "software-25",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      },
+      {
+       "cv": "software-25",
+       "requirement": "Fluent in Spanish",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-25",
+       "requirement": "Budgeting",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-25",
+       "requirement": "Fully qualified ACCA accountant",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 2
+      },
+      {
+       "cv": "healthcare-25",
+       "requirement": "Qualified midwife",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   }
+  },
+  "stress_50": {
+   "tfidf-word": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.0911,
+     "precision@1": 0.0625,
+     "recall@1": 0.0312,
+     "hit@1": 0.0625,
+     "precision@3": 0.0417,
+     "recall@3": 0.0938,
+     "hit@3": 0.125,
+     "precision@5": 0.025,
+     "recall@5": 0.0938,
+     "hit@5": 0.125,
+     "ndcg@5": 0.0696,
+     "precision@10": 0.0188,
+     "recall@10": 0.1562,
+     "hit@10": 0.1875,
+     "ndcg@10": 0.0893
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.3819,
+     "precision@1": 0.3333,
+     "recall@1": 0.3167,
+     "hit@1": 0.3333,
+     "precision@3": 0.1444,
+     "recall@3": 0.4167,
+     "hit@3": 0.4333,
+     "precision@5": 0.0867,
+     "recall@5": 0.4167,
+     "hit@5": 0.4333,
+     "ndcg@5": 0.3792,
+     "precision@10": 0.0467,
+     "recall@10": 0.45,
+     "hit@10": 0.4667,
+     "ndcg@10": 0.3897
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.7143,
+     "precision@1": 0.6429,
+     "recall@1": 0.6429,
+     "hit@1": 0.6429,
+     "precision@3": 0.2619,
+     "recall@3": 0.7857,
+     "hit@3": 0.7857,
+     "precision@5": 0.1571,
+     "recall@5": 0.7857,
+     "hit@5": 0.7857,
+     "ndcg@5": 0.733,
+     "precision@10": 0.0786,
+     "recall@10": 0.7857,
+     "hit@10": 0.7857,
+     "ndcg@10": 0.733
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.1739,
+     "in_top_3": 0.3043,
+     "in_top_5": 0.3043,
+     "in_top_10": 0.3043,
+     "compared_with_support": 9,
+     "above_support": 2,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-50",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Intensive care experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "tfidf-word-1-2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.1016,
+     "precision@1": 0.0625,
+     "recall@1": 0.0312,
+     "hit@1": 0.0625,
+     "precision@3": 0.0417,
+     "recall@3": 0.0938,
+     "hit@3": 0.125,
+     "precision@5": 0.025,
+     "recall@5": 0.0938,
+     "hit@5": 0.125,
+     "ndcg@5": 0.0778,
+     "precision@10": 0.0188,
+     "recall@10": 0.1562,
+     "hit@10": 0.1875,
+     "ndcg@10": 0.0975
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.3875,
+     "precision@1": 0.3333,
+     "recall@1": 0.3167,
+     "hit@1": 0.3333,
+     "precision@3": 0.1444,
+     "recall@3": 0.4167,
+     "hit@3": 0.4333,
+     "precision@5": 0.0867,
+     "recall@5": 0.4167,
+     "hit@5": 0.4333,
+     "ndcg@5": 0.3835,
+     "precision@10": 0.0467,
+     "recall@10": 0.45,
+     "hit@10": 0.4667,
+     "ndcg@10": 0.394
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.7143,
+     "precision@1": 0.6429,
+     "recall@1": 0.6429,
+     "hit@1": 0.6429,
+     "precision@3": 0.2619,
+     "recall@3": 0.7857,
+     "hit@3": 0.7857,
+     "precision@5": 0.1571,
+     "recall@5": 0.7857,
+     "hit@5": 0.7857,
+     "ndcg@5": 0.733,
+     "precision@10": 0.0786,
+     "recall@10": 0.7857,
+     "hit@10": 0.7857,
+     "ndcg@10": 0.733
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.1739,
+     "in_top_3": 0.3043,
+     "in_top_5": 0.3043,
+     "in_top_10": 0.3043,
+     "compared_with_support": 9,
+     "above_support": 2,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-50",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Intensive care experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "tfidf-char-3-5": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.2083,
+     "precision@1": 0.0625,
+     "recall@1": 0.0312,
+     "hit@1": 0.0625,
+     "precision@3": 0.1042,
+     "recall@3": 0.2188,
+     "hit@3": 0.3125,
+     "precision@5": 0.0875,
+     "recall@5": 0.3125,
+     "hit@5": 0.4375,
+     "ndcg@5": 0.1826,
+     "precision@10": 0.0563,
+     "recall@10": 0.4062,
+     "hit@10": 0.5,
+     "ndcg@10": 0.2151
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.5055,
+     "precision@1": 0.4,
+     "recall@1": 0.3833,
+     "hit@1": 0.4,
+     "precision@3": 0.2,
+     "recall@3": 0.55,
+     "hit@3": 0.6,
+     "precision@5": 0.1333,
+     "recall@5": 0.6,
+     "hit@5": 0.6667,
+     "ndcg@5": 0.5017,
+     "precision@10": 0.0733,
+     "recall@10": 0.65,
+     "hit@10": 0.7,
+     "ndcg@10": 0.5191
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8452,
+     "precision@1": 0.7857,
+     "recall@1": 0.7857,
+     "hit@1": 0.7857,
+     "precision@3": 0.3095,
+     "recall@3": 0.9286,
+     "hit@3": 0.9286,
+     "precision@5": 0.1857,
+     "recall@5": 0.9286,
+     "hit@5": 0.9286,
+     "ndcg@5": 0.8665,
+     "precision@10": 0.0929,
+     "recall@10": 0.9286,
+     "hit@10": 0.9286,
+     "ndcg@10": 0.8665
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.0435,
+     "in_top_3": 0.3913,
+     "in_top_5": 0.4783,
+     "in_top_10": 0.5652,
+     "compared_with_support": 9,
+     "above_support": 5,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-50",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 33,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-50",
+       "requirement": "Budgeting",
+       "relevant": "supports",
+       "relevant_rank": 4,
+       "hard_rank": 2
+      },
+      {
+       "cv": "finance-50",
+       "requirement": "Accounts payable",
+       "relevant": "supports",
+       "relevant_rank": 18,
+       "hard_rank": 7
+      },
+      {
+       "cv": "finance-50",
+       "requirement": "Payroll processing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 18
+      },
+      {
+       "cv": "finance-50",
+       "requirement": "Managing staff",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 7
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": 4,
+       "hard_rank": 2
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": 3,
+       "hard_rank": 2
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "all-MiniLM-L6-v2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.71,
+     "precision@1": 0.625,
+     "recall@1": 0.5312,
+     "hit@1": 0.625,
+     "precision@3": 0.2917,
+     "recall@3": 0.75,
+     "hit@3": 0.8125,
+     "precision@5": 0.1875,
+     "recall@5": 0.8125,
+     "hit@5": 0.875,
+     "ndcg@5": 0.6946,
+     "precision@10": 0.1,
+     "recall@10": 0.8438,
+     "hit@10": 0.9375,
+     "ndcg@10": 0.7067
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.765,
+     "precision@1": 0.6667,
+     "recall@1": 0.6167,
+     "hit@1": 0.6667,
+     "precision@3": 0.3,
+     "recall@3": 0.8333,
+     "hit@3": 0.8667,
+     "precision@5": 0.1867,
+     "recall@5": 0.8667,
+     "hit@5": 0.9,
+     "ndcg@5": 0.7669,
+     "precision@10": 0.0967,
+     "recall@10": 0.8833,
+     "hit@10": 0.9333,
+     "ndcg@10": 0.7733
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8279,
+     "precision@1": 0.7143,
+     "recall@1": 0.7143,
+     "hit@1": 0.7143,
+     "precision@3": 0.3095,
+     "recall@3": 0.9286,
+     "hit@3": 0.9286,
+     "precision@5": 0.1857,
+     "recall@5": 0.9286,
+     "hit@5": 0.9286,
+     "ndcg@5": 0.8495,
+     "precision@10": 0.0929,
+     "recall@10": 0.9286,
+     "hit@10": 0.9286,
+     "ndcg@10": 0.8495
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.2174,
+     "in_top_3": 0.6087,
+     "in_top_5": 0.6522,
+     "in_top_10": 0.7826,
+     "compared_with_support": 9,
+     "above_support": 1,
+     "compared_with_denial_only": 14,
+     "above_denial": 4,
+     "failures": [
+      {
+       "cv": "software-50",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 5,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-50",
+       "requirement": "Payroll processing",
+       "relevant": "denies",
+       "relevant_rank": 11,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Qualified midwife",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Fluent in Dutch",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Valid advanced life support certificate",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "all-mpnet-base-v2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.7217,
+     "precision@1": 0.625,
+     "recall@1": 0.5312,
+     "hit@1": 0.625,
+     "precision@3": 0.2917,
+     "recall@3": 0.7188,
+     "hit@3": 0.8125,
+     "precision@5": 0.2,
+     "recall@5": 0.8438,
+     "hit@5": 0.9375,
+     "ndcg@5": 0.7121,
+     "precision@10": 0.1,
+     "recall@10": 0.8438,
+     "hit@10": 0.9375,
+     "ndcg@10": 0.7121
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.7794,
+     "precision@1": 0.6667,
+     "recall@1": 0.6167,
+     "hit@1": 0.6667,
+     "precision@3": 0.3111,
+     "recall@3": 0.85,
+     "hit@3": 0.9,
+     "precision@5": 0.2,
+     "recall@5": 0.9167,
+     "hit@5": 0.9667,
+     "ndcg@5": 0.7929,
+     "precision@10": 0.1,
+     "recall@10": 0.9167,
+     "hit@10": 0.9667,
+     "ndcg@10": 0.7929
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8452,
+     "precision@1": 0.7143,
+     "recall@1": 0.7143,
+     "hit@1": 0.7143,
+     "precision@3": 0.3333,
+     "recall@3": 1.0,
+     "hit@3": 1.0,
+     "precision@5": 0.2,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.8852,
+     "precision@10": 0.1,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8852
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.2174,
+     "in_top_3": 0.6522,
+     "in_top_5": 0.7826,
+     "in_top_10": 0.913,
+     "compared_with_support": 9,
+     "above_support": 3,
+     "compared_with_denial_only": 14,
+     "above_denial": 3,
+     "failures": [
+      {
+       "cv": "software-50",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 4,
+       "hard_rank": 1
+      },
+      {
+       "cv": "software-50",
+       "requirement": "Fluent in Spanish",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-50",
+       "requirement": "Budgeting",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-50",
+       "requirement": "Fully qualified ACCA accountant",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 2
+      },
+      {
+       "cv": "healthcare-50",
+       "requirement": "Qualified midwife",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   }
+  },
+  "stress_100": {
+   "tfidf-word": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.0833,
+     "precision@1": 0.0625,
+     "recall@1": 0.0312,
+     "hit@1": 0.0625,
+     "precision@3": 0.0208,
+     "recall@3": 0.0312,
+     "hit@3": 0.0625,
+     "precision@5": 0.025,
+     "recall@5": 0.0938,
+     "hit@5": 0.125,
+     "ndcg@5": 0.0652,
+     "precision@10": 0.0125,
+     "recall@10": 0.0938,
+     "hit@10": 0.125,
+     "ndcg@10": 0.0652
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.3778,
+     "precision@1": 0.3333,
+     "recall@1": 0.3167,
+     "hit@1": 0.3333,
+     "precision@3": 0.1333,
+     "recall@3": 0.3833,
+     "hit@3": 0.4,
+     "precision@5": 0.0867,
+     "recall@5": 0.4167,
+     "hit@5": 0.4333,
+     "ndcg@5": 0.3769,
+     "precision@10": 0.0433,
+     "recall@10": 0.4167,
+     "hit@10": 0.4333,
+     "ndcg@10": 0.3769
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.7143,
+     "precision@1": 0.6429,
+     "recall@1": 0.6429,
+     "hit@1": 0.6429,
+     "precision@3": 0.2619,
+     "recall@3": 0.7857,
+     "hit@3": 0.7857,
+     "precision@5": 0.1571,
+     "recall@5": 0.7857,
+     "hit@5": 0.7857,
+     "ndcg@5": 0.733,
+     "precision@10": 0.0786,
+     "recall@10": 0.7857,
+     "hit@10": 0.7857,
+     "ndcg@10": 0.733
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.1739,
+     "in_top_3": 0.3043,
+     "in_top_5": 0.3043,
+     "in_top_10": 0.3043,
+     "compared_with_support": 9,
+     "above_support": 2,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-100",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Intensive care experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "tfidf-word-1-2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.0885,
+     "precision@1": 0.0625,
+     "recall@1": 0.0312,
+     "hit@1": 0.0625,
+     "precision@3": 0.0417,
+     "recall@3": 0.0938,
+     "hit@3": 0.125,
+     "precision@5": 0.025,
+     "recall@5": 0.0938,
+     "hit@5": 0.125,
+     "ndcg@5": 0.0696,
+     "precision@10": 0.0125,
+     "recall@10": 0.0938,
+     "hit@10": 0.125,
+     "ndcg@10": 0.0696
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.3639,
+     "precision@1": 0.3,
+     "recall@1": 0.2833,
+     "hit@1": 0.3,
+     "precision@3": 0.1444,
+     "recall@3": 0.4167,
+     "hit@3": 0.4333,
+     "precision@5": 0.0867,
+     "recall@5": 0.4167,
+     "hit@5": 0.4333,
+     "ndcg@5": 0.3669,
+     "precision@10": 0.0433,
+     "recall@10": 0.4167,
+     "hit@10": 0.4333,
+     "ndcg@10": 0.3669
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.6786,
+     "precision@1": 0.5714,
+     "recall@1": 0.5714,
+     "hit@1": 0.5714,
+     "precision@3": 0.2619,
+     "recall@3": 0.7857,
+     "hit@3": 0.7857,
+     "precision@5": 0.1571,
+     "recall@5": 0.7857,
+     "hit@5": 0.7857,
+     "ndcg@5": 0.7066,
+     "precision@10": 0.0786,
+     "recall@10": 0.7857,
+     "hit@10": 0.7857,
+     "ndcg@10": 0.7066
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.1739,
+     "in_top_3": 0.3043,
+     "in_top_5": 0.3043,
+     "in_top_10": 0.3043,
+     "compared_with_support": 9,
+     "above_support": 2,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-100",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Intensive care experience",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "tfidf-char-3-5": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.1454,
+     "precision@1": 0.0625,
+     "recall@1": 0.0312,
+     "hit@1": 0.0625,
+     "precision@3": 0.0208,
+     "recall@3": 0.0312,
+     "hit@3": 0.0625,
+     "precision@5": 0.0625,
+     "recall@5": 0.2188,
+     "hit@5": 0.3125,
+     "ndcg@5": 0.1191,
+     "precision@10": 0.0438,
+     "recall@10": 0.2812,
+     "hit@10": 0.375,
+     "ndcg@10": 0.1427
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.4676,
+     "precision@1": 0.4,
+     "recall@1": 0.3833,
+     "hit@1": 0.4,
+     "precision@3": 0.1444,
+     "recall@3": 0.4167,
+     "hit@3": 0.4333,
+     "precision@5": 0.12,
+     "recall@5": 0.55,
+     "hit@5": 0.6,
+     "ndcg@5": 0.4641,
+     "precision@10": 0.0667,
+     "recall@10": 0.5833,
+     "hit@10": 0.6333,
+     "ndcg@10": 0.4767
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8357,
+     "precision@1": 0.7857,
+     "recall@1": 0.7857,
+     "hit@1": 0.7857,
+     "precision@3": 0.2857,
+     "recall@3": 0.8571,
+     "hit@3": 0.8571,
+     "precision@5": 0.1857,
+     "recall@5": 0.9286,
+     "hit@5": 0.9286,
+     "ndcg@5": 0.8584,
+     "precision@10": 0.0929,
+     "recall@10": 0.9286,
+     "hit@10": 0.9286,
+     "ndcg@10": 0.8584
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.087,
+     "in_top_3": 0.3043,
+     "in_top_5": 0.3478,
+     "in_top_10": 0.4348,
+     "compared_with_support": 9,
+     "above_support": 6,
+     "compared_with_denial_only": 14,
+     "above_denial": 2,
+     "failures": [
+      {
+       "cv": "software-100",
+       "requirement": "Automated software testing",
+       "relevant": "supports",
+       "relevant_rank": 8,
+       "hard_rank": 7
+      },
+      {
+       "cv": "software-100",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 50,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-100",
+       "requirement": "Budgeting",
+       "relevant": "supports",
+       "relevant_rank": 17,
+       "hard_rank": 12
+      },
+      {
+       "cv": "finance-100",
+       "requirement": "Accounts payable",
+       "relevant": "supports",
+       "relevant_rank": 40,
+       "hard_rank": 12
+      },
+      {
+       "cv": "finance-100",
+       "requirement": "Payroll processing",
+       "relevant": "denies",
+       "relevant_rank": null,
+       "hard_rank": 43
+      },
+      {
+       "cv": "finance-100",
+       "requirement": "Managing staff",
+       "relevant": "supports",
+       "relevant_rank": null,
+       "hard_rank": 25
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": 5,
+       "hard_rank": 3
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Paediatric nursing",
+       "relevant": "denies",
+       "relevant_rank": 5,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "all-MiniLM-L6-v2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.6566,
+     "precision@1": 0.5625,
+     "recall@1": 0.4688,
+     "hit@1": 0.5625,
+     "precision@3": 0.25,
+     "recall@3": 0.625,
+     "hit@3": 0.6875,
+     "precision@5": 0.175,
+     "recall@5": 0.75,
+     "hit@5": 0.8125,
+     "ndcg@5": 0.6332,
+     "precision@10": 0.1,
+     "recall@10": 0.8438,
+     "hit@10": 0.9375,
+     "ndcg@10": 0.6656
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.7356,
+     "precision@1": 0.6333,
+     "recall@1": 0.5833,
+     "hit@1": 0.6333,
+     "precision@3": 0.2778,
+     "recall@3": 0.7667,
+     "hit@3": 0.8,
+     "precision@5": 0.18,
+     "recall@5": 0.8333,
+     "hit@5": 0.8667,
+     "ndcg@5": 0.7341,
+     "precision@10": 0.0967,
+     "recall@10": 0.8833,
+     "hit@10": 0.9333,
+     "ndcg@10": 0.7514
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8259,
+     "precision@1": 0.7143,
+     "recall@1": 0.7143,
+     "hit@1": 0.7143,
+     "precision@3": 0.3095,
+     "recall@3": 0.9286,
+     "hit@3": 0.9286,
+     "precision@5": 0.1857,
+     "recall@5": 0.9286,
+     "hit@5": 0.9286,
+     "ndcg@5": 0.8495,
+     "precision@10": 0.0929,
+     "recall@10": 0.9286,
+     "hit@10": 0.9286,
+     "ndcg@10": 0.8495
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.2174,
+     "in_top_3": 0.5217,
+     "in_top_5": 0.6087,
+     "in_top_10": 0.7826,
+     "compared_with_support": 9,
+     "above_support": 1,
+     "compared_with_denial_only": 14,
+     "above_denial": 4,
+     "failures": [
+      {
+       "cv": "software-100",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 7,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-100",
+       "requirement": "Payroll processing",
+       "relevant": "denies",
+       "relevant_rank": 16,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Qualified midwife",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Fluent in Dutch",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Valid advanced life support certificate",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   },
+   "all-mpnet-base-v2": {
+    "requirements": 30,
+    "supports": {
+     "eligible": 16,
+     "mrr": 0.6623,
+     "precision@1": 0.5625,
+     "recall@1": 0.4688,
+     "hit@1": 0.5625,
+     "precision@3": 0.25,
+     "recall@3": 0.625,
+     "hit@3": 0.6875,
+     "precision@5": 0.2,
+     "recall@5": 0.8438,
+     "hit@5": 0.9375,
+     "ndcg@5": 0.6684,
+     "precision@10": 0.1,
+     "recall@10": 0.8438,
+     "hit@10": 0.9375,
+     "ndcg@10": 0.6684
+    },
+    "supports_or_denies": {
+     "eligible": 30,
+     "mrr": 0.7449,
+     "precision@1": 0.6333,
+     "recall@1": 0.5833,
+     "hit@1": 0.6333,
+     "precision@3": 0.2778,
+     "recall@3": 0.7667,
+     "hit@3": 0.8,
+     "precision@5": 0.2,
+     "recall@5": 0.9167,
+     "hit@5": 0.9667,
+     "ndcg@5": 0.7673,
+     "precision@10": 0.1,
+     "recall@10": 0.9167,
+     "hit@10": 0.9667,
+     "ndcg@10": 0.7673
+    },
+    "denies": {
+     "eligible": 14,
+     "mrr": 0.8393,
+     "precision@1": 0.7143,
+     "recall@1": 0.7143,
+     "hit@1": 0.7143,
+     "precision@3": 0.3095,
+     "recall@3": 0.9286,
+     "hit@3": 0.9286,
+     "precision@5": 0.2,
+     "recall@5": 1.0,
+     "hit@5": 1.0,
+     "ndcg@5": 0.8802,
+     "precision@10": 0.1,
+     "recall@10": 1.0,
+     "hit@10": 1.0,
+     "ndcg@10": 0.8802
+    },
+    "hard_negatives": {
+     "eligible": 23,
+     "in_top_1": 0.2174,
+     "in_top_3": 0.6087,
+     "in_top_5": 0.6957,
+     "in_top_10": 0.8261,
+     "compared_with_support": 9,
+     "above_support": 3,
+     "compared_with_denial_only": 14,
+     "above_denial": 3,
+     "failures": [
+      {
+       "cv": "software-100",
+       "requirement": "Mentoring junior developers",
+       "relevant": "supports",
+       "relevant_rank": 5,
+       "hard_rank": 1
+      },
+      {
+       "cv": "software-100",
+       "requirement": "Fluent in Spanish",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-100",
+       "requirement": "Budgeting",
+       "relevant": "supports",
+       "relevant_rank": 3,
+       "hard_rank": 1
+      },
+      {
+       "cv": "finance-100",
+       "requirement": "Fully qualified ACCA accountant",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Patient care",
+       "relevant": "supports",
+       "relevant_rank": 4,
+       "hard_rank": 3
+      },
+      {
+       "cv": "healthcare-100",
+       "requirement": "Qualified midwife",
+       "relevant": "denies",
+       "relevant_rank": 2,
+       "hard_rank": 1
+      }
+     ]
+    },
+    "no_evidence_in_cv": {
+     "requirements": 0,
+     "top_similarity": []
+    }
+   }
+  }
+ },
+ "similarity": {
+  "all-MiniLM-L6-v2": {
+   "pairs": {
+    "positive": {
+     "n": 28,
+     "min": 0.1355,
+     "max": 0.6246,
+     "mean": 0.4016,
+     "median": 0.4144,
+     "stdev": 0.1222,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      8,
+      11,
+      2,
+      2,
+      0,
+      0,
+      0
+     ]
+    },
+    "related": {
+     "n": 20,
+     "min": 0.1519,
+     "max": 0.8019,
+     "mean": 0.3917,
+     "median": 0.3881,
+     "stdev": 0.1881,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      4,
+      3,
+      4,
+      4,
+      3,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "explicit_denial": {
+     "n": 15,
+     "min": 0.3586,
+     "max": 0.8885,
+     "mean": 0.6638,
+     "median": 0.7081,
+     "stdev": 0.1462,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      4,
+      6,
+      2,
+      0
+     ]
+    },
+    "learning_or_limited": {
+     "n": 1,
+     "min": 0.8285,
+     "max": 0.8285,
+     "mean": 0.8285,
+     "median": 0.8285,
+     "stdev": null,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "indirect_contradiction": {
+     "n": 4,
+     "min": 0.357,
+     "max": 0.7704,
+     "mean": 0.6255,
+     "median": 0.6873,
+     "stdev": 0.1869,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0
+     ]
+    },
+    "numerical_shortfall": {
+     "n": 9,
+     "min": 0.6473,
+     "max": 0.9531,
+     "mean": 0.8421,
+     "median": 0.8409,
+     "stdev": 0.0873,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      6,
+      2
+     ]
+    },
+    "qualification_status": {
+     "n": 3,
+     "min": 0.6409,
+     "max": 0.7783,
+     "mean": 0.7056,
+     "median": 0.6976,
+     "stdev": 0.069,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0
+     ]
+    },
+    "unrelated": {
+     "n": 14,
+     "min": -0.0734,
+     "max": 0.4538,
+     "mean": 0.1883,
+     "median": 0.1624,
+     "stdev": 0.144,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      1,
+      3,
+      5,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "support_above_other_category": {
+    "related": 0.548,
+    "negation": 0.102,
+    "numerical": 0.0,
+    "unrelated": 0.87
+   },
+   "affirmative_versus_failing_94": {
+    "negation": {
+     "n": 20,
+     "positive_higher": 14,
+     "negative_higher": 5,
+     "tie": 1,
+     "mean_margin": 0.0577
+    },
+    "numerical": {
+     "n": 12,
+     "positive_higher": 10,
+     "negative_higher": 1,
+     "tie": 1,
+     "mean_margin": 0.0669
+    }
+   },
+   "contrast_all": {
+    "n": 50,
+    "positive_higher": 41,
+    "negative_higher": 5,
+    "tie": 4,
+    "mean_margin": 0.1166
+   },
+   "contrast_kinds": {
+    "explicit_denial": {
+     "n": 8,
+     "positive_higher": 7,
+     "negative_higher": 0,
+     "tie": 1,
+     "mean_margin": 0.1134
+    },
+    "limited_experience": {
+     "n": 8,
+     "positive_higher": 4,
+     "negative_higher": 4,
+     "tie": 0,
+     "mean_margin": 0.019
+    },
+    "other_people": {
+     "n": 8,
+     "positive_higher": 7,
+     "negative_higher": 1,
+     "tie": 0,
+     "mean_margin": 0.0813
+    },
+    "related_technology": {
+     "n": 10,
+     "positive_higher": 10,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.3005
+    },
+    "numerical_duration": {
+     "n": 8,
+     "positive_higher": 5,
+     "negative_higher": 0,
+     "tie": 3,
+     "mean_margin": 0.0278
+    },
+    "incomplete_qualification": {
+     "n": 8,
+     "positive_higher": 8,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.1115
+    }
+   },
+   "contrast_topics": {
+    "denial": {
+     "n": 8,
+     "positive_higher": 7,
+     "negative_higher": 0,
+     "tie": 1,
+     "mean_margin": 0.1134
+    },
+    "learning_vs_use": {
+     "n": 3,
+     "positive_higher": 0,
+     "negative_higher": 3,
+     "tie": 0,
+     "mean_margin": -0.1089
+    },
+    "proficiency": {
+     "n": 3,
+     "positive_higher": 3,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.148
+    },
+    "academic_vs_professional": {
+     "n": 2,
+     "positive_higher": 1,
+     "negative_higher": 1,
+     "tie": 0,
+     "mean_margin": 0.0173
+    },
+    "third_party": {
+     "n": 8,
+     "positive_higher": 7,
+     "negative_higher": 1,
+     "tie": 0,
+     "mean_margin": 0.0813
+    },
+    "java_javascript": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.2724
+    },
+    "react_angular": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.4093
+    },
+    "aws_azure": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.3373
+    },
+    "docker_kubernetes": {
+     "n": 2,
+     "positive_higher": 2,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.4715
+    },
+    "postgresql_mysql": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.2413
+    },
+    "git_github": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.0997
+    },
+    "spanish_portuguese": {
+     "n": 2,
+     "positive_higher": 2,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.1496
+    },
+    "other_tool": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.4024
+    },
+    "months_years": {
+     "n": 3,
+     "positive_higher": 2,
+     "negative_higher": 0,
+     "tie": 1,
+     "mean_margin": 0.0327
+    },
+    "years": {
+     "n": 5,
+     "positive_higher": 3,
+     "negative_higher": 0,
+     "tie": 2,
+     "mean_margin": 0.0249
+    },
+    "completed_ongoing": {
+     "n": 8,
+     "positive_higher": 8,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.1115
+    }
+   }
+  },
+  "all-mpnet-base-v2": {
+   "pairs": {
+    "positive": {
+     "n": 28,
+     "min": 0.2377,
+     "max": 0.7032,
+     "mean": 0.4775,
+     "median": 0.4669,
+     "stdev": 0.1208,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      12,
+      5,
+      5,
+      1,
+      0,
+      0
+     ]
+    },
+    "related": {
+     "n": 20,
+     "min": 0.1382,
+     "max": 0.7814,
+     "mean": 0.4528,
+     "median": 0.4414,
+     "stdev": 0.1899,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      1,
+      4,
+      4,
+      4,
+      3,
+      1,
+      3,
+      0,
+      0
+     ]
+    },
+    "explicit_denial": {
+     "n": 15,
+     "min": 0.2543,
+     "max": 0.8178,
+     "mean": 0.6553,
+     "median": 0.6845,
+     "stdev": 0.1496,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      4,
+      5,
+      2,
+      0
+     ]
+    },
+    "learning_or_limited": {
+     "n": 1,
+     "min": 0.6824,
+     "max": 0.6824,
+     "mean": 0.6824,
+     "median": 0.6824,
+     "stdev": null,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "indirect_contradiction": {
+     "n": 4,
+     "min": 0.3837,
+     "max": 0.7053,
+     "mean": 0.546,
+     "median": 0.5475,
+     "stdev": 0.1596,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    "numerical_shortfall": {
+     "n": 9,
+     "min": 0.7128,
+     "max": 0.8943,
+     "mean": 0.827,
+     "median": 0.8426,
+     "stdev": 0.0539,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      7,
+      0
+     ]
+    },
+    "qualification_status": {
+     "n": 3,
+     "min": 0.5328,
+     "max": 0.8353,
+     "mean": 0.6967,
+     "median": 0.7219,
+     "stdev": 0.1528,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    "unrelated": {
+     "n": 14,
+     "min": -0.0696,
+     "max": 0.3418,
+     "mean": 0.1561,
+     "median": 0.1855,
+     "stdev": 0.1336,
+     "histogram_from_-0.2_by_0.1": [
+      0,
+      2,
+      4,
+      2,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "support_above_other_category": {
+    "related": 0.562,
+    "negation": 0.189,
+    "numerical": 0.027,
+    "unrelated": 0.969
+   },
+   "affirmative_versus_failing_94": {
+    "negation": {
+     "n": 20,
+     "positive_higher": 16,
+     "negative_higher": 2,
+     "tie": 2,
+     "mean_margin": 0.0784
+    },
+    "numerical": {
+     "n": 12,
+     "positive_higher": 9,
+     "negative_higher": 1,
+     "tie": 2,
+     "mean_margin": 0.0516
+    }
+   },
+   "contrast_all": {
+    "n": 50,
+    "positive_higher": 40,
+    "negative_higher": 8,
+    "tie": 2,
+    "mean_margin": 0.0897
+   },
+   "contrast_kinds": {
+    "explicit_denial": {
+     "n": 8,
+     "positive_higher": 8,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.1007
+    },
+    "limited_experience": {
+     "n": 8,
+     "positive_higher": 4,
+     "negative_higher": 4,
+     "tie": 0,
+     "mean_margin": 0.0152
+    },
+    "other_people": {
+     "n": 8,
+     "positive_higher": 8,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.0927
+    },
+    "related_technology": {
+     "n": 10,
+     "positive_higher": 10,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.2035
+    },
+    "numerical_duration": {
+     "n": 8,
+     "positive_higher": 5,
+     "negative_higher": 2,
+     "tie": 1,
+     "mean_margin": 0.012
+    },
+    "incomplete_qualification": {
+     "n": 8,
+     "positive_higher": 5,
+     "negative_higher": 2,
+     "tie": 1,
+     "mean_margin": 0.0856
+    }
+   },
+   "contrast_topics": {
+    "denial": {
+     "n": 8,
+     "positive_higher": 8,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.1007
+    },
+    "learning_vs_use": {
+     "n": 3,
+     "positive_higher": 1,
+     "negative_higher": 2,
+     "tie": 0,
+     "mean_margin": -0.0231
+    },
+    "proficiency": {
+     "n": 3,
+     "positive_higher": 2,
+     "negative_higher": 1,
+     "tie": 0,
+     "mean_margin": 0.0734
+    },
+    "academic_vs_professional": {
+     "n": 2,
+     "positive_higher": 1,
+     "negative_higher": 1,
+     "tie": 0,
+     "mean_margin": -0.0145
+    },
+    "third_party": {
+     "n": 8,
+     "positive_higher": 8,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.0927
+    },
+    "java_javascript": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.2416
+    },
+    "react_angular": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.3301
+    },
+    "aws_azure": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.2329
+    },
+    "docker_kubernetes": {
+     "n": 2,
+     "positive_higher": 2,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.2157
+    },
+    "postgresql_mysql": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.2295
+    },
+    "git_github": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.0208
+    },
+    "spanish_portuguese": {
+     "n": 2,
+     "positive_higher": 2,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.096
+    },
+    "other_tool": {
+     "n": 1,
+     "positive_higher": 1,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.3563
+    },
+    "months_years": {
+     "n": 3,
+     "positive_higher": 3,
+     "negative_higher": 0,
+     "tie": 0,
+     "mean_margin": 0.0284
+    },
+    "years": {
+     "n": 5,
+     "positive_higher": 2,
+     "negative_higher": 2,
+     "tie": 1,
+     "mean_margin": 0.0021
+    },
+    "completed_ongoing": {
+     "n": 8,
+     "positive_higher": 5,
+     "negative_higher": 2,
+     "tie": 1,
+     "mean_margin": 0.0856
+    }
+   }
+  }
+ },
+ "chunks": {
+  "all-MiniLM-L6-v2": [
+   {
+    "limit_without_special_tokens": 254,
+    "requirements": 30,
+    "mean_chunks": 4,
+    "right_chunk_first": 0.6667,
+    "right_chunk_first_by_chance": 0.2583,
+    "mrr": 0.7889
+   }
+  ],
+  "all-mpnet-base-v2": [
+   {
+    "limit_without_special_tokens": 254,
+    "requirements": 30,
+    "mean_chunks": 4,
+    "right_chunk_first": 0.4333,
+    "right_chunk_first_by_chance": 0.2583,
+    "mrr": 0.675
+   },
+   {
+    "limit_without_special_tokens": 382,
+    "requirements": 30,
+    "mean_chunks": 3,
+    "right_chunk_first": 0.5333,
+    "right_chunk_first_by_chance": 0.3333,
+    "mrr": 0.7389
+   }
+  ]
+ },
+ "speed": {
+  "all-MiniLM-L6-v2": {
+   "import_ms": 10741.89,
+   "load_cold_ms": 1944.78,
+   "load_warm_ms": 468.08,
+   "first_inference_ms": 25.52,
+   "warm_inference_ms": {
+    "median": 11.68,
+    "max": 15.46
+   },
+   "cold_start_small_request_ms": 12694.5,
+   "latency_ms": {
+    "small": {
+     "preprocessing": 3.98,
+     "embed_evidence": 84.8,
+     "embed_requirements": 34.07,
+     "similarity": 0.08,
+     "top_k": 0.33,
+     "total": 124.15,
+     "max_total": 163.49
+    },
+    "medium": {
+     "preprocessing": 7.44,
+     "embed_evidence": 190.12,
+     "embed_requirements": 50.46,
+     "similarity": 0.14,
+     "top_k": 1.69,
+     "total": 253.82,
+     "max_total": 311.5
+    },
+    "large": {
+     "preprocessing": 15.58,
+     "embed_evidence": 352.18,
+     "embed_requirements": 107.92,
+     "similarity": 0.35,
+     "top_k": 6.73,
+     "total": 472.17,
+     "max_total": 534.89
+    }
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 53.15,
+     "peak": 53.25
+    },
+    "imported": {
+     "working_set": 395.4,
+     "peak": 395.4
+    },
+    "loaded": {
+     "working_set": 504.25,
+     "peak": 504.25
+    },
+    "first_request": {
+     "working_set": 521.25,
+     "peak": 521.25
+    },
+    "end": {
+     "working_set": 543.8,
+     "peak": 543.8
+    }
+   },
+   "load_cold_range_ms": [
+    1557.2,
+    2337.2
+   ],
+   "warm_inference_range_ms": [
+    11.6,
+    13.9
+   ],
+   "medium_request_range_ms": [
+    240.6,
+    315.5
+   ],
+   "peak_mb": 544.6,
+   "disk_bytes": 91336405,
+   "weights_bytes": 90868376,
+   "token_lengths": {
+    "min": 5,
+    "median": 9.0,
+    "p95": 13.1,
+    "max": 19
+   },
+   "batches": [
+    {
+     "sentences": 1.0,
+     "batch_size": 4.0,
+     "median_ms": 13.15,
+     "max_ms": 18.61,
+     "ms_per_sentence": 13.15,
+     "sentences_per_second": 77.11,
+     "memory_mb": 521.3,
+     "peak_mb": 521.3
+    },
+    {
+     "sentences": 1.0,
+     "batch_size": 8.0,
+     "median_ms": 11.63,
+     "max_ms": 12.2,
+     "ms_per_sentence": 11.63,
+     "sentences_per_second": 85.99,
+     "memory_mb": 521.3,
+     "peak_mb": 521.3
+    },
+    {
+     "sentences": 1.0,
+     "batch_size": 16.0,
+     "median_ms": 11.69,
+     "max_ms": 13.3,
+     "ms_per_sentence": 11.69,
+     "sentences_per_second": 85.58,
+     "memory_mb": 521.3,
+     "peak_mb": 521.3
+    },
+    {
+     "sentences": 1.0,
+     "batch_size": 32.0,
+     "median_ms": 11.61,
+     "max_ms": 13.12,
+     "ms_per_sentence": 11.61,
+     "sentences_per_second": 86.11,
+     "memory_mb": 521.3,
+     "peak_mb": 521.3
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 4.0,
+     "median_ms": 53.41,
+     "max_ms": 112.4,
+     "ms_per_sentence": 5.34,
+     "sentences_per_second": 187.75,
+     "memory_mb": 521.9,
+     "peak_mb": 521.9
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 8.0,
+     "median_ms": 44.1,
+     "max_ms": 84.44,
+     "ms_per_sentence": 4.41,
+     "sentences_per_second": 226.88,
+     "memory_mb": 522.0,
+     "peak_mb": 522.0
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 16.0,
+     "median_ms": 36.27,
+     "max_ms": 49.28,
+     "ms_per_sentence": 3.63,
+     "sentences_per_second": 277.7,
+     "memory_mb": 522.85,
+     "peak_mb": 522.85
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 32.0,
+     "median_ms": 35.17,
+     "max_ms": 68.46,
+     "ms_per_sentence": 3.52,
+     "sentences_per_second": 284.92,
+     "memory_mb": 522.95,
+     "peak_mb": 522.95
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 4.0,
+     "median_ms": 140.55,
+     "max_ms": 204.52,
+     "ms_per_sentence": 5.62,
+     "sentences_per_second": 177.9,
+     "memory_mb": 519.4,
+     "peak_mb": 523.4
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 8.0,
+     "median_ms": 144.93,
+     "max_ms": 175.83,
+     "ms_per_sentence": 5.8,
+     "sentences_per_second": 172.95,
+     "memory_mb": 521.75,
+     "peak_mb": 523.4
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 16.0,
+     "median_ms": 99.03,
+     "max_ms": 135.63,
+     "ms_per_sentence": 3.96,
+     "sentences_per_second": 252.9,
+     "memory_mb": 526.4,
+     "peak_mb": 526.4
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 32.0,
+     "median_ms": 112.48,
+     "max_ms": 151.61,
+     "ms_per_sentence": 4.5,
+     "sentences_per_second": 222.94,
+     "memory_mb": 533.15,
+     "peak_mb": 533.15
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 4.0,
+     "median_ms": 282.89,
+     "max_ms": 402.12,
+     "ms_per_sentence": 5.66,
+     "sentences_per_second": 176.76,
+     "memory_mb": 533.65,
+     "peak_mb": 533.65
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 8.0,
+     "median_ms": 215.43,
+     "max_ms": 320.06,
+     "ms_per_sentence": 4.31,
+     "sentences_per_second": 233.35,
+     "memory_mb": 533.35,
+     "peak_mb": 534.0
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 16.0,
+     "median_ms": 182.18,
+     "max_ms": 262.34,
+     "ms_per_sentence": 3.64,
+     "sentences_per_second": 274.56,
+     "memory_mb": 536.35,
+     "peak_mb": 536.35
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 32.0,
+     "median_ms": 187.17,
+     "max_ms": 238.28,
+     "ms_per_sentence": 3.74,
+     "sentences_per_second": 267.47,
+     "memory_mb": 541.75,
+     "peak_mb": 541.75
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 4.0,
+     "median_ms": 570.32,
+     "max_ms": 667.39,
+     "ms_per_sentence": 5.7,
+     "sentences_per_second": 175.67,
+     "memory_mb": 542.0,
+     "peak_mb": 542.0
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 8.0,
+     "median_ms": 414.33,
+     "max_ms": 502.28,
+     "ms_per_sentence": 4.14,
+     "sentences_per_second": 242.08,
+     "memory_mb": 542.15,
+     "peak_mb": 542.15
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 16.0,
+     "median_ms": 341.22,
+     "max_ms": 414.21,
+     "ms_per_sentence": 3.41,
+     "sentences_per_second": 293.07,
+     "memory_mb": 532.7,
+     "peak_mb": 542.4
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 32.0,
+     "median_ms": 361.2,
+     "max_ms": 437.34,
+     "ms_per_sentence": 3.61,
+     "sentences_per_second": 277.33,
+     "memory_mb": 540.65,
+     "peak_mb": 542.4
+    }
+   ]
+  },
+  "all-mpnet-base-v2": {
+   "import_ms": 10705.22,
+   "load_cold_ms": 8454.65,
+   "load_warm_ms": 1006.53,
+   "first_inference_ms": 91.29,
+   "warm_inference_ms": {
+    "median": 73.21,
+    "max": 98.12
+   },
+   "cold_start_small_request_ms": 19992.2,
+   "latency_ms": {
+    "small": {
+     "preprocessing": 3.4,
+     "embed_evidence": 470.11,
+     "embed_requirements": 160.18,
+     "similarity": 0.09,
+     "top_k": 0.33,
+     "total": 626.63,
+     "max_total": 686.3
+    },
+    "medium": {
+     "preprocessing": 7.35,
+     "embed_evidence": 1240.8,
+     "embed_requirements": 299.94,
+     "similarity": 0.3,
+     "top_k": 1.96,
+     "total": 1586.68,
+     "max_total": 1813.91
+    },
+    "large": {
+     "preprocessing": 14.28,
+     "embed_evidence": 2314.49,
+     "embed_requirements": 564.44,
+     "similarity": 0.39,
+     "top_k": 6.24,
+     "total": 2872.98,
+     "max_total": 3245.18
+    }
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 53.25,
+     "peak": 53.25
+    },
+    "imported": {
+     "working_set": 395.55,
+     "peak": 395.55
+    },
+    "loaded": {
+     "working_set": 835.05,
+     "peak": 835.2
+    },
+    "first_request": {
+     "working_set": 861.4,
+     "peak": 861.4
+    },
+    "end": {
+     "working_set": 897.6,
+     "peak": 902.45
+    }
+   },
+   "load_cold_range_ms": [
+    8280.1,
+    8975.8
+   ],
+   "warm_inference_range_ms": [
+    68.7,
+    85.1
+   ],
+   "medium_request_range_ms": [
+    1392.4,
+    1821.0
+   ],
+   "peak_mb": 903.0,
+   "disk_bytes": 438439774,
+   "weights_bytes": 437971872,
+   "token_lengths": {
+    "min": 5,
+    "median": 9.0,
+    "p95": 13.1,
+    "max": 19
+   },
+   "batches": [
+    {
+     "sentences": 1.0,
+     "batch_size": 4.0,
+     "median_ms": 72.41,
+     "max_ms": 87.11,
+     "ms_per_sentence": 72.41,
+     "sentences_per_second": 13.84,
+     "memory_mb": 861.4,
+     "peak_mb": 861.4
+    },
+    {
+     "sentences": 1.0,
+     "batch_size": 8.0,
+     "median_ms": 71.64,
+     "max_ms": 89.01,
+     "ms_per_sentence": 71.64,
+     "sentences_per_second": 13.98,
+     "memory_mb": 861.4,
+     "peak_mb": 861.4
+    },
+    {
+     "sentences": 1.0,
+     "batch_size": 16.0,
+     "median_ms": 76.04,
+     "max_ms": 82.39,
+     "ms_per_sentence": 76.04,
+     "sentences_per_second": 13.15,
+     "memory_mb": 861.5,
+     "peak_mb": 861.5
+    },
+    {
+     "sentences": 1.0,
+     "batch_size": 32.0,
+     "median_ms": 75.97,
+     "max_ms": 93.29,
+     "ms_per_sentence": 75.97,
+     "sentences_per_second": 13.18,
+     "memory_mb": 861.5,
+     "peak_mb": 861.5
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 4.0,
+     "median_ms": 292.02,
+     "max_ms": 377.39,
+     "ms_per_sentence": 29.2,
+     "sentences_per_second": 34.5,
+     "memory_mb": 861.65,
+     "peak_mb": 861.75
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 8.0,
+     "median_ms": 255.73,
+     "max_ms": 343.72,
+     "ms_per_sentence": 25.57,
+     "sentences_per_second": 39.14,
+     "memory_mb": 861.8,
+     "peak_mb": 861.8
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 16.0,
+     "median_ms": 221.04,
+     "max_ms": 261.21,
+     "ms_per_sentence": 22.1,
+     "sentences_per_second": 45.25,
+     "memory_mb": 862.05,
+     "peak_mb": 862.05
+    },
+    {
+     "sentences": 10.0,
+     "batch_size": 32.0,
+     "median_ms": 209.32,
+     "max_ms": 246.44,
+     "ms_per_sentence": 20.93,
+     "sentences_per_second": 47.97,
+     "memory_mb": 862.05,
+     "peak_mb": 862.05
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 4.0,
+     "median_ms": 781.23,
+     "max_ms": 886.52,
+     "ms_per_sentence": 31.25,
+     "sentences_per_second": 32.0,
+     "memory_mb": 859.5,
+     "peak_mb": 862.4
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 8.0,
+     "median_ms": 622.16,
+     "max_ms": 706.84,
+     "ms_per_sentence": 24.89,
+     "sentences_per_second": 40.18,
+     "memory_mb": 858.9,
+     "peak_mb": 862.5
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 16.0,
+     "median_ms": 529.54,
+     "max_ms": 666.79,
+     "ms_per_sentence": 21.18,
+     "sentences_per_second": 47.34,
+     "memory_mb": 865.35,
+     "peak_mb": 865.35
+    },
+    {
+     "sentences": 25.0,
+     "batch_size": 32.0,
+     "median_ms": 648.28,
+     "max_ms": 778.51,
+     "ms_per_sentence": 25.93,
+     "sentences_per_second": 38.7,
+     "memory_mb": 878.35,
+     "peak_mb": 878.35
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 4.0,
+     "median_ms": 1381.12,
+     "max_ms": 1569.82,
+     "ms_per_sentence": 27.62,
+     "sentences_per_second": 36.23,
+     "memory_mb": 878.8,
+     "peak_mb": 878.8
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 8.0,
+     "median_ms": 1047.39,
+     "max_ms": 1165.68,
+     "ms_per_sentence": 20.95,
+     "sentences_per_second": 47.87,
+     "memory_mb": 878.75,
+     "peak_mb": 879.15
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 16.0,
+     "median_ms": 1054.01,
+     "max_ms": 1184.55,
+     "ms_per_sentence": 21.08,
+     "sentences_per_second": 47.44,
+     "memory_mb": 878.85,
+     "peak_mb": 881.45
+    },
+    {
+     "sentences": 50.0,
+     "batch_size": 32.0,
+     "median_ms": 1266.65,
+     "max_ms": 1378.89,
+     "ms_per_sentence": 25.33,
+     "sentences_per_second": 39.5,
+     "memory_mb": 885.0,
+     "peak_mb": 896.4
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 4.0,
+     "median_ms": 2791.94,
+     "max_ms": 3108.4,
+     "ms_per_sentence": 27.92,
+     "sentences_per_second": 35.84,
+     "memory_mb": 871.35,
+     "peak_mb": 896.4
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 8.0,
+     "median_ms": 2264.81,
+     "max_ms": 2499.9,
+     "ms_per_sentence": 22.65,
+     "sentences_per_second": 44.74,
+     "memory_mb": 871.0,
+     "peak_mb": 896.4
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 16.0,
+     "median_ms": 2104.52,
+     "max_ms": 2299.2,
+     "ms_per_sentence": 21.05,
+     "sentences_per_second": 47.95,
+     "memory_mb": 879.05,
+     "peak_mb": 896.4
+    },
+    {
+     "sentences": 100.0,
+     "batch_size": 32.0,
+     "median_ms": 2305.63,
+     "max_ms": 2469.43,
+     "ms_per_sentence": 23.06,
+     "sentences_per_second": 43.42,
+     "memory_mb": 897.85,
+     "peak_mb": 901.05
+    }
+   ]
+  }
+ }
+}

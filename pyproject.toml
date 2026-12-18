@@ -1,0 +1,163 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ats-engine"
+version = "0.1.0"
+description = "Explainable, evidence-based hybrid ATS scoring engine (CV parsing, requirement matching, deterministic scoring)."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "Proprietary" }
+authors = [{ name = "ATS Engine Team" }]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Framework :: FastAPI",
+    "Typing :: Typed",
+]
+
+# Core runtime: only what the foundation actually uses.
+dependencies = [
+    "fastapi>=0.115,<1.0",
+    "uvicorn[standard]>=0.30,<1.0",
+    "pydantic>=2.7,<3.0",
+    "pydantic-settings>=2.3,<3.0",
+    "PyYAML>=6.0,<7.0",
+]
+
+[project.optional-dependencies]
+# Phase 2: document parsing and OCR (Tesseract binary must be installed separately).
+# pdfplumber brings pdfminer.six (MIT) and pypdfium2 (Apache-2.0/BSD; page rendering for
+# OCR). PyMuPDF was not adopted: AGPL-3.0 licence (see docs/adr/0002).
+parsing = [
+    "pdfplumber>=0.11,<1.0",
+    "python-docx>=1.1,<2.0",
+    "lxml>=5.0",
+    "pytesseract>=0.3.10,<1.0",
+    "Pillow>=10.3",
+    "python-multipart>=0.0.9",
+]
+# Phase 3: rule-based NLP, alias / fuzzy matching.
+# Phase 3: rapidfuzz powers the controlled fuzzy skill matching of the default engine;
+# spaCy (+ en_core_web_sm, installed explicitly: python -m spacy download en_core_web_sm)
+# is used only by the evaluation baseline. Nothing is downloaded at start-up.
+nlp = [
+    "spacy>=3.7,<4.0",
+    "rapidfuzz>=3.9,<4.0",
+]
+# Phase 4 (rule-based requirement matching) needs no extra package.
+# Later phases: embeddings, cross-encoder verification, calibration.
+# Models (all-mpnet-base-v2, ms-marco-MiniLM-L6-v2) are NOT downloaded at install time.
+# Install CPU-only torch first, from the PyTorch CPU index (README, "ML dependencies"):
+# on Linux, PyPI's default torch wheel pulls in CUDA.
+ml = [
+    "torch>=2.15,<3.0",
+    "transformers>=5.24,<6.0",
+    "sentence-transformers>=5.7,<6.0",
+    "scikit-learn>=1.5,<2.0",
+]
+# Evaluation / benchmarking extras. rapidfuzz: Levenshtein for CER/WER; reportlab:
+# synthetic dataset generation; pypdf: second PDF baseline (not used by the engine).
+eval = [
+    "scikit-learn>=1.5,<2.0",
+    "scipy>=1.13",
+    "rapidfuzz>=3.9,<4.0",
+    "reportlab>=4.2,<5.0",
+    "pypdf>=5.0,<7.0",
+]
+dev = [
+    "pytest>=8.2",
+    "pytest-cov>=5.0",
+    "httpx>=0.27",
+    "httpx2>=2.18",  # preferred transport for starlette TestClient
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "types-PyYAML>=6.0",
+]
+all = ["ats-engine[parsing,nlp,ml,eval]"]
+
+[project.scripts]
+ats-engine = "ats_engine.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ats_engine"]
+
+# ---------------------------------------------------------------- pytest
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+markers = [
+    "slow: long-running tests",
+    "requires_models: tests that need locally cached ML models (skipped when not installed)",
+    "requires_ocr: tests that need the Tesseract binary",
+]
+filterwarnings = ["error::DeprecationWarning:ats_engine.*"]
+
+[tool.coverage.run]
+source = ["ats_engine"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+exclude_also = ["if TYPE_CHECKING:", "raise NotImplementedError", "\\.\\.\\."]
+
+# ---------------------------------------------------------------- ruff
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+extend-exclude = ["evaluation/baselines"]  # frozen Phase 2 snapshot, kept byte-for-byte
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "S", "SIM", "RUF", "PL", "PT"]
+ignore = ["PLR0913", "PLR2004"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests: asserts, fixture secrets, subprocess, deliberate Unicode samples, long literals.
+"tests/**" = [
+    "S101", "S105", "S106", "S311", "S603", "PLC0415", "PT012", "PT018",
+    "RUF001", "RUF003", "E501", "PLR0917",
+]
+# Parsers and the normaliser handle Unicode explicitly (bullets, dashes, spaces), import
+# optional dependencies lazily, and contain inherently branchy layout logic.
+"src/ats_engine/parsing/**" = ["RUF001", "RUF003", "PLC0415", "PLR0911", "PLR0912", "PLR0915", "PLR0917"]
+# Compatibility rules are branchy on purpose: each outcome has its own return.
+"src/ats_engine/compatibility/**" = ["RUF001", "RUF003", "PLC0415", "PLR0911", "PLR0912", "PLR0915", "PLR0917"]
+# Extraction metrics import domain enums lazily (no import cycle) and map many result shapes.
+"src/ats_engine/evaluation/extraction_metrics.py" = ["PLC0415", "PLR0911"]
+"src/ats_engine/evaluation/parsing_metrics.py" = ["RUF001", "RUF003", "PLC0415"]
+# Extraction rules handle Unicode dashes, quotes and bullets explicitly, import the
+# optional rapidfuzz lazily, and contain inherently branchy rule logic. Single-letter
+# enum aliases (S, C, J, P) keep long rule tables readable.
+"src/ats_engine/extraction/**" = [
+    "RUF001", "RUF002", "RUF003", "PLC0415", "PLR0911", "PLR0912", "PLR0915", "PLR0917",
+    "N806", "E501",
+]
+# The semantic step imports the optional ML libraries only when it runs.
+"src/ats_engine/semantic/**" = ["PLC0415", "PLR0917", "RUF001"]
+# Setup scripts import the heavy ML libraries only when needed.
+"scripts/**" = ["PLC0415"]
+# Offline dataset/benchmark scripts: long data literals, lazy imports of tooling,
+# non-cryptographic randomness for synthetic scan noise, sanity asserts, branchy
+# template code (PDF coordinate names such as X0), and fixed local subprocesses
+# (this interpreter, Edge / Word export via PowerShell) that never receive user input.
+"evaluation/**" = [
+    "E501", "PLC0415", "PLR0911", "PLR0912", "PLR0915", "PLR0917", "S311", "RUF001", "RUF003",
+    "T201", "S101", "S603", "S607", "N806",
+]
+
+# ---------------------------------------------------------------- mypy
+[tool.mypy]
+python_version = "3.11"
+strict = true
+plugins = ["pydantic.mypy"]
+mypy_path = "src:."
+explicit_package_bases = true
+packages = ["ats_engine", "evaluation.semantic", "scripts"]
+
+[[tool.mypy.overrides]]
+# pytesseract ships no type information.
+module = ["pytesseract", "pytesseract.*"]
+ignore_missing_imports = true

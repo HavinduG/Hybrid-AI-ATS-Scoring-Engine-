@@ -1,0 +1,160 @@
+{
+  "doc_id": "test2-001-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-001-v1.pdf",
+  "sha256": "4bbe08b19f471b04c93b1a3d80cd581f180543dd66ac3f666aff3964ca95ef27",
+  "format": "pdf",
+  "template": "rl_banner_sidebar_right_datecol",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "test2-001",
+  "candidate_id": "research04",
+  "domain": "research_science",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Sanna Delacroix",
+    "Postdoctoral Researcher",
+    "sanna.delacroix@example.org  •  +1 555-0180  •  Cambridge, UK",
+    "linkedin.com/in/sanna-delacroix-example",
+    "SUMMARY",
+    "Molecular biologist combining wet-lab genetics with computational analysis of sequencing data.",
+    "EXPERIENCE",
+    "Sep 2024 – Present",
+    "Postdoctoral Researcher",
+    "Institute for Molecular Ecology, Cambridge, UK",
+    "• Presented at 5 international conferences.",
+    "• Managed a £450k grant and a lab of 6 researchers.",
+    "• Published 7 peer-reviewed papers, including 2 as first author.",
+    "Jul 2022 – Nov 2024",
+    "Laboratory Manager",
+    "Ashcombe Research Centre, Uppsala, SE",
+    "• Analysed RNA-seq data in R (DESeq2) and Python (scikit-learn).",
+    "• Designed CRISPR-Cas9 knockout screens in human cell lines.",
+    "SKILLS",
+    "Python, CRISPR-Cas9, Grant writing, qPCR, Western blotting, Cell culture, Flow cytometry",
+    "CERTIFICATIONS",
+    "• Home Office PIL (Category A–D)",
+    "• GCP Certification",
+    "LANGUAGES",
+    "Japanese (N3), Polish (native)",
+    "EDUCATION",
+    "PhD Molecular Biology",
+    "University of Fenwick, 2018 – 2021"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Sanna Delacroix"
+    },
+    {
+      "type": "email",
+      "value": "sanna.delacroix@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0180"
+    },
+    {
+      "type": "job_title",
+      "value": "Postdoctoral Researcher"
+    },
+    {
+      "type": "organisation",
+      "value": "Institute for Molecular Ecology"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Laboratory Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Ashcombe Research Centre"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2022 – Nov 2024"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "CRISPR-Cas9"
+    },
+    {
+      "type": "skill",
+      "value": "Grant writing"
+    },
+    {
+      "type": "skill",
+      "value": "qPCR"
+    },
+    {
+      "type": "skill",
+      "value": "Western blotting"
+    },
+    {
+      "type": "skill",
+      "value": "Cell culture"
+    },
+    {
+      "type": "skill",
+      "value": "Flow cytometry"
+    },
+    {
+      "type": "certification",
+      "value": "Home Office PIL (Category A–D)"
+    },
+    {
+      "type": "certification",
+      "value": "GCP Certification"
+    },
+    {
+      "type": "degree",
+      "value": "PhD Molecular Biology"
+    },
+    {
+      "type": "institution",
+      "value": "University of Fenwick"
+    }
+  ],
+  "technical_terms": [
+    "CRISPR-Cas9",
+    "RNA-seq",
+    "qPCR"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/sanna-delacroix-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

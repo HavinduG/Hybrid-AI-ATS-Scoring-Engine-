@@ -1,0 +1,176 @@
+{
+  "doc_id": "val2-006-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-006-v2.pdf",
+  "sha256": "124b2aebe300461379155dff65ed42a8f0af8920523bb995efef5d5cd278f80d",
+  "format": "pdf",
+  "template": "rl_two_equal_datecol",
+  "split": "validation",
+  "producer": "reportlab",
+  "drawing_order": "reverse",
+  "variant_of": "val2-006",
+  "candidate_id": "fin03",
+  "domain": "finance",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Elif Yilmaz",
+    "Financial Analyst",
+    "elif.yilmaz@example.com  •  +1 555-0194  •  Singapore",
+    "linkedin.com/in/elif-yilmaz-example",
+    "elif-yilmaz.example.com",
+    "SUMMARY",
+    "Finance professional specialising in forecasting, financial modelling and management reporting.",
+    "EXPERIENCE",
+    "Dec 2021 – Present",
+    "Financial Analyst",
+    "Greyfield Capital Partners, Singapore",
+    "• Prepared board packs and KPI dashboards for the CFO.",
+    "• Led a reforecast that identified $3.1M of cost savings.",
+    "• Analysed capex proposals using NPV, IRR and payback.",
+    "Sep 2018 – Apr 2021",
+    "Investment Operations Analyst",
+    "Oakhurst Manufacturing plc, Edinburgh, UK",
+    "• Built a 3-statement model in Excel/VBA used for the annual budget of $420M.",
+    "• Reconciled intercompany balances across 7 legal entities under IFRS 16.",
+    "EDUCATION",
+    "BSc Economics",
+    "University of Elmsworth, 2015 – 2018",
+    "MSc Finance",
+    "Kestrel Business School, 2012 – 2015",
+    "SKILLS",
+    "SAP S/4HANA, Excel/VBA, Financial modelling, Power BI, Python, IFRS, SQL",
+    "CERTIFICATIONS",
+    "• CFA Level II Candidate",
+    "• ACCA Affiliate",
+    "• Financial Modelling & Valuation Analyst (FMVA)",
+    "LANGUAGES",
+    "English (fluent), Italian (B2)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Elif Yilmaz"
+    },
+    {
+      "type": "email",
+      "value": "elif.yilmaz@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0194"
+    },
+    {
+      "type": "job_title",
+      "value": "Financial Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Greyfield Capital Partners"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Investment Operations Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Oakhurst Manufacturing plc"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2018 – Apr 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Economics"
+    },
+    {
+      "type": "institution",
+      "value": "University of Elmsworth"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Finance"
+    },
+    {
+      "type": "institution",
+      "value": "Kestrel Business School"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "Excel/VBA"
+    },
+    {
+      "type": "skill",
+      "value": "Financial modelling"
+    },
+    {
+      "type": "skill",
+      "value": "Power BI"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS"
+    },
+    {
+      "type": "skill",
+      "value": "SQL"
+    },
+    {
+      "type": "certification",
+      "value": "CFA Level II Candidate"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA Affiliate"
+    },
+    {
+      "type": "certification",
+      "value": "Financial Modelling & Valuation Analyst (FMVA)"
+    }
+  ],
+  "technical_terms": [
+    "Excel/VBA",
+    "IFRS 16",
+    "SAP S/4HANA",
+    "NPV"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/elif-yilmaz-example",
+    "https://elif-yilmaz.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

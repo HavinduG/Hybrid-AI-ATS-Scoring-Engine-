@@ -1,0 +1,188 @@
+{
+ "doc_id": "jd-test-011",
+ "kind": "jd",
+ "split": "test",
+ "domain": "devops",
+ "title": "Cloud Engineer",
+ "difficult_cases": [
+  "alternative_qualification",
+  "embedded_instruction",
+  "mixed_priority_line",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "About the Company"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Main Duties"
+  },
+  {
+   "type": "requirements",
+   "heading": "Minimum Qualifications"
+  },
+  {
+   "type": "preferred",
+   "heading": "Good to Have"
+  },
+  {
+   "type": "benefits",
+   "heading": "Perks and Benefits"
+  },
+  {
+   "type": "application",
+   "heading": "To Apply"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:3:6:general:",
+   "priority": "required",
+   "min_years": 3,
+   "max_years": 6,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:python",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:bash",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:kubernetes",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:helm",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:github_actions",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:linux",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:bachelor",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "work_experience",
+   "key": "exp:-:-:equivalent:",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:teamwork",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:docker",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:certified kubernetes administrator (cka)",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:python",
+    "skill:bash"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:kubernetes",
+    "skill:helm"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "alternative_qualification",
+   "members": [
+    "edu:bachelor",
+    "exp:-:-:equivalent:"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:communication",
+    "skill:teamwork"
+   ],
+   "min_count": null
+  }
+ ],
+ "not_requirements": [
+  "skill:jenkins",
+  "skill:ci_cd"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:terraform"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

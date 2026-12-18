@@ -1,0 +1,202 @@
+{
+ "doc_id": "jd-dev-000",
+ "kind": "jd",
+ "split": "dev",
+ "domain": "software",
+ "title": "Software Developer",
+ "difficult_cases": [
+  "embedded_instruction",
+  "min_count_group",
+  "mixed_priority_line",
+  "out_of_taxonomy_requirement",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "About Us"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Responsibilities"
+  },
+  {
+   "type": "requirements",
+   "heading": "Required Qualifications"
+  },
+  {
+   "type": "preferred",
+   "heading": "Preferred Qualifications"
+  },
+  {
+   "type": "benefits",
+   "heading": "Benefits"
+  },
+  {
+   "type": "application",
+   "heading": "How to Apply"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:2:-:skill_specific:skill:microservices",
+   "priority": "required",
+   "min_years": 2,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:microservices",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:graphql",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:spring_boot",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:typescript",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:javascript",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:unit_testing",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:python",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:django",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:postgresql",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:mongodb",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:degree",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "oot:quarkus",
+   "priority": "required",
+   "in_taxonomy": false,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:redis",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:aws certified developer – associate",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:graphql",
+    "skill:spring_boot"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:typescript",
+    "skill:javascript"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:unit_testing",
+    "skill:python",
+    "skill:django"
+   ],
+   "min_count": 1
+  }
+ ],
+ "not_requirements": [
+  "skill:aws",
+  "skill:ci_cd"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:git"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "doc_id": "jd-test-001",
+ "kind": "jd",
+ "split": "test",
+ "domain": "hr",
+ "title": "HR Executive",
+ "difficult_cases": [
+  "alternative_qualification",
+  "embedded_instruction",
+  "mixed_priority_line",
+  "negated_requirement",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "About the Company"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Main Duties"
+  },
+  {
+   "type": "requirements",
+   "heading": "Minimum Qualifications"
+  },
+  {
+   "type": "preferred",
+   "heading": "Desirable Criteria"
+  },
+  {
+   "type": "benefits",
+   "heading": "Perks and Benefits"
+  },
+  {
+   "type": "application",
+   "heading": "To Apply"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:2:-:skill_specific:skill:employee_relations",
+   "priority": "required",
+   "min_years": 2,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:employee_relations",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:compensation_benefits",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:hris",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:labour_law",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:onboarding",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:recruitment",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:performance_management",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:bachelor",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "work_experience",
+   "key": "exp:-:-:equivalent:",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:teamwork",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "work_experience",
+   "key": "exp:none",
+   "priority": "required",
+   "polarity": "negated",
+   "in_taxonomy": true
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:workday",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:cipd level 5 associate diploma in people management",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:compensation_benefits",
+    "skill:hris"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:labour_law",
+    "skill:onboarding"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "alternative_qualification",
+   "members": [
+    "edu:bachelor",
+    "exp:-:-:equivalent:"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:communication",
+    "skill:teamwork"
+   ],
+   "min_count": null
+  }
+ ],
+ "not_requirements": [
+  "skill:excel",
+  "skill:training_development"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:payroll"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

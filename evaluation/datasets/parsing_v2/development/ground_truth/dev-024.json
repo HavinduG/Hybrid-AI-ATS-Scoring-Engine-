@@ -1,0 +1,167 @@
+{
+  "doc_id": "dev-024",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-024.pdf",
+  "sha256": "076fbc5e11d3953c8a41fe31432be1a83175ac0959853bd6de582510bb8995a7",
+  "format": "pdf",
+  "template": "raster_mixed_multipage",
+  "split": "development",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "sec02",
+  "domain": "cybersecurity",
+  "categories": [
+    "mixed_scanned",
+    "multi_page",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Wiktor Achterberg – Curriculum Vitae",
+    "Wiktor Achterberg",
+    "Security Analyst",
+    "wiktor.achterberg@example.net  •  +44 20 7946 0014  •  Toronto, ON",
+    "linkedin.com/in/wiktor-achterberg-example",
+    "SUMMARY",
+    "Security analyst with SOC, incident-response and penetration-testing experience in regulated industries.",
+    "EXPERIENCE",
+    "Security Analyst",
+    "Fernwood Insurance • Toronto, ON",
+    "Oct 2022 – Present",
+    "• Implemented ISO 27001 controls and supported the certification audit.",
+    "• Automated IOC enrichment with Python and the VirusTotal API.",
+    "• Led incident response for a ransomware containment within 4 hours.",
+    "Penetration Tester",
+    "Sentinel Grid Services • Washington, DC",
+    "Sep 2018 – Sep 2022",
+    "• Performed web and network penetration tests against OWASP Top 10 and MITRE ATT&CK.",
+    "• Triaged 200+ SIEM alerts per day in Splunk and Microsoft Sentinel.",
+    "Page 1 of 2",
+    "Wiktor Achterberg – Curriculum Vitae",
+    "EDUCATION",
+    "BSc Cyber Security",
+    "2013 – 2016",
+    "University of Gresham Vale",
+    "SKILLS",
+    "Burp Suite, Nmap, TCP/IP, Python, ISO 27001, Incident response, Microsoft Sentinel",
+    "CERTIFICATIONS",
+    "• OSCP",
+    "• CISSP",
+    "LANGUAGES",
+    "English (native), Portuguese (native)",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Wiktor Achterberg"
+    },
+    {
+      "type": "email",
+      "value": "wiktor.achterberg@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0014"
+    },
+    {
+      "type": "job_title",
+      "value": "Security Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Fernwood Insurance"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Penetration Tester"
+    },
+    {
+      "type": "organisation",
+      "value": "Sentinel Grid Services"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2018 – Sep 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Cyber Security"
+    },
+    {
+      "type": "institution",
+      "value": "University of Gresham Vale"
+    },
+    {
+      "type": "skill",
+      "value": "Burp Suite"
+    },
+    {
+      "type": "skill",
+      "value": "Nmap"
+    },
+    {
+      "type": "skill",
+      "value": "TCP/IP"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "ISO 27001"
+    },
+    {
+      "type": "skill",
+      "value": "Incident response"
+    },
+    {
+      "type": "skill",
+      "value": "Microsoft Sentinel"
+    },
+    {
+      "type": "certification",
+      "value": "OSCP"
+    },
+    {
+      "type": "certification",
+      "value": "CISSP"
+    }
+  ],
+  "technical_terms": [
+    "SIEM",
+    "MITRE ATT&CK",
+    "ISO 27001",
+    "TCP/IP",
+    "OSCP"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/wiktor-achterberg-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "images",
+    "mixed_content",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "scanned"
+  },
+  "ocr_required_pages": [
+    2
+  ],
+  "expected_status_without_ocr": "partial"
+}

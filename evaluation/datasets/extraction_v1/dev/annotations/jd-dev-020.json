@@ -1,0 +1,211 @@
+{
+ "doc_id": "jd-dev-020",
+ "kind": "jd",
+ "split": "dev",
+ "domain": "banking",
+ "title": "Credit Officer",
+ "difficult_cases": [
+  "embedded_instruction",
+  "min_count_group",
+  "mixed_priority_line",
+  "out_of_taxonomy_requirement",
+  "skill_in_company_text"
+ ],
+ "sections": [
+  {
+   "type": "company",
+   "heading": "About Us"
+  },
+  {
+   "type": "responsibilities",
+   "heading": "Responsibilities"
+  },
+  {
+   "type": "requirements",
+   "heading": "Requirements"
+  },
+  {
+   "type": "preferred",
+   "heading": "Preferred Qualifications"
+  },
+  {
+   "type": "benefits",
+   "heading": "Benefits"
+  },
+  {
+   "type": "application",
+   "heading": "How to Apply"
+  }
+ ],
+ "requirements": [
+  {
+   "category": "work_experience",
+   "key": "exp:5:8:general:",
+   "priority": "required",
+   "min_years": 5,
+   "max_years": 8,
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:aml",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:retail_banking",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:ms_office",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:treasury",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:loan_processing",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:customer_service",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:kyc",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:project_management",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:jira",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "education",
+   "key": "edu:degree",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:communication",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "soft_skill",
+   "key": "skill:teamwork",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "language",
+   "key": "lang:english",
+   "priority": "required",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "oot:asana",
+   "priority": "required",
+   "in_taxonomy": false,
+   "polarity": "positive"
+  },
+  {
+   "category": "technical_skill",
+   "key": "skill:agile",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  },
+  {
+   "category": "certification",
+   "key": "cert:diploma in banking and finance",
+   "priority": "preferred",
+   "in_taxonomy": true,
+   "polarity": "positive"
+  }
+ ],
+ "groups": [
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:aml",
+    "skill:retail_banking"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:ms_office",
+    "skill:treasury"
+   ],
+   "min_count": null
+  },
+  {
+   "relation": "any_of",
+   "members": [
+    "skill:loan_processing",
+    "skill:customer_service",
+    "skill:kyc"
+   ],
+   "min_count": 1
+  },
+  {
+   "relation": "all_of",
+   "members": [
+    "skill:communication",
+    "skill:teamwork"
+   ],
+   "min_count": null
+  }
+ ],
+ "not_requirements": [
+  "skill:credit_analysis",
+  "skill:excel"
+ ],
+ "inferred_from_responsibilities": [
+  "skill:risk_management"
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

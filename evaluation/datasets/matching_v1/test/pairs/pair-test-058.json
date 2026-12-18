@@ -1,0 +1,1761 @@
+{
+ "cv": {
+  "contact": null,
+  "document_id": null,
+  "is_complete": false,
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "plain_text"
+  },
+  "parser_warnings": [],
+  "profile": {
+   "achievements": [],
+   "certifications": [
+    {
+     "certification_status": "training_course",
+     "credential_id": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Food Safety Level 2 Certificate preparation course | Highfield Qualifications | 2023",
+       "span": {
+        "end": 905,
+        "start": 821
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "expiry_date": null,
+     "issue_date": null,
+     "issuer": "Highfield Qualifications",
+     "name": "Food Safety Level 2 Certificate preparation course",
+     "record_id": "cert-001",
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": [],
+     "verified": false
+    }
+   ],
+   "education": [
+    {
+     "completion_status": "expected",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "BSc (Hons) in Tourism Management | Lakeside University | Expected 2027",
+       "span": {
+        "end": 794,
+        "start": 724
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "field_of_study": "Tourism Management",
+     "grade": null,
+     "institution": "Lakeside University",
+     "period": null,
+     "qualification": "BSc (Hons) in Tourism Management",
+     "qualification_type": "bachelor",
+     "record_id": "edu-001",
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "employment": [
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Ocean Breeze Resort",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Food and Beverage Supervisor",
+       "span": {
+        "end": 339,
+        "start": 311
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Food and Beverage Supervisor",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 4,
+       "original_text": "April 2026",
+       "precision": "month",
+       "year": 2026
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "February 2025 - April 2026",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 2,
+       "original_text": "February 2025",
+       "precision": "month",
+       "year": 2025
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-001",
+     "responsibilities": [
+      "Relied on revenue management to complete monthly targets.",
+      "Managed a team of 4 staff.",
+      "Attended planning sessions with colleagues."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "achievement_ids": [],
+     "department": null,
+     "duration": null,
+     "employer": "Grand Palms Hotel (Pvt) Ltd",
+     "employment_type": "unspecified",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Food and Beverage Supervisor",
+       "span": {
+        "end": 555,
+        "start": 527
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "is_current": false,
+     "is_remote": null,
+     "job_title": "Food and Beverage Supervisor",
+     "location": null,
+     "period": {
+      "end": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 1,
+       "original_text": "January 2025",
+       "precision": "month",
+       "year": 2025
+      },
+      "is_current": false,
+      "is_expected": false,
+      "notes": [],
+      "original_text": "September 2022 - January 2025",
+      "start": {
+       "alternatives": [],
+       "ambiguous": false,
+       "day": null,
+       "month": 9,
+       "original_text": "September 2022",
+       "precision": "month",
+       "year": 2022
+      },
+      "status": "valid"
+     },
+     "record_id": "emp-002",
+     "responsibilities": [
+      "Carried out event planning tasks for key clients.",
+      "Kept accurate records of completed work."
+     ],
+     "section_id": null,
+     "skill_ids": [],
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "experience_durations": [],
+   "languages": [
+    {
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "cv",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Japanese (Basic)",
+       "span": {
+        "end": 939,
+        "start": 923
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "plain_text"
+      }
+     ],
+     "language": "Japanese",
+     "normalized_proficiency": "basic",
+     "proficiency_text": "Basic",
+     "record_id": "lang-001"
+    }
+   ],
+   "projects": [],
+   "sections": [],
+   "skills": [
+    {
+     "canonical_name": "communication",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "self_reported_claim",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "communication",
+        "span": {
+         "end": 154,
+         "start": 141
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "communication",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "communication"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:communication",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "Opera PMS",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "listed",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Opera PMS",
+        "span": {
+         "end": 178,
+         "start": 169
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Opera PMS",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Opera PMS"
+      },
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Opera PMS",
+        "span": {
+         "end": 178,
+         "start": 169
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Opera PMS",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Opera PMS"
+      },
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Opera PMS",
+        "span": {
+         "end": 178,
+         "start": 169
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Opera PMS",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Opera PMS"
+      },
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Opera PMS",
+        "span": {
+         "end": 178,
+         "start": 169
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Opera PMS",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Opera PMS"
+      },
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Opera PMS",
+        "span": {
+         "end": 178,
+         "start": 169
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Opera PMS",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Opera PMS"
+      },
+      {
+       "context": "skill_list",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Opera PMS",
+        "span": {
+         "end": 178,
+         "start": 169
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Opera PMS",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Opera PMS"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:opera_pms",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "housekeeping",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "learning_only",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": false,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "learning",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "housekeeping",
+        "span": {
+         "end": 279,
+         "start": 267
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "housekeeping",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "housekeeping"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:housekeeping",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "revenue management",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-001"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "revenue management",
+        "span": {
+         "end": 421,
+         "start": 403
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "revenue management",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "revenue management"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:revenue_management",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "leadership",
+     "category": "soft",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "demonstrated_activity",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Managed a team of 4 staff.",
+        "span": {
+         "end": 479,
+         "start": 453
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Managed a team of 4 staff.",
+       "proficiency_text": null,
+       "record_id": "emp-001",
+       "section_type": "unclassified",
+       "surface_form": "Managed a team of 4 staff."
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:leadership",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "event planning",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "demonstrated",
+     "experience": [
+      {
+       "duration": {
+        "basis": "role",
+        "months_estimate": 12,
+        "months_max": null,
+        "months_min": 12,
+        "notes": [],
+        "precision": "approximate",
+        "record_ids": []
+       },
+       "kind": "role_associated",
+       "record_id": "emp-002"
+      }
+     ],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "work_experience",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "event planning",
+        "span": {
+         "end": 646,
+         "start": 632
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "event planning",
+       "proficiency_text": null,
+       "record_id": "emp-002",
+       "section_type": "unclassified",
+       "surface_form": "event planning"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:event_planning",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    },
+    {
+     "canonical_name": "food safety",
+     "category": "technical",
+     "distinct_context_count": 1,
+     "evidence_status": "education_or_training",
+     "experience": [],
+     "explicit_skill_duration": null,
+     "is_asserted": true,
+     "notes": [],
+     "occurrences": [
+      {
+       "context": "training",
+       "context_cue": null,
+       "evidence": {
+        "bboxes": [],
+        "block_ids": [],
+        "document_id": null,
+        "extraction_method": "gold",
+        "extractor": "gold",
+        "extractor_version": "1.0.0",
+        "origin": "cv",
+        "page_number": null,
+        "rule_id": null,
+        "section": null,
+        "section_id": null,
+        "snippet": "Food Safety Level 2 Certificate preparation course | Highfield Qualifications | 2023",
+        "span": {
+         "end": 905,
+         "start": 821
+        },
+        "status": "clear",
+        "taxonomy_version": null,
+        "text_basis": "plain_text"
+       },
+       "fuzzy_similarity": null,
+       "match_method": "exact",
+       "matched_alias": "Food Safety Level 2 Certificate preparation course | Highfield Qualifications | 2023",
+       "proficiency_text": null,
+       "record_id": null,
+       "section_type": "unclassified",
+       "surface_form": "Food Safety Level 2 Certificate preparation course | Highfield Qualifications | 2023"
+      }
+     ],
+     "self_reported_proficiency": [],
+     "skill_id": "skill:food_safety",
+     "status": "clear",
+     "subcategory": null,
+     "taxonomy_source": "gold"
+    }
+   ]
+  },
+  "status": "partial",
+  "warnings": []
+ },
+ "cv_text": "Ken Lindqvist\nken58@example.com | +94 77 159 3749 | Kurunegala\n\nProfessional Summary\nDependable food and beverage supervisor offering strong communication.\n\nCore Skills\nOpera PMS, record keeping, Opera PMS, Opera PMS, Opera PMS, Opera PMS, Opera PMS\nStarted learning housekeeping this year.\n\nEmployment History\nFood and Beverage Supervisor | Ocean Breeze Resort | February 2025 - April 2026\n• Relied on revenue management to complete monthly targets.\n• Managed a team of 4 staff.\n• Attended planning sessions with colleagues.\n\nFood and Beverage Supervisor | Grand Palms Hotel (Pvt) Ltd | September 2022 - January 2025\n• Carried out event planning tasks for key clients.\n• Kept accurate records of completed work.\n\nEducation\nBSc (Hons) in Tourism Management | Lakeside University | Expected 2027\n\nCourses & Certifications\nFood Safety Level 2 Certificate preparation course | Highfield Qualifications | 2023\n\nLanguage Skills\nJapanese (Basic)\n",
+ "domain": "hospitality",
+ "groups": [
+  {
+   "expected": "insufficient_information",
+   "id": "grp-001",
+   "members": [
+    [
+     "skill",
+     "skill:spring_boot",
+     false
+    ],
+    [
+     "skill",
+     "skill:tensorflow",
+     false
+    ]
+   ],
+   "min": 1,
+   "relation": "any_of"
+  }
+ ],
+ "id": "pair-test-058",
+ "incomplete_cv": true,
+ "job": {
+  "metadata": {
+   "component_timings_ms": {},
+   "components": [],
+   "duration_ms": null,
+   "extraction_config_version": "gold",
+   "nlp_model": null,
+   "note": "Extracted items are evidence found in the submitted text. They are not externally verified qualifications, and absent items do not prove that a candidate lacks them.",
+   "reference_date": "2026-06-30",
+   "taxonomy_sources": [],
+   "taxonomy_version": "1.1.0",
+   "text_basis": "job_description_text"
+  },
+  "profile": {
+   "employment_type": null,
+   "groups": [
+    {
+     "basis": "gold",
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Familiarity with Spring Boot or TensorFlow.",
+       "span": {
+        "end": 212,
+        "start": 169
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "group_id": "grp-001",
+     "member_ids": [
+      "req-004",
+      "req-005"
+     ],
+     "min_count": 1,
+     "priority": "required",
+     "relation": "any_of",
+     "status": "clear"
+    }
+   ],
+   "requirements": [
+    {
+     "canonical_name": "event planning",
+     "canonical_skill_id": "skill:event_planning",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Contribute to event planning work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "event planning",
+       "span": {
+        "end": 77,
+        "start": 63
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "event planning",
+     "original_text": "event planning",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-001",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Contribute to event planning work across the team.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Contribute to event planning work across the team.",
+       "span": {
+        "end": 99,
+        "start": 49
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "contribute to event planning work across the team.",
+     "original_text": "Contribute to event planning work across the team.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-002",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "responsibility",
+     "certification": null,
+     "clause_text": "Keep stakeholders informed about progress.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Keep stakeholders informed about progress.",
+       "span": {
+        "end": 144,
+        "start": 102
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": false,
+     "language": null,
+     "normalized_text": "keep stakeholders informed about progress.",
+     "original_text": "Keep stakeholders informed about progress.",
+     "polarity": "positive",
+     "priority": "unspecified",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-003",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Spring Boot",
+     "canonical_skill_id": "skill:spring_boot",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Familiarity with Spring Boot or TensorFlow.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Spring Boot",
+       "span": {
+        "end": 197,
+        "start": 186
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "spring boot",
+     "original_text": "Spring Boot",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-004",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "TensorFlow",
+     "canonical_skill_id": "skill:tensorflow",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Familiarity with Spring Boot or TensorFlow.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "TensorFlow",
+       "span": {
+        "end": 211,
+        "start": 201
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "tensorflow",
+     "original_text": "TensorFlow",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-005",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "Terraform",
+     "canonical_skill_id": "skill:terraform",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Practical experience using Terraform.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Terraform",
+       "span": {
+        "end": 251,
+        "start": 242
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "terraform",
+     "original_text": "Terraform",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-006",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "communication",
+     "canonical_skill_id": "skill:communication",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Proven communication skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "communication",
+       "span": {
+        "end": 275,
+        "start": 262
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "communication",
+     "original_text": "communication",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-007",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "leadership",
+     "canonical_skill_id": "skill:leadership",
+     "category": "soft_skill",
+     "certification": null,
+     "clause_text": "Proven leadership skills.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "leadership",
+       "span": {
+        "end": 303,
+        "start": 293
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "leadership",
+     "original_text": "leadership",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-008",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "education",
+     "certification": null,
+     "clause_text": "Bachelor's degree in Tourism Management.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Bachelor's degree in Tourism Management",
+       "span": {
+        "end": 353,
+        "start": 314
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "bachelor's degree in tourism management",
+     "original_text": "Bachelor's degree in Tourism Management",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": "Bachelor's degree in Tourism Management",
+     "qualification_level": "bachelor",
+     "requirement_id": "req-009",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "language",
+     "certification": null,
+     "clause_text": "Fluent Tamil is needed.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Tamil",
+       "span": {
+        "end": 369,
+        "start": 364
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": "Tamil",
+     "normalized_text": "tamil",
+     "original_text": "Tamil",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-010",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "work_experience",
+     "certification": null,
+     "clause_text": "Minimum of 4 years' experience in the hospitality industry.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Minimum of 4 years' experience in the hospitality industry",
+       "span": {
+        "end": 441,
+        "start": 383
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": {
+      "associated_role": "the hospitality industry",
+      "associated_skill_ids": [],
+      "experience_type": "general",
+      "max_years": null,
+      "min_years": 4.0,
+      "original_text": "Minimum of 4 years' experience in the hospitality industry"
+     },
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "minimum of 4 years' experience in the hospitality industry",
+     "original_text": "Minimum of 4 years' experience in the hospitality industry",
+     "polarity": "positive",
+     "priority": "required",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-011",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": null,
+     "canonical_skill_id": null,
+     "category": "certification",
+     "certification": "Food Safety Level 2",
+     "clause_text": "Food Safety Level 2 certification is expected.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "Food Safety Level 2",
+       "span": {
+        "end": 475,
+        "start": 456
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "food safety level 2",
+     "original_text": "Food Safety Level 2",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-012",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "housekeeping",
+     "canonical_skill_id": "skill:housekeeping",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Practical experience using housekeeping.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "housekeeping",
+       "span": {
+        "end": 544,
+        "start": 532
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "housekeeping",
+     "original_text": "housekeeping",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-013",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    },
+    {
+     "canonical_name": "revenue management",
+     "canonical_skill_id": "skill:revenue_management",
+     "category": "technical_skill",
+     "certification": null,
+     "clause_text": "Working knowledge of revenue management.",
+     "condition": null,
+     "evidence": [
+      {
+       "bboxes": [],
+       "block_ids": [],
+       "document_id": null,
+       "extraction_method": "gold",
+       "extractor": "gold",
+       "extractor_version": "1.0.0",
+       "origin": "job_description",
+       "page_number": null,
+       "rule_id": null,
+       "section": null,
+       "section_id": null,
+       "snippet": "revenue management",
+       "span": {
+        "end": 587,
+        "start": 569
+       },
+       "status": "clear",
+       "taxonomy_version": null,
+       "text_basis": "job_description_text"
+      }
+     ],
+     "experience": null,
+     "group_ids": [],
+     "is_explicit": true,
+     "language": null,
+     "normalized_text": "revenue management",
+     "original_text": "revenue management",
+     "polarity": "positive",
+     "priority": "preferred",
+     "priority_basis": "section_heading",
+     "priority_cue": null,
+     "qualification": null,
+     "qualification_level": null,
+     "requirement_id": "req-014",
+     "section_id": null,
+     "status": "clear",
+     "uncertainty": []
+    }
+   ],
+   "sections": [],
+   "title": "Food and Beverage Supervisor"
+  },
+  "status": "clear",
+  "warnings": []
+ },
+ "job_text": "Food and Beverage Supervisor\n\nWhat You Will Do\n- Contribute to event planning work across the team.\n- Keep stakeholders informed about progress.\n\nMinimum Requirements\n- Familiarity with Spring Boot or TensorFlow.\n- Practical experience using Terraform.\n- Proven communication skills.\n- Proven leadership skills.\n- Bachelor's degree in Tourism Management.\n- Fluent Tamil is needed.\n- Minimum of 4 years' experience in the hospitality industry.\n\nDesirable\n- Food Safety Level 2 certification is expected.\n- Practical experience using housekeeping.\n- Working knowledge of revenue management.\n",
+ "keyword_stuffing": true,
+ "requirements": [
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-001",
+   "key": [
+    "skill",
+    "skill:event_planning",
+    true
+   ],
+   "priority": "unspecified",
+   "text": "event planning"
+  },
+  {
+   "category": "responsibility",
+   "expected": "partial",
+   "facets": [],
+   "id": "req-002",
+   "key": [
+    "duty",
+    "Contribute to event planning work across the team"
+   ],
+   "priority": "unspecified",
+   "text": "Contribute to event planning work across the team."
+  },
+  {
+   "category": "responsibility",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-003",
+   "key": [
+    "duty",
+    "Keep stakeholders informed about progress"
+   ],
+   "priority": "unspecified",
+   "text": "Keep stakeholders informed about progress."
+  },
+  {
+   "category": "technical_skill",
+   "expected": "insufficient_information",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-004",
+   "key": [
+    "skill",
+    "skill:spring_boot",
+    false
+   ],
+   "priority": "required",
+   "text": "Spring Boot"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "insufficient_information",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-005",
+   "key": [
+    "skill",
+    "skill:tensorflow",
+    false
+   ],
+   "priority": "required",
+   "text": "TensorFlow"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "insufficient_information",
+   "facets": [
+    "state:absent"
+   ],
+   "id": "req-006",
+   "key": [
+    "skill",
+    "skill:terraform",
+    false
+   ],
+   "priority": "required",
+   "text": "Terraform"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "partial",
+   "facets": [
+    "state:claim"
+   ],
+   "id": "req-007",
+   "key": [
+    "skill",
+    "skill:communication",
+    false
+   ],
+   "priority": "required",
+   "text": "communication"
+  },
+  {
+   "category": "soft_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:activity"
+   ],
+   "id": "req-008",
+   "key": [
+    "skill",
+    "skill:leadership",
+    false
+   ],
+   "priority": "required",
+   "text": "leadership"
+  },
+  {
+   "category": "education",
+   "expected": "partial",
+   "facets": [
+    "case:ongoing"
+   ],
+   "id": "req-009",
+   "key": [
+    "education",
+    "bachelor"
+   ],
+   "priority": "required",
+   "text": "Bachelor's degree in Tourism Management"
+  },
+  {
+   "category": "language",
+   "expected": "insufficient_information",
+   "facets": [],
+   "id": "req-010",
+   "key": [
+    "language",
+    "Tamil"
+   ],
+   "priority": "required",
+   "text": "Tamil"
+  },
+  {
+   "category": "work_experience",
+   "expected": "insufficient_information",
+   "facets": [
+    "general"
+   ],
+   "id": "req-011",
+   "key": [
+    "experience",
+    4.0,
+    []
+   ],
+   "priority": "required",
+   "text": "Minimum of 4 years' experience in the hospitality industry"
+  },
+  {
+   "category": "certification",
+   "expected": "related",
+   "facets": [
+    "case:course"
+   ],
+   "id": "req-012",
+   "key": [
+    "certification"
+   ],
+   "priority": "preferred",
+   "text": "Food Safety Level 2"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "partial",
+   "facets": [
+    "state:learning"
+   ],
+   "id": "req-013",
+   "key": [
+    "skill",
+    "skill:housekeeping",
+    false
+   ],
+   "priority": "preferred",
+   "text": "housekeeping"
+  },
+  {
+   "category": "technical_skill",
+   "expected": "confirmed",
+   "facets": [
+    "state:demonstrated"
+   ],
+   "id": "req-014",
+   "key": [
+    "skill",
+    "skill:revenue_management",
+    false
+   ],
+   "priority": "preferred",
+   "text": "revenue management"
+  }
+ ],
+ "tags": [
+  "incomplete_cv",
+  "keyword_stuffing"
+ ]
+}

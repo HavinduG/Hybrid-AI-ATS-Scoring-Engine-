@@ -1,0 +1,172 @@
+{
+  "doc_id": "dev-007",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-007.pdf",
+  "sha256": "182fce433797b46a927a7cbd24b65fa344c3a1082cb48b05a2c1c39032addf59",
+  "format": "pdf",
+  "template": "rl_banner_two_equal",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "social01",
+  "domain": "social_care",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "stacked_entries"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Hana Pemberton",
+    "Family Support Worker",
+    "hana.pemberton@example.org  •  +44 20 7946 0962  •  Portland, OR",
+    "linkedin.com/in/hana-pemberton-example",
+    "hana-pemberton.example.org",
+    "SUMMARY",
+    "Registered social worker experienced in child protection, family support and multi-agency practice.",
+    "EXPERIENCE",
+    "Family Support Worker",
+    "Fernhill County Council • Portland, OR",
+    "Feb 2023 – Present",
+    "• Introduced a strengths-based assessment template adopted by the team.",
+    "• Supported 15 care leavers into stable housing and education.",
+    "• Held a caseload of 22 children and families under Section 17 and Section 47.",
+    "Senior Practitioner",
+    "Harbour Lane Trust • Belfast, UK",
+    "Feb 2020 – Jul 2023",
+    "• Delivered safeguarding training to 60 school staff.",
+    "• Wrote court reports and care plans for public-law proceedings.",
+    "EDUCATION",
+    "BA (Hons) Social Work",
+    "University of Ellesmere, 2017 – 2020",
+    "MA Social Work",
+    "Corrigan University, 2014 – 2017",
+    "SKILLS",
+    "Trauma-informed practice, Multi-agency working, Motivational interviewing, Mosaic case system, Care planning, Safeguarding, Court reports",
+    "CERTIFICATIONS",
+    "• Social Work England Registration",
+    "• Practice Educator Stage 1",
+    "• DBS Enhanced",
+    "LANGUAGES",
+    "Spanish (B2), Arabic (conversational)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Hana Pemberton"
+    },
+    {
+      "type": "email",
+      "value": "hana.pemberton@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0962"
+    },
+    {
+      "type": "job_title",
+      "value": "Family Support Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Fernhill County Council"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Practitioner"
+    },
+    {
+      "type": "organisation",
+      "value": "Harbour Lane Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2020 – Jul 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ellesmere"
+    },
+    {
+      "type": "degree",
+      "value": "MA Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "Corrigan University"
+    },
+    {
+      "type": "skill",
+      "value": "Trauma-informed practice"
+    },
+    {
+      "type": "skill",
+      "value": "Multi-agency working"
+    },
+    {
+      "type": "skill",
+      "value": "Motivational interviewing"
+    },
+    {
+      "type": "skill",
+      "value": "Mosaic case system"
+    },
+    {
+      "type": "skill",
+      "value": "Care planning"
+    },
+    {
+      "type": "skill",
+      "value": "Safeguarding"
+    },
+    {
+      "type": "skill",
+      "value": "Court reports"
+    },
+    {
+      "type": "certification",
+      "value": "Social Work England Registration"
+    },
+    {
+      "type": "certification",
+      "value": "Practice Educator Stage 1"
+    },
+    {
+      "type": "certification",
+      "value": "DBS Enhanced"
+    }
+  ],
+  "technical_terms": [
+    "Section 47",
+    "Mosaic"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/hana-pemberton-example",
+    "https://hana-pemberton.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

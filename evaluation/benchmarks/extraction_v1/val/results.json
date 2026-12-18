@@ -1,0 +1,3962 @@
+{
+ "split": "val",
+ "held_out": false,
+ "documents": 48,
+ "reference_date": "2026-06-30",
+ "systems": {
+  "improved": {
+   "A": {
+    "cv": {
+     "sections": {
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "skills": {
+      "tp": 317,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.984472049689441,
+      "recall": 1.0,
+      "f1": 0.9921752738654147
+     },
+     "skills_all": {
+      "tp": 317,
+      "fp": 5,
+      "fn": 10,
+      "precision": 0.984472049689441,
+      "recall": 0.9694189602446484,
+      "f1": 0.9768875192604006
+     },
+     "skill_status": {
+      "hit": 322,
+      "total": 327,
+      "value": 0.9847094801223242
+     },
+     "context_fp": {
+      "hit": 0,
+      "total": 10,
+      "value": 0.0
+     },
+     "normalisation": {
+      "hit": 60,
+      "total": 60,
+      "value": 1.0
+     },
+     "association": {
+      "hit": 177,
+      "total": 177,
+      "value": 1.0
+     },
+     "employment_exact": {
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "employment_relaxed": {
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "employer": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "dates": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "duration_abs_error": {
+      "mean": 0.0,
+      "n": 30
+     },
+     "education": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "education_status": {
+      "hit": 58,
+      "total": 58,
+      "value": 1.0
+     },
+     "certifications": {
+      "tp": 42,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "certification_status": {
+      "hit": 42,
+      "total": 42,
+      "value": 1.0
+     },
+     "projects": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "achievements": {
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "contact": {
+      "hit": 89,
+      "total": 90,
+      "value": 0.9888888888888889
+     },
+     "evidence": {
+      "hit": 1075,
+      "total": 1075,
+      "value": 1.0
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 294,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "requirements_all": {
+      "tp": 294,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.9865771812080537,
+      "f1": 0.9932432432432432
+     },
+     "skill_requirements": {
+      "tp": 190,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "groups": {
+      "tp": 53,
+      "fp": 0,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.8688524590163934,
+      "f1": 0.9298245614035088
+     },
+     "excluded_sections_fp": {
+      "hit": 0,
+      "total": 36,
+      "value": 0.0
+     },
+     "polarity": {
+      "hit": 294,
+      "total": 294,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 106,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "priority_macro_f1": 1.0,
+     "priority_accuracy": 1.0
+    },
+    "macro_by_domain": {
+     "skills": 0.9930740740740741,
+     "employment_relaxed": 1.0,
+     "sections": 1.0,
+     "requirements": 1.0
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "administration": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "banking": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "customer_service": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "data": {
+      "skills_f1": 0.9777777777777777,
+      "employment_f1": 1.0
+     },
+     "devops": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 1.0
+     },
+     "education": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "engineering": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "healthcare": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "hospitality": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "hr": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "logistics": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "marketing": {
+      "skills_f1": 0.9600000000000001,
+      "employment_f1": 1.0
+     },
+     "security": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "software": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "jd:accounting": {
+      "requirements_f1": 1.0
+     },
+     "jd:administration": {
+      "requirements_f1": 1.0
+     },
+     "jd:banking": {
+      "requirements_f1": 1.0
+     },
+     "jd:customer_service": {
+      "requirements_f1": 1.0
+     },
+     "jd:data": {
+      "requirements_f1": 1.0
+     },
+     "jd:devops": {
+      "requirements_f1": 1.0
+     },
+     "jd:education": {
+      "requirements_f1": 1.0
+     },
+     "jd:engineering": {
+      "requirements_f1": 1.0
+     },
+     "jd:healthcare": {
+      "requirements_f1": 1.0
+     },
+     "jd:hospitality": {
+      "requirements_f1": 1.0
+     },
+     "jd:hr": {
+      "requirements_f1": 1.0
+     },
+     "jd:logistics": {
+      "requirements_f1": 1.0
+     },
+     "jd:marketing": {
+      "requirements_f1": 1.0
+     },
+     "jd:security": {
+      "requirements_f1": 1.0
+     },
+     "jd:software": {
+      "requirements_f1": 1.0
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.9908256880733944,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "headless": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9924812030075187,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.968421052631579,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.9821428571428572,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.9850746268656716,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.9905660377358491,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.9859154929577464,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.9951690821256038,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "third_party_skill": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "volunteer": {
+      "skills_f1": 0.9885057471264368,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9642857142857143,
+      "priority_macro_f1": 1.0
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.896551724137931,
+      "priority_macro_f1": 1.0
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.967741935483871,
+      "priority_macro_f1": 1.0
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9600000000000001,
+      "priority_macro_f1": 1.0
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.923076923076923,
+      "priority_macro_f1": 1.0
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     }
+    }
+   },
+   "B_pdf": {
+    "cv": {
+     "sections": {
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "skills": {
+      "tp": 314,
+      "fp": 5,
+      "fn": 3,
+      "precision": 0.9843260188087775,
+      "recall": 0.9905362776025236,
+      "f1": 0.9874213836477986
+     },
+     "skills_all": {
+      "tp": 314,
+      "fp": 5,
+      "fn": 13,
+      "precision": 0.9843260188087775,
+      "recall": 0.9602446483180428,
+      "f1": 0.9721362229102167
+     },
+     "skill_status": {
+      "hit": 316,
+      "total": 324,
+      "value": 0.9753086419753086
+     },
+     "context_fp": {
+      "hit": 0,
+      "total": 10,
+      "value": 0.0
+     },
+     "normalisation": {
+      "hit": 60,
+      "total": 60,
+      "value": 1.0
+     },
+     "association": {
+      "hit": 177,
+      "total": 177,
+      "value": 1.0
+     },
+     "employment_exact": {
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "employment_relaxed": {
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "employer": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "dates": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "duration_abs_error": {
+      "mean": 0.0,
+      "n": 30
+     },
+     "education": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "education_status": {
+      "hit": 58,
+      "total": 58,
+      "value": 1.0
+     },
+     "certifications": {
+      "tp": 42,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9767441860465116,
+      "recall": 1.0,
+      "f1": 0.988235294117647
+     },
+     "certification_status": {
+      "hit": 42,
+      "total": 42,
+      "value": 1.0
+     },
+     "projects": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "achievements": {
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "contact": {
+      "hit": 89,
+      "total": 90,
+      "value": 0.9888888888888889
+     },
+     "evidence": {
+      "hit": 1072,
+      "total": 1072,
+      "value": 1.0
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 294,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "requirements_all": {
+      "tp": 294,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.9865771812080537,
+      "f1": 0.9932432432432432
+     },
+     "skill_requirements": {
+      "tp": 190,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "groups": {
+      "tp": 53,
+      "fp": 0,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.8688524590163934,
+      "f1": 0.9298245614035088
+     },
+     "excluded_sections_fp": {
+      "hit": 0,
+      "total": 36,
+      "value": 0.0
+     },
+     "polarity": {
+      "hit": 294,
+      "total": 294,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 106,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "priority_macro_f1": 1.0,
+     "priority_accuracy": 1.0
+    },
+    "macro_by_domain": {
+     "skills": 0.9877505087505087,
+     "employment_relaxed": 1.0,
+     "sections": 1.0,
+     "requirements": 1.0
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "administration": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "banking": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 1.0
+     },
+     "customer_service": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "data": {
+      "skills_f1": 0.9777777777777777,
+      "employment_f1": 1.0
+     },
+     "devops": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 1.0
+     },
+     "education": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 1.0
+     },
+     "engineering": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "healthcare": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "hospitality": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "hr": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "logistics": {
+      "skills_f1": 0.9714285714285714,
+      "employment_f1": 1.0
+     },
+     "marketing": {
+      "skills_f1": 0.9600000000000001,
+      "employment_f1": 1.0
+     },
+     "security": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "software": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "jd:accounting": {
+      "requirements_f1": 1.0
+     },
+     "jd:administration": {
+      "requirements_f1": 1.0
+     },
+     "jd:banking": {
+      "requirements_f1": 1.0
+     },
+     "jd:customer_service": {
+      "requirements_f1": 1.0
+     },
+     "jd:data": {
+      "requirements_f1": 1.0
+     },
+     "jd:devops": {
+      "requirements_f1": 1.0
+     },
+     "jd:education": {
+      "requirements_f1": 1.0
+     },
+     "jd:engineering": {
+      "requirements_f1": 1.0
+     },
+     "jd:healthcare": {
+      "requirements_f1": 1.0
+     },
+     "jd:hospitality": {
+      "requirements_f1": 1.0
+     },
+     "jd:hr": {
+      "requirements_f1": 1.0
+     },
+     "jd:logistics": {
+      "requirements_f1": 1.0
+     },
+     "jd:marketing": {
+      "requirements_f1": 1.0
+     },
+     "jd:security": {
+      "requirements_f1": 1.0
+     },
+     "jd:software": {
+      "requirements_f1": 1.0
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.9908256880733944,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "headless": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9848484848484849,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 0.983050847457627,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.968421052631579,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.972972972972973,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.9850746268656716,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 0.9950738916256158,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.9857819905213271,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.9859154929577464,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.9902912621359223,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "third_party_skill": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "volunteer": {
+      "skills_f1": 0.9885057471264368,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9642857142857143,
+      "priority_macro_f1": 1.0
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.896551724137931,
+      "priority_macro_f1": 1.0
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.967741935483871,
+      "priority_macro_f1": 1.0
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9600000000000001,
+      "priority_macro_f1": 1.0
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.923076923076923,
+      "priority_macro_f1": 1.0
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     }
+    }
+   },
+   "B_docx": {
+    "cv": {
+     "sections": {
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "skills": {
+      "tp": 317,
+      "fp": 5,
+      "fn": 0,
+      "precision": 0.984472049689441,
+      "recall": 1.0,
+      "f1": 0.9921752738654147
+     },
+     "skills_all": {
+      "tp": 317,
+      "fp": 5,
+      "fn": 10,
+      "precision": 0.984472049689441,
+      "recall": 0.9694189602446484,
+      "f1": 0.9768875192604006
+     },
+     "skill_status": {
+      "hit": 322,
+      "total": 327,
+      "value": 0.9847094801223242
+     },
+     "context_fp": {
+      "hit": 0,
+      "total": 10,
+      "value": 0.0
+     },
+     "normalisation": {
+      "hit": 60,
+      "total": 60,
+      "value": 1.0
+     },
+     "association": {
+      "hit": 177,
+      "total": 177,
+      "value": 1.0
+     },
+     "employment_exact": {
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "employment_relaxed": {
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "employer": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "dates": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 80,
+      "total": 80,
+      "value": 1.0
+     },
+     "duration_abs_error": {
+      "mean": 0.0,
+      "n": 30
+     },
+     "education": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "education_status": {
+      "hit": 58,
+      "total": 58,
+      "value": 1.0
+     },
+     "certifications": {
+      "tp": 42,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9767441860465116,
+      "recall": 1.0,
+      "f1": 0.988235294117647
+     },
+     "certification_status": {
+      "hit": 42,
+      "total": 42,
+      "value": 1.0
+     },
+     "projects": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "achievements": {
+      "tp": 48,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "contact": {
+      "hit": 89,
+      "total": 90,
+      "value": 0.9888888888888889
+     },
+     "evidence": {
+      "hit": 1076,
+      "total": 1076,
+      "value": 1.0
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 294,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "requirements_all": {
+      "tp": 294,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.9865771812080537,
+      "f1": 0.9932432432432432
+     },
+     "skill_requirements": {
+      "tp": 190,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "groups": {
+      "tp": 53,
+      "fp": 0,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.8688524590163934,
+      "f1": 0.9298245614035088
+     },
+     "excluded_sections_fp": {
+      "hit": 0,
+      "total": 36,
+      "value": 0.0
+     },
+     "polarity": {
+      "hit": 294,
+      "total": 294,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 106,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+     },
+     "priority_macro_f1": 1.0,
+     "priority_accuracy": 1.0
+    },
+    "macro_by_domain": {
+     "skills": 0.9930740740740741,
+     "employment_relaxed": 1.0,
+     "sections": 1.0,
+     "requirements": 1.0
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "administration": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "banking": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "customer_service": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "data": {
+      "skills_f1": 0.9777777777777777,
+      "employment_f1": 1.0
+     },
+     "devops": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 1.0
+     },
+     "education": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "engineering": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "healthcare": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "hospitality": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "hr": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "logistics": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "marketing": {
+      "skills_f1": 0.9600000000000001,
+      "employment_f1": 1.0
+     },
+     "security": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "software": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0
+     },
+     "jd:accounting": {
+      "requirements_f1": 1.0
+     },
+     "jd:administration": {
+      "requirements_f1": 1.0
+     },
+     "jd:banking": {
+      "requirements_f1": 1.0
+     },
+     "jd:customer_service": {
+      "requirements_f1": 1.0
+     },
+     "jd:data": {
+      "requirements_f1": 1.0
+     },
+     "jd:devops": {
+      "requirements_f1": 1.0
+     },
+     "jd:education": {
+      "requirements_f1": 1.0
+     },
+     "jd:engineering": {
+      "requirements_f1": 1.0
+     },
+     "jd:healthcare": {
+      "requirements_f1": 1.0
+     },
+     "jd:hospitality": {
+      "requirements_f1": 1.0
+     },
+     "jd:hr": {
+      "requirements_f1": 1.0
+     },
+     "jd:logistics": {
+      "requirements_f1": 1.0
+     },
+     "jd:marketing": {
+      "requirements_f1": 1.0
+     },
+     "jd:security": {
+      "requirements_f1": 1.0
+     },
+     "jd:software": {
+      "requirements_f1": 1.0
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.9908256880733944,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "headless": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9924812030075187,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.968421052631579,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.9821428571428572,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.9850746268656716,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.9905660377358491,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.9859154929577464,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.9951690821256038,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "third_party_skill": {
+      "skills_f1": 1.0,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "volunteer": {
+      "skills_f1": 0.9885057471264368,
+      "employment_f1": 1.0,
+      "context_fp_rate": 0.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9642857142857143,
+      "priority_macro_f1": 1.0
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.896551724137931,
+      "priority_macro_f1": 1.0
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.967741935483871,
+      "priority_macro_f1": 1.0
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9600000000000001,
+      "priority_macro_f1": 1.0
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.923076923076923,
+      "priority_macro_f1": 1.0
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 1.0,
+      "groups_f1": 0.9298245614035088,
+      "priority_macro_f1": 1.0
+     }
+    }
+   }
+  },
+  "baseline_a": {
+   "A": {
+    "cv": {
+     "sections": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 123,
+      "precision": 1.0,
+      "recall": 0.23125,
+      "f1": 0.3756345177664975
+     },
+     "skills": {
+      "tp": 266,
+      "fp": 18,
+      "fn": 51,
+      "precision": 0.9366197183098591,
+      "recall": 0.8391167192429022,
+      "f1": 0.8851913477537438
+     },
+     "skills_all": {
+      "tp": 266,
+      "fp": 18,
+      "fn": 61,
+      "precision": 0.9366197183098591,
+      "recall": 0.8134556574923547,
+      "f1": 0.8707037643207856
+     },
+     "skill_status": {
+      "hit": 141,
+      "total": 276,
+      "value": 0.5108695652173914
+     },
+     "context_fp": {
+      "hit": 10,
+      "total": 10,
+      "value": 1.0
+     },
+     "normalisation": {
+      "hit": 9,
+      "total": 60,
+      "value": 0.15
+     },
+     "association": {
+      "hit": 0,
+      "total": 177,
+      "value": 0.0
+     },
+     "employment_exact": {
+      "tp": 38,
+      "fp": 13,
+      "fn": 42,
+      "precision": 0.7450980392156863,
+      "recall": 0.475,
+      "f1": 0.5801526717557252
+     },
+     "employment_relaxed": {
+      "tp": 38,
+      "fp": 13,
+      "fn": 42,
+      "precision": 0.7450980392156863,
+      "recall": 0.475,
+      "f1": 0.5801526717557252
+     },
+     "employer": {
+      "hit": 38,
+      "total": 38,
+      "value": 1.0
+     },
+     "dates": {
+      "hit": 38,
+      "total": 38,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 31,
+      "total": 38,
+      "value": 0.8157894736842105
+     },
+     "duration_abs_error": {
+      "mean": null,
+      "n": 0
+     },
+     "education": {
+      "tp": 19,
+      "fp": 2,
+      "fn": 39,
+      "precision": 0.9047619047619048,
+      "recall": 0.3275862068965517,
+      "f1": 0.48101265822784806
+     },
+     "education_status": {
+      "hit": 16,
+      "total": 19,
+      "value": 0.8421052631578947
+     },
+     "certifications": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "certification_status": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     },
+     "projects": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "achievements": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 25,
+      "precision": 1.0,
+      "recall": 0.4791666666666667,
+      "f1": 0.647887323943662
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+     },
+     "contact": {
+      "hit": 90,
+      "total": 90,
+      "value": 1.0
+     },
+     "evidence": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 161,
+      "fp": 72,
+      "fn": 133,
+      "precision": 0.6909871244635193,
+      "recall": 0.5476190476190477,
+      "f1": 0.6110056925996205
+     },
+     "requirements_all": {
+      "tp": 161,
+      "fp": 72,
+      "fn": 137,
+      "precision": 0.6909871244635193,
+      "recall": 0.540268456375839,
+      "f1": 0.6064030131826742
+     },
+     "skill_requirements": {
+      "tp": 161,
+      "fp": 54,
+      "fn": 29,
+      "precision": 0.7488372093023256,
+      "recall": 0.8473684210526315,
+      "f1": 0.7950617283950617
+     },
+     "groups": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 61,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "excluded_sections_fp": {
+      "hit": 36,
+      "total": 36,
+      "value": 1.0
+     },
+     "polarity": {
+      "hit": 161,
+      "total": 161,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 106,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "priority_macro_f1": 0.2490272373540856,
+     "priority_accuracy": 0.5962732919254659
+    },
+    "macro_by_domain": {
+     "skills": 0.8846018798421192,
+     "employment_relaxed": 0.52997113997114,
+     "sections": 0.3595216548157725,
+     "requirements": 0.6048738869172685
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 0.9714285714285714,
+      "employment_f1": 0.5714285714285715
+     },
+     "administration": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.28571428571428575
+     },
+     "banking": {
+      "skills_f1": 0.787878787878788,
+      "employment_f1": 0.0
+     },
+     "customer_service": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.6
+     },
+     "data": {
+      "skills_f1": 0.8636363636363636,
+      "employment_f1": 0.2857142857142857
+     },
+     "devops": {
+      "skills_f1": 0.8085106382978724,
+      "employment_f1": 0.0
+     },
+     "education": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.7499999999999999
+     },
+     "engineering": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 0.9090909090909091
+     },
+     "healthcare": {
+      "skills_f1": 0.9268292682926829,
+      "employment_f1": 0.7999999999999999
+     },
+     "hospitality": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.6
+     },
+     "hr": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.6
+     },
+     "logistics": {
+      "skills_f1": 0.8648648648648649,
+      "employment_f1": 0.8571428571428571
+     },
+     "marketing": {
+      "skills_f1": 0.9019607843137256,
+      "employment_f1": 0.8333333333333333
+     },
+     "security": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.0
+     },
+     "software": {
+      "skills_f1": 0.918918918918919,
+      "employment_f1": 0.8571428571428571
+     },
+     "jd:accounting": {
+      "requirements_f1": 0.5714285714285715
+     },
+     "jd:administration": {
+      "requirements_f1": 0.5925925925925926
+     },
+     "jd:banking": {
+      "requirements_f1": 0.48
+     },
+     "jd:customer_service": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:data": {
+      "requirements_f1": 0.5714285714285715
+     },
+     "jd:devops": {
+      "requirements_f1": 0.5185185185185186
+     },
+     "jd:education": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:engineering": {
+      "requirements_f1": 0.6551724137931035
+     },
+     "jd:healthcare": {
+      "requirements_f1": 0.6666666666666666
+     },
+     "jd:hospitality": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:hr": {
+      "requirements_f1": 0.6129032258064516
+     },
+     "jd:logistics": {
+      "requirements_f1": 0.6451612903225806
+     },
+     "jd:marketing": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:security": {
+      "requirements_f1": 0.6428571428571429
+     },
+     "jd:software": {
+      "requirements_f1": 0.6206896551724138
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.8942307692307692,
+      "employment_f1": 0.5106382978723404,
+      "context_fp_rate": 1.0
+     },
+     "headless": {
+      "skills_f1": 0.7586206896551725,
+      "employment_f1": 0.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9323308270676692,
+      "employment_f1": 0.7741935483870968,
+      "context_fp_rate": 1.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 0.8301886792452831,
+      "employment_f1": 0.5,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.8775510204081632,
+      "employment_f1": 0.6666666666666666,
+      "context_fp_rate": 1.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 0.8837209302325582,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.8727272727272727,
+      "employment_f1": 0.5263157894736842,
+      "context_fp_rate": 1.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.8455284552845528,
+      "employment_f1": 0.4444444444444445,
+      "context_fp_rate": 1.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": 1.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.8900000000000001,
+      "employment_f1": 0.6222222222222222,
+      "context_fp_rate": 1.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.8787878787878788,
+      "employment_f1": 0.4,
+      "context_fp_rate": 1.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.8877551020408163,
+      "employment_f1": 0.5853658536585367,
+      "context_fp_rate": 1.0
+     },
+     "third_party_skill": {
+      "skills_f1": 0.875,
+      "employment_f1": 1.0,
+      "context_fp_rate": 1.0
+     },
+     "volunteer": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.5714285714285714,
+      "context_fp_rate": 1.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 0.5609756097560975,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.22006472491909387
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 0.6548042704626335,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2683982683982684
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 0.5693430656934307,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.1761006289308176
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 0.5964912280701755,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.1843971631205674
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 0.5999999999999999,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.09523809523809523
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     }
+    }
+   },
+   "B_pdf": {
+    "cv": {
+     "sections": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 123,
+      "precision": 1.0,
+      "recall": 0.23125,
+      "f1": 0.3756345177664975
+     },
+     "skills": {
+      "tp": 266,
+      "fp": 18,
+      "fn": 51,
+      "precision": 0.9366197183098591,
+      "recall": 0.8391167192429022,
+      "f1": 0.8851913477537438
+     },
+     "skills_all": {
+      "tp": 266,
+      "fp": 18,
+      "fn": 61,
+      "precision": 0.9366197183098591,
+      "recall": 0.8134556574923547,
+      "f1": 0.8707037643207856
+     },
+     "skill_status": {
+      "hit": 141,
+      "total": 276,
+      "value": 0.5108695652173914
+     },
+     "context_fp": {
+      "hit": 10,
+      "total": 10,
+      "value": 1.0
+     },
+     "normalisation": {
+      "hit": 9,
+      "total": 60,
+      "value": 0.15
+     },
+     "association": {
+      "hit": 0,
+      "total": 177,
+      "value": 0.0
+     },
+     "employment_exact": {
+      "tp": 38,
+      "fp": 13,
+      "fn": 42,
+      "precision": 0.7450980392156863,
+      "recall": 0.475,
+      "f1": 0.5801526717557252
+     },
+     "employment_relaxed": {
+      "tp": 38,
+      "fp": 13,
+      "fn": 42,
+      "precision": 0.7450980392156863,
+      "recall": 0.475,
+      "f1": 0.5801526717557252
+     },
+     "employer": {
+      "hit": 38,
+      "total": 38,
+      "value": 1.0
+     },
+     "dates": {
+      "hit": 38,
+      "total": 38,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 31,
+      "total": 38,
+      "value": 0.8157894736842105
+     },
+     "duration_abs_error": {
+      "mean": null,
+      "n": 0
+     },
+     "education": {
+      "tp": 8,
+      "fp": 2,
+      "fn": 50,
+      "precision": 0.8,
+      "recall": 0.13793103448275862,
+      "f1": 0.2352941176470588
+     },
+     "education_status": {
+      "hit": 8,
+      "total": 8,
+      "value": 1.0
+     },
+     "certifications": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "certification_status": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     },
+     "projects": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "achievements": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 25,
+      "precision": 1.0,
+      "recall": 0.4791666666666667,
+      "f1": 0.647887323943662
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+     },
+     "contact": {
+      "hit": 60,
+      "total": 90,
+      "value": 0.6666666666666666
+     },
+     "evidence": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 161,
+      "fp": 72,
+      "fn": 133,
+      "precision": 0.6909871244635193,
+      "recall": 0.5476190476190477,
+      "f1": 0.6110056925996205
+     },
+     "requirements_all": {
+      "tp": 161,
+      "fp": 72,
+      "fn": 137,
+      "precision": 0.6909871244635193,
+      "recall": 0.540268456375839,
+      "f1": 0.6064030131826742
+     },
+     "skill_requirements": {
+      "tp": 161,
+      "fp": 54,
+      "fn": 29,
+      "precision": 0.7488372093023256,
+      "recall": 0.8473684210526315,
+      "f1": 0.7950617283950617
+     },
+     "groups": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 61,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "excluded_sections_fp": {
+      "hit": 36,
+      "total": 36,
+      "value": 1.0
+     },
+     "polarity": {
+      "hit": 161,
+      "total": 161,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 106,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "priority_macro_f1": 0.2490272373540856,
+     "priority_accuracy": 0.5962732919254659
+    },
+    "macro_by_domain": {
+     "skills": 0.8846018798421192,
+     "employment_relaxed": 0.52997113997114,
+     "sections": 0.3595216548157725,
+     "requirements": 0.6048738869172685
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 0.9714285714285714,
+      "employment_f1": 0.5714285714285715
+     },
+     "administration": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.28571428571428575
+     },
+     "banking": {
+      "skills_f1": 0.787878787878788,
+      "employment_f1": 0.0
+     },
+     "customer_service": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.6
+     },
+     "data": {
+      "skills_f1": 0.8636363636363636,
+      "employment_f1": 0.2857142857142857
+     },
+     "devops": {
+      "skills_f1": 0.8085106382978724,
+      "employment_f1": 0.0
+     },
+     "education": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.7499999999999999
+     },
+     "engineering": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 0.9090909090909091
+     },
+     "healthcare": {
+      "skills_f1": 0.9268292682926829,
+      "employment_f1": 0.7999999999999999
+     },
+     "hospitality": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.6
+     },
+     "hr": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.6
+     },
+     "logistics": {
+      "skills_f1": 0.8648648648648649,
+      "employment_f1": 0.8571428571428571
+     },
+     "marketing": {
+      "skills_f1": 0.9019607843137256,
+      "employment_f1": 0.8333333333333333
+     },
+     "security": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.0
+     },
+     "software": {
+      "skills_f1": 0.918918918918919,
+      "employment_f1": 0.8571428571428571
+     },
+     "jd:accounting": {
+      "requirements_f1": 0.5714285714285715
+     },
+     "jd:administration": {
+      "requirements_f1": 0.5925925925925926
+     },
+     "jd:banking": {
+      "requirements_f1": 0.48
+     },
+     "jd:customer_service": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:data": {
+      "requirements_f1": 0.5714285714285715
+     },
+     "jd:devops": {
+      "requirements_f1": 0.5185185185185186
+     },
+     "jd:education": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:engineering": {
+      "requirements_f1": 0.6551724137931035
+     },
+     "jd:healthcare": {
+      "requirements_f1": 0.6666666666666666
+     },
+     "jd:hospitality": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:hr": {
+      "requirements_f1": 0.6129032258064516
+     },
+     "jd:logistics": {
+      "requirements_f1": 0.6451612903225806
+     },
+     "jd:marketing": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:security": {
+      "requirements_f1": 0.6428571428571429
+     },
+     "jd:software": {
+      "requirements_f1": 0.6206896551724138
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.8942307692307692,
+      "employment_f1": 0.5106382978723404,
+      "context_fp_rate": 1.0
+     },
+     "headless": {
+      "skills_f1": 0.7586206896551725,
+      "employment_f1": 0.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9323308270676692,
+      "employment_f1": 0.7741935483870968,
+      "context_fp_rate": 1.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 0.8301886792452831,
+      "employment_f1": 0.5,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.8775510204081632,
+      "employment_f1": 0.6666666666666666,
+      "context_fp_rate": 1.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 0.8837209302325582,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.8727272727272727,
+      "employment_f1": 0.5263157894736842,
+      "context_fp_rate": 1.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.8455284552845528,
+      "employment_f1": 0.4444444444444445,
+      "context_fp_rate": 1.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": 1.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.8900000000000001,
+      "employment_f1": 0.6222222222222222,
+      "context_fp_rate": 1.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.8787878787878788,
+      "employment_f1": 0.4,
+      "context_fp_rate": 1.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.8877551020408163,
+      "employment_f1": 0.5853658536585367,
+      "context_fp_rate": 1.0
+     },
+     "third_party_skill": {
+      "skills_f1": 0.875,
+      "employment_f1": 1.0,
+      "context_fp_rate": 1.0
+     },
+     "volunteer": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.5714285714285714,
+      "context_fp_rate": 1.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 0.5609756097560975,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.22006472491909387
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 0.6548042704626335,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2683982683982684
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 0.5693430656934307,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.1761006289308176
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 0.5964912280701755,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.1843971631205674
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 0.5999999999999999,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.09523809523809523
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     }
+    }
+   },
+   "B_docx": {
+    "cv": {
+     "sections": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 123,
+      "precision": 1.0,
+      "recall": 0.23125,
+      "f1": 0.3756345177664975
+     },
+     "skills": {
+      "tp": 266,
+      "fp": 18,
+      "fn": 51,
+      "precision": 0.9366197183098591,
+      "recall": 0.8391167192429022,
+      "f1": 0.8851913477537438
+     },
+     "skills_all": {
+      "tp": 266,
+      "fp": 18,
+      "fn": 61,
+      "precision": 0.9366197183098591,
+      "recall": 0.8134556574923547,
+      "f1": 0.8707037643207856
+     },
+     "skill_status": {
+      "hit": 141,
+      "total": 276,
+      "value": 0.5108695652173914
+     },
+     "context_fp": {
+      "hit": 10,
+      "total": 10,
+      "value": 1.0
+     },
+     "normalisation": {
+      "hit": 9,
+      "total": 60,
+      "value": 0.15
+     },
+     "association": {
+      "hit": 0,
+      "total": 177,
+      "value": 0.0
+     },
+     "employment_exact": {
+      "tp": 35,
+      "fp": 16,
+      "fn": 45,
+      "precision": 0.6862745098039216,
+      "recall": 0.4375,
+      "f1": 0.5343511450381679
+     },
+     "employment_relaxed": {
+      "tp": 35,
+      "fp": 16,
+      "fn": 45,
+      "precision": 0.6862745098039216,
+      "recall": 0.4375,
+      "f1": 0.5343511450381679
+     },
+     "employer": {
+      "hit": 35,
+      "total": 35,
+      "value": 1.0
+     },
+     "dates": {
+      "hit": 35,
+      "total": 35,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 28,
+      "total": 35,
+      "value": 0.8
+     },
+     "duration_abs_error": {
+      "mean": null,
+      "n": 0
+     },
+     "education": {
+      "tp": 19,
+      "fp": 2,
+      "fn": 39,
+      "precision": 0.9047619047619048,
+      "recall": 0.3275862068965517,
+      "f1": 0.48101265822784806
+     },
+     "education_status": {
+      "hit": 16,
+      "total": 19,
+      "value": 0.8421052631578947
+     },
+     "certifications": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "certification_status": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     },
+     "projects": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "achievements": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 25,
+      "precision": 1.0,
+      "recall": 0.4791666666666667,
+      "f1": 0.647887323943662
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+     },
+     "contact": {
+      "hit": 90,
+      "total": 90,
+      "value": 1.0
+     },
+     "evidence": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 161,
+      "fp": 72,
+      "fn": 133,
+      "precision": 0.6909871244635193,
+      "recall": 0.5476190476190477,
+      "f1": 0.6110056925996205
+     },
+     "requirements_all": {
+      "tp": 161,
+      "fp": 72,
+      "fn": 137,
+      "precision": 0.6909871244635193,
+      "recall": 0.540268456375839,
+      "f1": 0.6064030131826742
+     },
+     "skill_requirements": {
+      "tp": 161,
+      "fp": 54,
+      "fn": 29,
+      "precision": 0.7488372093023256,
+      "recall": 0.8473684210526315,
+      "f1": 0.7950617283950617
+     },
+     "groups": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 61,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "excluded_sections_fp": {
+      "hit": 36,
+      "total": 36,
+      "value": 1.0
+     },
+     "polarity": {
+      "hit": 161,
+      "total": 161,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 106,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "priority_macro_f1": 0.2490272373540856,
+     "priority_accuracy": 0.5962732919254659
+    },
+    "macro_by_domain": {
+     "skills": 0.8846018798421192,
+     "employment_relaxed": 0.4887012987012987,
+     "sections": 0.3595216548157725,
+     "requirements": 0.6048738869172685
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 0.9714285714285714,
+      "employment_f1": 0.28571428571428575
+     },
+     "administration": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.28571428571428575
+     },
+     "banking": {
+      "skills_f1": 0.787878787878788,
+      "employment_f1": 0.0
+     },
+     "customer_service": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.6
+     },
+     "data": {
+      "skills_f1": 0.8636363636363636,
+      "employment_f1": 0.2857142857142857
+     },
+     "devops": {
+      "skills_f1": 0.8085106382978724,
+      "employment_f1": 0.0
+     },
+     "education": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.7499999999999999
+     },
+     "engineering": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 0.9090909090909091
+     },
+     "healthcare": {
+      "skills_f1": 0.9268292682926829,
+      "employment_f1": 0.7999999999999999
+     },
+     "hospitality": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.6
+     },
+     "hr": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.6
+     },
+     "logistics": {
+      "skills_f1": 0.8648648648648649,
+      "employment_f1": 0.8571428571428571
+     },
+     "marketing": {
+      "skills_f1": 0.9019607843137256,
+      "employment_f1": 0.5
+     },
+     "security": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.0
+     },
+     "software": {
+      "skills_f1": 0.918918918918919,
+      "employment_f1": 0.8571428571428571
+     },
+     "jd:accounting": {
+      "requirements_f1": 0.5714285714285715
+     },
+     "jd:administration": {
+      "requirements_f1": 0.5925925925925926
+     },
+     "jd:banking": {
+      "requirements_f1": 0.48
+     },
+     "jd:customer_service": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:data": {
+      "requirements_f1": 0.5714285714285715
+     },
+     "jd:devops": {
+      "requirements_f1": 0.5185185185185186
+     },
+     "jd:education": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:engineering": {
+      "requirements_f1": 0.6551724137931035
+     },
+     "jd:healthcare": {
+      "requirements_f1": 0.6666666666666666
+     },
+     "jd:hospitality": {
+      "requirements_f1": 0.6250000000000001
+     },
+     "jd:hr": {
+      "requirements_f1": 0.6129032258064516
+     },
+     "jd:logistics": {
+      "requirements_f1": 0.6451612903225806
+     },
+     "jd:marketing": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:security": {
+      "requirements_f1": 0.6428571428571429
+     },
+     "jd:software": {
+      "requirements_f1": 0.6206896551724138
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.8942307692307692,
+      "employment_f1": 0.4255319148936171,
+      "context_fp_rate": 1.0
+     },
+     "headless": {
+      "skills_f1": 0.7586206896551725,
+      "employment_f1": 0.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9323308270676692,
+      "employment_f1": 0.7096774193548387,
+      "context_fp_rate": 1.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 0.8301886792452831,
+      "employment_f1": 0.5,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.8775510204081632,
+      "employment_f1": 0.6666666666666666,
+      "context_fp_rate": 1.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 0.8837209302325582,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.8727272727272727,
+      "employment_f1": 0.3157894736842105,
+      "context_fp_rate": 1.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.8455284552845528,
+      "employment_f1": 0.4444444444444445,
+      "context_fp_rate": 1.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": 1.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.8900000000000001,
+      "employment_f1": 0.5333333333333333,
+      "context_fp_rate": 1.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.8787878787878788,
+      "employment_f1": 0.4,
+      "context_fp_rate": 1.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.8877551020408163,
+      "employment_f1": 0.5365853658536585,
+      "context_fp_rate": 1.0
+     },
+     "third_party_skill": {
+      "skills_f1": 0.875,
+      "employment_f1": 1.0,
+      "context_fp_rate": 1.0
+     },
+     "volunteer": {
+      "skills_f1": 0.85,
+      "employment_f1": 0.5714285714285714,
+      "context_fp_rate": 1.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 0.5609756097560975,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.22006472491909387
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 0.6548042704626335,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2683982683982684
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 0.5693430656934307,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.1761006289308176
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 0.5964912280701755,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.1843971631205674
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 0.5999999999999999,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.09523809523809523
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 0.6110056925996205,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.2490272373540856
+     }
+    }
+   }
+  },
+  "baseline_b": {
+   "A": {
+    "cv": {
+     "sections": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 123,
+      "precision": 1.0,
+      "recall": 0.23125,
+      "f1": 0.3756345177664975
+     },
+     "skills": {
+      "tp": 299,
+      "fp": 28,
+      "fn": 18,
+      "precision": 0.9143730886850153,
+      "recall": 0.943217665615142,
+      "f1": 0.9285714285714286
+     },
+     "skills_all": {
+      "tp": 299,
+      "fp": 28,
+      "fn": 28,
+      "precision": 0.9143730886850153,
+      "recall": 0.9143730886850153,
+      "f1": 0.9143730886850153
+     },
+     "skill_status": {
+      "hit": 159,
+      "total": 309,
+      "value": 0.5145631067961165
+     },
+     "context_fp": {
+      "hit": 10,
+      "total": 10,
+      "value": 1.0
+     },
+     "normalisation": {
+      "hit": 42,
+      "total": 60,
+      "value": 0.7
+     },
+     "association": {
+      "hit": 0,
+      "total": 177,
+      "value": 0.0
+     },
+     "employment_exact": {
+      "tp": 22,
+      "fp": 29,
+      "fn": 58,
+      "precision": 0.43137254901960786,
+      "recall": 0.275,
+      "f1": 0.33587786259541985
+     },
+     "employment_relaxed": {
+      "tp": 38,
+      "fp": 13,
+      "fn": 42,
+      "precision": 0.7450980392156863,
+      "recall": 0.475,
+      "f1": 0.5801526717557252
+     },
+     "employer": {
+      "hit": 22,
+      "total": 38,
+      "value": 0.5789473684210527
+     },
+     "dates": {
+      "hit": 38,
+      "total": 38,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 31,
+      "total": 38,
+      "value": 0.8157894736842105
+     },
+     "duration_abs_error": {
+      "mean": null,
+      "n": 0
+     },
+     "education": {
+      "tp": 19,
+      "fp": 2,
+      "fn": 39,
+      "precision": 0.9047619047619048,
+      "recall": 0.3275862068965517,
+      "f1": 0.48101265822784806
+     },
+     "education_status": {
+      "hit": 16,
+      "total": 19,
+      "value": 0.8421052631578947
+     },
+     "certifications": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "certification_status": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     },
+     "projects": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "achievements": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 25,
+      "precision": 1.0,
+      "recall": 0.4791666666666667,
+      "f1": 0.647887323943662
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+     },
+     "contact": {
+      "hit": 90,
+      "total": 90,
+      "value": 1.0
+     },
+     "evidence": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 190,
+      "fp": 77,
+      "fn": 104,
+      "precision": 0.7116104868913857,
+      "recall": 0.6462585034013606,
+      "f1": 0.6773618538324421
+     },
+     "requirements_all": {
+      "tp": 190,
+      "fp": 77,
+      "fn": 108,
+      "precision": 0.7116104868913857,
+      "recall": 0.6375838926174496,
+      "f1": 0.672566371681416
+     },
+     "skill_requirements": {
+      "tp": 190,
+      "fp": 59,
+      "fn": 0,
+      "precision": 0.7630522088353414,
+      "recall": 1.0,
+      "f1": 0.8656036446469249
+     },
+     "groups": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 61,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "excluded_sections_fp": {
+      "hit": 36,
+      "total": 36,
+      "value": 1.0
+     },
+     "polarity": {
+      "hit": 190,
+      "total": 190,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 106,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "priority_macro_f1": 0.5180921786463214,
+     "priority_accuracy": 0.6842105263157895
+    },
+    "macro_by_domain": {
+     "skills": 0.9306468131659947,
+     "employment_relaxed": 0.52997113997114,
+     "sections": 0.3595216548157725,
+     "requirements": 0.6725262312016113
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 0.9714285714285714,
+      "employment_f1": 0.5714285714285715
+     },
+     "administration": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 0.28571428571428575
+     },
+     "banking": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.0
+     },
+     "customer_service": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.6
+     },
+     "data": {
+      "skills_f1": 0.9130434782608695,
+      "employment_f1": 0.2857142857142857
+     },
+     "devops": {
+      "skills_f1": 0.8571428571428572,
+      "employment_f1": 0.0
+     },
+     "education": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 0.7499999999999999
+     },
+     "engineering": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 0.9090909090909091
+     },
+     "healthcare": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.7999999999999999
+     },
+     "hospitality": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.6
+     },
+     "hr": {
+      "skills_f1": 0.9130434782608695,
+      "employment_f1": 0.6
+     },
+     "logistics": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.8571428571428571
+     },
+     "marketing": {
+      "skills_f1": 0.9019607843137256,
+      "employment_f1": 0.8333333333333333
+     },
+     "security": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.0
+     },
+     "software": {
+      "skills_f1": 0.9500000000000001,
+      "employment_f1": 0.8571428571428571
+     },
+     "jd:accounting": {
+      "requirements_f1": 0.6666666666666666
+     },
+     "jd:administration": {
+      "requirements_f1": 0.7096774193548386
+     },
+     "jd:banking": {
+      "requirements_f1": 0.5925925925925926
+     },
+     "jd:customer_service": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:data": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:devops": {
+      "requirements_f1": 0.5517241379310344
+     },
+     "jd:education": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:engineering": {
+      "requirements_f1": 0.6551724137931035
+     },
+     "jd:healthcare": {
+      "requirements_f1": 0.7096774193548386
+     },
+     "jd:hospitality": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:hr": {
+      "requirements_f1": 0.6969696969696969
+     },
+     "jd:logistics": {
+      "requirements_f1": 0.7272727272727272
+     },
+     "jd:marketing": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:security": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:software": {
+      "requirements_f1": 0.6875
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.9140271493212669,
+      "employment_f1": 0.5106382978723404,
+      "context_fp_rate": 1.0
+     },
+     "headless": {
+      "skills_f1": 0.918918918918919,
+      "employment_f1": 0.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9428571428571428,
+      "employment_f1": 0.7741935483870968,
+      "context_fp_rate": 1.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 0.9180327868852459,
+      "employment_f1": 0.5,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.8800000000000001,
+      "employment_f1": 0.6666666666666666,
+      "context_fp_rate": 1.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 0.9347826086956522,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.9043478260869566,
+      "employment_f1": 0.5263157894736842,
+      "context_fp_rate": 1.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.4444444444444445,
+      "context_fp_rate": 1.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 0.9411764705882353,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": 1.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.9209302325581394,
+      "employment_f1": 0.6222222222222222,
+      "context_fp_rate": 1.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.9014084507042254,
+      "employment_f1": 0.4,
+      "context_fp_rate": 1.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.9282296650717704,
+      "employment_f1": 0.5853658536585367,
+      "context_fp_rate": 1.0
+     },
+     "third_party_skill": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 1.0,
+      "context_fp_rate": 1.0
+     },
+     "volunteer": {
+      "skills_f1": 0.9176470588235294,
+      "employment_f1": 0.5714285714285714,
+      "context_fp_rate": 1.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 0.6177606177606177,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5037037037037037
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5180921786463214
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 0.728476821192053,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5237306843267108
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5180921786463214
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 0.6153846153846154,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.4636363636363637
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 0.6774193548387097,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.4740740740740741
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 0.6875,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.3719298245614035
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5180921786463214
+     }
+    }
+   },
+   "B_pdf": {
+    "cv": {
+     "sections": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 123,
+      "precision": 1.0,
+      "recall": 0.23125,
+      "f1": 0.3756345177664975
+     },
+     "skills": {
+      "tp": 299,
+      "fp": 28,
+      "fn": 18,
+      "precision": 0.9143730886850153,
+      "recall": 0.943217665615142,
+      "f1": 0.9285714285714286
+     },
+     "skills_all": {
+      "tp": 299,
+      "fp": 28,
+      "fn": 28,
+      "precision": 0.9143730886850153,
+      "recall": 0.9143730886850153,
+      "f1": 0.9143730886850153
+     },
+     "skill_status": {
+      "hit": 159,
+      "total": 309,
+      "value": 0.5145631067961165
+     },
+     "context_fp": {
+      "hit": 10,
+      "total": 10,
+      "value": 1.0
+     },
+     "normalisation": {
+      "hit": 42,
+      "total": 60,
+      "value": 0.7
+     },
+     "association": {
+      "hit": 0,
+      "total": 177,
+      "value": 0.0
+     },
+     "employment_exact": {
+      "tp": 30,
+      "fp": 21,
+      "fn": 50,
+      "precision": 0.5882352941176471,
+      "recall": 0.375,
+      "f1": 0.4580152671755725
+     },
+     "employment_relaxed": {
+      "tp": 38,
+      "fp": 13,
+      "fn": 42,
+      "precision": 0.7450980392156863,
+      "recall": 0.475,
+      "f1": 0.5801526717557252
+     },
+     "employer": {
+      "hit": 30,
+      "total": 38,
+      "value": 0.7894736842105263
+     },
+     "dates": {
+      "hit": 38,
+      "total": 38,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 31,
+      "total": 38,
+      "value": 0.8157894736842105
+     },
+     "duration_abs_error": {
+      "mean": null,
+      "n": 0
+     },
+     "education": {
+      "tp": 8,
+      "fp": 2,
+      "fn": 50,
+      "precision": 0.8,
+      "recall": 0.13793103448275862,
+      "f1": 0.2352941176470588
+     },
+     "education_status": {
+      "hit": 8,
+      "total": 8,
+      "value": 1.0
+     },
+     "certifications": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "certification_status": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     },
+     "projects": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "achievements": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 25,
+      "precision": 1.0,
+      "recall": 0.4791666666666667,
+      "f1": 0.647887323943662
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+     },
+     "contact": {
+      "hit": 60,
+      "total": 90,
+      "value": 0.6666666666666666
+     },
+     "evidence": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 190,
+      "fp": 77,
+      "fn": 104,
+      "precision": 0.7116104868913857,
+      "recall": 0.6462585034013606,
+      "f1": 0.6773618538324421
+     },
+     "requirements_all": {
+      "tp": 190,
+      "fp": 77,
+      "fn": 108,
+      "precision": 0.7116104868913857,
+      "recall": 0.6375838926174496,
+      "f1": 0.672566371681416
+     },
+     "skill_requirements": {
+      "tp": 190,
+      "fp": 59,
+      "fn": 0,
+      "precision": 0.7630522088353414,
+      "recall": 1.0,
+      "f1": 0.8656036446469249
+     },
+     "groups": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 61,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "excluded_sections_fp": {
+      "hit": 36,
+      "total": 36,
+      "value": 1.0
+     },
+     "polarity": {
+      "hit": 190,
+      "total": 190,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 106,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "priority_macro_f1": 0.5049019607843137,
+     "priority_accuracy": 0.6684210526315789
+    },
+    "macro_by_domain": {
+     "skills": 0.9306468131659947,
+     "employment_relaxed": 0.52997113997114,
+     "sections": 0.3595216548157725,
+     "requirements": 0.6725262312016113
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 0.9714285714285714,
+      "employment_f1": 0.5714285714285715
+     },
+     "administration": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 0.28571428571428575
+     },
+     "banking": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.0
+     },
+     "customer_service": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.6
+     },
+     "data": {
+      "skills_f1": 0.9130434782608695,
+      "employment_f1": 0.2857142857142857
+     },
+     "devops": {
+      "skills_f1": 0.8571428571428572,
+      "employment_f1": 0.0
+     },
+     "education": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 0.7499999999999999
+     },
+     "engineering": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 0.9090909090909091
+     },
+     "healthcare": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.7999999999999999
+     },
+     "hospitality": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.6
+     },
+     "hr": {
+      "skills_f1": 0.9130434782608695,
+      "employment_f1": 0.6
+     },
+     "logistics": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.8571428571428571
+     },
+     "marketing": {
+      "skills_f1": 0.9019607843137256,
+      "employment_f1": 0.8333333333333333
+     },
+     "security": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.0
+     },
+     "software": {
+      "skills_f1": 0.9500000000000001,
+      "employment_f1": 0.8571428571428571
+     },
+     "jd:accounting": {
+      "requirements_f1": 0.6666666666666666
+     },
+     "jd:administration": {
+      "requirements_f1": 0.7096774193548386
+     },
+     "jd:banking": {
+      "requirements_f1": 0.5925925925925926
+     },
+     "jd:customer_service": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:data": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:devops": {
+      "requirements_f1": 0.5517241379310344
+     },
+     "jd:education": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:engineering": {
+      "requirements_f1": 0.6551724137931035
+     },
+     "jd:healthcare": {
+      "requirements_f1": 0.7096774193548386
+     },
+     "jd:hospitality": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:hr": {
+      "requirements_f1": 0.6969696969696969
+     },
+     "jd:logistics": {
+      "requirements_f1": 0.7272727272727272
+     },
+     "jd:marketing": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:security": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:software": {
+      "requirements_f1": 0.6875
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.9140271493212669,
+      "employment_f1": 0.5106382978723404,
+      "context_fp_rate": 1.0
+     },
+     "headless": {
+      "skills_f1": 0.918918918918919,
+      "employment_f1": 0.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9428571428571428,
+      "employment_f1": 0.7741935483870968,
+      "context_fp_rate": 1.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 0.9180327868852459,
+      "employment_f1": 0.5,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.8800000000000001,
+      "employment_f1": 0.6666666666666666,
+      "context_fp_rate": 1.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 0.9347826086956522,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.9043478260869566,
+      "employment_f1": 0.5263157894736842,
+      "context_fp_rate": 1.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.4444444444444445,
+      "context_fp_rate": 1.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 0.9411764705882353,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": 1.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.9209302325581394,
+      "employment_f1": 0.6222222222222222,
+      "context_fp_rate": 1.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.9014084507042254,
+      "employment_f1": 0.4,
+      "context_fp_rate": 1.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.9282296650717704,
+      "employment_f1": 0.5853658536585367,
+      "context_fp_rate": 1.0
+     },
+     "third_party_skill": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 1.0,
+      "context_fp_rate": 1.0
+     },
+     "volunteer": {
+      "skills_f1": 0.9176470588235294,
+      "employment_f1": 0.5714285714285714,
+      "context_fp_rate": 1.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 0.6177606177606177,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5037037037037037
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5049019607843137
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 0.728476821192053,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5010598834128246
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5049019607843137
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 0.6153846153846154,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.4636363636363637
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 0.6774193548387097,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.4740740740740741
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 0.6875,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.20512820512820515
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5049019607843137
+     }
+    }
+   },
+   "B_docx": {
+    "cv": {
+     "sections": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 123,
+      "precision": 1.0,
+      "recall": 0.23125,
+      "f1": 0.3756345177664975
+     },
+     "skills": {
+      "tp": 299,
+      "fp": 28,
+      "fn": 18,
+      "precision": 0.9143730886850153,
+      "recall": 0.943217665615142,
+      "f1": 0.9285714285714286
+     },
+     "skills_all": {
+      "tp": 299,
+      "fp": 28,
+      "fn": 28,
+      "precision": 0.9143730886850153,
+      "recall": 0.9143730886850153,
+      "f1": 0.9143730886850153
+     },
+     "skill_status": {
+      "hit": 159,
+      "total": 309,
+      "value": 0.5145631067961165
+     },
+     "context_fp": {
+      "hit": 10,
+      "total": 10,
+      "value": 1.0
+     },
+     "normalisation": {
+      "hit": 42,
+      "total": 60,
+      "value": 0.7
+     },
+     "association": {
+      "hit": 0,
+      "total": 177,
+      "value": 0.0
+     },
+     "employment_exact": {
+      "tp": 28,
+      "fp": 23,
+      "fn": 52,
+      "precision": 0.5490196078431373,
+      "recall": 0.35,
+      "f1": 0.42748091603053434
+     },
+     "employment_relaxed": {
+      "tp": 35,
+      "fp": 16,
+      "fn": 45,
+      "precision": 0.6862745098039216,
+      "recall": 0.4375,
+      "f1": 0.5343511450381679
+     },
+     "employer": {
+      "hit": 28,
+      "total": 35,
+      "value": 0.8
+     },
+     "dates": {
+      "hit": 35,
+      "total": 35,
+      "value": 1.0
+     },
+     "employment_type": {
+      "hit": 28,
+      "total": 35,
+      "value": 0.8
+     },
+     "duration_abs_error": {
+      "mean": null,
+      "n": 0
+     },
+     "education": {
+      "tp": 19,
+      "fp": 2,
+      "fn": 39,
+      "precision": 0.9047619047619048,
+      "recall": 0.3275862068965517,
+      "f1": 0.48101265822784806
+     },
+     "education_status": {
+      "hit": 16,
+      "total": 19,
+      "value": 0.8421052631578947
+     },
+     "certifications": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 42,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "certification_status": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     },
+     "projects": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "achievements": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 25,
+      "precision": 1.0,
+      "recall": 0.4791666666666667,
+      "f1": 0.647887323943662
+     },
+     "languages": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+     },
+     "contact": {
+      "hit": 90,
+      "total": 90,
+      "value": 1.0
+     },
+     "evidence": {
+      "hit": 0,
+      "total": 0,
+      "value": null
+     }
+    },
+    "jd": {
+     "requirements": {
+      "tp": 190,
+      "fp": 77,
+      "fn": 104,
+      "precision": 0.7116104868913857,
+      "recall": 0.6462585034013606,
+      "f1": 0.6773618538324421
+     },
+     "requirements_all": {
+      "tp": 190,
+      "fp": 77,
+      "fn": 108,
+      "precision": 0.7116104868913857,
+      "recall": 0.6375838926174496,
+      "f1": 0.672566371681416
+     },
+     "skill_requirements": {
+      "tp": 190,
+      "fp": 59,
+      "fn": 0,
+      "precision": 0.7630522088353414,
+      "recall": 1.0,
+      "f1": 0.8656036446469249
+     },
+     "groups": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 61,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "excluded_sections_fp": {
+      "hit": 36,
+      "total": 36,
+      "value": 1.0
+     },
+     "polarity": {
+      "hit": 190,
+      "total": 190,
+      "value": 1.0
+     },
+     "sections": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 106,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "priority_macro_f1": 0.5049019607843137,
+     "priority_accuracy": 0.6684210526315789
+    },
+    "macro_by_domain": {
+     "skills": 0.9306468131659947,
+     "employment_relaxed": 0.4887012987012987,
+     "sections": 0.3595216548157725,
+     "requirements": 0.6725262312016113
+    },
+    "by_domain": {
+     "accounting": {
+      "skills_f1": 0.9714285714285714,
+      "employment_f1": 0.28571428571428575
+     },
+     "administration": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 0.28571428571428575
+     },
+     "banking": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.0
+     },
+     "customer_service": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.6
+     },
+     "data": {
+      "skills_f1": 0.9130434782608695,
+      "employment_f1": 0.2857142857142857
+     },
+     "devops": {
+      "skills_f1": 0.8571428571428572,
+      "employment_f1": 0.0
+     },
+     "education": {
+      "skills_f1": 0.9743589743589743,
+      "employment_f1": 0.7499999999999999
+     },
+     "engineering": {
+      "skills_f1": 0.9583333333333334,
+      "employment_f1": 0.9090909090909091
+     },
+     "healthcare": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.7999999999999999
+     },
+     "hospitality": {
+      "skills_f1": 0.9523809523809523,
+      "employment_f1": 0.6
+     },
+     "hr": {
+      "skills_f1": 0.9130434782608695,
+      "employment_f1": 0.6
+     },
+     "logistics": {
+      "skills_f1": 0.9,
+      "employment_f1": 0.8571428571428571
+     },
+     "marketing": {
+      "skills_f1": 0.9019607843137256,
+      "employment_f1": 0.5
+     },
+     "security": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.0
+     },
+     "software": {
+      "skills_f1": 0.9500000000000001,
+      "employment_f1": 0.8571428571428571
+     },
+     "jd:accounting": {
+      "requirements_f1": 0.6666666666666666
+     },
+     "jd:administration": {
+      "requirements_f1": 0.7096774193548386
+     },
+     "jd:banking": {
+      "requirements_f1": 0.5925925925925926
+     },
+     "jd:customer_service": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:data": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:devops": {
+      "requirements_f1": 0.5517241379310344
+     },
+     "jd:education": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:engineering": {
+      "requirements_f1": 0.6551724137931035
+     },
+     "jd:healthcare": {
+      "requirements_f1": 0.7096774193548386
+     },
+     "jd:hospitality": {
+      "requirements_f1": 0.7428571428571428
+     },
+     "jd:hr": {
+      "requirements_f1": 0.6969696969696969
+     },
+     "jd:logistics": {
+      "requirements_f1": 0.7272727272727272
+     },
+     "jd:marketing": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:security": {
+      "requirements_f1": 0.6206896551724138
+     },
+     "jd:software": {
+      "requirements_f1": 0.6875
+     }
+    },
+    "by_difficult_case": {
+     "career_gap": {
+      "skills_f1": 0.9140271493212669,
+      "employment_f1": 0.4255319148936171,
+      "context_fp_rate": 1.0
+     },
+     "headless": {
+      "skills_f1": 0.918918918918919,
+      "employment_f1": 0.0,
+      "context_fp_rate": null
+     },
+     "internship": {
+      "skills_f1": 0.9428571428571428,
+      "employment_f1": 0.7096774193548387,
+      "context_fp_rate": 1.0
+     },
+     "keyword_stuffing": {
+      "skills_f1": 0.9180327868852459,
+      "employment_f1": 0.5,
+      "context_fp_rate": null
+     },
+     "learning_skill": {
+      "skills_f1": 0.8800000000000001,
+      "employment_f1": 0.6666666666666666,
+      "context_fp_rate": 1.0
+     },
+     "multi_role_same_employer": {
+      "skills_f1": 0.9347826086956522,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": null
+     },
+     "negated_skill": {
+      "skills_f1": 0.9043478260869566,
+      "employment_f1": 0.3157894736842105,
+      "context_fp_rate": 1.0
+     },
+     "numeric_distractors": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 0.4444444444444445,
+      "context_fp_rate": 1.0
+     },
+     "ongoing_degree": {
+      "skills_f1": 0.9411764705882353,
+      "employment_f1": 0.631578947368421,
+      "context_fp_rate": 1.0
+     },
+     "out_of_taxonomy_skill": {
+      "skills_f1": 0.9209302325581394,
+      "employment_f1": 0.5333333333333333,
+      "context_fp_rate": 1.0
+     },
+     "overlapping_jobs": {
+      "skills_f1": 0.9014084507042254,
+      "employment_f1": 0.4,
+      "context_fp_rate": 1.0
+     },
+     "sri_lankan_qualification": {
+      "skills_f1": 0.9282296650717704,
+      "employment_f1": 0.5365853658536585,
+      "context_fp_rate": 1.0
+     },
+     "third_party_skill": {
+      "skills_f1": 0.888888888888889,
+      "employment_f1": 1.0,
+      "context_fp_rate": 1.0
+     },
+     "volunteer": {
+      "skills_f1": 0.9176470588235294,
+      "employment_f1": 0.5714285714285714,
+      "context_fp_rate": 1.0
+     },
+     "jd:alternative_qualification": {
+      "requirements_f1": 0.6177606177606177,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5037037037037037
+     },
+     "jd:embedded_instruction": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5049019607843137
+     },
+     "jd:min_count_group": {
+      "requirements_f1": 0.728476821192053,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5010598834128246
+     },
+     "jd:mixed_priority_line": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5049019607843137
+     },
+     "jd:negated_requirement": {
+      "requirements_f1": 0.6153846153846154,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.4636363636363637
+     },
+     "jd:out_of_taxonomy_requirement": {
+      "requirements_f1": 0.6774193548387097,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.4740740740740741
+     },
+     "jd:requirements_without_heading": {
+      "requirements_f1": 0.6875,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.20512820512820515
+     },
+     "jd:skill_in_company_text": {
+      "requirements_f1": 0.6773618538324421,
+      "groups_f1": 0.0,
+      "priority_macro_f1": 0.5049019607843137
+     }
+    }
+   }
+  }
+ },
+ "error_source_attribution": {
+  "B_pdf": {
+   "skill_misses_caused_by_parsing": 3,
+   "skill_false_positives_caused_by_parsing": 0
+  },
+  "B_docx": {
+   "skill_misses_caused_by_parsing": 0,
+   "skill_false_positives_caused_by_parsing": 0
+  }
+ },
+ "repeatability": {
+  "identical": 48,
+  "total": 48
+ },
+ "failures": {},
+ "performance": {
+  "import_seconds": 0.628,
+  "taxonomy_and_config_load_seconds": 0.012,
+  "spacy_model_load_seconds": 0.343,
+  "parse_ms_median": 62.5,
+  "extraction_ms": {
+   "baseline_a_A_cv": {
+    "median": 8.17,
+    "p95": 9.56,
+    "max": 9.64,
+    "n": 30
+   },
+   "baseline_a_A_jd": {
+    "median": 5.94,
+    "p95": 6.5,
+    "max": 7.03,
+    "n": 18
+   },
+   "baseline_a_B_docx_cv": {
+    "median": 8.42,
+    "p95": 9.69,
+    "max": 10.24,
+    "n": 30
+   },
+   "baseline_a_B_docx_jd": {
+    "median": 6.24,
+    "p95": 6.91,
+    "max": 7.04,
+    "n": 18
+   },
+   "baseline_a_B_pdf_cv": {
+    "median": 8.21,
+    "p95": 9.48,
+    "max": 10.19,
+    "n": 30
+   },
+   "baseline_a_B_pdf_jd": {
+    "median": 6.31,
+    "p95": 7.4,
+    "max": 7.55,
+    "n": 18
+   },
+   "baseline_b_A_cv": {
+    "median": 35.62,
+    "p95": 39.05,
+    "max": 39.89,
+    "n": 30
+   },
+   "baseline_b_A_jd": {
+    "median": 28.46,
+    "p95": 30.76,
+    "max": 34.23,
+    "n": 18
+   },
+   "baseline_b_B_docx_cv": {
+    "median": 32.1,
+    "p95": 36.61,
+    "max": 37.09,
+    "n": 30
+   },
+   "baseline_b_B_docx_jd": {
+    "median": 26.91,
+    "p95": 28.2,
+    "max": 28.93,
+    "n": 18
+   },
+   "baseline_b_B_pdf_cv": {
+    "median": 32.51,
+    "p95": 36.7,
+    "max": 37.37,
+    "n": 30
+   },
+   "baseline_b_B_pdf_jd": {
+    "median": 27.62,
+    "p95": 28.9,
+    "max": 28.91,
+    "n": 18
+   },
+   "improved_A_cv": {
+    "median": 5.88,
+    "p95": 6.62,
+    "max": 42.08,
+    "n": 30
+   },
+   "improved_A_jd": {
+    "median": 1.87,
+    "p95": 2.08,
+    "max": 2.41,
+    "n": 18
+   },
+   "improved_B_docx_cv": {
+    "median": 6.6,
+    "p95": 7.72,
+    "max": 10.05,
+    "n": 30
+   },
+   "improved_B_docx_jd": {
+    "median": 2.13,
+    "p95": 2.31,
+    "max": 2.33,
+    "n": 18
+   },
+   "improved_B_pdf_cv": {
+    "median": 5.69,
+    "p95": 6.71,
+    "max": 7.02,
+    "n": 30
+   },
+   "improved_B_pdf_jd": {
+    "median": 1.86,
+    "p95": 2.04,
+    "max": 2.13,
+    "n": 18
+   }
+  },
+  "improved_component_ms_median": {
+   "achievements": 0.803,
+   "certifications": 0.16,
+   "contact": 0.321,
+   "education": 0.287,
+   "employment": 0.679,
+   "languages": 0.088,
+   "linking_durations_evidence_check": 0.126,
+   "projects": 0.004,
+   "sections": 0.226,
+   "skills": 2.974
+  },
+  "cold_first_document_ms": 42.08,
+  "warm_median_document_ms": 5.8
+ },
+ "environment": {
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "timestamp": "2026-12-15T07:28:49+00:00"
+ }
+}

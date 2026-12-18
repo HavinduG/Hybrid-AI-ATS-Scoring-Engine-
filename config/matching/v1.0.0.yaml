@@ -1,0 +1,224 @@
+# Matching policy v1.0.0 (Phase 4).
+#
+# Every value is a documented policy choice (docs/MATCHING.md). None was calibrated on
+# real recruitment data. There are no weights, percentages or scores in this file.
+config_version: "1.0.0"
+description: "Rule-based requirement matching policy; uncalibrated."
+calibrated: false
+
+limits:
+  max_requirements: 400
+  timeout_seconds: 10.0
+
+# CV evidence status (Phase 3) -> match status, per kind of requirement.
+skills:
+  technical:            # technical skills, tools, domain knowledge
+    demonstrated: confirmed
+    certified: confirmed
+    listed: confirmed             # an explicit statement; its context is reported
+    education_or_training: partial
+    uncertain: partial            # "familiar with", "some exposure to"
+    learning_only: partial        # "currently learning": some evidence, not possession
+    third_party_only: not_evidenced
+    negated_only: not_evidenced
+  soft:
+    demonstrated: confirmed
+    certified: confirmed
+    listed: partial               # a claim, not a demonstrated behaviour
+    education_or_training: partial
+    uncertain: partial
+    learning_only: partial
+    third_party_only: not_evidenced
+    negated_only: not_evidenced
+  responsibility:       # skill named inside a job duty: the duty asks for practice
+    demonstrated: confirmed
+    certified: partial
+    listed: partial
+    education_or_training: partial
+    uncertain: partial
+    learning_only: partial
+    third_party_only: not_evidenced
+    negated_only: not_evidenced
+
+related_skills:
+  enabled: true
+  use_related: true
+  use_parent: true
+  use_child: true
+  supporting_evidence: [demonstrated, certified, listed, education_or_training]
+
+experience:
+  internships_count_toward_general: false
+  internship_inclusion_cues:
+    - including internship
+    - including internships
+    - inclusive of internships
+    - internships count
+    - internship experience counts
+    - internships included
+  part_time: count_with_note       # calendar time; hours are unknown, no FTE conversion
+  unspecified_type: count_with_note
+  contract_and_freelance: count
+  volunteer: exclude
+  explicit_cap_cues: ["no more than", "not more than", "maximum", "max ", "max.", "up to", "at most"]
+  role_associated_skill_duration: partial   # role length is never skill length
+
+seniority:
+  default_level: 3
+  levels:
+    intern: 0
+    trainee: 1
+    apprentice: 1
+    junior: 2
+    graduate: 2
+    assistant: 2
+    senior: 4
+    lead: 5
+    principal: 6
+    head: 7
+    director: 8
+
+# Fields of work only; a single duty ("patient care") is a skill, not an occupation.
+# Explicit occupation table: a JD role phrase and the CV title words of that family.
+occupations:
+  software_development:
+    requirement_terms: [software development, software engineering, software engineer, software developer, web development, backend development, full stack development, developer, programming]
+    title_terms: [software engineer, software developer, backend developer, frontend developer, full stack developer, web developer, mobile developer, programmer]
+  data_analytics:
+    requirement_terms: [data analysis, data analytics, data science, business intelligence, data engineering, data analyst, data scientist, data engineer]
+    title_terms: [data analyst, data scientist, data engineer, business intelligence analyst, bi analyst]
+  devops_infrastructure:
+    requirement_terms: [devops, cloud engineering, cloud infrastructure, site reliability, platform engineering, devops engineer, cloud engineer]
+    title_terms: [devops engineer, cloud engineer, site reliability engineer, platform engineer, systems administrator]
+  information_security:
+    requirement_terms: [information security, cybersecurity, cyber security, security operations, security analyst]
+    title_terms: [security analyst, cybersecurity engineer, soc analyst, information security officer]
+  accounting:
+    requirement_terms: [accounting, accountancy, finance and accounting, financial accounting, accountant]
+    title_terms: [accountant, accounts executive, accounts assistant, bookkeeper, auditor]
+  banking:
+    requirement_terms: [banking, retail banking, credit operations, banking operations, credit officer]
+    title_terms: [banking associate, credit officer, relationship officer, branch operations executive, bank teller]
+  marketing:
+    requirement_terms: [marketing, digital marketing, brand management, marketing executive]
+    title_terms: [digital marketing executive, marketing coordinator, content marketing specialist, brand executive, marketing executive]
+  human_resources:
+    requirement_terms: [human resources, hr, recruitment, talent acquisition, hr executive, people operations]
+    title_terms: [hr executive, human resources officer, talent acquisition specialist, hr generalist, recruiter]
+  nursing:
+    requirement_terms: [nursing, clinical nursing, registered nurse, nurse]
+    title_terms: [registered nurse, staff nurse, clinical nurse]
+  teaching:
+    requirement_terms: [teaching, classroom teaching, teacher, lecturing]
+    title_terms: [teacher, lecturer, tutor]
+  logistics:
+    requirement_terms: [logistics, supply chain, procurement, warehousing, logistics coordinator, warehouse operations]
+    title_terms: [logistics coordinator, supply chain executive, procurement officer, warehouse supervisor]
+  administration:
+    requirement_terms: [office administration, administration, administrative support, administrative assistant, secretarial work]
+    title_terms: [administrative assistant, office administrator, executive assistant, office coordinator]
+  customer_service:
+    requirement_terms: [customer service, customer support, client service, call centre agent]
+    title_terms: [customer service representative, customer support executive, call centre agent, client service officer]
+  hospitality:
+    requirement_terms: [hospitality, hotel operations, front office operations, food and beverage, hotel receptionist]
+    title_terms: [front office executive, guest relations officer, food and beverage supervisor, hotel receptionist]
+  engineering:
+    requirement_terms: [mechanical engineering, electrical engineering, maintenance engineering, production engineering, mechanical engineer, electrical engineer, maintenance engineer]
+    title_terms: [mechanical engineer, electrical engineer, maintenance engineer, production engineer]
+
+education:
+  # Order for "at least" comparisons. "professional" and "other" are outside the order:
+  # a professional qualification is never converted into an academic level.
+  level_order: [school, vocational, certificate, diploma, higher_diploma, associate, bachelor, postgraduate_diploma, master, doctorate]
+  higher_level_satisfies: true
+  # Names read when the extractor gave no level. NVQ levels are kept at the broad type
+  # only; no academic equivalence is derived from an NVQ or professional qualification.
+  qualification_map:
+    gce ordinary level: school
+    gce o/l: school
+    gce advanced level: school
+    gce a/l: school
+    national certificate: certificate
+    nvq level 3: vocational
+    nvq level 4: vocational
+    nvq level 5: diploma
+    nvq level 6: higher_diploma
+    national diploma: diploma
+    higher national diploma: higher_diploma
+    hnd: higher_diploma
+    hnde: higher_diploma
+    bachelor of information technology: bachelor
+    bit: bachelor
+    bsc: bachelor
+    ba: bachelor
+    bba: bachelor
+    beng: bachelor
+    bcom: bachelor
+    llb: bachelor
+    postgraduate diploma: postgraduate_diploma
+    msc: master
+    ma: master
+    mba: master
+    meng: master
+    mphil: master
+    phd: doctorate
+  field_families:
+    computing: [computer science, software engineering, information technology, information systems, computer engineering, computing, cyber security, cybersecurity]
+    data_and_mathematics: [data science, statistics, mathematics, applied mathematics]
+    accounting_and_finance: [accounting, accounting and finance, finance, banking and finance, economics, commerce]
+    business: [business administration, business management, management, human resource management, human resources, secretarial studies, marketing, logistics and supply chain management, supply chain management, transport management]
+    engineering: [mechanical engineering, electrical engineering, mechatronics, civil engineering, engineering]
+    health: [nursing, nursing science, health sciences]
+    education: [education, early childhood education, english language]
+    hospitality: [hospitality management, hotel management, tourism management]
+    social_sciences: [psychology, mass communication]
+  implied_fields:
+    mba: business administration
+    bba: business administration
+    bit: information technology
+  generic_fields: [science, arts, technology, philosophy]
+  related_field_cues: [related field, related discipline, relevant field, similar field, related subject, relevant discipline]
+  equivalence_cues: [or equivalent, equivalent qualification]
+
+certifications:
+  status_policy:
+    completed: confirmed
+    expired: partial
+    in_progress: partial
+    training_course: related
+    workshop: related
+    participation: related
+    unknown: ambiguous
+  generic_words: [certification, certificate, certified, certifications, certificates, a, an, the, valid, current, active, professional, qualification, or, equivalent]
+
+languages:
+  level_order: [basic, limited_working, intermediate, upper_intermediate, professional_working, fluent, native]
+  level_terms:
+    a1: basic
+    a2: basic
+    b1: intermediate
+    b2: upper_intermediate
+    c1: fluent
+    c2: fluent
+    basic: basic
+    limited_working: limited_working
+    intermediate: intermediate
+    upper_intermediate: upper_intermediate
+    professional_working: professional_working
+    proficient: professional_working
+    fluent: fluent
+    bilingual: native
+    native: native
+  aliases:
+    sinhalese: sinhala
+    mandarin: chinese
+    farsi: persian
+    filipino: tagalog
+
+groups:
+  max_depth: 6
+
+stuffing:
+  max_occurrences_per_skill: 3
+  max_listed_skills_per_section: 40

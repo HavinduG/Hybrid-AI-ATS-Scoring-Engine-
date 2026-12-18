@@ -1,0 +1,157 @@
+{
+  "doc_id": "ocr-002",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/ocr-002.pdf",
+  "sha256": "9774aa85f4986e3343a696cc7aa2484654ebcc0da295c43c3863e9b2e821f434",
+  "format": "pdf",
+  "template": "ocr_low_res_100",
+  "split": "ocr",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "fin06",
+  "domain": "finance",
+  "categories": [
+    "ocr_low_resolution",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Bruno Jaramillo",
+    "Investment Operations Analyst",
+    "bruno.jaramillo@example.com  •  +44 20 7946 0745  •  Edinburgh, UK",
+    "linkedin.com/in/bruno-jaramillo-example",
+    "SUMMARY",
+    "Finance professional specialising in forecasting, financial modelling and management reporting.",
+    "EXPERIENCE",
+    "Investment Operations Analyst",
+    "Feb 2024 – Present",
+    "Oakhurst Manufacturing plc",
+    "Edinburgh, UK",
+    "• Analysed capex proposals using NPV, IRR and payback.",
+    "• Built a 3-statement model in Excel/VBA used for the annual budget of $420M.",
+    "• Led a reforecast that identified $3.1M of cost savings.",
+    "FP&A Manager",
+    "Feb 2020 – Sep 2024",
+    "Greyfield Capital Partners",
+    "New York, NY",
+    "• Prepared board packs and KPI dashboards for the CFO.",
+    "• Automated month-end variance reporting with Python and Power BI, saving 3 days.",
+    "EDUCATION",
+    "BSc Economics",
+    "2017 – 2020",
+    "University of Elmsworth",
+    "SKILLS",
+    "Financial modelling, SQL, Power BI, SAP S/4HANA, Python, IFRS, Excel/VBA",
+    "CERTIFICATIONS",
+    "• CFA Level II Candidate",
+    "• ACCA Affiliate",
+    "LANGUAGES",
+    "Polish (native), Turkish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Bruno Jaramillo"
+    },
+    {
+      "type": "email",
+      "value": "bruno.jaramillo@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0745"
+    },
+    {
+      "type": "job_title",
+      "value": "Investment Operations Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Oakhurst Manufacturing plc"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "FP&A Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Greyfield Capital Partners"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2020 – Sep 2024"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Economics"
+    },
+    {
+      "type": "institution",
+      "value": "University of Elmsworth"
+    },
+    {
+      "type": "skill",
+      "value": "Financial modelling"
+    },
+    {
+      "type": "skill",
+      "value": "SQL"
+    },
+    {
+      "type": "skill",
+      "value": "Power BI"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS"
+    },
+    {
+      "type": "skill",
+      "value": "Excel/VBA"
+    },
+    {
+      "type": "certification",
+      "value": "CFA Level II Candidate"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA Affiliate"
+    }
+  ],
+  "technical_terms": [
+    "Excel/VBA",
+    "SAP S/4HANA",
+    "NPV"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

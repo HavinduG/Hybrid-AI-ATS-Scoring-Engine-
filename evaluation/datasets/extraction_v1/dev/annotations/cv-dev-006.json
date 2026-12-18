@@ -1,0 +1,284 @@
+{
+ "doc_id": "cv-dev-006",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "marketing",
+ "level": "junior",
+ "difficult_cases": [
+  "career_gap",
+  "negated_skill",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "grouped",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Professional Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "Work Experience"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certifications"
+  },
+  {
+   "type": "projects",
+   "heading": "Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Mei Haddad",
+  "emails": [
+   "mei.haddad6@example.com"
+  ],
+  "phones": [
+   "+94 77 720 4901"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:mailchimp",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Mailchimp"
+   ]
+  },
+  {
+   "skill_id": "skill:adobe_photoshop",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Adobe Photoshop",
+    "Photoshop"
+   ]
+  },
+  {
+   "skill_id": "skill:content_marketing",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "negated"
+   ],
+   "forms": [
+    "cert",
+    "content marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Google Ads",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:google_analytics",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Google Analytics"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem solving"
+   ]
+  },
+  {
+   "skill_id": "skill:seo",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "SEO",
+    "search engine optimisation"
+   ]
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "social media marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  },
+  {
+   "skill_id": "skill:wordpress",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "WordPress"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:seo",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:google_analytics",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:seo",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:adobe_photoshop",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Marketing Coordinator",
+   "employer": "Brightside Media",
+   "start": {
+    "year": 2025,
+    "month": 1
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Marketing Coordinator",
+   "employer": "Coral Bay Brands (Pvt) Ltd",
+   "start": {
+    "year": 2022,
+    "month": 7
+   },
+   "end": {
+    "year": 2024,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 42,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Marketing",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Google Ads Search Certification",
+   "issuer": "Google",
+   "status": "completed"
+  },
+  {
+   "name": "HubSpot Content Marketing Certification",
+   "issuer": "HubSpot Academy",
+   "status": "completed"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Campus Event Portal"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 120.0,
+   "type": "count"
+  }
+ ],
+ "languages": [
+  {
+   "language": "German",
+   "level_text": "Fluent"
+  },
+  {
+   "language": "French",
+   "level_text": "Native"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

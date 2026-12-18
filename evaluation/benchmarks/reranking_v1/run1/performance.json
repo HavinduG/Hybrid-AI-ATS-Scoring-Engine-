@@ -1,0 +1,1602 @@
+{
+ "alone": [
+  {
+   "round": 1,
+   "import_ms": 9857.852299988735,
+   "load_cold_ms": 1843.610699987039,
+   "first_inference_ms": 18.64330004900694,
+   "warm_inference_ms": {
+    "median": 11.984250013483688,
+    "max": 15.411400003358722
+   },
+   "load_warm_ms": 170.20250001223758,
+   "machine": {
+    "mains_power": true,
+    "battery_percent": 82,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 6531,
+    "cpu_busy_percent_before": 4.7
+   },
+   "file_cache_dropped": true,
+   "pair_tokens": {
+    "min": 9,
+    "median": 15.0,
+    "p95": 20.0,
+    "max": 30
+   },
+   "batches": [
+    {
+     "pairs": 10,
+     "batch_size": 4,
+     "median_ms": 50.782600010279566,
+     "max_ms": 54.56360004609451,
+     "ms_per_pair": 5.078260001027957,
+     "pairs_per_second": 196.91784189812594,
+     "peak_mb": 522.6
+    },
+    {
+     "pairs": 10,
+     "batch_size": 8,
+     "median_ms": 51.03510001208633,
+     "max_ms": 103.740899998229,
+     "ms_per_pair": 5.103510001208633,
+     "pairs_per_second": 195.94357604142562,
+     "peak_mb": 526.8
+    },
+    {
+     "pairs": 10,
+     "batch_size": 16,
+     "median_ms": 39.710499986540526,
+     "max_ms": 42.09869995247573,
+     "ms_per_pair": 3.9710499986540526,
+     "pairs_per_second": 251.82256590547587,
+     "peak_mb": 530.9
+    },
+    {
+     "pairs": 10,
+     "batch_size": 32,
+     "median_ms": 39.85409997403622,
+     "max_ms": 60.5210000067018,
+     "ms_per_pair": 3.9854099974036217,
+     "pairs_per_second": 250.91521340375792,
+     "peak_mb": 530.9
+    },
+    {
+     "pairs": 20,
+     "batch_size": 4,
+     "median_ms": 93.5202999971807,
+     "max_ms": 105.14070000499487,
+     "ms_per_pair": 4.676014999859035,
+     "pairs_per_second": 213.85731226913225,
+     "peak_mb": 530.9
+    },
+    {
+     "pairs": 20,
+     "batch_size": 8,
+     "median_ms": 89.75119999377057,
+     "max_ms": 133.57369997538626,
+     "ms_per_pair": 4.4875599996885285,
+     "pairs_per_second": 222.83824618933403,
+     "peak_mb": 531.2
+    },
+    {
+     "pairs": 20,
+     "batch_size": 16,
+     "median_ms": 82.60829997016117,
+     "max_ms": 125.7431999547407,
+     "ms_per_pair": 4.1304149985080585,
+     "pairs_per_second": 242.10642280768607,
+     "peak_mb": 537.1
+    },
+    {
+     "pairs": 20,
+     "batch_size": 32,
+     "median_ms": 71.00480003282428,
+     "max_ms": 115.14180002268404,
+     "ms_per_pair": 3.550240001641214,
+     "pairs_per_second": 281.67109816173485,
+     "peak_mb": 543.3
+    },
+    {
+     "pairs": 50,
+     "batch_size": 4,
+     "median_ms": 257.7239000238478,
+     "max_ms": 315.4328999808058,
+     "ms_per_pair": 5.154478000476956,
+     "pairs_per_second": 194.0060661637255,
+     "peak_mb": 543.4
+    },
+    {
+     "pairs": 50,
+     "batch_size": 8,
+     "median_ms": 198.44269996974617,
+     "max_ms": 253.90220002736896,
+     "ms_per_pair": 3.9688539993949234,
+     "pairs_per_second": 251.96190138323462,
+     "peak_mb": 543.8
+    },
+    {
+     "pairs": 50,
+     "batch_size": 16,
+     "median_ms": 195.2570999856107,
+     "max_ms": 208.80629995372146,
+     "ms_per_pair": 3.905141999712214,
+     "pairs_per_second": 256.07263450949904,
+     "peak_mb": 545.7
+    },
+    {
+     "pairs": 50,
+     "batch_size": 32,
+     "median_ms": 198.19490000372753,
+     "max_ms": 218.0361000355333,
+     "ms_per_pair": 3.9638980000745505,
+     "pairs_per_second": 252.27692538536377,
+     "peak_mb": 554.7
+    },
+    {
+     "pairs": 100,
+     "batch_size": 4,
+     "median_ms": 517.5820999429561,
+     "max_ms": 722.4370000185445,
+     "ms_per_pair": 5.175820999429561,
+     "pairs_per_second": 193.20606336853848,
+     "peak_mb": 554.7
+    },
+    {
+     "pairs": 100,
+     "batch_size": 8,
+     "median_ms": 435.4835999547504,
+     "max_ms": 529.6551000210457,
+     "ms_per_pair": 4.354835999547504,
+     "pairs_per_second": 229.62977253423702,
+     "peak_mb": 554.7
+    },
+    {
+     "pairs": 100,
+     "batch_size": 16,
+     "median_ms": 440.69519999902695,
+     "max_ms": 501.90249999286607,
+     "ms_per_pair": 4.4069519999902695,
+     "pairs_per_second": 226.91420283275335,
+     "peak_mb": 554.8
+    },
+    {
+     "pairs": 100,
+     "batch_size": 32,
+     "median_ms": 367.78879998018965,
+     "max_ms": 380.4678999586031,
+     "ms_per_pair": 3.6778879998018965,
+     "pairs_per_second": 271.8951746366021,
+     "peak_mb": 554.9
+    },
+    {
+     "pairs": 250,
+     "batch_size": 4,
+     "median_ms": 1561.6105999797583,
+     "max_ms": 1754.4717999990098,
+     "ms_per_pair": 6.246442399919033,
+     "pairs_per_second": 160.09112643269745,
+     "peak_mb": 554.9
+    },
+    {
+     "pairs": 250,
+     "batch_size": 8,
+     "median_ms": 1136.4953000447713,
+     "max_ms": 1354.3301000026986,
+     "ms_per_pair": 4.545981200179085,
+     "pairs_per_second": 219.97451286437476,
+     "peak_mb": 555.0
+    },
+    {
+     "pairs": 250,
+     "batch_size": 16,
+     "median_ms": 974.7532999608666,
+     "max_ms": 1078.7490999791771,
+     "ms_per_pair": 3.8990131998434663,
+     "pairs_per_second": 256.4751512100926,
+     "peak_mb": 556.2
+    },
+    {
+     "pairs": 250,
+     "batch_size": 32,
+     "median_ms": 849.4634000235237,
+     "max_ms": 882.074500026647,
+     "ms_per_pair": 3.397853600094095,
+     "pairs_per_second": 294.3034390805736,
+     "peak_mb": 556.2
+    },
+    {
+     "pairs": 500,
+     "batch_size": 4,
+     "median_ms": 2855.792400019709,
+     "max_ms": 3219.1378999850713,
+     "ms_per_pair": 5.711584800039418,
+     "pairs_per_second": 175.08275461358792,
+     "peak_mb": 556.3
+    },
+    {
+     "pairs": 500,
+     "batch_size": 8,
+     "median_ms": 2382.5804000371136,
+     "max_ms": 2653.5627000266686,
+     "ms_per_pair": 4.765160800074227,
+     "pairs_per_second": 209.85650683276478,
+     "peak_mb": 556.3
+    },
+    {
+     "pairs": 500,
+     "batch_size": 16,
+     "median_ms": 2076.5636999858543,
+     "max_ms": 2229.2808999773115,
+     "ms_per_pair": 4.153127399971709,
+     "pairs_per_second": 240.78240412437432,
+     "peak_mb": 556.4
+    },
+    {
+     "pairs": 500,
+     "batch_size": 32,
+     "median_ms": 1751.5497999847867,
+     "max_ms": 1837.6537000294775,
+     "ms_per_pair": 3.5030995999695733,
+     "pairs_per_second": 285.4614810291679,
+     "peak_mb": 556.4
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 4,
+     "median_ms": 5583.502799971029,
+     "max_ms": 5799.272300035227,
+     "ms_per_pair": 5.583502799971029,
+     "pairs_per_second": 179.09904155599037,
+     "peak_mb": 556.5
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 8,
+     "median_ms": 4547.86220000824,
+     "max_ms": 4664.415299950633,
+     "ms_per_pair": 4.54786220000824,
+     "pairs_per_second": 219.8835312112553,
+     "peak_mb": 556.5
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 16,
+     "median_ms": 4116.577600012533,
+     "max_ms": 4139.936599996872,
+     "ms_per_pair": 4.116577600012533,
+     "pairs_per_second": 242.92023548808004,
+     "peak_mb": 557.2
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 32,
+     "median_ms": 3595.8881999831647,
+     "max_ms": 3645.455200050492,
+     "ms_per_pair": 3.5958881999831647,
+     "pairs_per_second": 278.09540908548877,
+     "peak_mb": 557.2
+    }
+   ],
+   "memory_mb": {
+    "start": {
+     "working_set": 53.3,
+     "peak": 53.3
+    },
+    "imported": {
+     "working_set": 395.2,
+     "peak": 395.2
+    },
+    "loaded": {
+     "working_set": 499.4,
+     "peak": 499.4
+    },
+    "end": {
+     "working_set": 557.2,
+     "peak": 557.2
+    }
+   },
+   "network_attempts": []
+  },
+  {
+   "round": 2,
+   "import_ms": 6364.240299968515,
+   "load_cold_ms": 1400.0685999635607,
+   "first_inference_ms": 15.357099997345358,
+   "warm_inference_ms": {
+    "median": 8.571450016461313,
+    "max": 12.413999997079372
+   },
+   "load_warm_ms": 141.30380004644394,
+   "machine": {
+    "mains_power": true,
+    "battery_percent": 85,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 6455,
+    "cpu_busy_percent_before": 2.3
+   },
+   "file_cache_dropped": true,
+   "pair_tokens": {
+    "min": 9,
+    "median": 15.0,
+    "p95": 20.0,
+    "max": 30
+   },
+   "batches": [
+    {
+     "pairs": 10,
+     "batch_size": 4,
+     "median_ms": 45.626899984199554,
+     "max_ms": 46.57439998118207,
+     "ms_per_pair": 4.562689998419955,
+     "pairs_per_second": 219.16895523173758,
+     "peak_mb": 522.4
+    },
+    {
+     "pairs": 10,
+     "batch_size": 8,
+     "median_ms": 40.7864999724552,
+     "max_ms": 42.0833999523893,
+     "ms_per_pair": 4.07864999724552,
+     "pairs_per_second": 245.1791648401655,
+     "peak_mb": 526.5
+    },
+    {
+     "pairs": 10,
+     "batch_size": 16,
+     "median_ms": 36.85489995405078,
+     "max_ms": 37.12759999325499,
+     "ms_per_pair": 3.685489995405078,
+     "pairs_per_second": 271.3343412264747,
+     "peak_mb": 530.6
+    },
+    {
+     "pairs": 10,
+     "batch_size": 32,
+     "median_ms": 33.576700021512806,
+     "max_ms": 36.35539999231696,
+     "ms_per_pair": 3.3576700021512806,
+     "pairs_per_second": 297.8255752826495,
+     "peak_mb": 530.6
+    },
+    {
+     "pairs": 20,
+     "batch_size": 4,
+     "median_ms": 84.66280001448467,
+     "max_ms": 86.22870000544935,
+     "ms_per_pair": 4.233140000724234,
+     "pairs_per_second": 236.2312609148087,
+     "peak_mb": 530.6
+    },
+    {
+     "pairs": 20,
+     "batch_size": 8,
+     "median_ms": 75.65850001992658,
+     "max_ms": 80.86180000100285,
+     "ms_per_pair": 3.782925000996329,
+     "pairs_per_second": 264.3457112516438,
+     "peak_mb": 531.0
+    },
+    {
+     "pairs": 20,
+     "batch_size": 16,
+     "median_ms": 68.28649999806657,
+     "max_ms": 74.83120000688359,
+     "ms_per_pair": 3.4143249999033287,
+     "pairs_per_second": 292.8836592967317,
+     "peak_mb": 536.9
+    },
+    {
+     "pairs": 20,
+     "batch_size": 32,
+     "median_ms": 55.00180000672117,
+     "max_ms": 59.677500044927,
+     "ms_per_pair": 2.7500900003360584,
+     "pairs_per_second": 363.6244631549516,
+     "peak_mb": 543.1
+    },
+    {
+     "pairs": 50,
+     "batch_size": 4,
+     "median_ms": 203.7438999977894,
+     "max_ms": 211.90569997997954,
+     "ms_per_pair": 4.074877999955788,
+     "pairs_per_second": 245.4061201368114,
+     "peak_mb": 543.1
+    },
+    {
+     "pairs": 50,
+     "batch_size": 8,
+     "median_ms": 173.26650000177324,
+     "max_ms": 182.94059997424483,
+     "ms_per_pair": 3.4653300000354648,
+     "pairs_per_second": 288.5728054730043,
+     "peak_mb": 543.6
+    },
+    {
+     "pairs": 50,
+     "batch_size": 16,
+     "median_ms": 155.87459999369457,
+     "max_ms": 174.78780000237748,
+     "ms_per_pair": 3.1174919998738915,
+     "pairs_per_second": 320.7706707957717,
+     "peak_mb": 544.9
+    },
+    {
+     "pairs": 50,
+     "batch_size": 32,
+     "median_ms": 158.57279999181628,
+     "max_ms": 172.7995999972336,
+     "ms_per_pair": 3.1714559998363256,
+     "pairs_per_second": 315.31258830379755,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 100,
+     "batch_size": 4,
+     "median_ms": 402.0794000243768,
+     "max_ms": 405.78370000002906,
+     "ms_per_pair": 4.020794000243768,
+     "pairs_per_second": 248.70709614553076,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 100,
+     "batch_size": 8,
+     "median_ms": 340.4514999710955,
+     "max_ms": 349.5361999957822,
+     "ms_per_pair": 3.4045149997109547,
+     "pairs_per_second": 293.72759411690083,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 100,
+     "batch_size": 16,
+     "median_ms": 308.8173000141978,
+     "max_ms": 316.5741999982856,
+     "ms_per_pair": 3.0881730001419783,
+     "pairs_per_second": 323.81605562707307,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 100,
+     "batch_size": 32,
+     "median_ms": 288.60460000578314,
+     "max_ms": 305.99720001919195,
+     "ms_per_pair": 2.8860460000578314,
+     "pairs_per_second": 346.49482370688537,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 250,
+     "batch_size": 4,
+     "median_ms": 1013.4414999629371,
+     "max_ms": 1025.4542999900877,
+     "ms_per_pair": 4.053765999851748,
+     "pairs_per_second": 246.68419440998107,
+     "peak_mb": 554.5
+    },
+    {
+     "pairs": 250,
+     "batch_size": 8,
+     "median_ms": 868.1241000303999,
+     "max_ms": 882.4305000016466,
+     "ms_per_pair": 3.4724964001215994,
+     "pairs_per_second": 287.9772603839077,
+     "peak_mb": 554.6
+    },
+    {
+     "pairs": 250,
+     "batch_size": 16,
+     "median_ms": 756.5471999696456,
+     "max_ms": 791.2026999983937,
+     "ms_per_pair": 3.0261887998785824,
+     "pairs_per_second": 330.44864882195134,
+     "peak_mb": 556.0
+    },
+    {
+     "pairs": 250,
+     "batch_size": 32,
+     "median_ms": 682.7689000056125,
+     "max_ms": 701.9618999911472,
+     "ms_per_pair": 2.73107560002245,
+     "pairs_per_second": 366.1561034750483,
+     "peak_mb": 556.0
+    },
+    {
+     "pairs": 500,
+     "batch_size": 4,
+     "median_ms": 2067.835699999705,
+     "max_ms": 2112.277999985963,
+     "ms_per_pair": 4.13567139999941,
+     "pairs_per_second": 241.7987077020052,
+     "peak_mb": 556.1
+    },
+    {
+     "pairs": 500,
+     "batch_size": 8,
+     "median_ms": 1782.9565000138246,
+     "max_ms": 1795.8103000419214,
+     "ms_per_pair": 3.565913000027649,
+     "pairs_per_second": 280.4330896441518,
+     "peak_mb": 556.1
+    },
+    {
+     "pairs": 500,
+     "batch_size": 16,
+     "median_ms": 1651.1763000162318,
+     "max_ms": 1901.9648000248708,
+     "ms_per_pair": 3.3023526000324637,
+     "pairs_per_second": 302.81442387168755,
+     "peak_mb": 556.2
+    },
+    {
+     "pairs": 500,
+     "batch_size": 32,
+     "median_ms": 1380.9657000238076,
+     "max_ms": 1454.3697999906726,
+     "ms_per_pair": 2.761931400047615,
+     "pairs_per_second": 362.06547345193303,
+     "peak_mb": 556.3
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 4,
+     "median_ms": 4144.565999973565,
+     "max_ms": 4437.702999974135,
+     "ms_per_pair": 4.144565999973565,
+     "pairs_per_second": 241.27978659439327,
+     "peak_mb": 556.3
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 8,
+     "median_ms": 3477.398600021843,
+     "max_ms": 3511.5936000365764,
+     "ms_per_pair": 3.477398600021843,
+     "pairs_per_second": 287.57128963982404,
+     "peak_mb": 556.3
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 16,
+     "median_ms": 3051.8885999917984,
+     "max_ms": 3064.9812999763526,
+     "ms_per_pair": 3.0518885999917984,
+     "pairs_per_second": 327.66595740181583,
+     "peak_mb": 556.3
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 32,
+     "median_ms": 2645.795900025405,
+     "max_ms": 2729.61799998302,
+     "ms_per_pair": 2.645795900025405,
+     "pairs_per_second": 377.95810326503187,
+     "peak_mb": 556.3
+    }
+   ],
+   "memory_mb": {
+    "start": {
+     "working_set": 52.1,
+     "peak": 52.7
+    },
+    "imported": {
+     "working_set": 395.7,
+     "peak": 395.7
+    },
+    "loaded": {
+     "working_set": 500.2,
+     "peak": 500.2
+    },
+    "end": {
+     "working_set": 555.4,
+     "peak": 556.3
+    }
+   },
+   "network_attempts": []
+  },
+  {
+   "round": 3,
+   "import_ms": 6615.197999984957,
+   "load_cold_ms": 1080.89270000346,
+   "first_inference_ms": 15.3448999626562,
+   "warm_inference_ms": {
+    "median": 9.489349991781637,
+    "max": 13.364800019189715
+   },
+   "load_warm_ms": 157.0376000017859,
+   "machine": {
+    "mains_power": true,
+    "battery_percent": 85,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 6381,
+    "cpu_busy_percent_before": 2.6
+   },
+   "file_cache_dropped": true,
+   "pair_tokens": {
+    "min": 9,
+    "median": 15.0,
+    "p95": 20.0,
+    "max": 30
+   },
+   "batches": [
+    {
+     "pairs": 10,
+     "batch_size": 4,
+     "median_ms": 44.213399989530444,
+     "max_ms": 48.23250003391877,
+     "ms_per_pair": 4.421339998953044,
+     "pairs_per_second": 226.17577481867397,
+     "peak_mb": 522.2
+    },
+    {
+     "pairs": 10,
+     "batch_size": 8,
+     "median_ms": 42.00369998579845,
+     "max_ms": 42.43289999430999,
+     "ms_per_pair": 4.200369998579845,
+     "pairs_per_second": 238.07426496668208,
+     "peak_mb": 526.3
+    },
+    {
+     "pairs": 10,
+     "batch_size": 16,
+     "median_ms": 31.75239998381585,
+     "max_ms": 36.97519999695942,
+     "ms_per_pair": 3.175239998381585,
+     "pairs_per_second": 314.936823833694,
+     "peak_mb": 530.4
+    },
+    {
+     "pairs": 10,
+     "batch_size": 32,
+     "median_ms": 35.048100049607456,
+     "max_ms": 38.76660001697019,
+     "ms_per_pair": 3.5048100049607456,
+     "pairs_per_second": 285.322171126135,
+     "peak_mb": 530.4
+    },
+    {
+     "pairs": 20,
+     "batch_size": 4,
+     "median_ms": 83.17440003156662,
+     "max_ms": 85.60960000613704,
+     "ms_per_pair": 4.158720001578331,
+     "pairs_per_second": 240.45860255570867,
+     "peak_mb": 530.4
+    },
+    {
+     "pairs": 20,
+     "batch_size": 8,
+     "median_ms": 74.97600000351667,
+     "max_ms": 80.9673999901861,
+     "ms_per_pair": 3.7488000001758337,
+     "pairs_per_second": 266.75202730289584,
+     "peak_mb": 530.7
+    },
+    {
+     "pairs": 20,
+     "batch_size": 16,
+     "median_ms": 75.5679999710992,
+     "max_ms": 76.51240000268444,
+     "ms_per_pair": 3.77839999855496,
+     "pairs_per_second": 264.6622910180096,
+     "peak_mb": 536.7
+    },
+    {
+     "pairs": 20,
+     "batch_size": 32,
+     "median_ms": 62.85159999970347,
+     "max_ms": 67.77279998641461,
+     "ms_per_pair": 3.1425799999851733,
+     "pairs_per_second": 318.2098785089697,
+     "peak_mb": 542.9
+    },
+    {
+     "pairs": 50,
+     "batch_size": 4,
+     "median_ms": 204.15270002558827,
+     "max_ms": 223.60610001487657,
+     "ms_per_pair": 4.0830540005117655,
+     "pairs_per_second": 244.91471331867302,
+     "peak_mb": 543.0
+    },
+    {
+     "pairs": 50,
+     "batch_size": 8,
+     "median_ms": 178.80400002468377,
+     "max_ms": 180.94330001622438,
+     "ms_per_pair": 3.5760800004936755,
+     "pairs_per_second": 279.63580229244053,
+     "peak_mb": 543.4
+    },
+    {
+     "pairs": 50,
+     "batch_size": 16,
+     "median_ms": 160.51299998071045,
+     "max_ms": 185.7507000095211,
+     "ms_per_pair": 3.210259999614209,
+     "pairs_per_second": 311.50124915744345,
+     "peak_mb": 544.4
+    },
+    {
+     "pairs": 50,
+     "batch_size": 32,
+     "median_ms": 155.17419995740056,
+     "max_ms": 176.04369996115565,
+     "ms_per_pair": 3.103483999148011,
+     "pairs_per_second": 322.2185132175731,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 100,
+     "batch_size": 4,
+     "median_ms": 400.97509999759495,
+     "max_ms": 417.7837999886833,
+     "ms_per_pair": 4.0097509999759495,
+     "pairs_per_second": 249.39204454491014,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 100,
+     "batch_size": 8,
+     "median_ms": 334.407199989073,
+     "max_ms": 353.56639995006844,
+     "ms_per_pair": 3.34407199989073,
+     "pairs_per_second": 299.03662362313844,
+     "peak_mb": 554.4
+    },
+    {
+     "pairs": 100,
+     "batch_size": 16,
+     "median_ms": 288.6325999861583,
+     "max_ms": 301.2608999852091,
+     "ms_per_pair": 2.886325999861583,
+     "pairs_per_second": 346.461210565943,
+     "peak_mb": 554.5
+    },
+    {
+     "pairs": 100,
+     "batch_size": 32,
+     "median_ms": 292.2907999600284,
+     "max_ms": 297.3264000029303,
+     "ms_per_pair": 2.922907999600284,
+     "pairs_per_second": 342.12503443035257,
+     "peak_mb": 554.5
+    },
+    {
+     "pairs": 250,
+     "batch_size": 4,
+     "median_ms": 1033.953099977225,
+     "max_ms": 1043.5184999951161,
+     "ms_per_pair": 4.1358123999089,
+     "pairs_per_second": 241.79046419562624,
+     "peak_mb": 554.6
+    },
+    {
+     "pairs": 250,
+     "batch_size": 8,
+     "median_ms": 864.4528000149876,
+     "max_ms": 900.2452999702655,
+     "ms_per_pair": 3.4578112000599504,
+     "pairs_per_second": 289.2002894729077,
+     "peak_mb": 554.7
+    },
+    {
+     "pairs": 250,
+     "batch_size": 16,
+     "median_ms": 767.726699996274,
+     "max_ms": 802.9238000162877,
+     "ms_per_pair": 3.070906799985096,
+     "pairs_per_second": 325.6367142125099,
+     "peak_mb": 555.8
+    },
+    {
+     "pairs": 250,
+     "batch_size": 32,
+     "median_ms": 690.3464000206441,
+     "max_ms": 705.0613000174053,
+     "ms_per_pair": 2.7613856000825763,
+     "pairs_per_second": 362.1370372794354,
+     "peak_mb": 555.9
+    },
+    {
+     "pairs": 500,
+     "batch_size": 4,
+     "median_ms": 2073.7308000097983,
+     "max_ms": 2114.627600007225,
+     "ms_per_pair": 4.1474616000195965,
+     "pairs_per_second": 241.11133421832648,
+     "peak_mb": 555.9
+    },
+    {
+     "pairs": 500,
+     "batch_size": 8,
+     "median_ms": 1824.8905999935232,
+     "max_ms": 2700.0807999866083,
+     "ms_per_pair": 3.6497811999870464,
+     "pairs_per_second": 273.9890270692252,
+     "peak_mb": 556.0
+    },
+    {
+     "pairs": 500,
+     "batch_size": 16,
+     "median_ms": 2100.6483999663033,
+     "max_ms": 2668.186200025957,
+     "ms_per_pair": 4.2012967999326065,
+     "pairs_per_second": 238.02174605137182,
+     "peak_mb": 556.1
+    },
+    {
+     "pairs": 500,
+     "batch_size": 32,
+     "median_ms": 1615.6004999647848,
+     "max_ms": 2295.7123999949545,
+     "ms_per_pair": 3.2312009999295697,
+     "pairs_per_second": 309.48244941178126,
+     "peak_mb": 556.2
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 4,
+     "median_ms": 4191.274499986321,
+     "max_ms": 4330.21710003959,
+     "ms_per_pair": 4.191274499986321,
+     "pairs_per_second": 238.5909107130215,
+     "peak_mb": 556.2
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 8,
+     "median_ms": 5428.6374999792315,
+     "max_ms": 5545.997200009879,
+     "ms_per_pair": 5.4286374999792315,
+     "pairs_per_second": 184.20828430777073,
+     "peak_mb": 556.2
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 16,
+     "median_ms": 3125.850900018122,
+     "max_ms": 3227.779400011059,
+     "ms_per_pair": 3.125850900018122,
+     "pairs_per_second": 319.9128915567286,
+     "peak_mb": 556.2
+    },
+    {
+     "pairs": 1000,
+     "batch_size": 32,
+     "median_ms": 2635.252900014166,
+     "max_ms": 2722.3590000066906,
+     "ms_per_pair": 2.635252900014166,
+     "pairs_per_second": 379.4702208636691,
+     "peak_mb": 556.2
+    }
+   ],
+   "memory_mb": {
+    "start": {
+     "working_set": 52.1,
+     "peak": 53.2
+    },
+    "imported": {
+     "working_set": 395.5,
+     "peak": 395.5
+    },
+    "loaded": {
+     "working_set": 499.5,
+     "peak": 499.5
+    },
+    "end": {
+     "working_set": 555.0,
+     "peak": 556.2
+    }
+   },
+   "network_attempts": []
+  }
+ ],
+ "together": [
+  {
+   "round": 1,
+   "import_ms": 10262.491000001319,
+   "load_minilm_ms": 2268.0953000090085,
+   "load_cross_encoder_ms": 1818.2302999775857,
+   "first_small_request_ms": 471.98510001180694,
+   "cold_start_ms": 14820.80169999972,
+   "machine": {
+    "mains_power": true,
+    "battery_percent": 84,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 6631,
+    "cpu_busy_percent_before": 3.1
+   },
+   "latency": {
+    "small": {
+     "0": {
+      "embed_evidence": 65.93370001064613,
+      "embed_requirements": 23.283000045921654,
+      "retrieve": 0.47209998592734337,
+      "prepare_pairs": 0.001900014467537403,
+      "cross_encoder": 0.000400003045797348,
+      "final_rank": 0.01869996776804328,
+      "total": 90.24449996650219,
+      "pairs": 0,
+      "max_total": 92.24240004550666
+     },
+     "5": {
+      "embed_evidence": 66.02900003781542,
+      "embed_requirements": 22.899199975654483,
+      "retrieve": 0.45680004404857755,
+      "prepare_pairs": 4.691800044383854,
+      "cross_encoder": 191.88369996845722,
+      "final_rank": 0.5951999919489026,
+      "total": 293.5951999970712,
+      "pairs": 50,
+      "max_total": 354.0878999629058
+     },
+     "10": {
+      "embed_evidence": 70.62070001848042,
+      "embed_requirements": 29.398400045465678,
+      "retrieve": 0.6080000312067568,
+      "prepare_pairs": 6.1178000178188086,
+      "cross_encoder": 398.05670001078397,
+      "final_rank": 1.1434000334702432,
+      "total": 515.1936000329442,
+      "pairs": 100,
+      "max_total": 531.9072999991477
+     },
+     "20": {
+      "embed_evidence": 78.91459995880723,
+      "embed_requirements": 34.75829999661073,
+      "retrieve": 1.141799963079393,
+      "prepare_pairs": 9.85570001648739,
+      "cross_encoder": 797.8343999711797,
+      "final_rank": 2.1037000115029514,
+      "total": 894.8534000082873,
+      "pairs": 200,
+      "max_total": 1075.2289000083692
+     }
+    },
+    "medium": {
+     "0": {
+      "embed_evidence": 188.52179998066276,
+      "embed_requirements": 51.41799995908514,
+      "retrieve": 2.1455000387504697,
+      "prepare_pairs": 0.0031999661587178707,
+      "cross_encoder": 0.000500003807246685,
+      "final_rank": 0.04220003029331565,
+      "total": 266.5655999444425,
+      "pairs": 0,
+      "max_total": 298.6061999690719
+     },
+     "5": {
+      "embed_evidence": 164.16390001541004,
+      "embed_requirements": 52.4536999873817,
+      "retrieve": 1.9225000287406147,
+      "prepare_pairs": 10.208600026089698,
+      "cross_encoder": 491.6387999546714,
+      "final_rank": 1.4327999670058489,
+      "total": 745.0074999942444,
+      "pairs": 125,
+      "max_total": 798.0153999524191
+     },
+     "10": {
+      "embed_evidence": 159.3342000269331,
+      "embed_requirements": 50.639100023545325,
+      "retrieve": 2.1861999994143844,
+      "prepare_pairs": 12.679799983743578,
+      "cross_encoder": 888.487099960912,
+      "final_rank": 2.661600010469556,
+      "total": 1163.757300004363,
+      "pairs": 250,
+      "max_total": 1319.6827999781817
+     },
+     "20": {
+      "embed_evidence": 196.8815000145696,
+      "embed_requirements": 49.55909994896501,
+      "retrieve": 2.679700031876564,
+      "prepare_pairs": 17.28590001584962,
+      "cross_encoder": 1979.9283999600448,
+      "final_rank": 10.579699999652803,
+      "total": 2264.3935999949463,
+      "pairs": 500,
+      "max_total": 2330.5587000213563
+     }
+    },
+    "large": {
+     "0": {
+      "embed_evidence": 346.5252000023611,
+      "embed_requirements": 92.96880004694685,
+      "retrieve": 7.658699993044138,
+      "prepare_pairs": 0.008300004992634058,
+      "cross_encoder": 0.000600004568696022,
+      "final_rank": 0.08209998486563563,
+      "total": 459.6368000493385,
+      "pairs": 0,
+      "max_total": 487.1020999853499
+     },
+     "5": {
+      "embed_evidence": 335.7759999926202,
+      "embed_requirements": 91.24610002618283,
+      "retrieve": 9.597999975085258,
+      "prepare_pairs": 27.3964999942109,
+      "cross_encoder": 982.8470000065863,
+      "final_rank": 2.7609000098891556,
+      "total": 1450.479399994947,
+      "pairs": 250,
+      "max_total": 1533.339299960062
+     },
+     "10": {
+      "embed_evidence": 328.2707000034861,
+      "embed_requirements": 89.85140000004321,
+      "retrieve": 7.067099970299751,
+      "prepare_pairs": 23.868999967817217,
+      "cross_encoder": 1956.7355000181124,
+      "final_rank": 5.926100013311952,
+      "total": 2419.9299999745563,
+      "pairs": 500,
+      "max_total": 2524.8139000032097
+     },
+     "20": {
+      "embed_evidence": 345.4843999934383,
+      "embed_requirements": 132.2721000178717,
+      "retrieve": 8.335699967574328,
+      "prepare_pairs": 40.640999970491976,
+      "cross_encoder": 3991.9600999564864,
+      "final_rank": 10.032600024715066,
+      "total": 4584.665400034282,
+      "pairs": 1000,
+      "max_total": 4810.4449000093155
+     }
+    }
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 52.9,
+     "peak": 53.3
+    },
+    "imported": {
+     "working_set": 395.9,
+     "peak": 395.9
+    },
+    "minilm_loaded": {
+     "working_set": 504.8,
+     "peak": 504.8
+    },
+    "minilm_used": {
+     "working_set": 519.7,
+     "peak": 519.7
+    },
+    "both_loaded": {
+     "working_set": 613.2,
+     "peak": 613.3
+    },
+    "after_small_0": {
+     "working_set": 624.8,
+     "peak": 624.8
+    },
+    "after_small_5": {
+     "working_set": 627.8,
+     "peak": 627.8
+    },
+    "after_small_10": {
+     "working_set": 629.1,
+     "peak": 629.1
+    },
+    "after_small_20": {
+     "working_set": 629.8,
+     "peak": 629.8
+    },
+    "after_medium_0": {
+     "working_set": 623.6,
+     "peak": 630.3
+    },
+    "after_medium_5": {
+     "working_set": 631.1,
+     "peak": 632.2
+    },
+    "after_medium_10": {
+     "working_set": 635.1,
+     "peak": 635.1
+    },
+    "after_medium_20": {
+     "working_set": 637.9,
+     "peak": 637.9
+    },
+    "after_large_0": {
+     "working_set": 638.6,
+     "peak": 638.6
+    },
+    "after_large_5": {
+     "working_set": 637.4,
+     "peak": 638.7
+    },
+    "after_large_10": {
+     "working_set": 635.6,
+     "peak": 638.7
+    },
+    "after_large_20": {
+     "working_set": 631.4,
+     "peak": 638.7
+    },
+    "end": {
+     "working_set": 631.4,
+     "peak": 638.7
+    }
+   },
+   "network_attempts": []
+  },
+  {
+   "round": 2,
+   "import_ms": 8241.002800001297,
+   "load_minilm_ms": 2376.986699993722,
+   "load_cross_encoder_ms": 1817.2249000053853,
+   "first_small_request_ms": 686.8600000161678,
+   "cold_start_ms": 13122.074400016572,
+   "machine": {
+    "mains_power": true,
+    "battery_percent": 84,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 6316,
+    "cpu_busy_percent_before": 1.4
+   },
+   "latency": {
+    "small": {
+     "0": {
+      "embed_evidence": 103.34760003024712,
+      "embed_requirements": 30.10450000874698,
+      "retrieve": 0.6005999748595059,
+      "prepare_pairs": 0.002100015990436077,
+      "cross_encoder": 0.000500003807246685,
+      "final_rank": 0.020299979951232672,
+      "total": 155.59520001988858,
+      "pairs": 0,
+      "max_total": 201.17760001448914
+     },
+     "5": {
+      "embed_evidence": 101.48740001022816,
+      "embed_requirements": 35.78059998108074,
+      "retrieve": 0.46850001672282815,
+      "prepare_pairs": 5.873899965081364,
+      "cross_encoder": 262.34080002177507,
+      "final_rank": 0.6676999619230628,
+      "total": 389.1897000139579,
+      "pairs": 50,
+      "max_total": 460.15510003780946
+     },
+     "10": {
+      "embed_evidence": 65.55679999291897,
+      "embed_requirements": 21.76620002137497,
+      "retrieve": 0.48420001985505223,
+      "prepare_pairs": 6.118600023910403,
+      "cross_encoder": 437.00429995078593,
+      "final_rank": 1.0234000510536134,
+      "total": 532.1277000475675,
+      "pairs": 100,
+      "max_total": 616.500600008294
+     },
+     "20": {
+      "embed_evidence": 55.43099995702505,
+      "embed_requirements": 19.940199970733374,
+      "retrieve": 0.6182999932207167,
+      "prepare_pairs": 5.983599985484034,
+      "cross_encoder": 573.4097000095062,
+      "final_rank": 1.4438999933190644,
+      "total": 673.6309999832883,
+      "pairs": 200,
+      "max_total": 913.2905000005849
+     }
+    },
+    "medium": {
+     "0": {
+      "embed_evidence": 144.52449994860217,
+      "embed_requirements": 46.74280004110187,
+      "retrieve": 1.8548999796621501,
+      "prepare_pairs": 0.002900022082030773,
+      "cross_encoder": 0.000500003807246685,
+      "final_rank": 0.03709999145939946,
+      "total": 194.15110000409186,
+      "pairs": 0,
+      "max_total": 199.3642000015825
+     },
+     "5": {
+      "embed_evidence": 155.72550002252683,
+      "embed_requirements": 47.795599966775626,
+      "retrieve": 1.5210999990813434,
+      "prepare_pairs": 7.846500026062131,
+      "cross_encoder": 450.5343000055291,
+      "final_rank": 1.1680999887175858,
+      "total": 658.3719999762252,
+      "pairs": 125,
+      "max_total": 896.8193000182509
+     },
+     "10": {
+      "embed_evidence": 153.04129995638505,
+      "embed_requirements": 50.188399967737496,
+      "retrieve": 2.0150000345893204,
+      "prepare_pairs": 11.68240001425147,
+      "cross_encoder": 878.0157000292093,
+      "final_rank": 2.0596000249497592,
+      "total": 1108.3187999902293,
+      "pairs": 250,
+      "max_total": 1147.769800038077
+     },
+     "20": {
+      "embed_evidence": 149.14210001006722,
+      "embed_requirements": 42.72799997124821,
+      "retrieve": 1.9022999913431704,
+      "prepare_pairs": 17.042299965396523,
+      "cross_encoder": 1498.4493000083603,
+      "final_rank": 4.279299988411367,
+      "total": 1728.0112999724224,
+      "pairs": 500,
+      "max_total": 2032.2252999758348
+     }
+    },
+    "large": {
+     "0": {
+      "embed_evidence": 244.42760000238195,
+      "embed_requirements": 78.52039998397231,
+      "retrieve": 5.072199972346425,
+      "prepare_pairs": 0.004299974534660578,
+      "cross_encoder": 0.000300002284348011,
+      "final_rank": 0.06470002699643373,
+      "total": 331.2799999839626,
+      "pairs": 0,
+      "max_total": 344.1611000453122
+     },
+     "5": {
+      "embed_evidence": 244.39889995846897,
+      "embed_requirements": 76.73050003359094,
+      "retrieve": 5.922999989707023,
+      "prepare_pairs": 15.049000037834048,
+      "cross_encoder": 796.2507999618538,
+      "final_rank": 1.748099981341511,
+      "total": 1151.2510000029579,
+      "pairs": 250,
+      "max_total": 1272.3964999895543
+     },
+     "10": {
+      "embed_evidence": 254.79859998449683,
+      "embed_requirements": 82.62850000755861,
+      "retrieve": 6.383400002960116,
+      "prepare_pairs": 22.21680001821369,
+      "cross_encoder": 1623.800500005018,
+      "final_rank": 4.04179998440668,
+      "total": 2043.095099972561,
+      "pairs": 500,
+      "max_total": 2112.605699978303
+     },
+     "20": {
+      "embed_evidence": 250.08809997234493,
+      "embed_requirements": 79.30990000022575,
+      "retrieve": 6.8375999690033495,
+      "prepare_pairs": 34.20019999612123,
+      "cross_encoder": 3020.2863999875262,
+      "final_rank": 7.56960001308471,
+      "total": 3394.3116000154987,
+      "pairs": 1000,
+      "max_total": 3451.537999964785
+     }
+    }
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 53.2,
+     "peak": 53.2
+    },
+    "imported": {
+     "working_set": 395.1,
+     "peak": 395.1
+    },
+    "minilm_loaded": {
+     "working_set": 504.3,
+     "peak": 504.3
+    },
+    "minilm_used": {
+     "working_set": 519.3,
+     "peak": 519.3
+    },
+    "both_loaded": {
+     "working_set": 612.7,
+     "peak": 612.8
+    },
+    "after_small_0": {
+     "working_set": 624.3,
+     "peak": 624.3
+    },
+    "after_small_5": {
+     "working_set": 627.4,
+     "peak": 627.4
+    },
+    "after_small_10": {
+     "working_set": 628.7,
+     "peak": 628.7
+    },
+    "after_small_20": {
+     "working_set": 629.3,
+     "peak": 629.3
+    },
+    "after_medium_0": {
+     "working_set": 630.1,
+     "peak": 630.1
+    },
+    "after_medium_5": {
+     "working_set": 631.5,
+     "peak": 631.5
+    },
+    "after_medium_10": {
+     "working_set": 635.0,
+     "peak": 635.0
+    },
+    "after_medium_20": {
+     "working_set": 638.5,
+     "peak": 638.5
+    },
+    "after_large_0": {
+     "working_set": 639.2,
+     "peak": 639.2
+    },
+    "after_large_5": {
+     "working_set": 637.0,
+     "peak": 639.2
+    },
+    "after_large_10": {
+     "working_set": 637.4,
+     "peak": 639.2
+    },
+    "after_large_20": {
+     "working_set": 638.5,
+     "peak": 639.2
+    },
+    "end": {
+     "working_set": 638.5,
+     "peak": 639.2
+    }
+   },
+   "network_attempts": []
+  },
+  {
+   "round": 3,
+   "import_ms": 6437.761000008322,
+   "load_minilm_ms": 2085.7985999900848,
+   "load_cross_encoder_ms": 1750.9874000097625,
+   "first_small_request_ms": 390.63109998824075,
+   "cold_start_ms": 10665.17809999641,
+   "machine": {
+    "mains_power": true,
+    "battery_percent": 86,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+    "ram_total_mb": 16163,
+    "ram_free_mb": 6352,
+    "cpu_busy_percent_before": 7.4
+   },
+   "latency": {
+    "small": {
+     "0": {
+      "embed_evidence": 47.78520000400022,
+      "embed_requirements": 19.835099985357374,
+      "retrieve": 0.45579997822642326,
+      "prepare_pairs": 0.0015999539755284786,
+      "cross_encoder": 0.000400003045797348,
+      "final_rank": 0.015400000847876072,
+      "total": 69.13449999410659,
+      "pairs": 0,
+      "max_total": 75.70260000647977
+     },
+     "5": {
+      "embed_evidence": 58.14310000278056,
+      "embed_requirements": 21.71579998685047,
+      "retrieve": 0.43340004049241543,
+      "prepare_pairs": 3.320800024084747,
+      "cross_encoder": 157.11540001211688,
+      "final_rank": 0.5313000292517245,
+      "total": 237.6622000010684,
+      "pairs": 50,
+      "max_total": 251.44909997470677
+     },
+     "10": {
+      "embed_evidence": 57.79620003886521,
+      "embed_requirements": 19.805200048722327,
+      "retrieve": 0.43869996443390846,
+      "prepare_pairs": 4.737599985674024,
+      "cross_encoder": 291.98719997657463,
+      "final_rank": 0.9621000499464571,
+      "total": 378.42249998357147,
+      "pairs": 100,
+      "max_total": 389.11869999719784
+     },
+     "20": {
+      "embed_evidence": 57.38890002248809,
+      "embed_requirements": 20.581400021910667,
+      "retrieve": 0.7182999979704618,
+      "prepare_pairs": 7.005800027400255,
+      "cross_encoder": 559.1153000132181,
+      "final_rank": 1.736600010190159,
+      "total": 655.7245999574661,
+      "pairs": 200,
+      "max_total": 937.3360999743454
+     }
+    },
+    "medium": {
+     "0": {
+      "embed_evidence": 127.57130002137274,
+      "embed_requirements": 44.013199978508055,
+      "retrieve": 1.6064000083133578,
+      "prepare_pairs": 0.002700020559132099,
+      "cross_encoder": 0.000400003045797348,
+      "final_rank": 0.022899999748915434,
+      "total": 170.98489997442812,
+      "pairs": 0,
+      "max_total": 205.39929997175932
+     },
+     "5": {
+      "embed_evidence": 133.07039998471737,
+      "embed_requirements": 43.72270003659651,
+      "retrieve": 1.6336999833583832,
+      "prepare_pairs": 7.7346000471152365,
+      "cross_encoder": 367.79699998442084,
+      "final_rank": 1.1879000230692327,
+      "total": 552.9230000101961,
+      "pairs": 125,
+      "max_total": 589.3173999502324
+     },
+     "10": {
+      "embed_evidence": 130.90920000104234,
+      "embed_requirements": 41.827799985185266,
+      "retrieve": 1.6681000124663115,
+      "prepare_pairs": 11.274799995590001,
+      "cross_encoder": 741.5014999569394,
+      "final_rank": 2.1173999994061887,
+      "total": 931.5119999810122,
+      "pairs": 250,
+      "max_total": 961.8244000012055
+     },
+     "20": {
+      "embed_evidence": 137.21979997353628,
+      "embed_requirements": 45.4543000087142,
+      "retrieve": 2.121299970895052,
+      "prepare_pairs": 17.041800019796938,
+      "cross_encoder": 1424.0827999892645,
+      "final_rank": 4.042099986691028,
+      "total": 1625.1024000230245,
+      "pairs": 500,
+      "max_total": 1648.4366999939084
+     }
+    },
+    "large": {
+     "0": {
+      "embed_evidence": 235.6706999707967,
+      "embed_requirements": 79.80399997904897,
+      "retrieve": 6.114400050137192,
+      "prepare_pairs": 0.004699977580457926,
+      "cross_encoder": 0.000300002284348011,
+      "final_rank": 0.06659998325631022,
+      "total": 321.6793999890797,
+      "pairs": 0,
+      "max_total": 340.14440001919866
+     },
+     "5": {
+      "embed_evidence": 243.78449999494478,
+      "embed_requirements": 75.86550002451986,
+      "retrieve": 5.337200011126697,
+      "prepare_pairs": 15.252600016538054,
+      "cross_encoder": 790.561500005424,
+      "final_rank": 1.7686000210233033,
+      "total": 1132.297899981495,
+      "pairs": 250,
+      "max_total": 1145.2978999586776
+     },
+     "10": {
+      "embed_evidence": 259.9123999825679,
+      "embed_requirements": 77.87439995445311,
+      "retrieve": 5.2560000331141055,
+      "prepare_pairs": 22.577100025955588,
+      "cross_encoder": 1517.027500027325,
+      "final_rank": 4.326700000092387,
+      "total": 1888.0911000305787,
+      "pairs": 500,
+      "max_total": 1929.567999963183
+     },
+     "20": {
+      "embed_evidence": 247.35339998733252,
+      "embed_requirements": 82.07770000444725,
+      "retrieve": 6.06869999319315,
+      "prepare_pairs": 34.27679999731481,
+      "cross_encoder": 3048.158199992031,
+      "final_rank": 7.9341999953612685,
+      "total": 3430.9612999786623,
+      "pairs": 1000,
+      "max_total": 3539.193400007207
+     }
+    }
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 52.0,
+     "peak": 53.0
+    },
+    "imported": {
+     "working_set": 396.2,
+     "peak": 396.2
+    },
+    "minilm_loaded": {
+     "working_set": 504.8,
+     "peak": 504.8
+    },
+    "minilm_used": {
+     "working_set": 519.8,
+     "peak": 519.8
+    },
+    "both_loaded": {
+     "working_set": 613.3,
+     "peak": 613.3
+    },
+    "after_small_0": {
+     "working_set": 625.5,
+     "peak": 625.5
+    },
+    "after_small_5": {
+     "working_set": 628.7,
+     "peak": 628.7
+    },
+    "after_small_10": {
+     "working_set": 629.9,
+     "peak": 629.9
+    },
+    "after_small_20": {
+     "working_set": 630.5,
+     "peak": 630.5
+    },
+    "after_medium_0": {
+     "working_set": 631.2,
+     "peak": 631.2
+    },
+    "after_medium_5": {
+     "working_set": 634.0,
+     "peak": 634.0
+    },
+    "after_medium_10": {
+     "working_set": 637.0,
+     "peak": 637.0
+    },
+    "after_medium_20": {
+     "working_set": 638.7,
+     "peak": 638.7
+    },
+    "after_large_0": {
+     "working_set": 639.4,
+     "peak": 639.4
+    },
+    "after_large_5": {
+     "working_set": 638.0,
+     "peak": 639.6
+    },
+    "after_large_10": {
+     "working_set": 638.6,
+     "peak": 639.6
+    },
+    "after_large_20": {
+     "working_set": 639.8,
+     "peak": 639.9
+    },
+    "end": {
+     "working_set": 639.8,
+     "peak": 639.9
+    }
+   },
+   "network_attempts": []
+  }
+ ]
+}

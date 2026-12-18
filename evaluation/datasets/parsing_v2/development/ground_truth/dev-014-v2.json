@@ -1,0 +1,166 @@
+{
+  "doc_id": "dev-014-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-014-v2.pdf",
+  "sha256": "dc11422aad23a5605e6354e23ab75e83fcc48f493631a1bf23ee10961de01650",
+  "format": "pdf",
+  "template": "rl_multipage_running",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "dev-014",
+  "candidate_id": "sales02",
+  "domain": "sales",
+  "categories": [
+    "clean",
+    "header_footer",
+    "multi_page",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Nadia Haddad – Curriculum Vitae",
+    "Nadia Haddad",
+    "Regional Sales Manager",
+    "nadia.haddad@example.net  •  +44 20 7946 0929  •  Birmingham, UK",
+    "linkedin.com/in/nadia-haddad-example",
+    "SUMMARY",
+    "Quota-carrying sales professional with a record of building enterprise pipelines and closing multi-year deals.",
+    "EXPERIENCE",
+    "Regional Sales Manager",
+    "Apr 2023 – Present",
+    "Brightway Logistics",
+    "Birmingham, UK",
+    "• Ran quarterly business reviews with C-level stakeholders.",
+    "• Grew regional revenue 35% year over year across 3 territories.",
+    "• Mentored 4 junior representatives on discovery and objection handling.",
+    "Account Executive",
+    "Sep 2019 – Oct 2023",
+    "Pellucid Packaging Group",
+    "Phoenix, AZ",
+    "• Built a pipeline of 60 enterprise accounts using Salesforce and LinkedIn Sales Navigator.",
+    "• Closed $2.4M in new annual recurring revenue, 128% of quota.",
+    "Page 1 of 2",
+    "Nadia Haddad – Curriculum Vitae",
+    "EDUCATION",
+    "BA Business Studies",
+    "2016 – 2019",
+    "University of Harrowgate",
+    "SKILLS",
+    "Account planning, HubSpot CRM, Pipeline forecasting, Negotiation, Cold outreach, Contract management, Salesforce",
+    "CERTIFICATIONS",
+    "• Certified Inside Sales Professional",
+    "• Salesforce Administrator",
+    "LANGUAGES",
+    "English (native), Japanese (N3)",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Nadia Haddad"
+    },
+    {
+      "type": "email",
+      "value": "nadia.haddad@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0929"
+    },
+    {
+      "type": "job_title",
+      "value": "Regional Sales Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Brightway Logistics"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Account Executive"
+    },
+    {
+      "type": "organisation",
+      "value": "Pellucid Packaging Group"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2019 – Oct 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA Business Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Harrowgate"
+    },
+    {
+      "type": "skill",
+      "value": "Account planning"
+    },
+    {
+      "type": "skill",
+      "value": "HubSpot CRM"
+    },
+    {
+      "type": "skill",
+      "value": "Pipeline forecasting"
+    },
+    {
+      "type": "skill",
+      "value": "Negotiation"
+    },
+    {
+      "type": "skill",
+      "value": "Cold outreach"
+    },
+    {
+      "type": "skill",
+      "value": "Contract management"
+    },
+    {
+      "type": "skill",
+      "value": "Salesforce"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Inside Sales Professional"
+    },
+    {
+      "type": "certification",
+      "value": "Salesforce Administrator"
+    }
+  ],
+  "technical_terms": [
+    "Salesforce"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/nadia-haddad-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

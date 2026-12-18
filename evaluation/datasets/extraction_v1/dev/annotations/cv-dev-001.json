@@ -1,0 +1,282 @@
+{
+ "doc_id": "cv-dev-001",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "data",
+ "level": "junior",
+ "difficult_cases": [
+  "internship",
+  "learning_skill",
+  "sri_lankan_qualification"
+ ],
+ "layout": "two_line",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Professional Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "Professional Experience"
+  },
+  {
+   "type": "internships",
+   "heading": "Internships"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "certifications",
+   "heading": "Licenses & Certifications"
+  }
+ ],
+ "contact": {
+  "name": "Ishara Novak",
+  "emails": [
+   "ishara.novak1@example.com"
+  ],
+  "phones": [
+   "+94 74 629 4947"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:data_visualization",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "data visualisation",
+    "data visualization"
+   ]
+  },
+  {
+   "skill_id": "skill:numpy",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "NumPy"
+   ]
+  },
+  {
+   "skill_id": "skill:power_bi",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PowerBI"
+   ]
+  },
+  {
+   "skill_id": "skill:pytorch",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PyTorch"
+   ]
+  },
+  {
+   "skill_id": "skill:scikit_learn",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "scikit-learn"
+   ]
+  },
+  {
+   "skill_id": "skill:sql",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "SQL"
+   ]
+  },
+  {
+   "skill_id": "skill:statistics",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "statistical analysis"
+   ]
+  },
+  {
+   "skill_id": "skill:tableau",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "learning"
+   ],
+   "forms": [
+    "Tableau",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:data_visualization",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:statistics",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:numpy",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:sql",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:numpy",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Business Intelligence Analyst",
+   "employer": "Meridian Data Co.",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Business Intelligence Analyst",
+   "employer": "Quantica Analytics (Pvt) Ltd",
+   "start": {
+    "year": 2021,
+    "month": 3
+   },
+   "end": {
+    "year": 2022,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Business Intelligence Analyst Intern",
+   "employer": "Lumen Insights",
+   "start": {
+    "year": 2020,
+    "month": 1
+   },
+   "end": {
+    "year": 2020,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 70,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mathematics",
+   "institution": "Westbrook University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "St. Mary's College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Microsoft Certified: Power BI Data Analyst Associate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Tableau Desktop Specialist",
+   "issuer": "Tableau",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 120.0,
+   "type": "count"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,184 @@
+{
+  "doc_id": "val2-008-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-008-v2.pdf",
+  "sha256": "9b871f21ca2ba9b000757bcfa8490fd804be1ff2a3fe9a3ed03ae7bbb2ab832d",
+  "format": "pdf",
+  "template": "rl_multipage_sidebar",
+  "split": "validation",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "val2-008",
+  "candidate_id": "social03",
+  "domain": "social_care",
+  "categories": [
+    "clean",
+    "header_footer",
+    "multi_column",
+    "multi_page",
+    "out_of_order",
+    "pdf",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Umar Montague",
+    "Family Support Worker",
+    "umar.montague@example.com  •  +44 20 7946 0132  •  Cardiff, UK",
+    "linkedin.com/in/umar-montague-example",
+    "umar-montague.example.com",
+    "SKILLS",
+    "Safeguarding, Risk assessment, Mosaic case system, Trauma-informed practice, Care planning, Multi-agency working, Court reports",
+    "CERTIFICATIONS",
+    "• Social Work England Registration",
+    "• Practice Educator Stage 1",
+    "• DBS Enhanced",
+    "LANGUAGES",
+    "English (fluent), Italian (B2)",
+    "SUMMARY",
+    "Registered social worker experienced in child protection, family support and multi-agency practice.",
+    "EXPERIENCE",
+    "Family Support Worker",
+    "Harbour Lane Trust • Cardiff, UK",
+    "Feb 2023 – Present",
+    "• Held a caseload of 22 children and families under Section 17 and Section 47.",
+    "• Delivered safeguarding training to 60 school staff.",
+    "• Wrote court reports and care plans for public-law proceedings.",
+    "Social Worker",
+    "Fernhill County Council • Belfast, UK",
+    "May 2021 – Dec 2023",
+    "• Introduced a strengths-based assessment template adopted by the team.",
+    "• Supported 15 care leavers into stable housing and education.",
+    "Page 1 of 2",
+    "Umar Montague – Curriculum Vitae",
+    "EDUCATION",
+    "BA (Hons) Social Work",
+    "2018 – 2021",
+    "University of Ellesmere",
+    "MA Social Work",
+    "2015 – 2018",
+    "Corrigan University",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Umar Montague"
+    },
+    {
+      "type": "email",
+      "value": "umar.montague@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0132"
+    },
+    {
+      "type": "skill",
+      "value": "Safeguarding"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "Mosaic case system"
+    },
+    {
+      "type": "skill",
+      "value": "Trauma-informed practice"
+    },
+    {
+      "type": "skill",
+      "value": "Care planning"
+    },
+    {
+      "type": "skill",
+      "value": "Multi-agency working"
+    },
+    {
+      "type": "skill",
+      "value": "Court reports"
+    },
+    {
+      "type": "certification",
+      "value": "Social Work England Registration"
+    },
+    {
+      "type": "certification",
+      "value": "Practice Educator Stage 1"
+    },
+    {
+      "type": "certification",
+      "value": "DBS Enhanced"
+    },
+    {
+      "type": "job_title",
+      "value": "Family Support Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Harbour Lane Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Social Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Fernhill County Council"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2021 – Dec 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ellesmere"
+    },
+    {
+      "type": "degree",
+      "value": "MA Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "Corrigan University"
+    }
+  ],
+  "technical_terms": [
+    "Section 47",
+    "Mosaic"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/umar-montague-example",
+    "https://umar-montague.example.com"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

@@ -1,0 +1,127 @@
+# Written after evaluation/benchmarks/freeze/step4.1.json was recorded. Never used for tuning.
+cv:
+  # direct denials
+  - {group: t-nor-do-i, kind: direct_denial, text: "I hold no working knowledge of Jenkins.", expect: {jenkins: D}}
+  - {group: t-gap-year, kind: direct_denial, text: "In eleven years of nursing I have never once opened Excel.", expect: {excel: D}}
+  - {group: t-did-not-get, kind: direct_denial, text: "We did not get to use Kubernetes during the apprenticeship.", expect: {kubernetes: D}}
+  - {group: t-not-had-cause, kind: direct_denial, text: "Haven't had any cause to open AutoCAD.", expect: {autocad: D}}
+  - {group: t-wont-claim, kind: direct_denial, text: "I will not claim to know Terraform.", expect: {terraform: D}}
+  - {group: t-unused-bracket, kind: direct_denial, text: "Tableau (not used so far)", expect: {tableau: D}}
+  - {group: t-no-formal-or-informal, kind: direct_denial, text: "No formal or informal experience of SAP.", expect: {sap: D}}
+  - {group: t-isnt-something, kind: direct_denial, text: "Azure isn't something I've worked with.", expect: {azure: D}}
+  - {group: t-code-in, kind: direct_denial, text: "I don't code in Scala.", expect: {scala: D}}
+  - {group: t-table-no, kind: direct_denial, text: "Salesforce: no", expect: {salesforce: D}}
+  - {group: t-wrap-negator, kind: direct_denial, text: "Please note that I have never\nset up Kafka on my own or with others.", expect: {kafka: D}}
+  # indirect denials
+  - {group: t-stranger, kind: indirect_denial, text: "MongoDB is completely new territory for me.", expect: {mongodb: D}}
+  - {group: t-missing-from, kind: indirect_denial, text: "Docker is missing from my toolbox.", expect: {docker: D}}
+  - {group: t-devoid, kind: indirect_denial, text: "My CV is devoid of any Java work.", expect: {java: D}}
+  - {group: t-need-train, kind: indirect_denial, text: "I would need training before using AutoCAD.", expect: {autocad: D}}
+  - {group: t-absence, kind: indirect_denial, text: "The absence of Python experience is my weak point.", expect: {python: D}}
+  - {group: t-passed-me-by, kind: indirect_denial, text: "Kubernetes has passed me by.", expect: {kubernetes: D}}
+  - {group: t-left-to-others, kind: indirect_denial, text: "Anything involving Terraform was left to other people.", expect: {terraform: [not_evidenced, insufficient_information, partial]}}
+  - {group: t-ignorant-of, kind: indirect_denial, text: "I am unacquainted with Redis.", expect: {redis: D}}
+  - {group: t-failed-to-learn, kind: indirect_denial, text: "Never managed to learn Scala.", expect: {scala: D}}
+  - {group: t-any-but, kind: indirect_denial, text: "Comfortable with all Microsoft tools except for Power BI.", expect: {power_bi: D}}
+  # several skills, contrast
+  - {group: t-yes-no-dash, kind: multi_skill, text: "Git yes, Jenkins no.", expect: {git: P, jenkins: D}}
+  - {group: t-as-opposed, kind: multi_skill, text: "Plenty of React work; nothing in Angular.", expect: {react: P, angular: D}}
+  - {group: t-besides, kind: multi_skill, text: "Skilled in Python, SQL and Linux; unskilled in Java and Scala.", expect: {python: P, sql: P, linux: P, java: D, scala: D}}
+  - {group: t-both, kind: multi_skill, text: "I have not used both Docker and Kubernetes, only Docker.", expect: {kubernetes: [not_evidenced, ambiguous, contradiction, partial]}}
+  - {group: t-yet-contrast, kind: contrast, text: "I know MySQL well, yet I have no PostgreSQL experience.", expect: {mysql: P, postgresql: D}}
+  - {group: t-despite, kind: contrast, text: "Despite having no Java background, I shipped three services in Python.", expect: {java: D, python: P}}
+  - {group: t-long-list, kind: multi_skill, text: "Never administered Jenkins, Jira, Salesforce or SAP.", expect: {jenkins: D, jira: D, salesforce: D, sap: D}}
+  - {group: t-two-sentences, kind: contrast, text: "I have not worked with AWS. Azure is what I use daily.", expect: {aws: D, azure: P}}
+  - {group: t-however, kind: contrast, text: "Kafka was never part of my work; however, I maintain Redis clusters.", expect: {kafka: D, redis: P}}
+  - {group: t-mid-denial, kind: contrast, text: "I deployed React, not Angular, for every client.", expect: {react: P, angular: D}}
+  # scoped denials
+  - {group: t-not-in-job, kind: scoped_denial, text: "I have never been paid to write Python.", expect: {python: S}}
+  - {group: t-no-enterprise, kind: scoped_denial, text: "No industry experience in Java.", expect: {java: S}}
+  - {group: t-not-deeply, kind: scoped_denial, text: "I do not have in-depth knowledge of SQL.", expect: {sql: S}}
+  - {group: t-course-not-work, kind: scoped_denial, text: "Used Docker in coursework, not in a job.", expect: {docker: W}}
+  - {group: t-hobby-no-prof, kind: scoped_denial, text: "Basic Linux skills but no professional use.", expect: {linux: W}}
+  # not a denial
+  - {group: t-cannot-fault, kind: not_a_denial, text: "Kept PostgreSQL running with zero downtime.", expect: {postgresql: P}}
+  - {group: t-no-one-faster, kind: not_a_denial, text: "No colleague wrote more Python than I did.", expect: {python: P}}
+  - {group: t-no-fewer, kind: not_a_denial, text: "Built no fewer than twelve dashboards in Tableau.", expect: {tableau: P}}
+  - {group: t-not-only-inverted, kind: not_a_denial, text: "Not only did I use Docker, I introduced it to the company.", expect: {docker: P}}
+  - {group: t-undocumented, kind: not_a_denial, text: "Took over Java code that had no tests.", expect: {java: P}}
+  - {group: t-without-help, kind: not_a_denial, text: "Set up Kubernetes without outside help.", expect: {kubernetes: P}}
+  - {group: t-never-late, kind: not_a_denial, text: "My SQL reports were never late.", expect: {sql: P}}
+  - {group: t-not-unfamiliar, kind: not_a_denial, text: "I am not unfamiliar with Ansible.", expect: {ansible: [confirmed, partial]}}
+  - {group: t-why-not, kind: not_a_denial, text: "Moved the team to Git so that work was not lost.", expect: {git: P}}
+  - {group: t-no-code, kind: not_a_denial, text: "Produced Power BI reports for managers with no technical background.", expect: {power_bi: P}}
+  - {group: t-cannot-do-without, kind: not_a_denial, text: "I could not do my job without Excel.", expect: {excel: P}}
+  - {group: t-never-been-easier, kind: not_a_denial, text: "Wrote Ansible playbooks that nobody has needed to change.", expect: {ansible: P}}
+  # history
+  - {group: t-gave-up, kind: historical, text: "Stopped using PHP in 2016 after six years.", expect: {php: H}}
+  - {group: t-long-ago, kind: historical, text: "Scala was my main language ten years ago.", expect: {scala: H}}
+  - {group: t-any-more, kind: historical, text: "I do not use SAP any more.", expect: {sap: H}}
+  - {group: t-last-used, kind: historical, text: "Java (last used in 2014)", expect: {java: H}}
+  # learning, exposure
+  - {group: t-working-towards, kind: learning, text: "Working towards an Azure certification.", expect: {azure: [partial, not_evidenced]}}
+  - {group: t-self-study, kind: learning, text: "Learning Terraform in the evenings.", expect: {terraform: L}}
+  - {group: t-would-love, kind: learning, text: "I would love to learn Kafka.", expect: {kafka: N}}
+  - {group: t-introductory, kind: learning, text: "Attended an introductory workshop on Docker.", expect: {docker: U}}
+  - {group: t-some, kind: learning, text: "Some exposure to Salesforce.", expect: {salesforce: U}}
+  - {group: t-starting, kind: learning, text: "Starting a Python course in September.", expect: {python: [partial, not_evidenced]}}
+  # other people
+  - {group: t-wife, kind: third_party, text: "The marketing department relied on Salesforce.", expect: {salesforce: T}}
+  - {group: t-tester-beside, kind: third_party, text: "Sat next to the Java team for two years.", expect: {java: T}}
+  - {group: t-outsourced, kind: third_party, text: "Payroll was run by an external bureau.", expect: {payroll: T}}
+  - {group: t-product, kind: third_party, text: "My employer is an AWS partner.", expect: {aws: T}}
+  - {group: t-translated, kind: third_party, text: "Arranged travel for consultants who implemented SAP.", expect: {sap: T}}
+  - {group: t-neg-others, kind: third_party, text: "My colleagues have never used Kubernetes, so I run the clusters in Kubernetes myself.", expect: {kubernetes: [confirmed, partial, ambiguous]}}
+  # conflicts
+  - {group: t-list-vs-unfamiliar, kind: conflict, cv: "Skills\nJava, Git, Redis\n\nSummary\nUnfamiliar with Redis.", expect: {redis: X, java: P}}
+  - {group: t-work-vs-denied, kind: conflict, cv: "Experience\nDeveloper | Example Ltd | Jan 2020 - Present\n• Built services in Java.\n\nSummary\nI do not know Java.", expect: {java: X}}
+  - {group: t-learning-vs-list, kind: conflict, cv: "Skills\nKubernetes, Linux\n\nSummary\nI have no commercial Kubernetes experience.", expect: {kubernetes: X, linux: P}}
+  # positives
+  - {group: t-pos-prose, kind: positive, text: "For the last six years I have run the Linux estate of a hospital.", expect: {linux: P}}
+  - {group: t-pos-bullets, kind: positive, cv: "Experience\nAnalyst | Example Ltd | Mar 2019 - Present\n• Wrote SQL for the weekly sales report.\n• Presented results in Tableau to the board.", expect: {sql: P, tableau: P}}
+  - {group: t-pos-team, kind: positive, text: "Together with two colleagues I built the booking site in React.", expect: {react: P}}
+  - {group: t-pos-for-client, kind: positive, text: "Designed a MongoDB schema for a client in retail.", expect: {mongodb: P}}
+  - {group: t-pos-mentor, kind: positive, text: "Mentored four juniors while writing Java services.", expect: {java: P}}
+jd:
+  - {group: j-arent-looking, text: "We are not looking for Java experts.", skill: java, priority: not_required}
+  - {group: j-no-problem-if, text: "It is no problem if you have never used Jira.", skill: jira, priority: not_required}
+  - {group: j-prerequisite, text: "Linux is not a prerequisite.", skill: linux, priority: not_required}
+  - {group: j-neednt, text: "You needn't have used Kafka before.", skill: kafka, priority: not_required}
+  - {group: j-degree-unimportant, text: "A bachelor's degree is not compulsory.", category: education, priority: not_required}
+  - {group: j-licence, text: "No driving licence required.", category: certification, priority: not_required}
+  - {group: j-bonus, text: "Bonus points for Terraform.", skill: terraform, priority: preferred}
+  - {group: j-advantage-not-must, text: "Azure is an advantage, though not mandatory.", skill: azure, priority: preferred}
+  - {group: j-split-while, text: "Excel is essential while Power BI is desirable.", skill: excel, priority: required}
+  - {group: j-split-while, text: "Excel is essential while Power BI is desirable.", skill: power_bi, priority: preferred}
+  - {group: j-required-plain, text: "Applicants must be able to write SQL.", skill: sql, priority: required}
+  - {group: j-without-no, text: "We cannot consider applicants without Python.", skill: python, priority: required}
+  - {group: j-not-negotiable, text: "Docker experience is non-negotiable.", skill: docker, priority: required}
+  - {group: j-not-only, text: "You will need not only React but also Angular.", skill: react, priority: required}
+  - {group: j-optional-brackets, text: "Ansible (optional)", skill: ansible, priority: optional}
+  - {group: j-ideally, text: "Ideally you have worked with Redis.", skill: redis, priority: preferred}
+years:
+  - {group: y-no-less, text: "No less than 3 years of experience.", expect: [3, null]}
+  - {group: y-minimum-maximum, text: "Min. 1 year, max. 3 years of experience.", expect: [1, 3]}
+  - {group: y-fewer, text: "Fewer than 4 years of experience.", expect: [null, 4]}
+  - {group: y-months-to-years, text: "18 months to 3 years of experience.", expect: [1.5, 3]}
+  - {group: y-not-exceeding, text: "Experience not exceeding 2 years.", expect: [null, 2]}
+  - {group: y-word-min, text: "A minimum of five years of experience.", expect: [5, null]}
+  - {group: y-half, text: "At least 2.5 years of experience.", expect: [2.5, null]}
+  - {group: y-around, text: "Around 5 years of experience.", expect: [5, null]}
+  - {group: y-least-most, text: "At least 2, at most 4 years of experience.", expect: [2, 4]}
+  - {group: y-no-need, text: "Prior experience is not needed.", expect: none_required}
+match:
+  - {group: m-just-short, jd: "At least 2 years of experience.", cv: "Experience\nCook | Example Cafe | Jan 2023 - Oct 2024\n• Prepared meals.", accept: [partial]}
+  - {group: m-two-jobs-add-up, jd: "At least 4 years of experience.", cv: "Experience\nCook | Example Cafe | Jan 2023 - Dec 2025\n• Prepared meals.\n\nWaiter | Sample Hotel | Jan 2021 - Dec 2022\n• Served guests.", accept: [confirmed]}
+  - {group: m-partly-overlap, jd: "At least 4 years of experience.", cv: "Experience\nCook | Example Cafe | Jan 2022 - Dec 2024\n• Prepared meals.\n\nWaiter | Sample Hotel | Jan 2021 - Dec 2022\n• Served guests.", accept: [confirmed]}
+  - {group: m-strict-max, jd: "Less than 2 years of experience.", cv: "Experience\nCook | Example Cafe | Jan 2024 - Dec 2025\n• Prepared meals.", accept: [partial]}
+  - {group: m-undated-max, jd: "No more than 2 years of experience.", cv: "Experience\nCook | Example Cafe\n• Prepared meals.", accept: [insufficient_information, ambiguous]}
+  - {group: m-skill-over-years, jd: "At least 5 years of Java experience.", cv: "Summary\nTwo years of Java experience.", skill_experience: true, accept: [partial]}
+  - {group: m-skill-months, jd: "At least 6 months of SQL experience.", cv: "Summary\n10 months of SQL experience.", skill_experience: true, accept: [confirmed]}
+  - {group: m-skill-denied-years, jd: "3 years of Docker experience.", cv: "Summary\nTen years in IT, but I have never used Docker.", skill_experience: true, accept: [not_evidenced]}
+  - {group: m-none-required, jd: "No prior experience is needed.", cv: "Summary\nSchool leaver.", accept: [not_applicable]}
+  - {group: m-language-some, jd: "Fluent in French.", cv: "Summary\nFluent in English; I cannot speak French.", category: language, accept: [not_evidenced]}
+  - {group: m-cert-planned, jd: "PMP certification.", cv: "Certifications\nPMP (planned for 2027)", category: certification, accept: [partial, not_evidenced, ambiguous]}
+  - {group: m-commercial-only-hobby, jd: "Commercial experience with React.", cv: "Summary\nBuilt hobby projects using React.", skill: react, accept: [partial]}
+  - {group: m-duty-positive, jd_duty: "Prepare the monthly cash flow forecast.", cv: "Experience\nClerk | Example Ltd | Jan 2020 - Present\n• Prepare the monthly cash flow forecast.", accept: [confirmed]}
+  - {group: m-duty-never, jd_duty: "Prepare the monthly cash flow forecast.", cv: "Experience\nClerk | Example Ltd | Jan 2020 - Present\n• I did not prepare the monthly cash flow forecast.", accept: [not_evidenced, insufficient_information, partial]}

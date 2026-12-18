@@ -1,0 +1,54 @@
+{
+  "type": "nli",
+  "model_id": "cross-encoder/nli-deberta-v3-small",
+  "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+  "license": "apache-2.0",
+  "source": "https://huggingface.co/cross-encoder/nli-deberta-v3-small",
+  "labels": [
+    "contradiction",
+    "entailment",
+    "neutral"
+  ],
+  "architecture": "DebertaV2ForSequenceClassification",
+  "outputs": 3,
+  "default_activation": null,
+  "max_sequence_length": 512,
+  "parameters": 141897219,
+  "dtype": "float32",
+  "tokenizer": {
+    "class": "DebertaV2Tokenizer",
+    "vocabulary": 128001,
+    "special_tokens_added_to_a_pair": 3
+  },
+  "device": "cpu",
+  "files": {
+    "added_tokens.json": {
+      "size": 26,
+      "hash": "71b89921f9568175266f31ac7e5ed6c39f008fd3"
+    },
+    "config.json": {
+      "size": 1052,
+      "hash": "69a0f734d3ab525dc1eb951b46f1d0f7dd52230c"
+    },
+    "model.safetensors": {
+      "size": 567605820,
+      "hash": "ebc79588dd73ccfb6a3f6078519cfbf512c5305384c5ea1845bc71cd32216e86"
+    },
+    "special_tokens_map.json": {
+      "size": 301,
+      "hash": "21ee423233314af53c84b2a229398f8b425672f5"
+    },
+    "spm.model": {
+      "size": 2464616,
+      "hash": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+    },
+    "tokenizer.json": {
+      "size": 8656624,
+      "hash": "12cc2e86bad0e731393847b017b32a7405ebd4f8"
+    },
+    "tokenizer_config.json": {
+      "size": 1346,
+      "hash": "734481711f0d172bd376a6d06c545286d58d8159"
+    }
+  }
+}

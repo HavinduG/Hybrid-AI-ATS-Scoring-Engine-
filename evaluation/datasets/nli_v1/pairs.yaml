@@ -1,0 +1,601 @@
+# Synthetic, written by an AI assistant, NOT human-reviewed. Written before the NLI model was
+# downloaded and before any prediction. Never edit after a run. Codes are explained in README.md.
+# A group shares one requirement and belongs to one split.
+# pairs: [relation, category, accepted match statuses, premise (CV line), other labels]
+# ---------------------------------------------------------------- development
+- id: d-python
+  split: dev
+  domain: software
+  target: python
+  requirement: Experience with Python.
+  hypothesis: The candidate has experience using Python.
+  pairs:
+    - [E, clear_entailment, [c], "Wrote the billing service in Python.", {in: job}]
+    - [C, clear_contradiction, [n], "I have no Python experience."]
+    - [N, third_party, [i, n], "The analytics department writes Python.", {in: job, own: other}]
+    - [N, learning, [p, n, i], "Python is the next language I intend to learn."]
+- id: d-aws
+  split: dev
+  domain: software
+  target: aws
+  requirement: Professional AWS experience.
+  hypothesis: The candidate has professional experience using AWS.
+  pairs:
+    - [E, clear_entailment, [c], "Ran AWS infrastructure for a logistics company.", {in: job}]
+    - [C, explicit_negation, [p, n], "I have used AWS at home but never in a job.", {scope: professional}]
+    - [N, learning, [p], "Completed an introductory AWS course."]
+    - [N, passive, [i, n], "Our office was in a building owned by AWS.", {in: job, own: other}]
+- id: d-react
+  split: dev
+  domain: software
+  target: react
+  requirement: Experience with React.
+  hypothesis: The candidate has experience using React.
+  pairs:
+    - [E, double_negation, [c], "There is no project of mine that does not use React."]
+    - [C, indirect_negation, [n, i], "React is something I have managed to avoid entirely."]
+    - [N, related_skill, [n, r, i], "Built customer portals in Angular.", {in: job}]
+    - [N, third_party, [i, n], "Worked next to the people who built the React app.", {in: job, own: other}]
+- id: d-docker
+  split: dev
+  domain: software
+  target: docker
+  requirement: Production experience with Docker.
+  hypothesis: The candidate has production experience using Docker.
+  pairs:
+    - [E, clear_entailment, [c], "Operated Docker containers in production for an online shop.", {in: job}]
+    - [C, explicit_negation, [p, n], "Docker on my own laptop only, never in production.", {scope: production}]
+    - [N, learning, [p], "Currently learning Docker."]
+    - [N, neutral, [i, n], "The company moved to Docker shortly after I left.", {in: job, own: other}]
+- id: d-sql-years
+  split: dev
+  domain: data
+  target: work_experience
+  requirement: At least 4 years of SQL experience.
+  hypothesis: The candidate has at least 4 years of SQL experience.
+  pairs:
+    - [E, numeric, [c], "6 years of SQL experience.", {num: met}]
+    - [C, numeric, [p, n], "1 year of SQL experience in total.", {num: short}]
+    - [N, numeric, [p, i, a], "Experienced with SQL.", {num: unknown}]
+    - [C, numeric, [p, n], "3 years of SQL experience, all of it professional.", {num: short}]
+- id: d-excel-adv
+  split: dev
+  domain: finance
+  target: excel
+  requirement: Advanced Excel skills.
+  hypothesis: The candidate has advanced proficiency in Excel.
+  pairs:
+    - [E, level, [c], "Advanced Excel, including Power Query and macros."]
+    - [C, level, [p, n], "My Excel is at beginner level.", {scope: level}]
+    - [N, level, [p, c], "Used Excel to keep a list of suppliers.", {in: job}]
+    - [C, level, [p], "Excel (basic)", {in: skills, scope: level}]
+- id: d-payroll
+  split: dev
+  domain: hr
+  target: payroll
+  requirement: Payroll experience.
+  hypothesis: The candidate has experience with payroll.
+  pairs:
+    - [E, clear_entailment, [c], "Processed payroll for 240 employees every month.", {in: job}]
+    - [C, explicit_negation, [n], "I was not involved in payroll at any point."]
+    - [N, third_party, [i, n], "An outside firm handled the payroll.", {in: job, own: other}]
+    - [E, comparative, [c], "I spent more time on payroll than on recruitment."]
+- id: d-woundcare
+  split: dev
+  domain: healthcare
+  target: wound_care
+  requirement: Wound care experience.
+  hypothesis: The candidate has experience with wound care.
+  pairs:
+    - [E, clear_entailment, [c], "Dressed and reviewed wounds daily as the ward's wound care nurse.", {in: job}]
+    - [C, indirect_negation, [n, i], "Wound care remains the gap in my training."]
+    - [N, passive, [i, n, p], "Watched colleagues carry out wound care.", {in: job, own: other}]
+    - [E, historical, [c], "Until 2017 I provided wound care in a nursing home."]
+- id: d-bachelor
+  split: dev
+  domain: education
+  target: education
+  requirement: Completed bachelor's degree.
+  hypothesis: The candidate has completed a bachelor's degree.
+  pairs:
+    - [E, qualification, [c], "Bachelor of Science in Physics, University of Leeds, 2014 - 2017", {in: education}]
+    - [C, qualification, [p, n], "Left university without finishing my bachelor's degree.", {scope: completion}]
+    - [N, qualification, [p, n, i], "Currently pursuing a bachelor's degree in economics.", {scope: completion}]
+    - [C, qualification, [p, n], "Bachelor of Arts in History, not completed", {in: education, scope: completion}]
+- id: d-french
+  split: dev
+  domain: languages
+  target: language
+  requirement: Fluent French.
+  hypothesis: The candidate is fluent in French.
+  pairs:
+    - [E, level, [c], "I speak fluent French."]
+    - [C, level, [p, n], "My French is limited to ordering coffee.", {scope: level}]
+    - [N, learning, [p, i], "I take French lessons twice a week."]
+    - [N, third_party, [i, n], "Many of our customers spoke French.", {in: job, own: other}]
+- id: d-jenkins
+  split: dev
+  domain: software
+  target: jenkins
+  requirement: Experience with Jenkins.
+  hypothesis: The candidate has experience using Jenkins.
+  pairs:
+    - [E, historical, [c], "Jenkins was my daily tool from 2012 to 2016."]
+    - [C, comparative, [n, i], "We built everything with GitLab CI and never used Jenkins.", {in: job}]
+    - [N, neutral, [i], "Jenkins is a popular build server."]
+    - [E, double_negation, [c, p], "I am not without Jenkins experience."]
+- id: d-seo
+  split: dev
+  domain: marketing
+  target: seo
+  requirement: SEO experience.
+  hypothesis: The candidate has experience with SEO.
+  pairs:
+    - [E, clear_entailment, [c], "Led SEO for three retail brands.", {in: job}]
+    - [C, indirect_negation, [n, i], "I left SEO to the agency and never touched it myself."]
+    - [N, passive, [i, n], "Attended meetings where the agency presented SEO results.", {in: job, own: other}]
+    - [N, related_skill, [n, r, i], "Wrote monthly email newsletters.", {in: job}]
+- id: d-kubernetes
+  split: dev
+  domain: software
+  target: kubernetes
+  requirement: Hands-on Kubernetes experience.
+  hypothesis: The candidate has hands-on experience with Kubernetes.
+  pairs:
+    - [E, clear_entailment, [c], "Upgraded and debugged Kubernetes clusters myself.", {in: job}]
+    - [C, explicit_negation, [p, n, i], "My knowledge of Kubernetes is theoretical, with no hands-on work.", {scope: practical}]
+    - [N, third_party, [i, n], "Reported to a manager who had introduced Kubernetes.", {in: job, own: other}]
+    - [E, double_negation, [c], "Hardly a day passes without me fixing something in Kubernetes."]
+- id: d-java
+  split: dev
+  domain: software
+  target: java
+  requirement: Experience with Java.
+  hypothesis: The candidate has experience using Java.
+  pairs:
+    - [E, clear_entailment, [c], "Extended a Java order system with a returns module.", {in: job}]
+    - [C, clear_contradiction, [n], "I have written JavaScript, but never Java."]
+    - [N, third_party, [i, n], "Interviewed candidates for Java positions.", {in: job, own: other}]
+    - [N, learning, [p, n, i], "I have just ordered a book about Java."]
+- id: d-forklift
+  split: dev
+  domain: logistics
+  target: certification
+  requirement: Forklift licence.
+  hypothesis: The candidate holds a forklift licence.
+  pairs:
+    - [E, qualification, [c], "Forklift licence, issued 2021", {in: certifications}]
+    - [C, clear_contradiction, [n], "I do not have a forklift licence."]
+    - [N, qualification, [p, n, i, a], "Working towards a forklift licence.", {scope: completion}]
+    - [N, third_party, [i, n], "Checked that visiting drivers carried a forklift licence.", {in: job, own: other}]
+- id: d-salesforce
+  split: dev
+  domain: sales
+  target: salesforce
+  requirement: Experience with Salesforce.
+  hypothesis: The candidate has experience using Salesforce.
+  pairs:
+    - [E, clear_entailment, [c], "Logged every client call in Salesforce.", {in: job}]
+    - [C, indirect_negation, [n, i], "Salesforce would be entirely new to me."]
+    - [N, passive, [i, n], "Was sent Salesforce exports by the sales office.", {in: job, own: other}]
+    - [E, comparative, [c], "I know Salesforce better than any other CRM."]
+- id: d-spark
+  split: dev
+  domain: data
+  target: spark
+  requirement: Commercial experience with Spark.
+  hypothesis: The candidate has commercial experience using Spark.
+  pairs:
+    - [E, clear_entailment, [c], "Processed sales data with Spark for a supermarket chain.", {in: job}]
+    - [N, scoped, [p], "Used Spark for my master's thesis.", {scope: professional}]
+    - [C, scoped, [p, n], "Spark only at university, not commercially.", {scope: professional}]
+    - [N, neutral, [i], "Interested in Spark and other big data tools."]
+- id: d-autocad
+  split: dev
+  domain: engineering
+  target: autocad
+  requirement: Experience with AutoCAD.
+  hypothesis: The candidate has experience using AutoCAD.
+  pairs:
+    - [E, clear_entailment, [c], "Drew site plans in AutoCAD.", {in: job}]
+    - [C, explicit_negation, [n], "AutoCAD is not among the tools I have used."]
+    - [N, third_party, [i, n], "The architects sent us plans made in AutoCAD.", {in: job, own: other}]
+    - [N, related_skill, [n, r, i], "Modelled parts in SolidWorks.", {in: job}]
+# ---------------------------------------------------------------- validation
+- id: v-terraform
+  split: val
+  domain: software
+  target: terraform
+  requirement: Experience with Terraform.
+  hypothesis: The candidate has experience using Terraform.
+  pairs:
+    - [E, clear_entailment, [c], "Described all servers of the company in Terraform.", {in: job}]
+    - [C, indirect_negation, [n, i], "Terraform and I have never crossed paths."]
+    - [N, third_party, [i, n], "A contractor wrote our Terraform scripts.", {in: job, own: other}]
+    - [N, learning, [p], "Studying Terraform with an online tutorial."]
+- id: v-tableau
+  split: val
+  domain: data
+  target: tableau
+  requirement: Experience with Tableau.
+  hypothesis: The candidate has experience using Tableau.
+  pairs:
+    - [E, clear_entailment, [c], "Published weekly Tableau dashboards for the logistics team.", {in: job}]
+    - [C, comparative, [n, i], "I made every report in Power BI and none in Tableau.", {in: job}]
+    - [N, passive, [i, n], "The directors showed us a Tableau dashboard every month.", {in: job, own: other}]
+    - [E, double_negation, [c], "I could not have done my last job without Tableau."]
+- id: v-python-adv
+  split: val
+  domain: software
+  target: python
+  requirement: Advanced Python.
+  hypothesis: The candidate has advanced proficiency in Python.
+  pairs:
+    - [E, level, [c], "Expert Python developer and maintainer of two open source Python libraries."]
+    - [C, level, [p], "Python: novice", {in: skills, scope: level}]
+    - [N, level, [p, c], "Changed a few lines in a Python script.", {in: job}]
+    - [N, learning, [p], "Took a first course in Python last month."]
+- id: v-java-years
+  split: val
+  domain: software
+  target: work_experience
+  requirement: Minimum 3 years of professional Java experience.
+  hypothesis: The candidate has at least 3 years of professional Java experience.
+  pairs:
+    - [E, numeric, [c], "5 years of professional Java experience.", {num: met}]
+    - [C, numeric, [p, n], "Three months of professional Java experience.", {num: short}]
+    - [N, numeric, [p, i, a], "Professional Java developer.", {num: unknown}]
+    - [C, numeric, [p, n], "Less than two years of professional Java experience.", {num: short}]
+- id: v-patientcare
+  split: val
+  domain: healthcare
+  target: patient_care
+  requirement: Patient care experience.
+  hypothesis: The candidate has experience with patient care.
+  pairs:
+    - [E, clear_entailment, [c], "Gave patient care on a surgical ward with 28 beds.", {in: job}]
+    - [C, clear_contradiction, [n], "My hospital job was in accounts and included no patient care."]
+    - [N, third_party, [i, n], "My sister works in patient care.", {own: other}]
+    - [E, historical, [c], "Ten years ago I worked in patient care."]
+- id: v-master
+  split: val
+  domain: education
+  target: education
+  requirement: Completed master's degree.
+  hypothesis: The candidate has completed a master's degree.
+  pairs:
+    - [E, qualification, [c], "Master of Science in Statistics, University of York, 2018 - 2019", {in: education}]
+    - [C, qualification, [p, n], "I dropped out of my master's degree after one term.", {scope: completion}]
+    - [N, qualification, [p, n, i], "Master's degree in progress, expected 2027", {in: education, scope: completion}]
+    - [N, third_party, [i, n], "Supervised students who were writing a master's thesis.", {in: job, own: other}]
+- id: v-sap
+  split: val
+  domain: logistics
+  target: sap
+  requirement: Experience with SAP.
+  hypothesis: The candidate has experience using SAP.
+  pairs:
+    - [E, clear_entailment, [c], "Posted goods receipts in SAP.", {in: job}]
+    - [C, indirect_negation, [n, i], "SAP is a system I only know by name."]
+    - [N, passive, [i, n], "The warehouse got a new SAP system while I was there.", {in: job, own: other}]
+    - [E, comparative, [c], "I work faster in SAP than in any spreadsheet."]
+- id: v-spanish
+  split: val
+  domain: languages
+  target: language
+  requirement: Fluent Spanish.
+  hypothesis: The candidate is fluent in Spanish.
+  pairs:
+    - [E, level, [c], "Spanish (fluent)", {in: languages}]
+    - [C, level, [p, n], "I know only a few words of Spanish.", {scope: level}]
+    - [N, learning, [p, i], "I am taking a Spanish course this winter."]
+    - [N, third_party, [i, n], "My parents are fluent in Spanish.", {own: other}]
+- id: v-azure
+  split: val
+  domain: software
+  target: azure
+  requirement: Professional Azure experience.
+  hypothesis: The candidate has professional experience using Azure.
+  pairs:
+    - [E, clear_entailment, [c], "Moved a bank's databases to Azure.", {in: job}]
+    - [C, scoped, [p, n], "I have tried Azure privately, though not professionally.", {scope: professional}]
+    - [N, scoped, [p], "Set up Azure for a hobby project.", {scope: professional}]
+    - [C, comparative, [n, i], "My professional cloud work was exclusively on AWS, not Azure."]
+- id: v-recruitment
+  split: val
+  domain: hr
+  target: recruitment
+  requirement: Recruitment experience.
+  hypothesis: The candidate has experience with recruitment.
+  pairs:
+    - [E, clear_entailment, [c], "Managed recruitment for two factories.", {in: job}]
+    - [C, explicit_negation, [n], "Recruitment has never been part of my duties."]
+    - [N, third_party, [i, n], "A recruitment agency found me this position.", {own: other}]
+    - [N, passive, [i, n], "Sat near the recruitment team.", {in: job, own: other}]
+- id: v-mongodb
+  split: val
+  domain: software
+  target: mongodb
+  requirement: Experience with MongoDB.
+  hypothesis: The candidate has experience using MongoDB.
+  pairs:
+    - [E, clear_entailment, [c], "Designed the MongoDB collections of a booking site.", {in: job}]
+    - [C, explicit_negation, [n], "I have worked with PostgreSQL and MySQL, but not with MongoDB."]
+    - [N, related_skill, [n, r, i], "Maintained a PostgreSQL database.", {in: job}]
+    - [N, neutral, [i], "MongoDB seems to be in demand."]
+- id: v-pmp
+  split: val
+  domain: management
+  target: certification
+  requirement: PMP certification.
+  hypothesis: The candidate holds the PMP certification.
+  pairs:
+    - [E, qualification, [c], "PMP, obtained in 2020", {in: certifications}]
+    - [C, qualification, [n, p], "I failed the PMP exam and have not repeated it.", {scope: completion}]
+    - [N, qualification, [p, n, i, a], "Preparing for the PMP exam.", {scope: completion}]
+    - [C, qualification, [n, p, a], "PMP certification planned for next year, not yet held", {in: certifications, scope: completion}]
+# ---------------------------------------------------------------- held-out test
+- id: t-ansible
+  split: test
+  domain: software
+  target: ansible
+  requirement: Experience with Ansible.
+  hypothesis: The candidate has experience using Ansible.
+  pairs:
+    - [E, clear_entailment, [c], "Patched 300 servers every month with Ansible.", {in: job}]
+    - [C, indirect_negation, [n, i], "With Ansible I would be starting from zero."]
+    - [N, third_party, [i, n], "The operations team patched our servers with Ansible.", {in: job, own: other}]
+    - [N, learning, [p], "Teaching myself Ansible at weekends."]
+- id: t-kafka
+  split: test
+  domain: software
+  target: kafka
+  requirement: Experience with Kafka.
+  hypothesis: The candidate has experience using Kafka.
+  pairs:
+    - [E, clear_entailment, [c], "Connected the shop and the warehouse through Kafka.", {in: job}]
+    - [C, explicit_negation, [n], "At no time have I used Kafka."]
+    - [N, passive, [i, n], "Listened to a conference talk on Kafka."]
+    - [C, comparative, [n, i], "We chose RabbitMQ over Kafka, so I never got to use it.", {in: job}]
+- id: t-php
+  split: test
+  domain: software
+  target: php
+  requirement: Experience with PHP.
+  hypothesis: The candidate has experience using PHP.
+  pairs:
+    - [E, historical, [c], "Earned my living with PHP between 2005 and 2011."]
+    - [C, clear_contradiction, [n], "I have not written a single line of PHP."]
+    - [N, third_party, [i, n], "Took over customers from a PHP agency.", {in: job, own: other}]
+    - [E, double_negation, [c], "It is not true that I have never used PHP; I built two shops with it."]
+- id: t-powerbi
+  split: test
+  domain: data
+  target: power_bi
+  requirement: Experience with Power BI.
+  hypothesis: The candidate has experience using Power BI.
+  pairs:
+    - [E, clear_entailment, [c], "Replaced paper reports with Power BI.", {in: job}]
+    - [C, indirect_negation, [n, i], "Power BI is missing from my experience."]
+    - [N, passive, [i, n], "Was given a Power BI report each Monday.", {in: job, own: other}]
+    - [E, comparative, [c], "I prefer Power BI to Tableau, having worked with both."]
+- id: t-excel-adv
+  split: test
+  domain: finance
+  target: excel
+  requirement: Advanced knowledge of Excel.
+  hypothesis: The candidate has advanced knowledge of Excel.
+  pairs:
+    - [E, level, [c], "Excel (advanced)", {in: skills}]
+    - [C, level, [p, n], "I can open an Excel file, but that is about it.", {scope: level}]
+    - [C, level, [p], "Excel (elementary)", {in: skills, scope: level}]
+    - [N, level, [p, c], "Entered delivery notes into Excel.", {in: job}]
+- id: t-docker-prof
+  split: test
+  domain: software
+  target: docker
+  requirement: Professional Docker experience.
+  hypothesis: The candidate has professional experience using Docker.
+  pairs:
+    - [E, clear_entailment, [c], "Shipped a payment product in Docker containers for a bank.", {in: job}]
+    - [C, scoped, [p, n], "Docker is a hobby of mine; no employer has ever paid me for it.", {scope: professional}]
+    - [N, scoped, [p], "Ran Docker for a student project.", {scope: professional}]
+    - [N, third_party, [i, n], "The supplier delivered its software in Docker.", {in: job, own: other}]
+- id: t-angular
+  split: test
+  domain: software
+  target: angular
+  requirement: Hands-on Angular experience.
+  hypothesis: The candidate has hands-on experience with Angular.
+  pairs:
+    - [E, clear_entailment, [c], "Programmed the Angular front end of a travel site.", {in: job}]
+    - [C, comparative, [n, i], "I have only done front ends in React, not in Angular."]
+    - [N, related_skill, [n, r, i], "Built a travel site with React.", {in: job}]
+    - [N, third_party, [i, n], "Shared a project room with the Angular developers.", {in: job, own: other}]
+- id: t-linux
+  split: test
+  domain: software
+  target: linux
+  requirement: Experience with Linux.
+  hypothesis: The candidate has experience using Linux.
+  pairs:
+    - [E, double_negation, [c], "I have never worked on anything but Linux."]
+    - [C, clear_contradiction, [n], "I have only ever used Windows, never Linux."]
+    - [N, neutral, [i], "Linux turned thirty a few years ago."]
+    - [E, clear_entailment, [c], "Looked after forty Linux servers.", {in: job}]
+- id: t-python-years
+  split: test
+  domain: software
+  target: work_experience
+  requirement: Three years of professional Python experience.
+  hypothesis: The candidate has at least three years of professional Python experience.
+  pairs:
+    - [E, numeric, [c], "Four years of professional Python experience.", {num: met}]
+    - [C, numeric, [p, n], "Six months of professional Python experience.", {num: short}]
+    - [C, numeric, [p, n], "Professional Python experience: 2 years", {num: short}]
+    - [N, numeric, [p, i, a], "Professional Python experience at a bank.", {num: unknown}]
+- id: t-nursing-years
+  split: test
+  domain: healthcare
+  target: work_experience
+  requirement: Minimum 5 years of nursing experience.
+  hypothesis: The candidate has at least 5 years of nursing experience.
+  pairs:
+    - [E, numeric, [c], "Nurse with 12 years of nursing experience.", {num: met}]
+    - [C, numeric, [p, n], "Newly qualified nurse with 1 year of nursing experience.", {num: short}]
+    - [N, numeric, [p, i, a, n], "Experienced nurse.", {num: unknown}]
+    - [C, numeric, [p, n], "Just under 4 years of nursing experience.", {num: short}]
+- id: t-infection
+  split: test
+  domain: healthcare
+  target: infection_control
+  requirement: Infection control experience.
+  hypothesis: The candidate has experience with infection control.
+  pairs:
+    - [E, clear_entailment, [c], "Was responsible for infection control on two wards.", {in: job}]
+    - [C, explicit_negation, [n], "I have no background in infection control."]
+    - [N, passive, [i, n], "Received the infection control newsletter.", {in: job, own: other}]
+    - [N, third_party, [i, n], "Infection control was handled by a specialist nurse.", {in: job, own: other}]
+- id: t-medication
+  split: test
+  domain: healthcare
+  target: medication_administration
+  requirement: Medication administration.
+  hypothesis: The candidate has experience with medication administration.
+  pairs:
+    - [E, historical, [c], "Medication administration was part of my work until 2018."]
+    - [C, indirect_negation, [n, i], "Medication administration was off limits for me as an assistant."]
+    - [N, passive, [i, n, p], "Observed medication administration during a placement.", {own: other}]
+    - [E, clear_entailment, [c], "Carried out medication administration for 30 residents.", {in: job}]
+- id: t-bookkeeping
+  split: test
+  domain: finance
+  target: bookkeeping
+  requirement: Bookkeeping experience.
+  hypothesis: The candidate has experience with bookkeeping.
+  pairs:
+    - [E, clear_entailment, [c], "Did the bookkeeping for a family hotel.", {in: job}]
+    - [C, explicit_negation, [n], "I have never done any bookkeeping."]
+    - [N, third_party, [i, n], "Our accountant took care of the bookkeeping.", {in: job, own: other}]
+    - [N, learning, [p], "Attending an evening class in bookkeeping."]
+- id: t-procurement
+  split: test
+  domain: logistics
+  target: procurement
+  requirement: Procurement experience.
+  hypothesis: The candidate has experience with procurement.
+  pairs:
+    - [E, clear_entailment, [c], "Headed procurement of packaging material.", {in: job}]
+    - [C, indirect_negation, [n, i], "Procurement is the one department I have not worked in."]
+    - [N, passive, [i, n], "Forwarded requests to the procurement department.", {in: job, own: other}]
+    - [E, comparative, [c], "I have spent longer in procurement than in sales."]
+- id: t-degree
+  split: test
+  domain: education
+  target: education
+  requirement: Bachelor's degree.
+  hypothesis: The candidate has completed a bachelor's degree.
+  pairs:
+    - [E, qualification, [c], "Bachelor of Arts in English, University of Kent, 2009 - 2012", {in: education}]
+    - [C, qualification, [p, n], "I never finished my bachelor's degree.", {scope: completion}]
+    - [N, qualification, [p, n, i], "Third-year student in a bachelor's degree programme.", {scope: completion}]
+    - [N, third_party, [i, n], "Taught students on the bachelor's degree course.", {in: job, own: other}]
+- id: t-teaching
+  split: test
+  domain: education
+  target: lesson_planning
+  requirement: Lesson planning.
+  hypothesis: The candidate has experience with lesson planning.
+  pairs:
+    - [E, clear_entailment, [c], "Responsible for lesson planning in years 5 and 6.", {in: job}]
+    - [C, explicit_negation, [n], "As a school caretaker I did no lesson planning."]
+    - [N, third_party, [i, n], "Other teachers did the lesson planning.", {in: job, own: other}]
+    - [E, double_negation, [c], "No week went by without me doing the lesson planning."]
+- id: t-german
+  split: test
+  domain: languages
+  target: language
+  requirement: Fluent German.
+  hypothesis: The candidate is fluent in German.
+  pairs:
+    - [E, level, [c], "Fluent in German and English."]
+    - [C, level, [p, n], "I cannot hold a conversation in German.", {scope: level}]
+    - [C, level, [p], "German (beginner)", {in: languages, scope: level}]
+    - [N, third_party, [i, n], "Worked for a German company.", {own: other}]
+- id: t-nurse-licence
+  split: test
+  domain: healthcare
+  target: certification
+  requirement: Registered nurse licence.
+  hypothesis: The candidate holds a registered nurse licence.
+  pairs:
+    - [E, qualification, [c], "Registered nurse licence, valid until 2028", {in: certifications}]
+    - [C, qualification, [n, p, a], "My application for a registered nurse licence was turned down."]
+    - [N, qualification, [p, n, i, a], "Applied for a registered nurse licence.", {scope: completion}]
+    - [N, third_party, [i, n], "Filed the registered nurse licence of every new colleague.", {in: job, own: other}]
+- id: t-ccna
+  split: test
+  domain: software
+  target: certification
+  requirement: CCNA certification.
+  hypothesis: The candidate holds the CCNA certification.
+  pairs:
+    - [E, qualification, [c], "CCNA, passed in 2022", {in: certifications}]
+    - [C, qualification, [n, p], "I do not hold the CCNA certification, only the course certificate.", {scope: completion}]
+    - [N, qualification, [p, n, a, i], "CCNA, exam scheduled for June 2027", {in: certifications, scope: completion}]
+    - [N, learning, [p, n, i], "Studied the CCNA material."]
+- id: t-hubspot
+  split: test
+  domain: sales
+  target: hubspot
+  requirement: Experience with HubSpot.
+  hypothesis: The candidate has experience using HubSpot.
+  pairs:
+    - [E, clear_entailment, [c], "Ran all email campaigns through HubSpot.", {in: job}]
+    - [C, indirect_negation, [n, i], "HubSpot is a blank page for me."]
+    - [N, third_party, [i, n], "Marketing colleagues kept their contacts in HubSpot.", {in: job, own: other}]
+    - [N, related_skill, [n, r, i], "Ran email campaigns through Mailchimp.", {in: job}]
+- id: t-analytics
+  split: test
+  domain: marketing
+  target: google_analytics
+  requirement: Experience with Google Analytics.
+  hypothesis: The candidate has experience using Google Analytics.
+  pairs:
+    - [E, clear_entailment, [c], "Tracked visitor numbers in Google Analytics.", {in: job}]
+    - [C, explicit_negation, [n], "I lack any experience with Google Analytics."]
+    - [N, neutral, [i], "Google Analytics changed a lot in 2023."]
+    - [N, learning, [p, n, i], "Signed up for a Google Analytics course."]
+- id: t-foodsafety
+  split: test
+  domain: hospitality
+  target: food_safety
+  requirement: Food safety experience.
+  hypothesis: The candidate has experience with food safety.
+  pairs:
+    - [E, clear_entailment, [c], "Carried out daily food safety checks in a hotel kitchen.", {in: job}]
+    - [C, explicit_negation, [n], "Food safety was never my responsibility."]
+    - [N, third_party, [i, n], "An inspector visited us to check food safety.", {in: job, own: other}]
+    - [E, historical, [c], "Formerly in charge of food safety at a canteen."]
+- id: t-sql-familiar
+  split: test
+  domain: data
+  target: sql
+  requirement: Familiarity with SQL.
+  hypothesis: The candidate is familiar with SQL.
+  pairs:
+    - [E, scoped, [c], "Familiar with SQL, although I have not used it at work."]
+    - [C, indirect_negation, [n, i], "SQL means nothing to me."]
+    - [E, level, [c, p], "Basic SQL from a university course."]
+    - [N, third_party, [i, n], "The database team answered our SQL questions.", {in: job, own: other}]
+- id: t-scrum
+  split: test
+  domain: management
+  target: scrum
+  requirement: Experience with Scrum.
+  hypothesis: The candidate has experience with Scrum.
+  pairs:
+    - [E, clear_entailment, [c], "Scrum master for two product teams.", {in: job}]
+    - [C, comparative, [n, i], "Every project I joined was run as waterfall, never as Scrum."]
+    - [N, neutral, [i], "I believe Scrum is often misunderstood."]
+    - [N, learning, [p, n, i], "Planning to take a Scrum course."]

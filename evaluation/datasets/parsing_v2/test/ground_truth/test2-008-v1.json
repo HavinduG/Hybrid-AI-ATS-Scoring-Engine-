@@ -1,0 +1,181 @@
+{
+  "doc_id": "test2-008-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-008-v1.pdf",
+  "sha256": "034d5381fc1164115c34aa5879ee8986834ba7c09701a707491ab45a559b95f0",
+  "format": "pdf",
+  "template": "rl_left_three_band_rows",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "rows_across",
+  "variant_of": "test2-008",
+  "candidate_id": "pharm05",
+  "domain": "pharmacy",
+  "categories": [
+    "clean",
+    "mixed_row_column",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Rafael Bergström",
+    "Pharmacy Technician Lead",
+    "rafael.bergstrom@example.net  •  +44 20 7946 0816  •  Bristol, UK",
+    "linkedin.com/in/rafael-bergstrom-example",
+    "rafael-bergstrom.example.net",
+    "SUMMARY",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "SKILLS",
+    "Anticoagulation, Medicines reconciliation, Antimicrobial stewardship, CQC compliance, Pharmacovigilance, Patient counselling, EPMA systems",
+    "CERTIFICATIONS",
+    "• GPhC Registered Pharmacist",
+    "• Independent Prescriber (IP)",
+    "• Immunisation Training Certificate",
+    "LANGUAGES",
+    "Italian (B2), English (fluent)",
+    "EXPERIENCE",
+    "Pharmacy Technician Lead",
+    "Aug 2022 – Present",
+    "Halberd Medical Centre",
+    "Bristol, UK",
+    "• Introduced a medicines-reconciliation checklist adopted across 4 wards.",
+    "• Trained 6 pre-registration pharmacists in clinical screening.",
+    "• Managed controlled-drug audits in line with CQC requirements.",
+    "Clinical Pharmacist",
+    "Aug 2018 – Apr 2022",
+    "Meridian Health Dispensary",
+    "Leeds, UK",
+    "• Reduced stock wastage by 18% through expiry-date tracking.",
+    "• Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "EDUCATION",
+    "MPharm Pharmacy",
+    "2013 – 2016",
+    "University of Westmoor",
+    "PgDip Clinical Pharmacy",
+    "2010 – 2013",
+    "Thornbury College of Health"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Rafael Bergström"
+    },
+    {
+      "type": "email",
+      "value": "rafael.bergstrom@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0816"
+    },
+    {
+      "type": "skill",
+      "value": "Anticoagulation"
+    },
+    {
+      "type": "skill",
+      "value": "Medicines reconciliation"
+    },
+    {
+      "type": "skill",
+      "value": "Antimicrobial stewardship"
+    },
+    {
+      "type": "skill",
+      "value": "CQC compliance"
+    },
+    {
+      "type": "skill",
+      "value": "Pharmacovigilance"
+    },
+    {
+      "type": "skill",
+      "value": "Patient counselling"
+    },
+    {
+      "type": "skill",
+      "value": "EPMA systems"
+    },
+    {
+      "type": "certification",
+      "value": "GPhC Registered Pharmacist"
+    },
+    {
+      "type": "certification",
+      "value": "Independent Prescriber (IP)"
+    },
+    {
+      "type": "certification",
+      "value": "Immunisation Training Certificate"
+    },
+    {
+      "type": "job_title",
+      "value": "Pharmacy Technician Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Halberd Medical Centre"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Clinical Pharmacist"
+    },
+    {
+      "type": "organisation",
+      "value": "Meridian Health Dispensary"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2018 – Apr 2022"
+    },
+    {
+      "type": "degree",
+      "value": "MPharm Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "University of Westmoor"
+    },
+    {
+      "type": "degree",
+      "value": "PgDip Clinical Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "Thornbury College of Health"
+    }
+  ],
+  "technical_terms": [
+    "DOACs",
+    "EPMA",
+    "CQC",
+    "GPhC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/rafael-bergstrom-example",
+    "https://rafael-bergstrom.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

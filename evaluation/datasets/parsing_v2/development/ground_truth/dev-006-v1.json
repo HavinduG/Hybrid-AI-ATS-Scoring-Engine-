@@ -1,0 +1,179 @@
+{
+  "doc_id": "dev-006-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-006-v1.pdf",
+  "sha256": "c31109c33f98ade24e3bcbc88853a71a9808f47bb8c012902866bd71be896a64",
+  "format": "pdf",
+  "template": "rl_banded_rows",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "rows_across",
+  "variant_of": "dev-006",
+  "candidate_id": "fin01",
+  "domain": "finance",
+  "categories": [
+    "clean",
+    "mixed_row_column",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Jonas Fairweather",
+    "Financial Analyst",
+    "jonas.fairweather@example.org  •  +44 20 7946 0427  •  Frankfurt, DE",
+    "linkedin.com/in/jonas-fairweather-example",
+    "jonas-fairweather.example.org",
+    "SUMMARY",
+    "Finance professional specialising in forecasting, financial modelling and management reporting.",
+    "SKILLS",
+    "Financial modelling, Variance analysis, IFRS, SQL, Python, SAP S/4HANA, Power BI",
+    "CERTIFICATIONS",
+    "• CFA Level II Candidate",
+    "• ACCA Affiliate",
+    "• Financial Modelling & Valuation Analyst (FMVA)",
+    "EXPERIENCE",
+    "Financial Analyst",
+    "Jul 2021 – Present",
+    "Lumen Retail Holdings",
+    "Frankfurt, DE",
+    "• Analysed capex proposals using NPV, IRR and payback.",
+    "• Built a 3-statement model in Excel/VBA used for the annual budget of $420M.",
+    "• Led a reforecast that identified $3.1M of cost savings.",
+    "FP&A Manager",
+    "Apr 2018 – Apr 2021",
+    "Strathmore Insurance",
+    "New York, NY",
+    "• Reconciled intercompany balances across 7 legal entities under IFRS 16.",
+    "• Automated month-end variance reporting with Python and Power BI, saving 3 days.",
+    "EDUCATION",
+    "BSc Economics",
+    "University of Elmsworth, 2013 – 2016",
+    "MSc Finance",
+    "Kestrel Business School, 2010 – 2013",
+    "LANGUAGES",
+    "French (C1), Japanese (N3)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Jonas Fairweather"
+    },
+    {
+      "type": "email",
+      "value": "jonas.fairweather@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0427"
+    },
+    {
+      "type": "skill",
+      "value": "Financial modelling"
+    },
+    {
+      "type": "skill",
+      "value": "Variance analysis"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS"
+    },
+    {
+      "type": "skill",
+      "value": "SQL"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "Power BI"
+    },
+    {
+      "type": "certification",
+      "value": "CFA Level II Candidate"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA Affiliate"
+    },
+    {
+      "type": "certification",
+      "value": "Financial Modelling & Valuation Analyst (FMVA)"
+    },
+    {
+      "type": "job_title",
+      "value": "Financial Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Lumen Retail Holdings"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "FP&A Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Strathmore Insurance"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2018 – Apr 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Economics"
+    },
+    {
+      "type": "institution",
+      "value": "University of Elmsworth"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Finance"
+    },
+    {
+      "type": "institution",
+      "value": "Kestrel Business School"
+    }
+  ],
+  "technical_terms": [
+    "Excel/VBA",
+    "IFRS 16",
+    "SAP S/4HANA",
+    "NPV"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/jonas-fairweather-example",
+    "https://jonas-fairweather.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

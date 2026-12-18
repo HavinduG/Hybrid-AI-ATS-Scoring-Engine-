@@ -1,0 +1,165 @@
+{
+  "doc_id": "test2-017",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-017.pdf",
+  "sha256": "89c987e29b2754d5999391049631a2eb93d848e533c53c9803a455a6a6218efc",
+  "format": "pdf",
+  "template": "word_plain",
+  "split": "test",
+  "producer": "word",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "chef05",
+  "domain": "hospitality",
+  "categories": [
+    "clean",
+    "pdf",
+    "single_column",
+    "word_export"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 0.9942,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Umar Gonçalves",
+    "Chef de Partie",
+    "umar.goncalves@example.net | +44 20 7946 0567 | Melbourne, VIC | linkedin.com/in/umar-goncalves-example | umar-goncalves.example.net",
+    "Profile",
+    "Classically trained chef focused on seasonal menus, kitchen efficiency and food safety.",
+    "Experience",
+    "Chef de Partie – The Copper Kettle Bistro",
+    "Melbourne, VIC | Nov 2024 – Present",
+    "• Trained 8 commis chefs in knife skills, HACCP and allergen control.",
+    "• Designed a seasonal tasting menu featuring crème brûlée and jus de veau.",
+    "• Ran a 14-cover chef's table and a 120-cover dining room on weekends.",
+    "Sous Chef – Osteria del Ponte",
+    "Edinburgh, UK | Nov 2020 – May 2024",
+    "• Cut food costs from 34% to 28% through menu engineering and supplier reviews.",
+    "• Achieved a 5-star food hygiene rating in two consecutive inspections.",
+    "Education",
+    "Diplôme de Cuisine, École Hôtelière de Valcourt (2017–2020)",
+    "NVQ Level 3 Professional Cookery, Westbridge Catering College (2014–2017)",
+    "Skills",
+    "Sous-vide, Allergen management, Team leadership, HACCP, Pastry, Menu costing, Butchery",
+    "Certifications",
+    "• Level 3 Food Safety",
+    "• Allergen Awareness Certificate",
+    "• First Aid at Work",
+    "Languages",
+    "Japanese (N3), Spanish (B2)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Umar Gonçalves"
+    },
+    {
+      "type": "email",
+      "value": "umar.goncalves@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0567"
+    },
+    {
+      "type": "job_title",
+      "value": "Chef de Partie"
+    },
+    {
+      "type": "organisation",
+      "value": "The Copper Kettle Bistro"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Sous Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "Osteria del Ponte"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2020 – May 2024"
+    },
+    {
+      "type": "degree",
+      "value": "Diplôme de Cuisine"
+    },
+    {
+      "type": "institution",
+      "value": "École Hôtelière de Valcourt"
+    },
+    {
+      "type": "degree",
+      "value": "NVQ Level 3 Professional Cookery"
+    },
+    {
+      "type": "institution",
+      "value": "Westbridge Catering College"
+    },
+    {
+      "type": "skill",
+      "value": "Sous-vide"
+    },
+    {
+      "type": "skill",
+      "value": "Allergen management"
+    },
+    {
+      "type": "skill",
+      "value": "Team leadership"
+    },
+    {
+      "type": "skill",
+      "value": "HACCP"
+    },
+    {
+      "type": "skill",
+      "value": "Pastry"
+    },
+    {
+      "type": "skill",
+      "value": "Menu costing"
+    },
+    {
+      "type": "skill",
+      "value": "Butchery"
+    },
+    {
+      "type": "certification",
+      "value": "Level 3 Food Safety"
+    },
+    {
+      "type": "certification",
+      "value": "Allergen Awareness Certificate"
+    },
+    {
+      "type": "certification",
+      "value": "First Aid at Work"
+    }
+  ],
+  "technical_terms": [
+    "HACCP",
+    "crème brûlée"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/umar-goncalves-example",
+    "https://umar-goncalves.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

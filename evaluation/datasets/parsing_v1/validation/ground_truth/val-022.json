@@ -1,0 +1,151 @@
+{
+  "doc_id": "val-022",
+  "file": "docs/val-022.pdf",
+  "sha256": "69c71132126b5e811e88ee8bc48f17395e5e8d5691be5847eee59a8b6100e731",
+  "format": "pdf",
+  "template": "pdf_banded_columns",
+  "split": "validation",
+  "domain": "finance",
+  "categories": [
+    "clean",
+    "complex_order",
+    "multi_column",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Marta Kowalczyk",
+    "Chartered Accountant – marta.kowalczyk@example.com – +1 555-0177",
+    "Profile",
+    "ACCA-qualified accountant with expertise in IFRS 16 lease accounting, consolidation and SAP S/4HANA migrations.",
+    "Skills",
+    "IFRS 16",
+    "US GAAP",
+    "Consolidation",
+    "SAP S/4HANA",
+    "SOX 404",
+    "Excel (VBA)",
+    "Power Query",
+    "Languages",
+    "English (fluent)",
+    "Polish (native)",
+    "Certificates",
+    "ACCA",
+    "CPA (Illinois)",
+    "Experience",
+    "Senior Financial Accountant – Lakeshore Industrial Group",
+    "Jan 2020 – Present",
+    "• Own the month-end close for 9 entities and the IFRS 16 lease register.",
+    "• Led the finance workstream of the SAP S/4HANA migration.",
+    "• Reduced the close cycle from 8 to 5 working days.",
+    "Audit Associate – Harrow & Vance LLP",
+    "Sep 2016 – Dec 2019",
+    "• Audited manufacturing and retail clients with revenues up to $400m.",
+    "• Tested internal controls under SOX 404.",
+    "Education",
+    "BA Accounting and Finance, Lakeview University (2016)",
+    "Links",
+    "marta-kowalczyk.example.com",
+    "Chicago, IL"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Marta Kowalczyk"
+    },
+    {
+      "type": "email",
+      "value": "marta.kowalczyk@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0177"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS 16"
+    },
+    {
+      "type": "skill",
+      "value": "US GAAP"
+    },
+    {
+      "type": "skill",
+      "value": "Consolidation"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "SOX 404"
+    },
+    {
+      "type": "skill",
+      "value": "Excel (VBA)"
+    },
+    {
+      "type": "skill",
+      "value": "Power Query"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA"
+    },
+    {
+      "type": "certification",
+      "value": "CPA (Illinois)"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Financial Accountant"
+    },
+    {
+      "type": "organisation",
+      "value": "Lakeshore Industrial Group"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2020 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Audit Associate"
+    },
+    {
+      "type": "organisation",
+      "value": "Harrow & Vance LLP"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2016 – Dec 2019"
+    },
+    {
+      "type": "degree",
+      "value": "BA Accounting and Finance"
+    },
+    {
+      "type": "institution",
+      "value": "Lakeview University"
+    }
+  ],
+  "technical_terms": [
+    "IFRS 16",
+    "US GAAP",
+    "SAP S/4HANA",
+    "SOX 404",
+    "Excel (VBA)"
+  ],
+  "expected_hyperlinks": [
+    "https://marta-kowalczyk.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

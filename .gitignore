@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local ML model cache (never commit model weights)
+.models/
+*.bin
+*.safetensors
+*.onnx
+
+# Documents: never commit real CVs or job descriptions
+*.pdf
+*.docx
+*.doc
+!tests/fixtures/**/*.pdf
+!tests/fixtures/**/*.docx
+# Synthetic, generated evaluation documents (fictional people; see evaluation/datasets)
+!evaluation/datasets/parsing_v1/**/*.pdf
+!evaluation/datasets/parsing_v1/**/*.docx
+# Synthetic Phase 2.1 dataset (fictional content only)
+!evaluation/datasets/parsing_v2/**/*.pdf
+!evaluation/datasets/parsing_v2/**/*.docx
+evaluation/datasets/raw/*
+!evaluation/datasets/raw/.gitkeep
+evaluation/benchmarks/results/*
+!evaluation/benchmarks/results/.gitkeep
+# The frozen first held-out run is part of the record (see docs/EVALUATION.md)
+!evaluation/benchmarks/results/heldout_first_run_parsing-v1.0.0.json
+!evaluation/benchmarks/results/heldout_first_run_parsing-v2.0.0.json
+!evaluation/benchmarks/results/parsing_v2_heldout_first_run_*.json
+!evaluation/benchmarks/results/parsing_v2_pre_freeze_*.json
+!evaluation/benchmarks/results/config_100_equivalence_*.json
+evaluation/metrics_reports/*
+!evaluation/metrics_reports/README.md
+!evaluation/metrics_reports/parsing_parsing-v1.1.0.md
+!evaluation/metrics_reports/heldout_first_run_parsing-v2.0.0.md
+!evaluation/metrics_reports/parsing_v2_heldout_first_run.md
+!evaluation/metrics_reports/parsing_v2_pre_freeze*.md
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Office lock files
+~$*

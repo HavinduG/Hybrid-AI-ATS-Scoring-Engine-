@@ -1,0 +1,185 @@
+{
+  "doc_id": "dev-003-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-003-v1.pdf",
+  "sha256": "8fa8a1da034c6df74e06398ade6c9b3bb6910c6fbe90edf226cac2ec3c686f3a",
+  "format": "pdf",
+  "template": "rl_split_sidebar_left_datecol",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "right_first",
+  "variant_of": "dev-003",
+  "candidate_id": "chef01",
+  "domain": "hospitality",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Yusuf Castellano",
+    "Sous Chef",
+    "yusuf.castellano@example.org",
+    "+1 555-0117",
+    "Toronto, ON",
+    "linkedin.com/in/yusuf-castellano-example",
+    "yusuf-castellano.example.org",
+    "SKILLS",
+    "• Stock control",
+    "• Sous-vide",
+    "• Allergen management",
+    "• HACCP",
+    "• Menu costing",
+    "• Butchery",
+    "• Team leadership",
+    "CERTIFICATIONS",
+    "• Level 3 Food Safety",
+    "• Allergen Awareness Certificate",
+    "• First Aid at Work",
+    "LANGUAGES",
+    "Portuguese (native), Polish (native)",
+    "EDUCATION",
+    "Diplôme de Cuisine",
+    "École Hôtelière de Valcourt, 2014 – 2017",
+    "NVQ Level 3 Professional Cookery",
+    "Westbridge Catering College, 2011 – 2014",
+    "SUMMARY",
+    "Classically trained chef focused on seasonal menus, kitchen efficiency and food safety.",
+    "EXPERIENCE",
+    "Apr 2023 – Present",
+    "Sous Chef",
+    "The Copper Kettle Bistro, Toronto, ON",
+    "• Achieved a 5-star food hygiene rating in two consecutive inspections.",
+    "• Designed a seasonal tasting menu featuring crème brûlée and jus de veau.",
+    "• Cut food costs from 34% to 28% through menu engineering and supplier reviews.",
+    "Feb 2019 – Aug 2023",
+    "Head Chef",
+    "Maison Verbena, Melbourne, VIC",
+    "• Introduced sous-vide and fermentation programmes for the brunch menu.",
+    "• Ran a 14-cover chef's table and a 120-cover dining room on weekends."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Yusuf Castellano"
+    },
+    {
+      "type": "email",
+      "value": "yusuf.castellano@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0117"
+    },
+    {
+      "type": "skill",
+      "value": "Stock control"
+    },
+    {
+      "type": "skill",
+      "value": "Sous-vide"
+    },
+    {
+      "type": "skill",
+      "value": "Allergen management"
+    },
+    {
+      "type": "skill",
+      "value": "HACCP"
+    },
+    {
+      "type": "skill",
+      "value": "Menu costing"
+    },
+    {
+      "type": "skill",
+      "value": "Butchery"
+    },
+    {
+      "type": "skill",
+      "value": "Team leadership"
+    },
+    {
+      "type": "certification",
+      "value": "Level 3 Food Safety"
+    },
+    {
+      "type": "certification",
+      "value": "Allergen Awareness Certificate"
+    },
+    {
+      "type": "certification",
+      "value": "First Aid at Work"
+    },
+    {
+      "type": "degree",
+      "value": "Diplôme de Cuisine"
+    },
+    {
+      "type": "institution",
+      "value": "École Hôtelière de Valcourt"
+    },
+    {
+      "type": "degree",
+      "value": "NVQ Level 3 Professional Cookery"
+    },
+    {
+      "type": "institution",
+      "value": "Westbridge Catering College"
+    },
+    {
+      "type": "job_title",
+      "value": "Sous Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "The Copper Kettle Bistro"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Head Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "Maison Verbena"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2019 – Aug 2023"
+    }
+  ],
+  "technical_terms": [
+    "HACCP",
+    "sous-vide",
+    "crème brûlée"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/yusuf-castellano-example",
+    "https://yusuf-castellano.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

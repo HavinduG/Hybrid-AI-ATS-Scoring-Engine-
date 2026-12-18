@@ -1,0 +1,176 @@
+{
+  "doc_id": "test2-021",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-021.pdf",
+  "sha256": "713cdf9d3cfa0b2f53ec48e1eb7c517fe8ec7aab4720543577b4a805ca5f297d",
+  "format": "pdf",
+  "template": "raster_scanned_three_band",
+  "split": "test",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "support05",
+  "domain": "customer_support",
+  "categories": [
+    "multi_column",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Thiago Whitlock",
+    "Customer Success Specialist",
+    "thiago.whitlock@example.net  •  +1 555-0149  •  Austin, TX",
+    "linkedin.com/in/thiago-whitlock-example",
+    "thiago-whitlock.example.net",
+    "SUMMARY",
+    "Support lead focused on customer satisfaction, clear documentation and efficient escalation handling.",
+    "SKILLS",
+    "Coaching, Intercom, SLA management, Zendesk, SQL basics, Escalation handling, Knowledge base",
+    "CERTIFICATIONS",
+    "• ITIL 4 Foundation",
+    "• HDI Support Center Analyst",
+    "• Zendesk Support Administrator",
+    "LANGUAGES",
+    "Turkish (native), Spanish (B2)",
+    "EXPERIENCE",
+    "Customer Success Specialist",
+    "Nov 2021 – Present",
+    "Bramblewood Online Retail",
+    "Austin, TX",
+    "• Raised CSAT from 82% to 94% and cut first-response time to 2 hours.",
+    "• Wrote 80 knowledge-base articles that deflected 15% of tickets.",
+    "• Supported customers in English, Portuguese and Spanish.",
+    "Customer Support Team Lead",
+    "Aug 2019 – May 2021",
+    "Sunvale Utilities",
+    "Manila, PH",
+    "• Handled escalations for enterprise customers under a 99.9% SLA.",
+    "• Led a team of 12 agents handling 3,000 tickets per week in Zendesk.",
+    "EDUCATION",
+    "BA Communication Studies",
+    "2016 – 2019",
+    "University of Calloway",
+    "Certificate in IT Support",
+    "2013 – 2016",
+    "Brightwater College"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Thiago Whitlock"
+    },
+    {
+      "type": "email",
+      "value": "thiago.whitlock@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0149"
+    },
+    {
+      "type": "skill",
+      "value": "Coaching"
+    },
+    {
+      "type": "skill",
+      "value": "Intercom"
+    },
+    {
+      "type": "skill",
+      "value": "SLA management"
+    },
+    {
+      "type": "skill",
+      "value": "Zendesk"
+    },
+    {
+      "type": "skill",
+      "value": "SQL basics"
+    },
+    {
+      "type": "skill",
+      "value": "Escalation handling"
+    },
+    {
+      "type": "skill",
+      "value": "Knowledge base"
+    },
+    {
+      "type": "certification",
+      "value": "ITIL 4 Foundation"
+    },
+    {
+      "type": "certification",
+      "value": "HDI Support Center Analyst"
+    },
+    {
+      "type": "certification",
+      "value": "Zendesk Support Administrator"
+    },
+    {
+      "type": "job_title",
+      "value": "Customer Success Specialist"
+    },
+    {
+      "type": "organisation",
+      "value": "Bramblewood Online Retail"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Customer Support Team Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Sunvale Utilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2019 – May 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BA Communication Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Calloway"
+    },
+    {
+      "type": "degree",
+      "value": "Certificate in IT Support"
+    },
+    {
+      "type": "institution",
+      "value": "Brightwater College"
+    }
+  ],
+  "technical_terms": [
+    "Zendesk",
+    "CSAT",
+    "ITIL 4",
+    "SLA"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "multi_column",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

@@ -1,0 +1,309 @@
+{
+ "doc_id": "cv-test-002",
+ "kind": "cv",
+ "split": "test",
+ "domain": "devops",
+ "level": "mid",
+ "difficult_cases": [
+  "career_gap",
+  "negated_skill",
+  "numeric_distractors",
+  "volunteer"
+ ],
+ "layout": "grouped",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "OBJECTIVE"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "projects",
+   "heading": "Selected Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  },
+  {
+   "type": "volunteering",
+   "heading": "Community Involvement"
+  }
+ ],
+ "contact": {
+  "name": "Kasun Haddad",
+  "emails": [
+   "kasun.haddad2@example.com"
+  ],
+  "phones": [
+   "+94 78 463 5952"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:ansible",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Ansible"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:azure",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Azure"
+   ]
+  },
+  {
+   "skill_id": "skill:bash",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "shell scripting"
+   ]
+  },
+  {
+   "skill_id": "skill:ci_cd",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "CI/CD"
+   ]
+  },
+  {
+   "skill_id": "skill:docker",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Docker"
+   ]
+  },
+  {
+   "skill_id": "skill:gcp",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "GCP"
+   ]
+  },
+  {
+   "skill_id": "skill:grafana",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Grafana"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:linux",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Linux"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:docker",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:linux",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:linux",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:docker",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:azure",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:grafana",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:azure",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "DevOps Engineer",
+   "employer": "Skyline Hosting (Pvt) Ltd",
+   "start": {
+    "year": 2022,
+    "month": 9
+   },
+   "end": {
+    "year": 2026,
+    "month": 1
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "DevOps Engineer",
+   "employer": "Stratus Cloud Services",
+   "start": {
+    "year": 2019,
+    "month": 10
+   },
+   "end": {
+    "year": 2022,
+    "month": 7
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Volunteer Tutor",
+   "employer": "Community Learning Trust",
+   "start": {
+    "year": 2017,
+    "month": 3
+   },
+   "end": {
+    "year": 2018,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "volunteer"
+  }
+ ],
+ "total_months": 75,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Computer Science",
+   "institution": "Lakeside University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [
+  {
+   "name": "Campus Event Portal"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "percentage_change"
+  },
+  {
+   "value": 5.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "German",
+   "level_text": "Professional working proficiency"
+  },
+  {
+   "language": "French",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

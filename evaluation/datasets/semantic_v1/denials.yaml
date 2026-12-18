@@ -1,0 +1,46 @@
+# Fresh wording for the deterministic engine. Synthetic, written by an AI assistant that has
+# seen the engine's rules, not human-reviewed: a regression check, not an accuracy estimate.
+#
+# cv: the statement is a line of the candidate's CV. expect = acceptable match status per skill.
+# jd: the statement is a line of the job description, matched against a CV that is silent on it.
+#     expect_priority / expect = what the engine must conclude about the requirement.
+cv:
+  - {source: spec, kind: denial, text: "No hands-on knowledge of Python.", expect: {python: [not_evidenced]}}
+  - {source: spec, kind: denial, text: "I have never deployed applications using AWS.", expect: {aws: [not_evidenced]}}
+  - {source: spec, kind: scoped_denial, text: "Familiar with Docker but no production experience.", expect: {docker: [partial]}}
+  - {source: spec, kind: learning, text: "Learning Angular but haven't used it commercially.", expect: {angular: [partial]}}
+  - {source: spec, kind: historical, text: "No longer working with PHP.", expect: {php: [confirmed, partial]}}
+  - {source: spec, kind: not_a_denial, text: "Not only Python but also Java.", expect: {python: [confirmed], java: [confirmed]}}
+  - {source: spec, kind: denial, text: "Developed Python applications without using Django.", expect: {python: [confirmed], django: [not_evidenced]}}
+  - {source: spec, kind: third_party, text: "Worked alongside developers who used Kubernetes.", expect: {kubernetes: [not_evidenced]}}
+  - {source: added, kind: denial, text: "Python and SQL but no Docker.", expect: {python: [confirmed], sql: [confirmed], docker: [not_evidenced]}}
+  - {source: added, kind: denial, text: "I have no practical experience of working\nwith Terraform.", expect: {terraform: [not_evidenced]}}
+  - {source: added, kind: denial, text: "I have yet to use Ansible.", expect: {ansible: [not_evidenced]}}
+  - {source: added, kind: denial, text: "Kafka is something I have not touched.", expect: {kafka: [not_evidenced]}}
+  - {source: added, kind: denial, text: "I lack experience with Tableau.", expect: {tableau: [not_evidenced]}}
+  - {source: added, kind: denial, text: "Unfamiliar with Salesforce.", expect: {salesforce: [not_evidenced]}}
+  - {source: added, kind: denial, text: "I can't use AutoCAD.", expect: {autocad: [not_evidenced]}}
+  - {source: added, kind: denial, text: "Neither SAP nor QuickBooks was part of my job.", expect: {sap: [not_evidenced], quickbooks: [not_evidenced]}}
+  - {source: added, kind: denial, text: "No experience with Jenkins, Ansible or Terraform.", expect: {jenkins: [not_evidenced], ansible: [not_evidenced], terraform: [not_evidenced]}}
+  - {source: added, kind: denial, text: "My experience does not include Redis.", expect: {redis: [not_evidenced]}}
+  - {source: added, kind: denial, text: "Not experienced in Selenium.", expect: {selenium: [not_evidenced]}}
+  - {source: added, kind: third_party, text: "The data team maintained the MongoDB cluster; I was not involved.", expect: {mongodb: [not_evidenced]}}
+  - {source: added, kind: learning, text: "Enrolled on a beginner's course in Rust.", expect: {rust: [partial]}}
+  - {source: added, kind: historical, text: "Used Scala until 2019, not since.", expect: {scala: [confirmed, partial]}}
+  - {source: added, kind: historical, text: "Have not used MySQL since 2020.", expect: {mysql: [confirmed, partial]}}
+  - {source: added, kind: not_a_denial, text: "No stranger to Linux.", expect: {linux: [confirmed, partial]}}
+  - {source: added, kind: not_a_denial, text: "Never missed a release while running Kubernetes.", expect: {kubernetes: [confirmed]}}
+  - {source: added, kind: not_a_denial, text: "Moved to Git without losing any history.", expect: {git: [confirmed]}}
+  - {source: added, kind: not_a_denial, text: "There is no Excel formula I cannot explain.", expect: {excel: [confirmed, partial]}}
+jd:
+  - {source: spec, kind: not_required, text: "No prior professional experience is required.", expect: [not_applicable]}
+  - {source: spec, kind: not_required, text: "Knowledge of React is not mandatory.", skill: react, expect: [not_applicable], or_priority: [preferred, optional]}
+  - {source: added, kind: not_required, text: "You do not need to know Docker.", skill: docker, expect: [not_applicable], or_priority: [preferred, optional]}
+  - {source: added, kind: not_required, text: "Python is a plus but not essential.", skill: python, expect: [not_applicable], or_priority: [preferred, optional]}
+  - {source: added, kind: required, text: "Must not be afraid of Linux.", skill: linux, expect: [not_evidenced]}
+  - {source: added, kind: required, text: "You will not succeed without strong SQL.", skill: sql, expect: [not_evidenced]}
+# Suspicions from the stopped review of Phase 4.
+other:
+  - {source: review, kind: range, jd: "At least 2 and up to 5 years of experience.", cv: "Summary\nOffice administrator.", expect_min_years: 2, expect_max_years: 5}
+  - {source: review, kind: maximum_only, jd: "No more than 3 years of experience.", cv: "Summary\nRecent school leaver.", expect: [confirmed, not_applicable]}
+  - {source: review, kind: certification_skill, jd: "Experience with Docker.", cv: "Certifications\nDocker Certified Associate | Docker | 2023", skill: docker, expect: [confirmed, partial]}

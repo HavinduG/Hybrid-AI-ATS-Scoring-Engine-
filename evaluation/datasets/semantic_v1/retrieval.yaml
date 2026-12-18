@@ -1,0 +1,153 @@
+# Evidence retrieval. Synthetic, written by an AI assistant, not human-reviewed.
+# Labels were written from the meaning of the text before any similarity was computed.
+# For each requirement: supports = evidence for it, denies = contradicts or denies it,
+# hard = looks similar but is not evidence for it. Labels are unique beginnings of CV lines;
+# every other line is unrelated.
+- id: backend-developer
+  cv: |
+    Summary
+    Backend developer who enjoys clear code and calm releases.
+    No hands-on knowledge of Kubernetes.
+    Experience
+    Software Developer | Northwind Systems | Mar 2020 - Present
+    • Designed and shipped RESTful services in Python and FastAPI.
+    • Modelled PostgreSQL tables and tuned slow queries.
+    • Packaged every service as a Docker image.
+    • Mentored two junior colleagues through weekly pairing.
+    • Wrote pytest suites that run before each merge.
+    • Attended planning meetings with the platform team, who run Kubernetes.
+    Junior Web Developer | Blue Harbour Media | Jun 2017 - Feb 2020
+    • Built customer portals in Angular.
+    • Wrote browser widgets in JavaScript.
+    • Answered support tickets from newspaper subscribers.
+    • Organised the office book club.
+    Education
+    BSc Computer Science, University of Leeds, 2017
+    Languages
+    English (native), Dutch (B1)
+  requirements:
+    - {text: "Experience building REST APIs", supports: ["• Designed and shipped"], hard: ["• Built customer portals"]}
+    - {text: "Relational database design", supports: ["• Modelled PostgreSQL"]}
+    - {text: "Experience with Kubernetes", denies: ["No hands-on knowledge"], hard: ["• Attended planning", "• Packaged every"]}
+    - {text: "Experience with Java", hard: ["• Wrote browser widgets"]}
+    - {text: "Experience with React", hard: ["• Built customer portals", "• Wrote browser widgets"]}
+    - {text: "Automated testing", supports: ["• Wrote pytest"]}
+    - {text: "Coaching less experienced developers", supports: ["• Mentored two"]}
+    - {text: "Containerization", supports: ["• Packaged every"], denies: ["No hands-on knowledge"], hard: ["• Attended planning"]}
+    - {text: "Degree in computer science", supports: ["BSc Computer Science"]}
+- id: accountant
+  cv: |
+    Summary
+    Accountant with a background in manufacturing.
+    I have never carried out a statutory audit.
+    Experience
+    Management Accountant | Harrow Steel | Jan 2019 - Present
+    • Prepared monthly financial statements for the board.
+    • Built the annual budget with eight department heads.
+    • Reconciled bank and supplier accounts every Friday.
+    • Payroll is handled by an outside bureau, not by my team.
+    • Replaced manual spreadsheets with Power BI reports.
+    Accounts Assistant | Fenwick Foods | Aug 2015 - Dec 2018
+    • Entered supplier invoices and arranged payments.
+    • Chased overdue customer invoices by phone.
+    • Helped external auditors find documents.
+    • Arranged the staff summer party.
+    Certifications
+    ACCA part-qualified, 9 of 13 papers passed
+    Education
+    BA Economics, University of York, 2015
+  requirements:
+    - {text: "Financial reporting", supports: ["• Prepared monthly"], hard: ["• Replaced manual"]}
+    - {text: "Budgeting and forecasting", supports: ["• Built the annual budget"]}
+    - {text: "Accounts payable", supports: ["• Entered supplier"], hard: ["• Chased overdue"]}
+    - {text: "Credit control", supports: ["• Chased overdue"], hard: ["• Entered supplier"]}
+    - {text: "External audit experience", denies: ["I have never carried"], hard: ["• Helped external"]}
+    - {text: "Payroll processing", denies: ["• Payroll is handled"]}
+    - {text: "Fully qualified ACCA accountant", denies: ["ACCA part-qualified"], hard: ["Accountant with", "Management Accountant"]}
+    - {text: "Experience with Tableau", hard: ["• Replaced manual"]}
+    - {text: "Account reconciliation", supports: ["• Reconciled bank"]}
+- id: nurse
+  cv: |
+    Summary
+    Registered nurse focused on older people.
+    I have not yet worked in intensive care.
+    Experience
+    Staff Nurse | Riverside Hospital | Sep 2018 - Present
+    • Cared for 30 patients per shift on a medical ward.
+    • Gave medication and recorded every dose.
+    • Explained discharge plans to worried relatives.
+    • Showed six student nurses how the ward works.
+    • Kept the ward free of MRSA for two years through strict hand washing.
+    • Walked intensive care patients back to the ward after transfer.
+    Care Assistant | Elm House Care Home | May 2014 - Aug 2018
+    • Helped residents wash, dress and eat.
+    • Drove the minibus on day trips.
+    • Painted scenery for the Christmas show.
+    Education
+    BSc Adult Nursing, University of Salford, 2018
+    Languages
+    English (fluent), Polish (native)
+  requirements:
+    - {text: "Patient care", supports: ["• Cared for 30", "• Helped residents"]}
+    - {text: "Administering medicines safely", supports: ["• Gave medication"]}
+    - {text: "Intensive care experience", denies: ["I have not yet"], hard: ["• Walked intensive"]}
+    - {text: "Infection prevention", supports: ["• Kept the ward"]}
+    - {text: "Communicating with families", supports: ["• Explained discharge"]}
+    - {text: "Training and supervising students", supports: ["• Showed six"]}
+    - {text: "Paediatric nursing", hard: ["Registered nurse", "BSc Adult", "Staff Nurse"]}
+    - {text: "Nursing degree", supports: ["BSc Adult"]}
+    - {text: "Fluent in German", hard: ["English (fluent)"]}
+- id: warehouse-supervisor
+  cv: |
+    Summary
+    Supervisor who keeps goods and people moving safely.
+    I do not hold a forklift licence.
+    Experience
+    Warehouse Supervisor | Coastline Logistics | Feb 2019 - Present
+    • Ran a night shift of 18 pickers and packers.
+    • Counted stock weekly and traced every missing pallet.
+    • Planned loading slots for 25 lorries a day.
+    • Cut accidents by a third with short safety talks.
+    • Booked forklift servicing with the dealer.
+    Retail Assistant | Corner Books | Jul 2015 - Jan 2019
+    • Helped customers choose books and handled returns.
+    • Trained as keyholder and cashed up each evening.
+    • Dressed the shop window for Christmas.
+    Education
+    A-levels in Geography, Art and Maths, 2015
+  requirements:
+    - {text: "Team leadership", supports: ["• Ran a night shift"]}
+    - {text: "Inventory control", supports: ["• Counted stock"]}
+    - {text: "Forklift licence", denies: ["I do not hold"], hard: ["• Booked forklift"]}
+    - {text: "Transport planning", supports: ["• Planned loading"]}
+    - {text: "Health and safety", supports: ["• Cut accidents"], hard: ["Supervisor who"]}
+    - {text: "Customer service", supports: ["• Helped customers"]}
+    - {text: "Cash handling", supports: ["• Trained as keyholder"]}
+    - {text: "University degree", hard: ["A-levels in"]}
+- id: marketing-manager
+  cv: |
+    Summary
+    Marketing manager for consumer brands.
+    My work has not included paid search advertising.
+    Experience
+    Marketing Manager | Juniper Skincare | Oct 2019 - Present
+    • Doubled organic Google traffic by rewriting product pages.
+    • Wrote a fortnightly newsletter read by 80,000 people.
+    • Managed three designers and a copywriter.
+    • Briefed the agency that bought our search adverts.
+    • Interviewed shoppers to learn why they left the site.
+    Events Assistant | Meridian Arts | Jan 2016 - Sep 2019
+    • Booked venues and caterers for 40 concerts a year.
+    • Sold sponsorship to local firms.
+    • Looked after the theatre cat.
+    Education
+    BA English Literature, University of Cardiff, 2015
+  requirements:
+    - {text: "Search engine optimisation", supports: ["• Doubled organic"], hard: ["• Briefed the agency", "My work has not"]}
+    - {text: "Pay-per-click campaign management", denies: ["My work has not"], hard: ["• Briefed the agency"]}
+    - {text: "Email marketing", supports: ["• Wrote a fortnightly"]}
+    - {text: "People management", supports: ["• Managed three"]}
+    - {text: "Customer research", supports: ["• Interviewed shoppers"]}
+    - {text: "Event planning", supports: ["• Booked venues"]}
+    - {text: "Sales experience", supports: ["• Sold sponsorship"]}
+    - {text: "Graphic design", hard: ["• Managed three"]}

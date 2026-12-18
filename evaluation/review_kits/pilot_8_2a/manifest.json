@@ -1,0 +1,288 @@
+{
+ "note": "Pilot of the rubric on exposed, synthetic, author-written cases. Not held-out data. Keep this file away from reviewers: it maps pilot ids to case ids.",
+ "seed": "phase8.2a",
+ "quota": {
+  "clear_positive": 4,
+  "skills_list": 3,
+  "explicit_denial": 4,
+  "indirect_denial": 3,
+  "third_party": 3,
+  "learning": 3,
+  "historical": 1,
+  "mixed": 1,
+  "ambiguous": 2,
+  "numeric": 3,
+  "optional": 2,
+  "qualification": 1
+ },
+ "forced": {
+  "C017": "a skills-list mention against 'commercial experience'",
+  "C020": "proficiency: beginner against advanced",
+  "C051": "passive exposure: shared an office with the team",
+  "C067": "passive software exposure: tickets arrived through a tool",
+  "C070": "experience duration: years asked, no dates given",
+  "C078": "a requirement the job says is not needed",
+  "C081": "a credential not yet obtained"
+ },
+ "excluded": {
+  "C023": "'Terraform: never used' is the rubric's 'I have never used Terraform.'",
+  "C028": "skills entry plus 'I have never used Docker' is the rubric's contradiction example",
+  "C050": "'Received weekly Tableau reports from head office' is a rubric example"
+ },
+ "selection": [
+  {
+   "case_id": "C038",
+   "category": "learning",
+   "why": "sha256 order",
+   "pilot_id": "P01",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C051",
+   "category": "third_party",
+   "why": "passive exposure: shared an office with the team",
+   "pilot_id": "P02",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C007",
+   "category": "clear_positive",
+   "why": "sha256 order",
+   "pilot_id": "P03",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C071",
+   "category": "numeric",
+   "why": "sha256 order",
+   "pilot_id": "P04",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C052",
+   "category": "third_party",
+   "why": "sha256 order",
+   "pilot_id": "P05",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C081",
+   "category": "qualification",
+   "why": "a credential not yet obtained",
+   "pilot_id": "P06",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C022",
+   "category": "explicit_denial",
+   "why": "sha256 order",
+   "pilot_id": "P07",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C009",
+   "category": "clear_positive",
+   "why": "sha256 order",
+   "pilot_id": "P08",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C061",
+   "category": "mixed",
+   "why": "sha256 order",
+   "pilot_id": "P09",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C062",
+   "category": "ambiguous",
+   "why": "sha256 order",
+   "pilot_id": "P10",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C011",
+   "category": "clear_positive",
+   "why": "sha256 order",
+   "pilot_id": "P11",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C013",
+   "category": "skills_list",
+   "why": "sha256 order",
+   "pilot_id": "P12",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C047",
+   "category": "third_party",
+   "why": "sha256 order",
+   "pilot_id": "P13",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C026",
+   "category": "explicit_denial",
+   "why": "sha256 order",
+   "pilot_id": "P14",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C010",
+   "category": "clear_positive",
+   "why": "sha256 order",
+   "pilot_id": "P15",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C076",
+   "category": "optional",
+   "why": "sha256 order",
+   "pilot_id": "P16",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C070",
+   "category": "numeric",
+   "why": "experience duration: years asked, no dates given",
+   "pilot_id": "P17",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C020",
+   "category": "skills_list",
+   "why": "proficiency: beginner against advanced",
+   "pilot_id": "P18",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C037",
+   "category": "learning",
+   "why": "sha256 order",
+   "pilot_id": "P19",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C067",
+   "category": "ambiguous",
+   "why": "passive software exposure: tickets arrived through a tool",
+   "pilot_id": "P20",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C040",
+   "category": "learning",
+   "why": "sha256 order",
+   "pilot_id": "P21",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C074",
+   "category": "numeric",
+   "why": "sha256 order",
+   "pilot_id": "P22",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C035",
+   "category": "indirect_denial",
+   "why": "sha256 order",
+   "pilot_id": "P23",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C021",
+   "category": "explicit_denial",
+   "why": "sha256 order",
+   "pilot_id": "P24",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C027",
+   "category": "explicit_denial",
+   "why": "sha256 order",
+   "pilot_id": "P25",
+   "difficulty": "straightforward"
+  },
+  {
+   "case_id": "C033",
+   "category": "indirect_denial",
+   "why": "sha256 order",
+   "pilot_id": "P26",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C017",
+   "category": "skills_list",
+   "why": "a skills-list mention against 'commercial experience'",
+   "pilot_id": "P27",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C078",
+   "category": "optional",
+   "why": "a requirement the job says is not needed",
+   "pilot_id": "P28",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C044",
+   "category": "historical",
+   "why": "sha256 order",
+   "pilot_id": "P29",
+   "difficulty": "challenging"
+  },
+  {
+   "case_id": "C030",
+   "category": "indirect_denial",
+   "why": "sha256 order",
+   "pilot_id": "P30",
+   "difficulty": "challenging"
+  }
+ ],
+ "sheets": {
+  "matching": {
+   "source": "evaluation/datasets/confirmation_challenge_v1/human_review.csv",
+   "source_sha256": "7367c4b1c2914606112dd46bb474325fd13ce88418c526898b9fa1d19b023c5b",
+   "cases": {
+    "C038": "a33ae59c8e627bde55aea3054654076f9c1b3023d18c9034027c168528a22888",
+    "C051": "0d58ff1c78265dfd61e73756138aca6e20e5a43dd60c48a96d74c3bc20965195",
+    "C007": "4f76f1540befd7f53d2ca25af12922cde4cb79038bd4836593280c8829af9981",
+    "C071": "6e34de59593fd912f5d8a5121431495e6fd948b4bd4e1ebb229660dba1923d27",
+    "C052": "593b89b70b018d8730213d420f845ed9e5b678697680fffd1da7eb01abee522e",
+    "C081": "2fbc82e706a9726e5eb1d3d32eb5bccbd26dd9f7d41b9d0af2742e850acfcf76",
+    "C022": "df335b05ac4ee3f5cb8d4ed2219085f479cbf1dc08281f15da54e71b54c4a8cd",
+    "C009": "a2f67c53cbec15bd94b49acf530d14d8cbdf00b2d6d62f540cac738e3d7ab4db",
+    "C061": "fd5d7e8ae68eb1588b4f53de92d6f78930b3ecf9a0dcdb488a6505357732304e",
+    "C062": "61ce807f9593e516d5ec38b85ffe175234b60501789f35a0a85c16eba7726445",
+    "C011": "74bdc9eb7e5fe84e2d2b0fd6cfc1214211f0096c1547a6164907c2711b279941",
+    "C013": "dc83e061e57c2fcde1653c6fab5e8e0c2db5ebe3c0847e1971f8446eee6eca75",
+    "C047": "d2f3a5ccb5f651472ded398fa879de9e91de1136fb82154b2dad923f0744f08f",
+    "C026": "4b0c851097bdf3ccb5b4e110479126e225b0432db8fbf299483175efba91a391",
+    "C010": "ebd8e7cc4559d60b97fd7a00e7634df561fd6b588908563ebb34d05c2b4ea26d",
+    "C076": "a7266a1c45f7ef6ba7dcc95fbd0e188479bdf19c3626745adc1c48787aded136",
+    "C070": "b25fab98bbeb613a6c0cf24a5965d2e99b44fcaf39ebaeb6aff5c0d70f47db3c",
+    "C020": "8f6726f9753981c96b5b4c16be5dfdd76fa234659e529cd06f82db56886e29df",
+    "C037": "ab9ea2166e4b5593e7fd9bbc7453e524755a1e98dc27e7caadf8816ccfb112a7",
+    "C067": "7801c0b1fc568c45bddfc868b3b50e5db89919ff7792fd53445878d95a2ef7e5",
+    "C040": "e250d594744cf109ee7ec8700e8ef366a19c8bf1a23b36eeafd5f3261e3d7921",
+    "C074": "9210c58ad92e6e0d9423626f79ceb9f435b58b2f7252410b722f5b92fb392da3",
+    "C035": "dc00bcb465a972f91c82ce4cbc76dcd28151caa1d5ef195bcb1e4ce59d52b0a3",
+    "C021": "769a4993a93b05aac532ae8fab95972afe4c42d055162d93e0874d60e9891e53",
+    "C027": "07432160862b0022054fa6759597cae910e24eb34c89f2830a6839a6814f27db",
+    "C033": "9912a4f55fde56a462d6914c337354186901dcf8b5e083f1150638dd2a511478",
+    "C017": "5f18a3cdfaee9c3ac94b20cee6508850b9c82bfa1565a0f3acb34d8be722d2a4",
+    "C078": "11bf82be30070723bb3b3b54c9b21fdc6f3926f5df1fbcf404d7ffe5b91ab75c",
+    "C044": "5bb802975f7c9fba04e300b1b598747e5914ca059fae90c17ada97f4deac6efe",
+    "C030": "78e1cd513edf810bf2e391e20dce4a082414456245322814081a3def8f3ba042"
+   }
+  }
+ },
+ "files": {
+  "ATS_Matching_Pilot_Reviewer_A.xlsx": "58b27668a8174ec12a88ba98f139f2601d66477340fb7b41a201beda4c588728",
+  "packages/ATS_Matching_Pilot_Reviewer_A.zip": "286a08bfaab3a3ddc672c2b7fb56c02880ace6dadb980105a379c803dcc60631",
+  "ATS_Matching_Pilot_Reviewer_B.xlsx": "58b27668a8174ec12a88ba98f139f2601d66477340fb7b41a201beda4c588728",
+  "packages/ATS_Matching_Pilot_Reviewer_B.zip": "4565918610299ca34793cb7abb126a6cf65879469c7c2bc0a99b317cdfefe06a"
+ }
+}

@@ -1,0 +1,136 @@
+{
+  "doc_id": "test-015",
+  "file": "docs/test-015.docx",
+  "sha256": "ebce18eb3f009b582617c01f6d0cac5d11392d1a255fb19f03c5377790fc0d58",
+  "format": "docx",
+  "template": "docx_two_column_section",
+  "split": "test",
+  "domain": "mechanical_engineering",
+  "categories": [
+    "clean",
+    "docx",
+    "hyperlinks",
+    "multi_column",
+    "unicode"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Henrik Solberg",
+    "Mechanical Design Engineer · Detroit, MI · henrik.solberg@example.org · +1 555-0165 · solberg-portfolio.example.com",
+    "Mechanical engineer with 9 years in automotive thermal systems, skilled in SolidWorks, ANSYS Fluent CFD and GD&T per ASME Y14.5.",
+    "Summary",
+    "Mechanical engineer with 9 years in automotive thermal systems, skilled in SolidWorks, ANSYS Fluent CFD and GD&T per ASME Y14.5.",
+    "Experience",
+    "Senior Mechanical Design Engineer – Great Lakes Thermal Systems",
+    "Detroit, MI | Aug 2019 – Present",
+    "• Designed EV battery cooling plates, lowering peak cell temperature by 7 °C.",
+    "• Ran ANSYS Fluent CFD studies and correlated them with rig tests to within ±5%.",
+    "• Released drawings with GD&T per ASME Y14.5 to 4 tier-1 suppliers.",
+    "Design Engineer – Huron Axle Components",
+    "Toledo, OH | Jul 2015 – Jul 2019",
+    "• Owned DFMEA for an e-axle housing programme.",
+    "• Cut prototype lead time by 30% using 3D-printed fixtures.",
+    "Education",
+    "MSc Mechanical Engineering, Northfield Institute of Technology (2013–2015)",
+    "Skills",
+    "SolidWorks, ANSYS Fluent, GD&T (ASME Y14.5), DFMEA, Thermal management, MATLAB/Simulink",
+    "Certifications",
+    "1. Certified SolidWorks Professional (CSWP)",
+    "Languages",
+    "English (fluent), Norwegian (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Henrik Solberg"
+    },
+    {
+      "type": "email",
+      "value": "henrik.solberg@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0165"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Mechanical Design Engineer"
+    },
+    {
+      "type": "organisation",
+      "value": "Great Lakes Thermal Systems"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2019 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Design Engineer"
+    },
+    {
+      "type": "organisation",
+      "value": "Huron Axle Components"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2015 – Jul 2019"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Mechanical Engineering"
+    },
+    {
+      "type": "institution",
+      "value": "Northfield Institute of Technology"
+    },
+    {
+      "type": "skill",
+      "value": "SolidWorks"
+    },
+    {
+      "type": "skill",
+      "value": "ANSYS Fluent"
+    },
+    {
+      "type": "skill",
+      "value": "GD&T (ASME Y14.5)"
+    },
+    {
+      "type": "skill",
+      "value": "DFMEA"
+    },
+    {
+      "type": "skill",
+      "value": "Thermal management"
+    },
+    {
+      "type": "skill",
+      "value": "MATLAB/Simulink"
+    },
+    {
+      "type": "certification",
+      "value": "Certified SolidWorks Professional (CSWP)"
+    }
+  ],
+  "technical_terms": [
+    "ANSYS Fluent",
+    "GD&T",
+    "ASME Y14.5",
+    "DFMEA",
+    "MATLAB/Simulink",
+    "±5%",
+    "7 °C"
+  ],
+  "expected_hyperlinks": [
+    "https://solberg-portfolio.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

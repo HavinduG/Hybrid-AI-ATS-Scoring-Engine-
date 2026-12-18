@@ -1,0 +1,315 @@
+{
+ "doc_id": "cv-test-016",
+ "kind": "cv",
+ "split": "test",
+ "domain": "data",
+ "level": "mid",
+ "difficult_cases": [
+  "keyword_stuffing",
+  "multi_role_same_employer",
+  "sri_lankan_qualification",
+  "volunteer"
+ ],
+ "layout": "pipe",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Personal Statement"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "experience",
+   "heading": "Career History"
+  },
+  {
+   "type": "education",
+   "heading": "Education & Training"
+  },
+  {
+   "type": "certifications",
+   "heading": "Credentials"
+  },
+  {
+   "type": "projects",
+   "heading": "Project Experience"
+  },
+  {
+   "type": "volunteering",
+   "heading": "Community Involvement"
+  }
+ ],
+ "contact": {
+  "name": "Kasun Mensah",
+  "emails": [
+   "kasun.mensah16@example.com"
+  ],
+  "phones": [
+   "+94 77 537 9478"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:a_b_testing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "A/B testing"
+   ]
+  },
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:airflow",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Apache Airflow"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:numpy",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "NumPy"
+   ]
+  },
+  {
+   "skill_id": "skill:pytorch",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PyTorch"
+   ]
+  },
+  {
+   "skill_id": "skill:snowflake",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Snowflake"
+   ]
+  },
+  {
+   "skill_id": "skill:spark",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PySpark"
+   ]
+  },
+  {
+   "skill_id": "skill:sql",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "SQL"
+   ]
+  },
+  {
+   "skill_id": "skill:tableau",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:airflow",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:a_b_testing",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:airflow",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:numpy",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:snowflake",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:numpy",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Data Analyst",
+   "employer": "Meridian Data Co.",
+   "start": {
+    "year": 2024,
+    "month": 11
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Data Analyst",
+   "employer": "Meridian Data Co.",
+   "start": {
+    "year": 2023,
+    "month": 6
+   },
+   "end": {
+    "year": 2024,
+    "month": 10
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Volunteer Tutor",
+   "employer": "Community Learning Trust",
+   "start": {
+    "year": 2017,
+    "month": 3
+   },
+   "end": {
+    "year": 2018,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "volunteer"
+  }
+ ],
+ "total_months": 37,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mathematics",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Trinity Grove College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Microsoft Certified: Power BI Data Analyst Associate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Tableau Desktop Specialist",
+   "issuer": "Tableau",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to Apache Airflow",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Inventory Tracker"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 120000.0,
+   "type": "currency"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

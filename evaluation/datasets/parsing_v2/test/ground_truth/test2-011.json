@@ -1,0 +1,178 @@
+{
+  "doc_id": "test2-011",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-011.pdf",
+  "sha256": "648e41ed1434b6a83402384fe2957f0e2406668727d05644ac0a109412b7aaf5",
+  "format": "pdf",
+  "template": "rl_sidebar_left_grid",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "sales05",
+  "domain": "sales",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "sidebar",
+    "unruled_table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Rafael Quintero",
+    "Business Development Representative",
+    "rafael.quintero@example.net  •  +1 555-0136  •  Dublin, IE",
+    "linkedin.com/in/rafael-quintero-example",
+    "rafael-quintero.example.net",
+    "SKILLS",
+    "Pipeline forecasting",
+    "Cold outreach",
+    "MEDDIC",
+    "HubSpot CRM",
+    "Salesforce",
+    "Account planning",
+    "Negotiation",
+    "CERTIFICATIONS",
+    "• Certified Inside Sales Professional",
+    "• Salesforce Administrator",
+    "• Sandler Foundations",
+    "LANGUAGES",
+    "English (native), Polish (native)",
+    "EDUCATION",
+    "BA Business Studies",
+    "University of Harrowgate, 2016 – 2019",
+    "BSc Marketing",
+    "Lakeshore State University, 2013 – 2016",
+    "SUMMARY",
+    "Quota-carrying sales professional with a record of building enterprise pipelines and closing multi-year deals.",
+    "EXPERIENCE",
+    "Business Development Representative, Tarnwell Medical Supplies",
+    "Dublin, IE | Feb 2022 – Present",
+    "• Closed $2.4M in new annual recurring revenue, 128% of quota.",
+    "• Built a pipeline of 60 enterprise accounts using Salesforce and LinkedIn Sales Navigator.",
+    "• Ran quarterly business reviews with C-level stakeholders.",
+    "Account Executive, Corvane Software",
+    "Chicago, IL | Jan 2020 – Mar 2022",
+    "• Mentored 4 junior representatives on discovery and objection handling.",
+    "• Grew regional revenue 35% year over year across 3 territories."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Rafael Quintero"
+    },
+    {
+      "type": "email",
+      "value": "rafael.quintero@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0136"
+    },
+    {
+      "type": "skill",
+      "value": "Pipeline forecasting"
+    },
+    {
+      "type": "skill",
+      "value": "Cold outreach"
+    },
+    {
+      "type": "skill",
+      "value": "MEDDIC"
+    },
+    {
+      "type": "skill",
+      "value": "HubSpot CRM"
+    },
+    {
+      "type": "skill",
+      "value": "Salesforce"
+    },
+    {
+      "type": "skill",
+      "value": "Account planning"
+    },
+    {
+      "type": "skill",
+      "value": "Negotiation"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Inside Sales Professional"
+    },
+    {
+      "type": "certification",
+      "value": "Salesforce Administrator"
+    },
+    {
+      "type": "certification",
+      "value": "Sandler Foundations"
+    },
+    {
+      "type": "degree",
+      "value": "BA Business Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Harrowgate"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Marketing"
+    },
+    {
+      "type": "institution",
+      "value": "Lakeshore State University"
+    },
+    {
+      "type": "job_title",
+      "value": "Business Development Representative"
+    },
+    {
+      "type": "organisation",
+      "value": "Tarnwell Medical Supplies"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Account Executive"
+    },
+    {
+      "type": "organisation",
+      "value": "Corvane Software"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2020 – Mar 2022"
+    }
+  ],
+  "technical_terms": [
+    "MEDDIC",
+    "Salesforce"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/rafael-quintero-example",
+    "https://rafael-quintero.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

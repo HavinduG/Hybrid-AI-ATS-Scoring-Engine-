@@ -1,0 +1,159 @@
+{
+  "doc_id": "test2-005-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-005-v1.pdf",
+  "sha256": "c6afcff772e3e94933ec8f7a3ba491b980af067aadc006a7653b7112b5a14737",
+  "format": "pdf",
+  "template": "rl_centered_two_equal_rows",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "test2-005",
+  "candidate_id": "design04",
+  "domain": "graphic_design",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Bruno Pemberton",
+    "Senior Brand Designer",
+    "bruno.pemberton@example.org  •  +44 20 7946 0265  •  Barcelona, ES",
+    "linkedin.com/in/bruno-pemberton-example",
+    "SUMMARY",
+    "Brand designer creating identities, packaging and campaigns across print and digital.",
+    "EXPERIENCE",
+    "Senior Brand Designer",
+    "Jan 2022 – Present",
+    "Pinecrest Agency, Barcelona, ES",
+    "• Art-directed photo shoots and campaign layouts for print and social.",
+    "• Designed packaging that lifted shelf sales by 22%.",
+    "• Prepared print-ready files in CMYK with bleed and Pantone spot colours.",
+    "Art Director",
+    "Sep 2018 – Mar 2022",
+    "Fable & Field Studio, Berlin, DE",
+    "• Built a Figma design system with 120 components.",
+    "• Created brand identities for 30+ clients, from logo to guidelines.",
+    "EDUCATION",
+    "BA (Hons) Graphic Communication",
+    "Northvale School of Art, 2013 – 2016",
+    "SKILLS",
+    "Brand strategy, Photoshop, InDesign, After Effects, Adobe Illustrator, Typography, Print production",
+    "CERTIFICATIONS",
+    "• Adobe Certified Professional",
+    "• D&AD New Blood Pencil",
+    "LANGUAGES",
+    "English (native), Portuguese (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Bruno Pemberton"
+    },
+    {
+      "type": "email",
+      "value": "bruno.pemberton@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0265"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Brand Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Pinecrest Agency"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Art Director"
+    },
+    {
+      "type": "organisation",
+      "value": "Fable & Field Studio"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2018 – Mar 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Graphic Communication"
+    },
+    {
+      "type": "institution",
+      "value": "Northvale School of Art"
+    },
+    {
+      "type": "skill",
+      "value": "Brand strategy"
+    },
+    {
+      "type": "skill",
+      "value": "Photoshop"
+    },
+    {
+      "type": "skill",
+      "value": "InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "After Effects"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe Illustrator"
+    },
+    {
+      "type": "skill",
+      "value": "Typography"
+    },
+    {
+      "type": "skill",
+      "value": "Print production"
+    },
+    {
+      "type": "certification",
+      "value": "Adobe Certified Professional"
+    },
+    {
+      "type": "certification",
+      "value": "D&AD New Blood Pencil"
+    }
+  ],
+  "technical_terms": [
+    "Figma",
+    "CMYK",
+    "Pantone",
+    "After Effects"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/bruno-pemberton-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

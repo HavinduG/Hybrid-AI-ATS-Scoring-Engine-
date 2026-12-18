@@ -1,0 +1,334 @@
+{
+ "doc_id": "cv-dev-012",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "customer_service",
+ "level": "mid",
+ "difficult_cases": [
+  "numeric_distractors",
+  "out_of_taxonomy_skill",
+  "overlapping_jobs"
+ ],
+ "layout": "pipe",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "PROFILE"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "Work Experience"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATION"
+  },
+  {
+   "type": "certifications",
+   "heading": "Licenses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Tomas Bandara",
+  "emails": [
+   "tomas.bandara12@example.com"
+  ],
+  "phones": [
+   "+94 74 447 3988"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:hootsuite",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Hootsuite"
+   ]
+  },
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "call center operations",
+    "call centre operations"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "complaint handling"
+   ]
+  },
+  {
+   "skill_id": "skill:crm",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "CRM",
+    "CRM software"
+   ]
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "cert",
+    "customer service"
+   ]
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "data entry"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "MS Office",
+    "Microsoft Office"
+   ]
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Salesforce"
+   ]
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Zendesk"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:crm",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:crm",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Call Centre Agent",
+   "employer": "Swiftserve Solutions",
+   "start": {
+    "year": 2024,
+    "month": 11
+   },
+   "end": {
+    "year": 2026,
+    "month": 4
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Call Centre Agent",
+   "employer": "Union Telecom PLC",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2024,
+    "month": 10
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Part-time Call Centre Agent",
+   "employer": "Brightcall Contact Centre",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2024,
+    "month": 1
+   },
+   "is_current": false,
+   "employment_type": "part_time"
+  }
+ ],
+ "total_months": 40,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Business Management",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Customer Service Excellence Certificate",
+   "issuer": "Institute of Customer Service",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to CRM software",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "count"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Sinhala",
+   "level_text": "Basic"
+  },
+  {
+   "language": "French",
+   "level_text": "C1"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

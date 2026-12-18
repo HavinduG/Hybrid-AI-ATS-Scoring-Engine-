@@ -1,0 +1,511 @@
+{
+ "version": "2.0.0",
+ "documents": [
+  {
+   "doc_id": "pharm-plain",
+   "file": "development/pharm-plain.pdf",
+   "split": "development",
+   "group": "pharm401",
+   "format": "pdf",
+   "synthetic": true,
+   "sha256": "d5a21ecf149178fb9fb7e60488b099ab36b1a677ecf3a0071c92556dc16f4bba",
+   "problems": [],
+   "consequences": [],
+   "controls": [],
+   "unavailable": [],
+   "features": {
+    "pages": 1,
+    "columns": 1,
+    "tables": 0,
+    "nested": false,
+    "header": false,
+    "footer": false,
+    "text_boxes": false,
+    "images": 0
+   },
+   "same_as": null,
+   "sections": [
+    "summary",
+    "experience",
+    "education",
+    "skills",
+    "certifications",
+    "languages"
+   ],
+   "segments": [
+    "Søren Zielinski",
+    "sren.zielinski@example.net | +1 555-0163",
+    "Summary",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "Experience",
+    "Community Pharmacist, Larkspur Community Pharmacy",
+    "Feb 2022 - Present",
+    "Managed controlled-drug audits in line with CQC requirements.",
+    "Trained 6 pre-registration pharmacists in clinical screening.",
+    "Reduced stock wastage by 18% through expiry-date tracking.",
+    "Clinical Pharmacist, St. Aldric Hospital Trust",
+    "Feb 2018 - Apr 2022",
+    "Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Education",
+    "MPharm Pharmacy, University of Westmoor",
+    "2014 - 2017",
+    "PgDip Clinical Pharmacy, Thornbury College of Health",
+    "2011 - 2014",
+    "Skills",
+    "EPMA systems",
+    "Anticoagulation",
+    "Aseptic technique",
+    "Antimicrobial stewardship",
+    "Patient counselling",
+    "Medicines reconciliation",
+    "CQC compliance",
+    "Certifications",
+    "GPhC Registered Pharmacist",
+    "Independent Prescriber (IP)",
+    "Immunisation Training Certificate",
+    "Languages",
+    "Arabic (conversational)",
+    "German (B1)"
+   ],
+   "style": {
+    "font": "arial",
+    "capital_headings": true
+   },
+   "expect": {
+    "TEXT-001": [
+     "pass"
+    ],
+    "TEXT-002": [
+     "pass"
+    ]
+   },
+   "checks": {},
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "unsupported": [],
+   "author": "agent",
+   "human_reviewed": false
+  },
+  {
+   "doc_id": "pharm-bar-chart-page",
+   "file": "development/pharm-bar-chart-page.pdf",
+   "split": "development",
+   "group": "pharm401",
+   "format": "pdf",
+   "synthetic": true,
+   "sha256": "1de30a2a5c41ee5d3e8676c0cdae79fe392d152beb6b6166c87c4a1c1ac750ea",
+   "problems": [],
+   "consequences": [],
+   "controls": [],
+   "unavailable": [],
+   "features": {
+    "pages": 2,
+    "columns": 1,
+    "tables": 0,
+    "nested": false,
+    "header": false,
+    "footer": false,
+    "text_boxes": false,
+    "images": 1
+   },
+   "same_as": null,
+   "sections": [
+    "summary",
+    "experience",
+    "education",
+    "skills",
+    "certifications",
+    "languages"
+   ],
+   "segments": [
+    "Søren Zielinski",
+    "sren.zielinski@example.net | +1 555-0163",
+    "Summary",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "Experience",
+    "Community Pharmacist, Larkspur Community Pharmacy",
+    "Feb 2022 - Present",
+    "Managed controlled-drug audits in line with CQC requirements.",
+    "Trained 6 pre-registration pharmacists in clinical screening.",
+    "Reduced stock wastage by 18% through expiry-date tracking.",
+    "Clinical Pharmacist, St. Aldric Hospital Trust",
+    "Feb 2018 - Apr 2022",
+    "Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Education",
+    "MPharm Pharmacy, University of Westmoor",
+    "2014 - 2017",
+    "PgDip Clinical Pharmacy, Thornbury College of Health",
+    "2011 - 2014",
+    "Skills",
+    "EPMA systems",
+    "Anticoagulation",
+    "Aseptic technique",
+    "Antimicrobial stewardship",
+    "Patient counselling",
+    "Medicines reconciliation",
+    "CQC compliance",
+    "Certifications",
+    "GPhC Registered Pharmacist",
+    "Independent Prescriber (IP)",
+    "Immunisation Training Certificate",
+    "Languages",
+    "Arabic (conversational)",
+    "German (B1)"
+   ],
+   "style": {
+    "font": "arial",
+    "capital_headings": true
+   },
+   "expect": {
+    "TEXT-001": [
+     "pass"
+    ],
+    "TEXT-002": [
+     "unknown"
+    ]
+   },
+   "checks": {
+    "text_in_pictures": "unknown"
+   },
+   "page_kinds": [
+    "text",
+    "picture"
+   ],
+   "eligible": [],
+   "unsupported": [],
+   "author": "agent",
+   "human_reviewed": false
+  },
+  {
+   "doc_id": "pharm-dots-page",
+   "file": "development/pharm-dots-page.pdf",
+   "split": "development",
+   "group": "pharm401",
+   "format": "pdf",
+   "synthetic": true,
+   "sha256": "63064a2e6eddb83db38754c6450439640fe7f9616218aa646098013d4f27199b",
+   "problems": [],
+   "consequences": [],
+   "controls": [],
+   "unavailable": [],
+   "features": {
+    "pages": 2,
+    "columns": 1,
+    "tables": 0,
+    "nested": false,
+    "header": false,
+    "footer": false,
+    "text_boxes": false,
+    "images": 1
+   },
+   "same_as": null,
+   "sections": [
+    "summary",
+    "experience",
+    "education",
+    "skills",
+    "certifications",
+    "languages"
+   ],
+   "segments": [
+    "Søren Zielinski",
+    "sren.zielinski@example.net | +1 555-0163",
+    "Summary",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "Experience",
+    "Community Pharmacist, Larkspur Community Pharmacy",
+    "Feb 2022 - Present",
+    "Managed controlled-drug audits in line with CQC requirements.",
+    "Trained 6 pre-registration pharmacists in clinical screening.",
+    "Reduced stock wastage by 18% through expiry-date tracking.",
+    "Clinical Pharmacist, St. Aldric Hospital Trust",
+    "Feb 2018 - Apr 2022",
+    "Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Education",
+    "MPharm Pharmacy, University of Westmoor",
+    "2014 - 2017",
+    "PgDip Clinical Pharmacy, Thornbury College of Health",
+    "2011 - 2014",
+    "Skills",
+    "EPMA systems",
+    "Anticoagulation",
+    "Aseptic technique",
+    "Antimicrobial stewardship",
+    "Patient counselling",
+    "Medicines reconciliation",
+    "CQC compliance",
+    "Certifications",
+    "GPhC Registered Pharmacist",
+    "Independent Prescriber (IP)",
+    "Immunisation Training Certificate",
+    "Languages",
+    "Arabic (conversational)",
+    "German (B1)"
+   ],
+   "style": {
+    "font": "arial",
+    "capital_headings": true
+   },
+   "expect": {
+    "TEXT-002": [
+     "unknown"
+    ]
+   },
+   "checks": {},
+   "page_kinds": [
+    "text",
+    "picture"
+   ],
+   "eligible": [],
+   "unsupported": [],
+   "author": "agent",
+   "human_reviewed": false
+  },
+  {
+   "doc_id": "pharm-scan-second-page",
+   "file": "development/pharm-scan-second-page.pdf",
+   "split": "development",
+   "group": "pharm401",
+   "format": "pdf",
+   "synthetic": true,
+   "sha256": "f55cdc3c14fb6ccc7257a6fb5c6d385fdad55e13dc7b6c77de37d6e0d81f4ad9",
+   "problems": [
+    {
+     "key": "scanned_page",
+     "concrete": true,
+     "critical": false
+    }
+   ],
+   "consequences": [],
+   "controls": [],
+   "unavailable": [],
+   "features": {
+    "pages": 2,
+    "columns": 1,
+    "tables": 0,
+    "nested": false,
+    "header": false,
+    "footer": false,
+    "text_boxes": false,
+    "images": 1
+   },
+   "same_as": null,
+   "sections": [
+    "summary",
+    "experience",
+    "education",
+    "skills"
+   ],
+   "segments": [
+    "Søren Zielinski",
+    "sren.zielinski@example.net | +1 555-0163",
+    "Summary",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "Experience",
+    "Community Pharmacist, Larkspur Community Pharmacy",
+    "Feb 2022 - Present",
+    "Managed controlled-drug audits in line with CQC requirements.",
+    "Trained 6 pre-registration pharmacists in clinical screening.",
+    "Reduced stock wastage by 18% through expiry-date tracking.",
+    "Clinical Pharmacist, St. Aldric Hospital Trust",
+    "Feb 2018 - Apr 2022",
+    "Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Education",
+    "MPharm Pharmacy, University of Westmoor",
+    "2014 - 2017",
+    "PgDip Clinical Pharmacy, Thornbury College of Health",
+    "2011 - 2014",
+    "Skills",
+    "EPMA systems",
+    "Anticoagulation",
+    "Aseptic technique",
+    "Antimicrobial stewardship",
+    "Patient counselling",
+    "Medicines reconciliation",
+    "CQC compliance"
+   ],
+   "style": {
+    "font": "arial",
+    "capital_headings": true
+   },
+   "expect": {},
+   "checks": {},
+   "page_kinds": [
+    "text",
+    "scan"
+   ],
+   "eligible": [
+    "scanned_pages"
+   ],
+   "unsupported": [],
+   "author": "agent",
+   "human_reviewed": false
+  },
+  {
+   "doc_id": "pharm-overlap",
+   "file": "development/pharm-overlap.pdf",
+   "split": "development",
+   "group": "pharm401",
+   "format": "pdf",
+   "synthetic": true,
+   "sha256": "f8ed3809849852c300060129087a25af82cb1d46c163b33e65dabd0d493aa0d2",
+   "problems": [
+    {
+     "key": "overlap",
+     "concrete": false,
+     "critical": false
+    }
+   ],
+   "consequences": [
+    "stored_order",
+    "sections"
+   ],
+   "controls": [],
+   "unavailable": [],
+   "features": {
+    "pages": 1,
+    "columns": 1,
+    "tables": 0,
+    "nested": false,
+    "header": false,
+    "footer": false,
+    "text_boxes": false,
+    "images": 0
+   },
+   "same_as": null,
+   "sections": [
+    "summary",
+    "experience",
+    "education",
+    "skills",
+    "certifications",
+    "languages"
+   ],
+   "segments": [
+    "Søren Zielinski",
+    "sren.zielinski@example.net | +1 555-0163",
+    "Summary",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "Experience",
+    "Community Pharmacist, Larkspur Community Pharmacy",
+    "Feb 2022 - Present",
+    "Managed controlled-drug audits in line with CQC requirements.",
+    "Trained 6 pre-registration pharmacists in clinical screening.",
+    "Reduced stock wastage by 18% through expiry-date tracking.",
+    "Clinical Pharmacist, St. Aldric Hospital Trust",
+    "Feb 2018 - Apr 2022",
+    "Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Education",
+    "MPharm Pharmacy, University of Westmoor",
+    "2014 - 2017",
+    "PgDip Clinical Pharmacy, Thornbury College of Health",
+    "2011 - 2014",
+    "Skills",
+    "EPMA systems",
+    "Anticoagulation",
+    "Aseptic technique",
+    "Antimicrobial stewardship",
+    "Patient counselling",
+    "Medicines reconciliation",
+    "CQC compliance",
+    "Certifications",
+    "GPhC Registered Pharmacist",
+    "Independent Prescriber (IP)",
+    "Immunisation Training Certificate",
+    "Languages",
+    "Arabic (conversational)",
+    "German (B1)"
+   ],
+   "style": {
+    "font": "arial",
+    "capital_headings": true
+   },
+   "expect": {},
+   "checks": {},
+   "page_kinds": null,
+   "eligible": [],
+   "unsupported": [],
+   "author": "agent",
+   "human_reviewed": false
+  },
+  {
+   "doc_id": "pharm-typography",
+   "file": "development/pharm-typography.pdf",
+   "split": "development",
+   "group": "pharm401",
+   "format": "pdf",
+   "synthetic": true,
+   "sha256": "5848686b0baa594de64b298c2768184c51f39e3d4b1c68a09a4333bd68e2b4b1",
+   "problems": [],
+   "consequences": [
+    "duplicate_text"
+   ],
+   "controls": [],
+   "unavailable": [],
+   "features": {
+    "pages": 1,
+    "columns": 1,
+    "tables": 0,
+    "nested": false,
+    "header": false,
+    "footer": false,
+    "text_boxes": false,
+    "images": 0
+   },
+   "same_as": null,
+   "sections": [
+    "summary",
+    "experience",
+    "education",
+    "skills"
+   ],
+   "segments": [
+    "Søren Zielinski",
+    "sren.zielinski@example.net | +1 555-0163",
+    "Summary",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "Experience",
+    "Community Pharmacist, Larkspur Community Pharmacy",
+    "Feb 2022 - Present",
+    "Managed controlled-drug audits in line with CQC requirements.",
+    "Trained 6 pre-registration pharmacists in clinical screening.",
+    "Reduced stock wastage by 18% through expiry-date tracking.",
+    "Clinical Pharmacist, St. Aldric Hospital Trust",
+    "Feb 2018 - Apr 2022",
+    "Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Education",
+    "MPharm Pharmacy, University of Westmoor",
+    "2014 - 2017",
+    "PgDip Clinical Pharmacy, Thornbury College of Health",
+    "2011 - 2014",
+    "Skills",
+    "EPMA systems",
+    "Anticoagulation",
+    "Aseptic technique",
+    "Antimicrobial stewardship",
+    "Patient counselling",
+    "Medicines reconciliation",
+    "CQC compliance"
+   ],
+   "style": {
+    "font": "arial",
+    "capital_headings": true
+   },
+   "expect": {},
+   "checks": {},
+   "page_kinds": null,
+   "eligible": [],
+   "unsupported": [],
+   "author": "agent",
+   "human_reviewed": false
+  }
+ ]
+}

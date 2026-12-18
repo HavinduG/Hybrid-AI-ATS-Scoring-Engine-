@@ -1,0 +1,327 @@
+{
+ "doc_id": "cv-test-004",
+ "kind": "cv",
+ "split": "test",
+ "domain": "accounting",
+ "level": "lead",
+ "difficult_cases": [
+  "multi_role_same_employer",
+  "numeric_dates",
+  "ongoing_degree",
+  "sri_lankan_qualification"
+ ],
+ "layout": "at_paren",
+ "date_style": "numeric_dot",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "OBJECTIVE"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Background"
+  },
+  {
+   "type": "certifications",
+   "heading": "Credentials"
+  }
+ ],
+ "contact": {
+  "name": "Tharushi Rahman",
+  "emails": [
+   "tharushi.rahman4@example.com"
+  ],
+  "phones": [
+   "+94 76 158 6646"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:accounts_payable",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "accounts payable"
+   ]
+  },
+  {
+   "skill_id": "skill:accounts_receivable",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "accounts receivable"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:auditing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "internal audit"
+   ]
+  },
+  {
+   "skill_id": "skill:budgeting",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "budgeting"
+   ]
+  },
+  {
+   "skill_id": "skill:cost_accounting",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "cost accounting"
+   ]
+  },
+  {
+   "skill_id": "skill:financial_reporting",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "financial reporting"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem-solving"
+   ]
+  },
+  {
+   "skill_id": "skill:quickbooks",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "QuickBooks"
+   ]
+  },
+  {
+   "skill_id": "skill:reconciliation",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "account reconciliation"
+   ]
+  },
+  {
+   "skill_id": "skill:sap",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "SAP"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:budgeting",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:sap",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:sap",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:financial_reporting",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:accounts_receivable",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:financial_reporting",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:cost_accounting",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:auditing",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Financial Accountant",
+   "employer": "Greenfield Holdings PLC",
+   "start": {
+    "year": 2025,
+    "month": 6
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Financial Accountant",
+   "employer": "Greenfield Holdings PLC",
+   "start": {
+    "year": 2022,
+    "month": 3
+   },
+   "end": {
+    "year": 2025,
+    "month": 5
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Financial Accountant",
+   "employer": "Ashford & Co. Chartered Accountants",
+   "start": {
+    "year": 2019,
+    "month": 9
+   },
+   "end": {
+    "year": 2022,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 82,
+ "education": [
+  {
+   "qualification_type": "higher_diploma",
+   "field": "Business Administration",
+   "institution": "Southern Institute of Management",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Business Administration",
+   "institution": "Royal Hill University",
+   "status": "expected"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Hillwood College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "ACCA Affiliate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Certificate in Accounting and Business (CAB)",
+   "issuer": "CA Sri Lanka",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to budgeting",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "count"
+  },
+  {
+   "value": 12.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

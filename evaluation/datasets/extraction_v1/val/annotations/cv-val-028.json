@@ -1,0 +1,301 @@
+{
+ "doc_id": "cv-val-028",
+ "kind": "cv",
+ "split": "val",
+ "domain": "hospitality",
+ "level": "lead",
+ "difficult_cases": [
+  "multi_role_same_employer",
+  "ongoing_degree",
+  "sri_lankan_qualification"
+ ],
+ "layout": "at_paren",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Objective"
+  },
+  {
+   "type": "skills",
+   "heading": "SKILLS"
+  },
+  {
+   "type": "experience",
+   "heading": "Experience"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certificates"
+  }
+ ],
+ "contact": {
+  "name": "Priya Tanaka",
+  "emails": [
+   "priya.tanaka28@example.com"
+  ],
+  "phones": [
+   "+94 75 966 2174"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:event_planning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "event planning"
+   ]
+  },
+  {
+   "skill_id": "skill:food_and_beverage",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "food and beverage service"
+   ]
+  },
+  {
+   "skill_id": "skill:food_safety",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "food safety"
+   ]
+  },
+  {
+   "skill_id": "skill:front_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "front office operations"
+   ]
+  },
+  {
+   "skill_id": "skill:guest_relations",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "guest relations"
+   ]
+  },
+  {
+   "skill_id": "skill:housekeeping",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "housekeeping"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:opera_pms",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Opera PMS"
+   ]
+  },
+  {
+   "skill_id": "skill:revenue_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "revenue management"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:food_and_beverage",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:event_planning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:housekeeping",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:revenue_management",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:food_and_beverage",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:event_planning",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Front Office Executive",
+   "employer": "Hillside Retreat",
+   "start": {
+    "year": 2023,
+    "month": 3
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Front Office Executive",
+   "employer": "Hillside Retreat",
+   "start": {
+    "year": 2022,
+    "month": 1
+   },
+   "end": {
+    "year": 2022,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Front Office Executive",
+   "employer": "Ocean Breeze Resort",
+   "start": {
+    "year": 2019,
+    "month": 10
+   },
+   "end": {
+    "year": 2021,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 79,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Hospitality Management",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Hospitality Management",
+   "institution": "Westbrook University",
+   "status": "expected"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Hillwood College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Food Safety Level 2 Certificate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Introduction to food and beverage service",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 600.0,
+   "type": "count"
+  },
+  {
+   "value": 3.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "doc_id": "cv-val-006",
+ "kind": "cv",
+ "split": "val",
+ "domain": "marketing",
+ "level": "junior",
+ "difficult_cases": [
+  "career_gap",
+  "negated_skill",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "two_line",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "About Me"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills & Tools"
+  },
+  {
+   "type": "experience",
+   "heading": "Employment History"
+  },
+  {
+   "type": "education",
+   "heading": "Educational Background"
+  },
+  {
+   "type": "certifications",
+   "heading": "Professional Certifications"
+  },
+  {
+   "type": "projects",
+   "heading": "Key Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Skills"
+  }
+ ],
+ "contact": {
+  "name": "Ruth Novak",
+  "emails": [
+   "ruth.novak6@example.com"
+  ],
+  "phones": [
+   "+94 73 382 2544"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:mailchimp",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Mailchimp"
+   ]
+  },
+  {
+   "skill_id": "skill:adobe_photoshop",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Adobe Photoshop"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:canva",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Canva"
+   ]
+  },
+  {
+   "skill_id": "skill:content_marketing",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "cert",
+    "content marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:copywriting",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "copywriting"
+   ]
+  },
+  {
+   "skill_id": "skill:email_marketing",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "email marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Google Ads",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:google_analytics",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Google Analytics"
+   ]
+  },
+  {
+   "skill_id": "skill:market_research",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "market research"
+   ]
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "social media marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  },
+  {
+   "skill_id": "skill:wordpress",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "WordPress"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:canva",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:wordpress",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Marketing Coordinator",
+   "employer": "Brightside Media",
+   "start": {
+    "year": 2025,
+    "month": 1
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Marketing Coordinator",
+   "employer": "Mosaic Creative Agency",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2024,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 36,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Marketing",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Google Ads Search Certification",
+   "issuer": "Google",
+   "status": "completed"
+  },
+  {
+   "name": "HubSpot Content Marketing Certification",
+   "issuer": "HubSpot Academy",
+   "status": "completed"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Route Optimiser"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 50000.0,
+   "type": "currency"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Tamil",
+   "level_text": "Basic"
+  },
+  {
+   "language": "Sinhala",
+   "level_text": "Native"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

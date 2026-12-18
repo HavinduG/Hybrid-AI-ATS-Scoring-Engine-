@@ -1,0 +1,155 @@
+{
+  "doc_id": "dev-023",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-023.pdf",
+  "sha256": "708c804bec79a3ff710907fb6f1f95749b9383cee5d3b54f1663172791d40743",
+  "format": "pdf",
+  "template": "raster_scanned_single",
+  "split": "development",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "design02",
+  "domain": "graphic_design",
+  "categories": [
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Elif Achterberg",
+    "Graphic Designer",
+    "elif.achterberg@example.net  •  +1 555-0113  •  Barcelona, ES",
+    "linkedin.com/in/elif-achterberg-example",
+    "SUMMARY",
+    "Brand designer creating identities, packaging and campaigns across print and digital.",
+    "EXPERIENCE",
+    "Graphic Designer",
+    "Apr 2023 – Present",
+    "Lantern Publishing",
+    "Barcelona, ES",
+    "• Animated motion graphics in After Effects for product launches.",
+    "• Created brand identities for 30+ clients, from logo to guidelines.",
+    "• Art-directed photo shoots and campaign layouts for print and social.",
+    "Art Director",
+    "Apr 2019 – Aug 2023",
+    "Moniker Creative",
+    "Berlin, DE",
+    "• Designed packaging that lifted shelf sales by 22%.",
+    "• Built a Figma design system with 120 components.",
+    "EDUCATION",
+    "BA (Hons) Graphic Communication",
+    "2016 – 2019",
+    "Northvale School of Art",
+    "SKILLS",
+    "Adobe Illustrator, Photoshop, Typography, Figma, Print production, After Effects, InDesign",
+    "CERTIFICATIONS",
+    "• Adobe Certified Professional",
+    "• D&AD New Blood Pencil",
+    "LANGUAGES",
+    "Portuguese (native), Japanese (N3)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Elif Achterberg"
+    },
+    {
+      "type": "email",
+      "value": "elif.achterberg@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0113"
+    },
+    {
+      "type": "job_title",
+      "value": "Graphic Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Lantern Publishing"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Art Director"
+    },
+    {
+      "type": "organisation",
+      "value": "Moniker Creative"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2019 – Aug 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Graphic Communication"
+    },
+    {
+      "type": "institution",
+      "value": "Northvale School of Art"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe Illustrator"
+    },
+    {
+      "type": "skill",
+      "value": "Photoshop"
+    },
+    {
+      "type": "skill",
+      "value": "Typography"
+    },
+    {
+      "type": "skill",
+      "value": "Figma"
+    },
+    {
+      "type": "skill",
+      "value": "Print production"
+    },
+    {
+      "type": "skill",
+      "value": "After Effects"
+    },
+    {
+      "type": "skill",
+      "value": "InDesign"
+    },
+    {
+      "type": "certification",
+      "value": "Adobe Certified Professional"
+    },
+    {
+      "type": "certification",
+      "value": "D&AD New Blood Pencil"
+    }
+  ],
+  "technical_terms": [
+    "Figma",
+    "After Effects"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

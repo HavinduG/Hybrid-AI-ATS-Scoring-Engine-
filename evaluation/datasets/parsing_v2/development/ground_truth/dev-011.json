@@ -1,0 +1,185 @@
+{
+  "doc_id": "dev-011",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-011.pdf",
+  "sha256": "cf92925d511b5d9d697f1636e05fae5a4383c77f2fcfb053bc5af395b2bc9167",
+  "format": "pdf",
+  "template": "rl_ruled_single",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "support01",
+  "domain": "customer_support",
+  "categories": [
+    "clean",
+    "pdf",
+    "row_layout",
+    "single_column",
+    "table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Émile Haddad",
+    "Customer Success Specialist",
+    "emile.haddad@example.org  •  +44 20 7946 0606  •  Austin, TX",
+    "linkedin.com/in/emile-haddad-example",
+    "emile-haddad.example.org",
+    "Profile",
+    "Support lead focused on customer satisfaction, clear documentation and efficient escalation handling.",
+    "Experience",
+    "Customer Success Specialist",
+    "Apr 2022 – Present",
+    "Sunvale Utilities",
+    "Austin, TX",
+    "• Raised CSAT from 82% to 94% and cut first-response time to 2 hours.",
+    "• Supported customers in English, Portuguese and Spanish.",
+    "• Wrote 80 knowledge-base articles that deflected 15% of tickets.",
+    "Technical Support Agent",
+    "Feb 2019 – May 2022",
+    "Helix Telecom",
+    "Manila, PH",
+    "• Handled escalations for enterprise customers under a 99.9% SLA.",
+    "• Led a team of 12 agents handling 3,000 tickets per week in Zendesk.",
+    "Education",
+    "BA Communication Studies",
+    "2015 – 2018",
+    "University of Calloway",
+    "Certificate in IT Support",
+    "2012 – 2015",
+    "Brightwater College",
+    "Skills",
+    "Jira Service Management",
+    "Coaching",
+    "SLA management",
+    "Intercom",
+    "Escalation handling",
+    "SQL basics",
+    "Knowledge base",
+    "Certifications",
+    "• ITIL 4 Foundation",
+    "• HDI Support Center Analyst",
+    "• Zendesk Support Administrator",
+    "Languages",
+    "French (C1), Swedish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Émile Haddad"
+    },
+    {
+      "type": "email",
+      "value": "emile.haddad@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0606"
+    },
+    {
+      "type": "job_title",
+      "value": "Customer Success Specialist"
+    },
+    {
+      "type": "organisation",
+      "value": "Sunvale Utilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Technical Support Agent"
+    },
+    {
+      "type": "organisation",
+      "value": "Helix Telecom"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2019 – May 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BA Communication Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Calloway"
+    },
+    {
+      "type": "degree",
+      "value": "Certificate in IT Support"
+    },
+    {
+      "type": "institution",
+      "value": "Brightwater College"
+    },
+    {
+      "type": "skill",
+      "value": "Jira Service Management"
+    },
+    {
+      "type": "skill",
+      "value": "Coaching"
+    },
+    {
+      "type": "skill",
+      "value": "SLA management"
+    },
+    {
+      "type": "skill",
+      "value": "Intercom"
+    },
+    {
+      "type": "skill",
+      "value": "Escalation handling"
+    },
+    {
+      "type": "skill",
+      "value": "SQL basics"
+    },
+    {
+      "type": "skill",
+      "value": "Knowledge base"
+    },
+    {
+      "type": "certification",
+      "value": "ITIL 4 Foundation"
+    },
+    {
+      "type": "certification",
+      "value": "HDI Support Center Analyst"
+    },
+    {
+      "type": "certification",
+      "value": "Zendesk Support Administrator"
+    }
+  ],
+  "technical_terms": [
+    "Zendesk",
+    "CSAT",
+    "ITIL 4",
+    "SLA"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/emile-haddad-example",
+    "https://emile-haddad.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

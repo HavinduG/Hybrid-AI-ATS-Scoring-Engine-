@@ -1,0 +1,30 @@
+# Written before the NLI model was downloaded or run on anything. Never edit after a run.
+# Thresholds are chosen on dev, the policy variant on val, then both are frozen and test is run once.
+grid:
+  contradiction: [0.5, 0.7, 0.8, 0.9, 0.95, 0.99]
+  neutral: [0.5, 0.7, 0.8, 0.9, 0.95, 0.99]
+  entailment: [0.5, 0.7, 0.8, 0.9, 0.95, 0.99]
+  margin: [0.0, 0.5]  # least difference between the best and the second class score
+# Order of preference on dev and on val: fewest (false confirmations + lost confirmations), then
+# fewest lost confirmations, then the highest thresholds, so that the model interferes least.
+# B-contradiction: only a contradiction can stop a confirmation.
+# B-neutral: a neutral reading of every free-text passage can stop it too.
+# C: as B-neutral, and entailment may propose a confirmation, which must pass the guard.
+policy_variants: [B-contradiction, B-neutral, C]
+retrieval_top_k: [5, 10, 20]
+# Adopt a policy provisionally only if all of these hold on the held-out test split:
+min_precision_gain_points: 5
+min_false_confirmation_reduction: 0.30  # relative to the frozen step 4.2 engine
+max_recall_loss_points: 2
+precision_interval_excludes_zero: true  # 95% bootstrap over groups of the precision gain
+max_numeric_violations: 0
+max_model_only_confirmations: 0
+evidence_validity: 1.0
+# and on the exposed 82 cases of step 4.2 (a regression check, not independent):
+max_regression_lost_confirmations: 1
+# and it is affordable only if:
+max_medium_request_ms: 5000  # warm, engine included, 50 CV lines, 25 requirements
+max_peak_memory_mb: 2500     # engine, MiniLM and NLI model together
+bootstrap: {seed: 7, samples: 10000}
+# Objectives of the specification. Reported, not part of the decision.
+targets: {nli_macro_f1: 0.85, contradiction_recall: 0.95, confirmed_recall: 0.92}

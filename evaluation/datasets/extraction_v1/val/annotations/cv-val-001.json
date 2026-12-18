@@ -1,0 +1,312 @@
+{
+ "doc_id": "cv-val-001",
+ "kind": "cv",
+ "split": "val",
+ "domain": "data",
+ "level": "junior",
+ "difficult_cases": [
+  "internship",
+  "learning_skill",
+  "sri_lankan_qualification"
+ ],
+ "layout": "at_paren",
+ "date_style": "iso_month",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "About Me"
+  },
+  {
+   "type": "experience",
+   "heading": "Experience"
+  },
+  {
+   "type": "internships",
+   "heading": "Internship Experience"
+  },
+  {
+   "type": "skills",
+   "heading": "SKILLS"
+  },
+  {
+   "type": "education",
+   "heading": "Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certificates"
+  }
+ ],
+ "contact": {
+  "name": "Amaya Mensah",
+  "emails": [
+   "amaya.mensah1@example.com"
+  ],
+  "phones": [
+   "+94 78 582 9340"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:a_b_testing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "A/B testing"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:jupyter",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Jupyter"
+   ]
+  },
+  {
+   "skill_id": "skill:machine_learning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "machine learning"
+   ]
+  },
+  {
+   "skill_id": "skill:numpy",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "NumPy"
+   ]
+  },
+  {
+   "skill_id": "skill:power_bi",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Power BI"
+   ]
+  },
+  {
+   "skill_id": "skill:python",
+   "in_taxonomy": true,
+   "status": "learning_only",
+   "asserted": false,
+   "contexts": [
+    "learning"
+   ],
+   "forms": [
+    "Python 3"
+   ]
+  },
+  {
+   "skill_id": "skill:r_lang",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "R programming"
+   ]
+  },
+  {
+   "skill_id": "skill:snowflake",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Snowflake"
+   ]
+  },
+  {
+   "skill_id": "skill:spark",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Apache Spark",
+    "PySpark"
+   ]
+  },
+  {
+   "skill_id": "skill:tableau",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:tensorflow",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "TensorFlow"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:r_lang",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:jupyter",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:machine_learning",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:spark",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Data Analyst",
+   "employer": "Quantica Analytics (Pvt) Ltd",
+   "start": {
+    "year": 2025,
+    "month": 1
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Data Analyst",
+   "employer": "Meridian Data Co.",
+   "start": {
+    "year": 2022,
+    "month": 3
+   },
+   "end": {
+    "year": 2024,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Data Analyst Intern",
+   "employer": "Lumen Insights",
+   "start": {
+    "year": 2021,
+    "month": 1
+   },
+   "end": {
+    "year": 2021,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 58,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Statistics",
+   "institution": "Westbrook University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Hillwood College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Microsoft Certified: Power BI Data Analyst Associate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Tableau Desktop Specialist",
+   "issuer": "Tableau",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 120000.0,
+   "type": "currency"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

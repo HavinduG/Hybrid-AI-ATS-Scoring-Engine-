@@ -1,0 +1,155 @@
+{
+  "doc_id": "val2-015",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-015.pdf",
+  "sha256": "8b0e720d8006a59b267de929bcac0aa05c9a2ab159762384066d79c634562364",
+  "format": "pdf",
+  "template": "raster_scanned_sidebar",
+  "split": "validation",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "sales04",
+  "domain": "sales",
+  "categories": [
+    "multi_column",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Søren Yilmaz",
+    "Regional Sales Manager",
+    "sren.yilmaz@example.org  •  +44 20 7946 0161  •  Dublin, IE",
+    "linkedin.com/in/sren-yilmaz-example",
+    "SKILLS",
+    "HubSpot CRM, Cold outreach, Account planning, Negotiation, MEDDIC, Contract management, Pipeline forecasting",
+    "CERTIFICATIONS",
+    "• Certified Inside Sales Professional",
+    "• Salesforce Administrator",
+    "LANGUAGES",
+    "Portuguese (native), Turkish (native)",
+    "EDUCATION",
+    "BA Business Studies",
+    "University of Harrowgate, 2017 – 2020",
+    "SUMMARY",
+    "Quota-carrying sales professional with a record of building enterprise pipelines and closing multi-year deals.",
+    "EXPERIENCE",
+    "Regional Sales Manager",
+    "Tarnwell Medical Supplies • Dublin, IE",
+    "Feb 2024 – Present",
+    "• Grew regional revenue 35% year over year across 3 territories.",
+    "• Mentored 4 junior representatives on discovery and objection handling.",
+    "• Ran quarterly business reviews with C-level stakeholders.",
+    "Business Development Representative",
+    "Corvane Software • Chicago, IL",
+    "May 2021 – Jan 2024",
+    "• Negotiated a 3-year framework agreement worth €1.1M.",
+    "• Built a pipeline of 60 enterprise accounts using Salesforce and LinkedIn Sales Navigator."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Søren Yilmaz"
+    },
+    {
+      "type": "email",
+      "value": "sren.yilmaz@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0161"
+    },
+    {
+      "type": "skill",
+      "value": "HubSpot CRM"
+    },
+    {
+      "type": "skill",
+      "value": "Cold outreach"
+    },
+    {
+      "type": "skill",
+      "value": "Account planning"
+    },
+    {
+      "type": "skill",
+      "value": "Negotiation"
+    },
+    {
+      "type": "skill",
+      "value": "MEDDIC"
+    },
+    {
+      "type": "skill",
+      "value": "Contract management"
+    },
+    {
+      "type": "skill",
+      "value": "Pipeline forecasting"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Inside Sales Professional"
+    },
+    {
+      "type": "certification",
+      "value": "Salesforce Administrator"
+    },
+    {
+      "type": "degree",
+      "value": "BA Business Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Harrowgate"
+    },
+    {
+      "type": "job_title",
+      "value": "Regional Sales Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Tarnwell Medical Supplies"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Business Development Representative"
+    },
+    {
+      "type": "organisation",
+      "value": "Corvane Software"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2021 – Jan 2024"
+    }
+  ],
+  "technical_terms": [
+    "MEDDIC",
+    "Salesforce",
+    "€1.1M"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "multi_column",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

@@ -1,0 +1,14 @@
+# Premise, hypothesis, expected relationship. The first six come from the step 8.1 specification.
+# Expected labels were written before the model ran and are never changed to match it.
+- ["Developed production applications using Python.", "The candidate has production Python experience.", entailment]
+- ["I have never used AWS professionally.", "The candidate has professional AWS experience.", contradiction]
+- ["My colleagues manage Kubernetes deployments.", "The candidate has hands-on Kubernetes deployment experience.", neutral]
+- ["Currently learning Docker.", "The candidate has production Docker experience.", neutral]
+- ["Familiar with AWS but no production experience.", "The candidate is familiar with AWS.", entailment]
+- ["Familiar with AWS but no production experience.", "The candidate has production AWS experience.", contradiction]
+- ["Developed Python applications for three months.", "The candidate has experience using Python.", entailment]
+- ["Currently pursuing a bachelor's degree.", "The candidate has completed a bachelor's degree.", neutral]
+# Direction: the first pair below is the earlier one with both texts exchanged. The general
+# statement does not prove the specific one.
+- ["The candidate has experience using Python.", "Developed Python applications for three months.", neutral]
+- ["Managed a bakery.", "The candidate has experience using Python.", neutral]

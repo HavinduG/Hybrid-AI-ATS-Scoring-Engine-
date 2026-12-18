@@ -1,0 +1,247 @@
+{
+ "import_ms": 7491.2,
+ "load_ms_including_hash_check": 405.6,
+ "first_inference_ms": 16.03,
+ "warm_inference_ms": {
+  "median": 10.39,
+  "max": 13.02,
+  "runs": 20
+ },
+ "full_length_ms_per_segment": 45.97,
+ "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+ "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "token_lengths": {
+  "median": 9.0,
+  "max": 14
+ },
+ "memory_mb": {
+  "start": {
+   "working_set": 51.4,
+   "peak": 52.5
+  },
+  "imported": {
+   "working_set": 396.2,
+   "peak": 396.2
+  },
+  "loaded": {
+   "working_set": 503.5,
+   "peak": 504.4
+  }
+ },
+ "batches": [
+  {
+   "batch_size": 4,
+   "sentences": 1,
+   "runs": 10,
+   "median_ms": 10.57,
+   "max_ms": 11.98,
+   "ms_per_sentence": 10.569,
+   "memory_mb": 507.5,
+   "peak_mb": 507.5
+  },
+  {
+   "batch_size": 8,
+   "sentences": 1,
+   "runs": 10,
+   "median_ms": 10.42,
+   "max_ms": 14.29,
+   "ms_per_sentence": 10.42,
+   "memory_mb": 507.5,
+   "peak_mb": 507.5
+  },
+  {
+   "batch_size": 16,
+   "sentences": 1,
+   "runs": 10,
+   "median_ms": 9.17,
+   "max_ms": 10.67,
+   "ms_per_sentence": 9.169,
+   "memory_mb": 507.5,
+   "peak_mb": 507.5
+  },
+  {
+   "batch_size": 32,
+   "sentences": 1,
+   "runs": 10,
+   "median_ms": 8.76,
+   "max_ms": 10.67,
+   "ms_per_sentence": 8.76,
+   "memory_mb": 507.5,
+   "peak_mb": 507.5
+  },
+  {
+   "batch_size": 4,
+   "sentences": 10,
+   "runs": 10,
+   "median_ms": 42.54,
+   "max_ms": 46.97,
+   "ms_per_sentence": 4.254,
+   "memory_mb": 511.9,
+   "peak_mb": 511.9
+  },
+  {
+   "batch_size": 8,
+   "sentences": 10,
+   "runs": 10,
+   "median_ms": 36.22,
+   "max_ms": 37.9,
+   "ms_per_sentence": 3.622,
+   "memory_mb": 514.8,
+   "peak_mb": 514.8
+  },
+  {
+   "batch_size": 16,
+   "sentences": 10,
+   "runs": 10,
+   "median_ms": 31.0,
+   "max_ms": 33.73,
+   "ms_per_sentence": 3.1,
+   "memory_mb": 517.2,
+   "peak_mb": 517.2
+  },
+  {
+   "batch_size": 32,
+   "sentences": 10,
+   "runs": 10,
+   "median_ms": 31.49,
+   "max_ms": 32.79,
+   "ms_per_sentence": 3.149,
+   "memory_mb": 517.2,
+   "peak_mb": 517.2
+  },
+  {
+   "batch_size": 4,
+   "sentences": 25,
+   "runs": 10,
+   "median_ms": 92.57,
+   "max_ms": 96.63,
+   "ms_per_sentence": 3.703,
+   "memory_mb": 517.5,
+   "peak_mb": 517.5
+  },
+  {
+   "batch_size": 8,
+   "sentences": 25,
+   "runs": 10,
+   "median_ms": 77.47,
+   "max_ms": 82.13,
+   "ms_per_sentence": 3.099,
+   "memory_mb": 519.2,
+   "peak_mb": 519.2
+  },
+  {
+   "batch_size": 16,
+   "sentences": 25,
+   "runs": 10,
+   "median_ms": 66.43,
+   "max_ms": 68.64,
+   "ms_per_sentence": 2.657,
+   "memory_mb": 524.5,
+   "peak_mb": 524.5
+  },
+  {
+   "batch_size": 32,
+   "sentences": 25,
+   "runs": 10,
+   "median_ms": 67.67,
+   "max_ms": 74.62,
+   "ms_per_sentence": 2.707,
+   "memory_mb": 532.3,
+   "peak_mb": 532.3
+  },
+  {
+   "batch_size": 4,
+   "sentences": 50,
+   "runs": 10,
+   "median_ms": 177.58,
+   "max_ms": 193.5,
+   "ms_per_sentence": 3.552,
+   "memory_mb": 532.7,
+   "peak_mb": 532.7
+  },
+  {
+   "batch_size": 8,
+   "sentences": 50,
+   "runs": 10,
+   "median_ms": 144.77,
+   "max_ms": 156.55,
+   "ms_per_sentence": 2.895,
+   "memory_mb": 533.1,
+   "peak_mb": 533.1
+  },
+  {
+   "batch_size": 16,
+   "sentences": 50,
+   "runs": 10,
+   "median_ms": 129.6,
+   "max_ms": 139.09,
+   "ms_per_sentence": 2.592,
+   "memory_mb": 533.5,
+   "peak_mb": 533.5
+  },
+  {
+   "batch_size": 32,
+   "sentences": 50,
+   "runs": 10,
+   "median_ms": 124.64,
+   "max_ms": 131.03,
+   "ms_per_sentence": 2.493,
+   "memory_mb": 536.9,
+   "peak_mb": 536.9
+  },
+  {
+   "batch_size": 4,
+   "sentences": 100,
+   "runs": 10,
+   "median_ms": 357.53,
+   "max_ms": 425.39,
+   "ms_per_sentence": 3.575,
+   "memory_mb": 537.3,
+   "peak_mb": 537.3
+  },
+  {
+   "batch_size": 8,
+   "sentences": 100,
+   "runs": 10,
+   "median_ms": 283.62,
+   "max_ms": 291.59,
+   "ms_per_sentence": 2.836,
+   "memory_mb": 537.4,
+   "peak_mb": 537.4
+  },
+  {
+   "batch_size": 16,
+   "sentences": 100,
+   "runs": 10,
+   "median_ms": 258.39,
+   "max_ms": 264.25,
+   "ms_per_sentence": 2.584,
+   "memory_mb": 537.6,
+   "peak_mb": 537.6
+  },
+  {
+   "batch_size": 32,
+   "sentences": 100,
+   "runs": 10,
+   "median_ms": 250.36,
+   "max_ms": 444.89,
+   "ms_per_sentence": 2.504,
+   "memory_mb": 536.3,
+   "peak_mb": 540.3
+  }
+ ],
+ "threads": {
+  "torch_intra_op": 4,
+  "torch_inter_op": 4,
+  "OMP_NUM_THREADS": null,
+  "logical_cpus": 8
+ },
+ "environment": {
+  "python": "3.13.1",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "torch": "2.15.0+cpu",
+  "transformers": "5.24.1",
+  "sentence-transformers": "5.7.0"
+ },
+ "network_attempts": []
+}

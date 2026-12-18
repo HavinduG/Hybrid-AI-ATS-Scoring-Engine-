@@ -1,0 +1,249 @@
+{
+ "doc_id": "cv-dev-010",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "logistics",
+ "level": "entry",
+ "difficult_cases": [
+  "career_gap",
+  "negated_skill",
+  "ongoing_degree",
+  "sri_lankan_qualification"
+ ],
+ "layout": "grouped",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "PROFILE"
+  },
+  {
+   "type": "skills",
+   "heading": "Key Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "Work Experience"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATION"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certifications"
+  }
+ ],
+ "contact": {
+  "name": "Ruth Kowalski",
+  "emails": [
+   "ruth.kowalski10@example.com"
+  ],
+  "phones": [
+   "+94 78 676 1472"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:demand_planning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "demand planning"
+   ]
+  },
+  {
+   "skill_id": "skill:excel",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Excel",
+    "MS Excel"
+   ]
+  },
+  {
+   "skill_id": "skill:import_export",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "import and export documentation"
+   ]
+  },
+  {
+   "skill_id": "skill:inventory_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "inventory control"
+   ]
+  },
+  {
+   "skill_id": "skill:logistics_planning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "logistics planning"
+   ]
+  },
+  {
+   "skill_id": "skill:procurement",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "procurement"
+   ]
+  },
+  {
+   "skill_id": "skill:supply_chain_management",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:wms",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "warehouse management systems"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:excel",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:procurement",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:excel",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:excel",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Logistics Coordinator",
+   "employer": "Swiftline Freight (Pvt) Ltd",
+   "start": {
+    "year": 2024,
+    "month": 9
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 22,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Business Management",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Business Management",
+   "institution": "Northfield Metropolitan University",
+   "status": "expected"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Ananda Vidyalaya",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "CIPS Level 4 Diploma in Procurement and Supply",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Certified Supply Chain Professional (CSCP)",
+   "issuer": "ASCM",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

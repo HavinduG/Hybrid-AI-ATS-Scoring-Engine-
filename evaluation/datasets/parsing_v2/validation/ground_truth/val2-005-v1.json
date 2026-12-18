@@ -1,0 +1,176 @@
+{
+  "doc_id": "val2-005-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-005-v1.pdf",
+  "sha256": "e9201e1e145194ddf039a96ea6e11e0168a847eb6fac9623f30a3748ceca94b7",
+  "format": "pdf",
+  "template": "rl_two_equal_datecol",
+  "split": "validation",
+  "producer": "reportlab",
+  "drawing_order": "rows_across",
+  "variant_of": "val2-005",
+  "candidate_id": "elec03",
+  "domain": "skilled_trades",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Farid Abernathy",
+    "Senior Electrical Technician",
+    "farid.abernathy@example.com  •  +44 20 7946 0795  •  Calgary, AB",
+    "linkedin.com/in/farid-abernathy-example",
+    "farid-abernathy.example.com",
+    "SUMMARY",
+    "Qualified electrician with 9 years in commercial and residential installation, testing and maintenance.",
+    "EXPERIENCE",
+    "Nov 2023 – Present",
+    "Senior Electrical Technician",
+    "Corran & Webb Contractors, Calgary, AB",
+    "• Supervised a crew of 5 on a 12-storey residential fit-out.",
+    "• Commissioned EV charging points (7 kW and 22 kW) to IET Wiring Regulations.",
+    "• Completed EICR inspections on 250+ domestic properties.",
+    "Feb 2019 – Sep 2023",
+    "Electrical Site Supervisor",
+    "Northgate Facilities, Denver, CO",
+    "• Installed and tested 400 A three-phase distribution boards for commercial sites.",
+    "• Diagnosed PLC and motor-control faults on packaging lines.",
+    "EDUCATION",
+    "Level 3 Diploma in Electrical Installation",
+    "Kingsmere Technical College, 2016 – 2019",
+    "HNC Electrical Engineering",
+    "Ashford Institute of Technology, 2013 – 2016",
+    "SKILLS",
+    "AutoCAD Electrical, Fire alarm systems, Fault finding, EV charging, Three-phase systems, PLC basics, EICR testing",
+    "CERTIFICATIONS",
+    "• 18th Edition BS 7671",
+    "• ECS Gold Card",
+    "• IPAF 3a/3b",
+    "LANGUAGES",
+    "English (fluent), Arabic (conversational)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Farid Abernathy"
+    },
+    {
+      "type": "email",
+      "value": "farid.abernathy@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0795"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Electrical Technician"
+    },
+    {
+      "type": "organisation",
+      "value": "Corran & Webb Contractors"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Electrical Site Supervisor"
+    },
+    {
+      "type": "organisation",
+      "value": "Northgate Facilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2019 – Sep 2023"
+    },
+    {
+      "type": "degree",
+      "value": "Level 3 Diploma in Electrical Installation"
+    },
+    {
+      "type": "institution",
+      "value": "Kingsmere Technical College"
+    },
+    {
+      "type": "degree",
+      "value": "HNC Electrical Engineering"
+    },
+    {
+      "type": "institution",
+      "value": "Ashford Institute of Technology"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD Electrical"
+    },
+    {
+      "type": "skill",
+      "value": "Fire alarm systems"
+    },
+    {
+      "type": "skill",
+      "value": "Fault finding"
+    },
+    {
+      "type": "skill",
+      "value": "EV charging"
+    },
+    {
+      "type": "skill",
+      "value": "Three-phase systems"
+    },
+    {
+      "type": "skill",
+      "value": "PLC basics"
+    },
+    {
+      "type": "skill",
+      "value": "EICR testing"
+    },
+    {
+      "type": "certification",
+      "value": "18th Edition BS 7671"
+    },
+    {
+      "type": "certification",
+      "value": "ECS Gold Card"
+    },
+    {
+      "type": "certification",
+      "value": "IPAF 3a/3b"
+    }
+  ],
+  "technical_terms": [
+    "BS 7671",
+    "EICR",
+    "PLC",
+    "IET"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/farid-abernathy-example",
+    "https://farid-abernathy.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

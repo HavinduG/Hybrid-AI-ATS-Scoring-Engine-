@@ -1,0 +1,182 @@
+{
+  "doc_id": "dev-009-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-009-v2.pdf",
+  "sha256": "e0d3676531cc7f4b017867e70caf16acc4810894bebb1f9ab45346ecf8d69a27",
+  "format": "pdf",
+  "template": "rl_grid_and_ruled",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "rows_across",
+  "variant_of": "dev-009",
+  "candidate_id": "research01",
+  "domain": "research_science",
+  "categories": [
+    "clean",
+    "out_of_order",
+    "pdf",
+    "single_column",
+    "table",
+    "unruled_table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Ingrid Zielinski",
+    "Postdoctoral Researcher",
+    "ingrid.zielinski@example.org  •  +1 555-0160  •  Cambridge, UK",
+    "linkedin.com/in/ingrid-zielinski-example",
+    "ingrid-zielinski.example.org",
+    "SUMMARY",
+    "Molecular biologist combining wet-lab genetics with computational analysis of sequencing data.",
+    "EXPERIENCE",
+    "Postdoctoral Researcher, Institute for Molecular Ecology",
+    "Cambridge, UK | Jan 2024 – Present",
+    "• Managed a £450k grant and a lab of 6 researchers.",
+    "• Presented at 5 international conferences.",
+    "• Published 7 peer-reviewed papers, including 2 as first author.",
+    "Laboratory Manager, Halden BioSciences",
+    "Uppsala, SE | May 2021 – Jun 2024",
+    "• Validated qPCR assays to ISO 15189 standards.",
+    "• Analysed RNA-seq data in R (DESeq2) and Python (scikit-learn).",
+    "EDUCATION",
+    "PhD Molecular Biology",
+    "2017 – 2020",
+    "University of Fenwick",
+    "MSc Bioinformatics",
+    "2014 – 2017",
+    "Ostrava Technical University",
+    "SKILLS",
+    "Cell culture",
+    "Flow cytometry",
+    "CRISPR-Cas9",
+    "R",
+    "Python",
+    "Grant writing",
+    "Western blotting",
+    "CERTIFICATIONS",
+    "• Home Office PIL (Category A–D)",
+    "• GCP Certification",
+    "• Biosafety Level 2 Training",
+    "LANGUAGES",
+    "German (B1), Polish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Ingrid Zielinski"
+    },
+    {
+      "type": "email",
+      "value": "ingrid.zielinski@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0160"
+    },
+    {
+      "type": "job_title",
+      "value": "Postdoctoral Researcher"
+    },
+    {
+      "type": "organisation",
+      "value": "Institute for Molecular Ecology"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Laboratory Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Halden BioSciences"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2021 – Jun 2024"
+    },
+    {
+      "type": "degree",
+      "value": "PhD Molecular Biology"
+    },
+    {
+      "type": "institution",
+      "value": "University of Fenwick"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Bioinformatics"
+    },
+    {
+      "type": "institution",
+      "value": "Ostrava Technical University"
+    },
+    {
+      "type": "skill",
+      "value": "Cell culture"
+    },
+    {
+      "type": "skill",
+      "value": "Flow cytometry"
+    },
+    {
+      "type": "skill",
+      "value": "CRISPR-Cas9"
+    },
+    {
+      "type": "skill",
+      "value": "R"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "Grant writing"
+    },
+    {
+      "type": "skill",
+      "value": "Western blotting"
+    },
+    {
+      "type": "certification",
+      "value": "Home Office PIL (Category A–D)"
+    },
+    {
+      "type": "certification",
+      "value": "GCP Certification"
+    },
+    {
+      "type": "certification",
+      "value": "Biosafety Level 2 Training"
+    }
+  ],
+  "technical_terms": [
+    "CRISPR-Cas9",
+    "RNA-seq",
+    "qPCR",
+    "ISO 15189"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/ingrid-zielinski-example",
+    "https://ingrid-zielinski.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

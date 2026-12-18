@@ -1,0 +1,162 @@
+{
+  "doc_id": "test2-019",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-019.docx",
+  "sha256": "f75c0f44107b229b8bb8bafb03ee916028b6fae818f34c45616efdc09adbedc1",
+  "format": "docx",
+  "template": "docx_two_col_section",
+  "split": "test",
+  "producer": "python-docx",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "design05",
+  "domain": "graphic_design",
+  "categories": [
+    "clean",
+    "docx",
+    "multi_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {},
+  "expected_segments": [
+    "Thiago Eriksen",
+    "Senior Brand Designer",
+    "thiago.eriksen@example.net | +1 555-0127 | Barcelona, ES | linkedin.com/in/thiago-eriksen-example | thiago-eriksen.example.net",
+    "Profile",
+    "Brand designer creating identities, packaging and campaigns across print and digital.",
+    "Experience",
+    "Senior Brand Designer – Fable & Field Studio",
+    "Barcelona, ES | Jan 2021 – Present",
+    "• Designed packaging that lifted shelf sales by 22%.",
+    "• Created brand identities for 30+ clients, from logo to guidelines.",
+    "• Built a Figma design system with 120 components.",
+    "Art Director – Pinecrest Agency",
+    "Brooklyn, NY | Feb 2017 – Jan 2021",
+    "• Art-directed photo shoots and campaign layouts for print and social.",
+    "• Prepared print-ready files in CMYK with bleed and Pantone spot colours.",
+    "Education",
+    "BA (Hons) Graphic Communication, Northvale School of Art (2013–2016)",
+    "Foundation Diploma in Art & Design, Easterly College (2010–2013)",
+    "Skills",
+    "InDesign, Photoshop, Print production, After Effects, Brand strategy, Typography, Adobe Illustrator",
+    "Certifications",
+    "• Adobe Certified Professional",
+    "• D&AD New Blood Pencil",
+    "• Google UX Design Certificate",
+    "Languages",
+    "Japanese (N3), Turkish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Thiago Eriksen"
+    },
+    {
+      "type": "email",
+      "value": "thiago.eriksen@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0127"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Brand Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Fable & Field Studio"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Art Director"
+    },
+    {
+      "type": "organisation",
+      "value": "Pinecrest Agency"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2017 – Jan 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Graphic Communication"
+    },
+    {
+      "type": "institution",
+      "value": "Northvale School of Art"
+    },
+    {
+      "type": "degree",
+      "value": "Foundation Diploma in Art & Design"
+    },
+    {
+      "type": "institution",
+      "value": "Easterly College"
+    },
+    {
+      "type": "skill",
+      "value": "InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "Photoshop"
+    },
+    {
+      "type": "skill",
+      "value": "Print production"
+    },
+    {
+      "type": "skill",
+      "value": "After Effects"
+    },
+    {
+      "type": "skill",
+      "value": "Brand strategy"
+    },
+    {
+      "type": "skill",
+      "value": "Typography"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe Illustrator"
+    },
+    {
+      "type": "certification",
+      "value": "Adobe Certified Professional"
+    },
+    {
+      "type": "certification",
+      "value": "D&AD New Blood Pencil"
+    },
+    {
+      "type": "certification",
+      "value": "Google UX Design Certificate"
+    }
+  ],
+  "technical_terms": [
+    "Figma",
+    "CMYK",
+    "Pantone",
+    "After Effects"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/thiago-eriksen-example",
+    "https://thiago-eriksen.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

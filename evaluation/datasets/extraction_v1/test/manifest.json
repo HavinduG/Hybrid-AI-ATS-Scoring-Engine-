@@ -1,0 +1,523 @@
+{
+ "dataset": "extraction_v1",
+ "version": "1.0.0",
+ "split": "test",
+ "reference_date": "2026-06-30",
+ "documents": [
+  {
+   "doc_id": "cv-test-000",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "ongoing_degree",
+    "out_of_taxonomy_skill"
+   ]
+  },
+  {
+   "doc_id": "cv-test-001",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "internship",
+    "learning_skill",
+    "sri_lankan_qualification",
+    "year_only_dates"
+   ]
+  },
+  {
+   "doc_id": "cv-test-002",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "numeric_distractors",
+    "volunteer"
+   ]
+  },
+  {
+   "doc_id": "cv-test-003",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "career_gap",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ]
+  },
+  {
+   "doc_id": "cv-test-004",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "numeric_dates",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ]
+  },
+  {
+   "doc_id": "cv-test-005",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "career_gap",
+    "date_first_layout",
+    "internship",
+    "keyword_stuffing"
+   ]
+  },
+  {
+   "doc_id": "cv-test-006",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "numeric_dates",
+    "out_of_taxonomy_skill"
+   ]
+  },
+  {
+   "doc_id": "cv-test-007",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "headless",
+    "numeric_distractors",
+    "sri_lankan_qualification",
+    "third_party_skill"
+   ]
+  },
+  {
+   "doc_id": "cv-test-008",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "date_first_layout",
+    "numeric_dates",
+    "ongoing_degree"
+   ]
+  },
+  {
+   "doc_id": "cv-test-009",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "career_gap",
+    "out_of_taxonomy_skill",
+    "volunteer"
+   ]
+  },
+  {
+   "doc_id": "cv-test-010",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "career_gap",
+    "date_first_layout",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ]
+  },
+  {
+   "doc_id": "cv-test-011",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship"
+   ]
+  },
+  {
+   "doc_id": "cv-test-012",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "numeric_distractors",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs",
+    "year_only_dates"
+   ]
+  },
+  {
+   "doc_id": "cv-test-013",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "career_gap",
+    "sri_lankan_qualification",
+    "year_only_dates"
+   ]
+  },
+  {
+   "doc_id": "cv-test-014",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "ongoing_degree"
+   ]
+  },
+  {
+   "doc_id": "cv-test-015",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "career_gap",
+    "internship",
+    "out_of_taxonomy_skill",
+    "third_party_skill"
+   ]
+  },
+  {
+   "doc_id": "cv-test-016",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "keyword_stuffing",
+    "multi_role_same_employer",
+    "sri_lankan_qualification",
+    "volunteer"
+   ]
+  },
+  {
+   "doc_id": "cv-test-017",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "learning_skill",
+    "numeric_distractors"
+   ]
+  },
+  {
+   "doc_id": "cv-test-018",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "career_gap",
+    "ongoing_degree",
+    "out_of_taxonomy_skill",
+    "year_only_dates"
+   ]
+  },
+  {
+   "doc_id": "cv-test-019",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "internship",
+    "sri_lankan_qualification"
+   ]
+  },
+  {
+   "doc_id": "cv-test-020",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "headless",
+    "ongoing_degree"
+   ]
+  },
+  {
+   "doc_id": "cv-test-021",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "career_gap",
+    "learning_skill",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ]
+  },
+  {
+   "doc_id": "cv-test-022",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "numeric_distractors",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ]
+  },
+  {
+   "doc_id": "cv-test-023",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "volunteer"
+   ]
+  },
+  {
+   "doc_id": "cv-test-024",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "out_of_taxonomy_skill"
+   ]
+  },
+  {
+   "doc_id": "cv-test-025",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "internship",
+    "numeric_dates",
+    "sri_lankan_qualification"
+   ]
+  },
+  {
+   "doc_id": "cv-test-026",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [
+    "date_first_layout"
+   ]
+  },
+  {
+   "doc_id": "cv-test-027",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "date_first_layout",
+    "keyword_stuffing",
+    "numeric_dates",
+    "numeric_distractors",
+    "out_of_taxonomy_skill"
+   ]
+  },
+  {
+   "doc_id": "cv-test-028",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "career_gap",
+    "multi_role_same_employer",
+    "ongoing_degree",
+    "sri_lankan_qualification",
+    "year_only_dates"
+   ]
+  },
+  {
+   "doc_id": "cv-test-029",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "date_first_layout",
+    "internship",
+    "learning_skill"
+   ]
+  },
+  {
+   "doc_id": "jd-test-000",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-001",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-002",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-003",
+   "kind": "jd",
+   "domain": "marketing",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-004",
+   "kind": "jd",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-005",
+   "kind": "jd",
+   "domain": "banking",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-006",
+   "kind": "jd",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-007",
+   "kind": "jd",
+   "domain": "accounting",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-008",
+   "kind": "jd",
+   "domain": "administration",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-009",
+   "kind": "jd",
+   "domain": "security",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-010",
+   "kind": "jd",
+   "domain": "logistics",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-011",
+   "kind": "jd",
+   "domain": "devops",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-012",
+   "kind": "jd",
+   "domain": "education",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-013",
+   "kind": "jd",
+   "domain": "data",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-014",
+   "kind": "jd",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-015",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-016",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ]
+  },
+  {
+   "doc_id": "jd-test-017",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ]
+  }
+ ],
+ "labels": "synthetic; machine-generated from structured specs; not human-reviewed"
+}

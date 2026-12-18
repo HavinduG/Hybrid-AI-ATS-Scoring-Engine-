@@ -1,0 +1,183 @@
+{
+  "doc_id": "test2-013-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-013-v1.pdf",
+  "sha256": "29d4555e56ea7b008c21bd7d556f5e09bb951fc0986693fb44c00e98b3d0a1fb",
+  "format": "pdf",
+  "template": "html_sidebar_left_datecol",
+  "split": "test",
+  "producer": "chromium",
+  "drawing_order": "dom_shuffled",
+  "variant_of": "test2-013",
+  "candidate_id": "research05",
+  "domain": "research_science",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Rosa Underwood",
+    "Postdoctoral Researcher",
+    "rosa.underwood@example.net  •  +1 555-0188  •  Uppsala, SE",
+    "linkedin.com/in/rosa-underwood-example",
+    "rosa-underwood.example.net",
+    "SKILLS",
+    "• Python",
+    "• Flow cytometry",
+    "• Grant writing",
+    "• R",
+    "• CRISPR-Cas9",
+    "• Cell culture",
+    "• qPCR",
+    "CERTIFICATIONS",
+    "• Home Office PIL (Category A–D)",
+    "• GCP Certification",
+    "• Biosafety Level 2 Training",
+    "LANGUAGES",
+    "French (C1), Arabic (conversational)",
+    "EDUCATION",
+    "PhD Molecular Biology",
+    "University of Fenwick, 2019 – 2022",
+    "MSc Bioinformatics",
+    "Ostrava Technical University, 2016 – 2019",
+    "SUMMARY",
+    "Molecular biologist combining wet-lab genetics with computational analysis of sequencing data.",
+    "EXPERIENCE",
+    "Mar 2024 – Present",
+    "Postdoctoral Researcher",
+    "Institute for Molecular Ecology, Uppsala, SE",
+    "• Published 7 peer-reviewed papers, including 2 as first author.",
+    "• Presented at 5 international conferences.",
+    "• Managed a £450k grant and a lab of 6 researchers.",
+    "Dec 2022 – Jun 2024",
+    "Research Scientist",
+    "Vireo Genomics, Cambridge, UK",
+    "• Analysed RNA-seq data in R (DESeq2) and Python (scikit-learn).",
+    "• Validated qPCR assays to ISO 15189 standards."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Rosa Underwood"
+    },
+    {
+      "type": "email",
+      "value": "rosa.underwood@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0188"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "Flow cytometry"
+    },
+    {
+      "type": "skill",
+      "value": "Grant writing"
+    },
+    {
+      "type": "skill",
+      "value": "R"
+    },
+    {
+      "type": "skill",
+      "value": "CRISPR-Cas9"
+    },
+    {
+      "type": "skill",
+      "value": "Cell culture"
+    },
+    {
+      "type": "skill",
+      "value": "qPCR"
+    },
+    {
+      "type": "certification",
+      "value": "Home Office PIL (Category A–D)"
+    },
+    {
+      "type": "certification",
+      "value": "GCP Certification"
+    },
+    {
+      "type": "certification",
+      "value": "Biosafety Level 2 Training"
+    },
+    {
+      "type": "degree",
+      "value": "PhD Molecular Biology"
+    },
+    {
+      "type": "institution",
+      "value": "University of Fenwick"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Bioinformatics"
+    },
+    {
+      "type": "institution",
+      "value": "Ostrava Technical University"
+    },
+    {
+      "type": "job_title",
+      "value": "Postdoctoral Researcher"
+    },
+    {
+      "type": "organisation",
+      "value": "Institute for Molecular Ecology"
+    },
+    {
+      "type": "date_range",
+      "value": "Mar 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Research Scientist"
+    },
+    {
+      "type": "organisation",
+      "value": "Vireo Genomics"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2022 – Jun 2024"
+    }
+  ],
+  "technical_terms": [
+    "CRISPR-Cas9",
+    "RNA-seq",
+    "qPCR",
+    "ISO 15189"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/rosa-underwood-example",
+    "https://rosa-underwood.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

@@ -1,0 +1,162 @@
+{
+  "doc_id": "test2-007",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-007.pdf",
+  "sha256": "caf405e87d41d3e5b12edd163f7a06b1f54f080d8f66a38c08e53fe7b23edc0f",
+  "format": "pdf",
+  "template": "rl_left_three_band_rows",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "sec04",
+  "domain": "cybersecurity",
+  "categories": [
+    "clean",
+    "mixed_row_column",
+    "multi_column",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Valentina Achterberg",
+    "Security Analyst",
+    "valentina.achterberg@example.org  •  +44 20 7946 0886  •  Washington, DC",
+    "linkedin.com/in/valentina-achterberg-example",
+    "SUMMARY",
+    "Security analyst with SOC, incident-response and penetration-testing experience in regulated industries.",
+    "SKILLS",
+    "TCP/IP, ISO 27001, Burp Suite, Microsoft Sentinel, Splunk, Nmap, Incident response",
+    "CERTIFICATIONS",
+    "• OSCP",
+    "• CISSP",
+    "LANGUAGES",
+    "English (fluent), Spanish (B2)",
+    "EXPERIENCE",
+    "Security Analyst",
+    "Sep 2023 – Present",
+    "Sentinel Grid Services",
+    "Washington, DC",
+    "• Performed web and network penetration tests against OWASP Top 10 and MITRE ATT&CK.",
+    "• Implemented ISO 27001 controls and supported the certification audit.",
+    "• Triaged 200+ SIEM alerts per day in Splunk and Microsoft Sentinel.",
+    "SOC Team Lead",
+    "Feb 2020 – Feb 2023",
+    "Fernwood Insurance",
+    "Reading, UK",
+    "• Hardened 300 Linux and Windows servers to CIS Benchmarks.",
+    "• Automated IOC enrichment with Python and the VirusTotal API.",
+    "EDUCATION",
+    "BSc Cyber Security",
+    "2016 – 2019",
+    "University of Gresham Vale"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Valentina Achterberg"
+    },
+    {
+      "type": "email",
+      "value": "valentina.achterberg@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0886"
+    },
+    {
+      "type": "skill",
+      "value": "TCP/IP"
+    },
+    {
+      "type": "skill",
+      "value": "ISO 27001"
+    },
+    {
+      "type": "skill",
+      "value": "Burp Suite"
+    },
+    {
+      "type": "skill",
+      "value": "Microsoft Sentinel"
+    },
+    {
+      "type": "skill",
+      "value": "Splunk"
+    },
+    {
+      "type": "skill",
+      "value": "Nmap"
+    },
+    {
+      "type": "skill",
+      "value": "Incident response"
+    },
+    {
+      "type": "certification",
+      "value": "OSCP"
+    },
+    {
+      "type": "certification",
+      "value": "CISSP"
+    },
+    {
+      "type": "job_title",
+      "value": "Security Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Sentinel Grid Services"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "SOC Team Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Fernwood Insurance"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2020 – Feb 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Cyber Security"
+    },
+    {
+      "type": "institution",
+      "value": "University of Gresham Vale"
+    }
+  ],
+  "technical_terms": [
+    "SIEM",
+    "MITRE ATT&CK",
+    "ISO 27001",
+    "TCP/IP",
+    "OSCP"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/valentina-achterberg-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

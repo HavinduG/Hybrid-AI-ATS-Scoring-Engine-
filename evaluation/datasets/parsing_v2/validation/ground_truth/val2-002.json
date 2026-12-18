@@ -1,0 +1,179 @@
+{
+  "doc_id": "val2-002",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-002.pdf",
+  "sha256": "791f0e373faecd558bbebd4a2f7b3a1da4d6dcc9e8ba9400644101ac49b370f6",
+  "format": "pdf",
+  "template": "rl_split_sidebar_right",
+  "split": "validation",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pharm03",
+  "domain": "pharmacy",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Tamsin Thorne",
+    "Pharmacy Technician Lead",
+    "tamsin.thorne@example.com",
+    "+1 555-0110",
+    "Leeds, UK",
+    "linkedin.com/in/tamsin-thorne-example",
+    "tamsin-thorne.example.com",
+    "SUMMARY",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "EXPERIENCE",
+    "Pharmacy Technician Lead",
+    "Feb 2023 – Present",
+    "St. Aldric Hospital Trust",
+    "Leeds, UK",
+    "• Trained 6 pre-registration pharmacists in clinical screening.",
+    "• Introduced a medicines-reconciliation checklist adopted across 4 wards.",
+    "• Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Community Pharmacist",
+    "Nov 2021 – May 2023",
+    "Meridian Health Dispensary",
+    "Bristol, UK",
+    "• Managed controlled-drug audits in line with CQC requirements.",
+    "• Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "SKILLS",
+    "Aseptic technique, Patient counselling, CQC compliance, Antimicrobial stewardship, Pharmacovigilance, EPMA systems, Anticoagulation",
+    "CERTIFICATIONS",
+    "• GPhC Registered Pharmacist",
+    "• Independent Prescriber (IP)",
+    "• Immunisation Training Certificate",
+    "LANGUAGES",
+    "Polish (native), English (native)",
+    "EDUCATION",
+    "MPharm Pharmacy",
+    "University of Westmoor, 2017 – 2020",
+    "PgDip Clinical Pharmacy",
+    "Thornbury College of Health, 2014 – 2017"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Tamsin Thorne"
+    },
+    {
+      "type": "email",
+      "value": "tamsin.thorne@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0110"
+    },
+    {
+      "type": "job_title",
+      "value": "Pharmacy Technician Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "St. Aldric Hospital Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Community Pharmacist"
+    },
+    {
+      "type": "organisation",
+      "value": "Meridian Health Dispensary"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2021 – May 2023"
+    },
+    {
+      "type": "skill",
+      "value": "Aseptic technique"
+    },
+    {
+      "type": "skill",
+      "value": "Patient counselling"
+    },
+    {
+      "type": "skill",
+      "value": "CQC compliance"
+    },
+    {
+      "type": "skill",
+      "value": "Antimicrobial stewardship"
+    },
+    {
+      "type": "skill",
+      "value": "Pharmacovigilance"
+    },
+    {
+      "type": "skill",
+      "value": "EPMA systems"
+    },
+    {
+      "type": "skill",
+      "value": "Anticoagulation"
+    },
+    {
+      "type": "certification",
+      "value": "GPhC Registered Pharmacist"
+    },
+    {
+      "type": "certification",
+      "value": "Independent Prescriber (IP)"
+    },
+    {
+      "type": "certification",
+      "value": "Immunisation Training Certificate"
+    },
+    {
+      "type": "degree",
+      "value": "MPharm Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "University of Westmoor"
+    },
+    {
+      "type": "degree",
+      "value": "PgDip Clinical Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "Thornbury College of Health"
+    }
+  ],
+  "technical_terms": [
+    "DOACs",
+    "EPMA",
+    "CQC",
+    "GPhC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/tamsin-thorne-example",
+    "https://tamsin-thorne.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

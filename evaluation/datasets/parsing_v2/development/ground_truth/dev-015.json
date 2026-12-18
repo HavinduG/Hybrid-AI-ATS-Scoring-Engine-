@@ -1,0 +1,164 @@
+{
+  "doc_id": "dev-015",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-015.pdf",
+  "sha256": "840409f02c4437c9461c4f3f2f5f1145278b85e417bfbc3a00da750af4767114",
+  "format": "pdf",
+  "template": "html_sidebar_right_rows",
+  "split": "development",
+  "producer": "chromium",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "elec02",
+  "domain": "skilled_trades",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Priya Thorne",
+    "Electrical Site Supervisor",
+    "priya.thorne@example.net  •  +1 555-0187  •  Denver, CO",
+    "linkedin.com/in/priya-thorne-example",
+    "SUMMARY",
+    "Qualified electrician with 9 years in commercial and residential installation, testing and maintenance.",
+    "EXPERIENCE",
+    "Electrical Site Supervisor",
+    "Jan 2021 – Present",
+    "Voltwise Building Services, Denver, CO",
+    "• Installed and tested 400 A three-phase distribution boards for commercial sites.",
+    "• Diagnosed PLC and motor-control faults on packaging lines.",
+    "• Completed EICR inspections on 250+ domestic properties.",
+    "Senior Electrical Technician",
+    "Nov 2018 – Oct 2021",
+    "Corran & Webb Contractors, Manchester, UK",
+    "• Commissioned EV charging points (7 kW and 22 kW) to IET Wiring Regulations.",
+    "• Cut call-out response time by 30% with a planned-maintenance schedule.",
+    "SKILLS",
+    "• EV charging",
+    "• Fire alarm systems",
+    "• Three-phase systems",
+    "• EICR testing",
+    "• AutoCAD Electrical",
+    "• Fault finding",
+    "• PLC basics",
+    "CERTIFICATIONS",
+    "• 18th Edition BS 7671",
+    "• ECS Gold Card",
+    "LANGUAGES",
+    "Arabic (conversational), English (native)",
+    "EDUCATION",
+    "Level 3 Diploma in Electrical Installation",
+    "Kingsmere Technical College, 2015 – 2018"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Priya Thorne"
+    },
+    {
+      "type": "email",
+      "value": "priya.thorne@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0187"
+    },
+    {
+      "type": "skill",
+      "value": "EV charging"
+    },
+    {
+      "type": "skill",
+      "value": "Fire alarm systems"
+    },
+    {
+      "type": "skill",
+      "value": "Three-phase systems"
+    },
+    {
+      "type": "skill",
+      "value": "EICR testing"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD Electrical"
+    },
+    {
+      "type": "skill",
+      "value": "Fault finding"
+    },
+    {
+      "type": "skill",
+      "value": "PLC basics"
+    },
+    {
+      "type": "certification",
+      "value": "18th Edition BS 7671"
+    },
+    {
+      "type": "certification",
+      "value": "ECS Gold Card"
+    },
+    {
+      "type": "job_title",
+      "value": "Electrical Site Supervisor"
+    },
+    {
+      "type": "organisation",
+      "value": "Voltwise Building Services"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Electrical Technician"
+    },
+    {
+      "type": "organisation",
+      "value": "Corran & Webb Contractors"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2018 – Oct 2021"
+    },
+    {
+      "type": "degree",
+      "value": "Level 3 Diploma in Electrical Installation"
+    },
+    {
+      "type": "institution",
+      "value": "Kingsmere Technical College"
+    }
+  ],
+  "technical_terms": [
+    "BS 7671",
+    "EICR",
+    "PLC",
+    "IET"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/priya-thorne-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

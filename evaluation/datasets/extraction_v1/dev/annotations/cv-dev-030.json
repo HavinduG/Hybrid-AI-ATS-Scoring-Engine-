@@ -1,0 +1,413 @@
+{
+ "doc_id": "cv-dev-030",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "software",
+ "level": "mid",
+ "difficult_cases": [
+  "negated_skill",
+  "ongoing_degree",
+  "out_of_taxonomy_skill",
+  "overlapping_jobs",
+  "volunteer"
+ ],
+ "layout": "grouped",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATION"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certifications"
+  },
+  {
+   "type": "projects",
+   "heading": "Personal Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  },
+  {
+   "type": "volunteering",
+   "heading": "Volunteer Experience"
+  }
+ ],
+ "contact": {
+  "name": "Ishara Wickramasinghe",
+  "emails": [
+   "ishara.wickramasinghe30@example.com"
+  ],
+  "phones": [
+   "+94 71 567 8122"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:quarkus",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Quarkus"
+   ]
+  },
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "Amazon Web Services",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:ci_cd",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "CI/CD"
+   ]
+  },
+  {
+   "skill_id": "skill:django",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Django"
+   ]
+  },
+  {
+   "skill_id": "skill:graphql",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "GraphQL"
+   ]
+  },
+  {
+   "skill_id": "skill:java",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:kubernetes",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "K8s"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:mongodb",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MongoDB"
+   ]
+  },
+  {
+   "skill_id": "skill:react",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "React",
+    "React.js"
+   ]
+  },
+  {
+   "skill_id": "skill:rest_api",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "REST APIs",
+    "RESTful APIs"
+   ]
+  },
+  {
+   "skill_id": "skill:spring_boot",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Spring Boot"
+   ]
+  },
+  {
+   "skill_id": "skill:typescript",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "TypeScript"
+   ]
+  },
+  {
+   "skill_id": "skill:unit_testing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "unit testing"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:django",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:graphql",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:rest_api",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:react",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:react",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:rest_api",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:ci_cd",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:spring_boot",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Backend Developer",
+   "employer": "Bluewave Software (Pvt) Ltd",
+   "start": {
+    "year": 2024,
+    "month": 2
+   },
+   "end": {
+    "year": 2026,
+    "month": 3
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Backend Developer",
+   "employer": "Northstar Digital",
+   "start": {
+    "year": 2022,
+    "month": 9
+   },
+   "end": {
+    "year": 2023,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Part-time Backend Developer",
+   "employer": "Brightpath Technologies Ltd",
+   "start": {
+    "year": 2022,
+    "month": 9
+   },
+   "end": {
+    "year": 2023,
+    "month": 9
+   },
+   "is_current": false,
+   "employment_type": "part_time"
+  },
+  {
+   "title": "Volunteer Tutor",
+   "employer": "Community Learning Trust",
+   "start": {
+    "year": 2019,
+    "month": 3
+   },
+   "end": {
+    "year": 2020,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "volunteer"
+  }
+ ],
+ "total_months": 42,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Information Technology",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Information Technology",
+   "institution": "Royal Hill University",
+   "status": "expected"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "AWS Certified Developer – Associate",
+   "issuer": "Amazon Web Services",
+   "status": "completed"
+  },
+  {
+   "name": "Oracle Certified Professional, Java SE 11 Developer",
+   "issuer": "Oracle",
+   "status": "completed"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Clinic Queue Monitor"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 120.0,
+   "type": "count"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Tamil",
+   "level_text": "B2"
+  },
+  {
+   "language": "German",
+   "level_text": "Basic"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

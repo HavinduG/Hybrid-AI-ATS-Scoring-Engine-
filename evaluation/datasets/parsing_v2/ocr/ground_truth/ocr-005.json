@@ -1,0 +1,163 @@
+{
+  "doc_id": "ocr-005",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/ocr-005.pdf",
+  "sha256": "a3d53734dda8b28d9d42ddbb72fe53e16aeeb41033beaa6fb387646a9f674169",
+  "format": "pdf",
+  "template": "ocr_technical_terms",
+  "split": "ocr",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "sec06",
+  "domain": "cybersecurity",
+  "categories": [
+    "ocr_technical",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Ximena Brennan",
+    "SOC Team Lead",
+    "ximena.brennan@example.com  •  +1 555-0129  •  Tallinn, EE",
+    "linkedin.com/in/ximena-brennan-example",
+    "SUMMARY",
+    "Security analyst with SOC, incident-response and penetration-testing experience in regulated industries.",
+    "EXPERIENCE",
+    "SOC Team Lead",
+    "Jun 2023 – Present",
+    "Ironbridge Security",
+    "Tallinn, EE",
+    "• Hardened 300 Linux and Windows servers to CIS Benchmarks.",
+    "• Automated IOC enrichment with Python and the VirusTotal API.",
+    "• Led incident response for a ransomware containment within 4 hours.",
+    "Security Analyst",
+    "Aug 2019 – Mar 2023",
+    "Fernwood Insurance",
+    "Reading, UK",
+    "• Implemented ISO 27001 controls and supported the certification audit.",
+    "• Performed web and network penetration tests against OWASP Top 10 and MITRE ATT&CK.",
+    "EDUCATION",
+    "BSc Cyber Security",
+    "2016 – 2019",
+    "University of Gresham Vale",
+    "SKILLS",
+    "• Burp Suite",
+    "• Nmap",
+    "• Microsoft Sentinel",
+    "• Python",
+    "• Splunk",
+    "• ISO 27001",
+    "• Incident response",
+    "CERTIFICATIONS",
+    "• OSCP",
+    "• CISSP",
+    "LANGUAGES",
+    "Japanese (N3), Polish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Ximena Brennan"
+    },
+    {
+      "type": "email",
+      "value": "ximena.brennan@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0129"
+    },
+    {
+      "type": "job_title",
+      "value": "SOC Team Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Ironbridge Security"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Security Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Fernwood Insurance"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2019 – Mar 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Cyber Security"
+    },
+    {
+      "type": "institution",
+      "value": "University of Gresham Vale"
+    },
+    {
+      "type": "skill",
+      "value": "Burp Suite"
+    },
+    {
+      "type": "skill",
+      "value": "Nmap"
+    },
+    {
+      "type": "skill",
+      "value": "Microsoft Sentinel"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "Splunk"
+    },
+    {
+      "type": "skill",
+      "value": "ISO 27001"
+    },
+    {
+      "type": "skill",
+      "value": "Incident response"
+    },
+    {
+      "type": "certification",
+      "value": "OSCP"
+    },
+    {
+      "type": "certification",
+      "value": "CISSP"
+    }
+  ],
+  "technical_terms": [
+    "MITRE ATT&CK",
+    "ISO 27001",
+    "OSCP"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

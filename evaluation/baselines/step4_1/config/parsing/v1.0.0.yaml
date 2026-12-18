@@ -1,0 +1,73 @@
+# ATS Engine parsing configuration v1.0.0
+#
+# Thresholds for geometric grouping, reading-order reconstruction, scanned-page
+# detection and OCR. IMMUTABLE once released: add a new version file to change values.
+# Values are engineering defaults tuned only on the VALIDATION split
+# (evaluation/datasets/validation); the held-out test split was not used to choose them.
+
+config_version: "1.0.0"
+description: Initial layout-aware parsing thresholds.
+
+pdf:
+  # pdfplumber word extraction tolerances (points).
+  word_x_tolerance: 1.5
+  word_y_tolerance: 2.0
+  # Words whose vertical centres differ by < ratio x font size form one line.
+  line_merge_ratio: 0.5
+  # A horizontal gap wider than ratio x font size splits a line into separate segments.
+  segment_gap_ratio: 1.8
+  # A vertical gap between lines larger than ratio x font size starts a new block.
+  block_gap_ratio: 0.85
+  # Relative font-size change that starts a new block (heading vs. body).
+  font_change_ratio: 0.18
+  # Minimum horizontal whitespace (points) accepted as a column gutter.
+  min_column_gap: 10.0
+  # Header/footer bands as a share of page height.
+  header_band_ratio: 0.07
+  footer_band_ratio: 0.07
+  # Hard safety limit per page.
+  max_chars_per_page: 100000
+  # Text smaller than this (points) is reported as potentially hidden.
+  tiny_font_size: 4.0
+  # Fill colour components all >= this value (0..1 RGB / gray) on a white page = invisible.
+  white_text_threshold: 0.97
+  # Ruled-table detection (pdfplumber "lines" strategy).
+  table_min_rows: 2
+  table_min_columns: 2
+
+layout:
+  # Single-line side segments aligned with lines on the other side and no longer than
+  # this many characters are treated as row content (e.g. right-aligned dates), not a column.
+  row_segment_max_chars: 40
+  row_alignment_min_ratio: 0.8
+  # Word-box intersection (share of the smaller box) reported as overlapping text.
+  overlap_min_ratio: 0.5
+  # Inter-word gaps larger than ratio x font size within a block are "unusual spacing".
+  unusual_spacing_ratio: 3.0
+  # Share of characters that are replacement / unmapped glyphs that triggers a finding.
+  corrupted_char_ratio: 0.01
+  # Header/footer text containing contact-like patterns is reported with this severity.
+  header_footer_contact_severity: warning
+
+scanned_detection:
+  # A page with at least this many native characters has a readable text layer.
+  min_text_chars: 80
+  # Image coverage at or above this share of the page, with little text, means "scanned".
+  scanned_min_image_coverage: 0.5
+  # A readable page with a single image covering at least this share is "mixed".
+  mixed_min_image_ratio: 0.25
+  # Images below this share of the page are decorative (icons, separators, logos).
+  decorative_max_image_ratio: 0.03
+
+ocr:
+  dpi: 300
+  # Tesseract page segmentation mode 3 = fully automatic page segmentation.
+  page_segmentation_mode: 3
+  # Words below this confidence (0..1) are kept but counted as low-confidence.
+  low_confidence_threshold: 0.6
+  # OCR words overlapping native words by at least this share are dropped (duplicates).
+  dedupe_overlap_ratio: 0.5
+
+docx:
+  # Paragraph style names (case-insensitive) treated as headings in addition to "Heading N".
+  extra_heading_styles: ["title", "subtitle"]

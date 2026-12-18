@@ -1,0 +1,309 @@
+{
+ "doc_id": "cv-test-023",
+ "kind": "cv",
+ "split": "test",
+ "domain": "healthcare",
+ "level": "lead",
+ "difficult_cases": [
+  "volunteer"
+ ],
+ "layout": "pipe",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Proficiencies"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  },
+  {
+   "type": "volunteering",
+   "heading": "Community Involvement"
+  }
+ ],
+ "contact": {
+  "name": "Jonah Lindqvist",
+  "emails": [
+   "jonah.lindqvist23@example.com"
+  ],
+  "phones": [
+   "+94 77 784 6986"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:clinical_documentation",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "clinical documentation"
+   ]
+  },
+  {
+   "skill_id": "skill:ehr",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "EHR systems",
+    "electronic health records"
+   ]
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "infection control"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "medication administration"
+   ]
+  },
+  {
+   "skill_id": "skill:patient_care",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "patient care"
+   ]
+  },
+  {
+   "skill_id": "skill:phlebotomy",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "phlebotomy"
+   ]
+  },
+  {
+   "skill_id": "skill:triage",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "triage"
+   ]
+  },
+  {
+   "skill_id": "skill:vital_signs",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "vital signs monitoring"
+   ]
+  },
+  {
+   "skill_id": "skill:wound_care",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "wound care"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:ehr",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:wound_care",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:ehr",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Registered Nurse",
+   "employer": "Greenleaf General Hospital",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2026,
+    "month": 4
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Registered Nurse",
+   "employer": "St. Aurelia Nursing Home",
+   "start": {
+    "year": 2019,
+    "month": 12
+   },
+   "end": {
+    "year": 2022,
+    "month": 11
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Registered Nurse",
+   "employer": "Lakeside Medical Centre",
+   "start": {
+    "year": 2017,
+    "month": 4
+   },
+   "end": {
+    "year": 2019,
+    "month": 11
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Volunteer Tutor",
+   "employer": "Community Learning Trust",
+   "start": {
+    "year": 2019,
+    "month": 3
+   },
+   "end": {
+    "year": 2020,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "volunteer"
+  }
+ ],
+ "total_months": 108,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Nursing",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Lakeside University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 2500000.0,
+   "type": "currency"
+  },
+  {
+   "value": 3.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "Fluent"
+  },
+  {
+   "language": "German",
+   "level_text": "Professional working proficiency"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

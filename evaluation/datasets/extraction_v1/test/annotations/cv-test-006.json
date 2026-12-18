@@ -1,0 +1,313 @@
+{
+ "doc_id": "cv-test-006",
+ "kind": "cv",
+ "split": "test",
+ "domain": "marketing",
+ "level": "junior",
+ "difficult_cases": [
+  "career_gap",
+  "negated_skill",
+  "numeric_dates",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "grouped",
+ "date_style": "numeric_dot",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Personal Statement"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "experience",
+   "heading": "Relevant Experience"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Background"
+  },
+  {
+   "type": "certifications",
+   "heading": "Credentials"
+  },
+  {
+   "type": "projects",
+   "heading": "Project Experience"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  }
+ ],
+ "contact": {
+  "name": "Malik Lindqvist",
+  "emails": [
+   "malik.lindqvist6@example.com"
+  ],
+  "phones": [
+   "+94 78 728 5022"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:mailchimp",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Mailchimp"
+   ]
+  },
+  {
+   "skill_id": "skill:adobe_photoshop",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Adobe Photoshop"
+   ]
+  },
+  {
+   "skill_id": "skill:brand_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "brand management"
+   ]
+  },
+  {
+   "skill_id": "skill:content_marketing",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:copywriting",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "copywriting"
+   ]
+  },
+  {
+   "skill_id": "skill:email_marketing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "email marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Google Ads",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:market_research",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "market research"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem solving"
+   ]
+  },
+  {
+   "skill_id": "skill:sem",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "SEM"
+   ]
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "social media marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:copywriting",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:market_research",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:market_research",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:copywriting",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Brand Executive",
+   "employer": "Mosaic Creative Agency",
+   "start": {
+    "year": 2025,
+    "month": 4
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Brand Executive",
+   "employer": "Coral Bay Brands (Pvt) Ltd",
+   "start": {
+    "year": 2021,
+    "month": 12
+   },
+   "end": {
+    "year": 2025,
+    "month": 3
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 55,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Marketing",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Google Ads Search Certification",
+   "issuer": "Google",
+   "status": "completed"
+  },
+  {
+   "name": "HubSpot Content Marketing Certification",
+   "issuer": "HubSpot Academy",
+   "status": "completed"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Sales Insight Dashboard"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 18.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [
+  {
+   "language": "German",
+   "level_text": "C1"
+  },
+  {
+   "language": "English",
+   "level_text": "C1"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

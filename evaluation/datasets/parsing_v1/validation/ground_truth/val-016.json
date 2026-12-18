@@ -1,0 +1,148 @@
+{
+  "doc_id": "val-016",
+  "file": "docs/val-016.docx",
+  "sha256": "60bc73df7ac342196872a24b0861d2f49d044c4d407106068b4c4c42c49237dd",
+  "format": "docx",
+  "template": "docx_textbox_sidebar",
+  "split": "validation",
+  "domain": "finance",
+  "categories": [
+    "clean",
+    "docx",
+    "single_column",
+    "text_box"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Marta Kowalczyk",
+    "Chartered Accountant",
+    "Contact",
+    "marta.kowalczyk@example.com",
+    "+1 555-0177",
+    "Chicago, IL",
+    "Skills",
+    "IFRS 16",
+    "US GAAP",
+    "Consolidation",
+    "SAP S/4HANA",
+    "SOX 404",
+    "Excel (VBA)",
+    "Power Query",
+    "Summary",
+    "ACCA-qualified accountant with expertise in IFRS 16 lease accounting, consolidation and SAP S/4HANA migrations.",
+    "Experience",
+    "Senior Financial Accountant",
+    "Lakeshore Industrial Group, Chicago, IL, Jan 2020 – Present",
+    "• Own the month-end close for 9 entities and the IFRS 16 lease register.",
+    "• Led the finance workstream of the SAP S/4HANA migration.",
+    "• Reduced the close cycle from 8 to 5 working days.",
+    "Audit Associate",
+    "Harrow & Vance LLP, Milwaukee, WI, Sep 2016 – Dec 2019",
+    "• Audited manufacturing and retail clients with revenues up to $400m.",
+    "• Tested internal controls under SOX 404.",
+    "Education",
+    "BA Accounting and Finance – Lakeview University, 2016",
+    "Certifications and languages",
+    "• ACCA",
+    "• CPA (Illinois)",
+    "• English (fluent)",
+    "• Polish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Marta Kowalczyk"
+    },
+    {
+      "type": "email",
+      "value": "marta.kowalczyk@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0177"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS 16"
+    },
+    {
+      "type": "skill",
+      "value": "US GAAP"
+    },
+    {
+      "type": "skill",
+      "value": "Consolidation"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "SOX 404"
+    },
+    {
+      "type": "skill",
+      "value": "Excel (VBA)"
+    },
+    {
+      "type": "skill",
+      "value": "Power Query"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Financial Accountant"
+    },
+    {
+      "type": "organisation",
+      "value": "Lakeshore Industrial Group"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2020 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Audit Associate"
+    },
+    {
+      "type": "organisation",
+      "value": "Harrow & Vance LLP"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2016 – Dec 2019"
+    },
+    {
+      "type": "degree",
+      "value": "BA Accounting and Finance"
+    },
+    {
+      "type": "institution",
+      "value": "Lakeview University"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA"
+    },
+    {
+      "type": "certification",
+      "value": "CPA (Illinois)"
+    }
+  ],
+  "technical_terms": [
+    "IFRS 16",
+    "US GAAP",
+    "SAP S/4HANA",
+    "SOX 404",
+    "Excel (VBA)"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "text_boxes"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

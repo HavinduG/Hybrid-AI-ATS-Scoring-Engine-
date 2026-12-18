@@ -1,0 +1,331 @@
+{
+ "doc_id": "cv-test-014",
+ "kind": "cv",
+ "split": "test",
+ "domain": "engineering",
+ "level": "lead",
+ "difficult_cases": [
+  "career_gap",
+  "negated_skill",
+  "ongoing_degree"
+ ],
+ "layout": "grouped",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "Education & Training"
+  },
+  {
+   "type": "projects",
+   "heading": "Selected Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages Spoken"
+  }
+ ],
+ "contact": {
+  "name": "Sara Tanaka",
+  "emails": [
+   "sara.tanaka14@example.com"
+  ],
+  "phones": [
+   "+94 76 825 7277"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:autocad",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "AutoCAD"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:electrical_design",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "electrical design"
+   ]
+  },
+  {
+   "skill_id": "skill:hvac",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "HVAC"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:lean_manufacturing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "lean manufacturing"
+   ]
+  },
+  {
+   "skill_id": "skill:matlab",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "MATLAB"
+   ]
+  },
+  {
+   "skill_id": "skill:plc_programming",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "PLC programming"
+   ]
+  },
+  {
+   "skill_id": "skill:project_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "project management"
+   ]
+  },
+  {
+   "skill_id": "skill:quality_control",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "quality control"
+   ]
+  },
+  {
+   "skill_id": "skill:six_sigma",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Six Sigma"
+   ]
+  },
+  {
+   "skill_id": "skill:solidworks",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "SolidWorks"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:autocad",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:project_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:project_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:lean_manufacturing",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:matlab",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:electrical_design",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:solidworks",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Maintenance Engineer",
+   "employer": "Titan Manufacturing (Pvt) Ltd",
+   "start": {
+    "year": 2023,
+    "month": 11
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Maintenance Engineer",
+   "employer": "Voltline Engineering",
+   "start": {
+    "year": 2021,
+    "month": 9
+   },
+   "end": {
+    "year": 2023,
+    "month": 10
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Maintenance Engineer",
+   "employer": "Ceylon Steelworks PLC",
+   "start": {
+    "year": 2020,
+    "month": 8
+   },
+   "end": {
+    "year": 2021,
+    "month": 8
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 71,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mechatronics",
+   "institution": "Westbrook University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Mechatronics",
+   "institution": "Royal Hill University",
+   "status": "expected"
+  }
+ ],
+ "certifications": [],
+ "projects": [
+  {
+   "name": "Sales Insight Dashboard"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 600.0,
+   "type": "count"
+  },
+  {
+   "value": 5.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "Basic"
+  },
+  {
+   "language": "Hindi",
+   "level_text": "Fluent"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

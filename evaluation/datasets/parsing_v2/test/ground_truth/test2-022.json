@@ -1,0 +1,166 @@
+{
+  "doc_id": "test2-022",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-022.pdf",
+  "sha256": "92d8e28186f60d530afb72efe99294a54e7358eb6650f93154d3bae4a4a4e596",
+  "format": "pdf",
+  "template": "raster_mixed_sidebar",
+  "split": "test",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pharm06",
+  "domain": "pharmacy",
+  "categories": [
+    "mixed_scanned",
+    "multi_column",
+    "multi_page",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Chiara Montague",
+    "Community Pharmacist",
+    "chiara.montague@example.com  •  +1 555-0123  •  Leeds, UK",
+    "linkedin.com/in/chiara-montague-example",
+    "SKILLS",
+    "Medicines reconciliation, CQC compliance, Anticoagulation, EPMA systems, Aseptic technique, Antimicrobial stewardship, Patient counselling",
+    "CERTIFICATIONS",
+    "• GPhC Registered Pharmacist",
+    "• Independent Prescriber (IP)",
+    "LANGUAGES",
+    "English (fluent), Arabic (conversational)",
+    "SUMMARY",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "EXPERIENCE",
+    "Community Pharmacist",
+    "Halberd Medical Centre • Leeds, UK",
+    "Nov 2022 – Present",
+    "• Reduced stock wastage by 18% through expiry-date tracking.",
+    "• Introduced a medicines-reconciliation checklist adopted across 4 wards.",
+    "• Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Clinical Pharmacist",
+    "Larkspur Community Pharmacy • Cork, IE",
+    "Jul 2020 – Sep 2022",
+    "• Trained 6 pre-registration pharmacists in clinical screening.",
+    "• Managed controlled-drug audits in line with CQC requirements.",
+    "Page 1 of 2",
+    "Chiara Montague – Curriculum Vitae",
+    "EDUCATION",
+    "MPharm Pharmacy",
+    "2016 – 2019",
+    "University of Westmoor",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Chiara Montague"
+    },
+    {
+      "type": "email",
+      "value": "chiara.montague@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0123"
+    },
+    {
+      "type": "skill",
+      "value": "Medicines reconciliation"
+    },
+    {
+      "type": "skill",
+      "value": "CQC compliance"
+    },
+    {
+      "type": "skill",
+      "value": "Anticoagulation"
+    },
+    {
+      "type": "skill",
+      "value": "EPMA systems"
+    },
+    {
+      "type": "skill",
+      "value": "Aseptic technique"
+    },
+    {
+      "type": "skill",
+      "value": "Antimicrobial stewardship"
+    },
+    {
+      "type": "skill",
+      "value": "Patient counselling"
+    },
+    {
+      "type": "certification",
+      "value": "GPhC Registered Pharmacist"
+    },
+    {
+      "type": "certification",
+      "value": "Independent Prescriber (IP)"
+    },
+    {
+      "type": "job_title",
+      "value": "Community Pharmacist"
+    },
+    {
+      "type": "organisation",
+      "value": "Halberd Medical Centre"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Clinical Pharmacist"
+    },
+    {
+      "type": "organisation",
+      "value": "Larkspur Community Pharmacy"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2020 – Sep 2022"
+    },
+    {
+      "type": "degree",
+      "value": "MPharm Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "University of Westmoor"
+    }
+  ],
+  "technical_terms": [
+    "EPMA",
+    "CQC",
+    "GPhC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/chiara-montague-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "images",
+    "mixed_content",
+    "multi_column",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "scanned"
+  },
+  "ocr_required_pages": [
+    2
+  ],
+  "expected_status_without_ocr": "partial"
+}

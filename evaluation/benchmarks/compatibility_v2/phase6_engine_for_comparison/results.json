@@ -1,0 +1,461 @@
+{
+ "note": "Phase 6 engine (evaluation/baselines/phase6) on the held-out files of compatibility_v2, for comparison only",
+ "concrete": {
+  "precision": 0.6667,
+  "recall": 0.8,
+  "f1": 0.7273,
+  "tp": 8,
+  "fp": 4,
+  "fn": 2
+ },
+ "all": {
+  "precision": 0.6,
+  "recall": 0.8571,
+  "f1": 0.7059,
+  "tp": 12,
+  "fp": 8,
+  "fn": 2
+ },
+ "documents": [
+  {
+   "doc_id": "arch-plain",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "arch-chart-in-text",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "arch-pie-page",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [
+    "scanned_page"
+   ],
+   "missed": [],
+   "false": [
+    "scanned_page"
+   ],
+   "correct": []
+  },
+  {
+   "doc_id": "arch-line-chart-page",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [
+    "scanned_page"
+   ],
+   "missed": [],
+   "false": [
+    "scanned_page"
+   ],
+   "correct": []
+  },
+  {
+   "doc_id": "arch-drawing-page",
+   "split": "heldout",
+   "found": {
+    "no_readable_text": "warning"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [
+    "no_readable_text"
+   ],
+   "correct": []
+  },
+  {
+   "doc_id": "arch-landscape-page",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [
+    "scanned_page"
+   ],
+   "missed": [],
+   "false": [
+    "scanned_page"
+   ],
+   "correct": []
+  },
+  {
+   "doc_id": "arch-portrait-page",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [
+    "scanned_page"
+   ],
+   "missed": [],
+   "false": [
+    "scanned_page"
+   ],
+   "correct": []
+  },
+  {
+   "doc_id": "support-scan-tilted",
+   "split": "heldout",
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "no_readable_text"
+   ]
+  },
+  {
+   "doc_id": "support-scan-with-photo",
+   "split": "heldout",
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "no_readable_text"
+   ]
+  },
+  {
+   "doc_id": "support-scan-text-layer",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "support-text-then-scan",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "scanned_page"
+   ]
+  },
+  {
+   "doc_id": "support-text-chart-scan",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "scanned_page"
+   ]
+  },
+  {
+   "doc_id": "support-scan-few-lines",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "scanned_page"
+   ]
+  },
+  {
+   "doc_id": "design-plain",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "design-paragraph-over-text",
+   "split": "heldout",
+   "found": {
+    "overlap": "warning"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "overlap"
+   ]
+  },
+  {
+   "doc_id": "design-half-covered-line",
+   "split": "heldout",
+   "found": {
+    "overlap": "warning"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "overlap"
+   ]
+  },
+  {
+   "doc_id": "design-large-over-small",
+   "split": "heldout",
+   "found": {
+    "overlap": "warning"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "overlap"
+   ]
+  },
+  {
+   "doc_id": "design-fine-typography",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "design-slanted-stamp",
+   "split": "heldout",
+   "found": {
+    "overlap": "warning",
+    "columns_mixed": "warning",
+    "low_contrast": "warning"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [
+    "columns_mixed",
+    "low_contrast",
+    "overlap"
+   ],
+   "correct": []
+  },
+  {
+   "doc_id": "design-two-layers",
+   "split": "heldout",
+   "found": {
+    "duplicate_text": "fail",
+    "detached_dates": "fail"
+   },
+   "concrete_correct": [
+    "duplicate_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "duplicate_text"
+   ]
+  },
+  {
+   "doc_id": "design-scan-and-mixed-columns",
+   "split": "heldout",
+   "found": {
+    "scanned_page": "fail",
+    "columns_mixed": "fail"
+   },
+   "concrete_correct": [
+    "columns_mixed",
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "columns_mixed",
+    "scanned_page"
+   ]
+  },
+  {
+   "doc_id": "fin-plain",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "fin-other-candidate",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "fin-other-employer",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "fin-soft-hyphens",
+   "split": "heldout",
+   "found": {
+    "special_characters": "warning"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "special_characters"
+   ]
+  },
+  {
+   "doc_id": "fin-stored-line-by-line",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [
+    "columns_mixed"
+   ],
+   "false_failures": [],
+   "missed": [
+    "columns_mixed"
+   ],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "fin-lost-letters",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [
+    "lost_characters"
+   ],
+   "false_failures": [],
+   "missed": [
+    "lost_characters"
+   ],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "fin-text-on-gradient",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "fin-skills-as-picture",
+   "split": "heldout",
+   "found": {},
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": []
+  },
+  {
+   "doc_id": "support-soft-hyphens-corrected-1",
+   "split": "corrected",
+   "found": {
+    "special_characters": "warning"
+   },
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "missed": [],
+   "false": [],
+   "correct": [
+    "special_characters"
+   ]
+  }
+ ]
+}

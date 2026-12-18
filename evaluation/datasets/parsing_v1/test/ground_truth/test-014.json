@@ -1,0 +1,132 @@
+{
+  "doc_id": "test-014",
+  "file": "docs/test-014.docx",
+  "sha256": "96866759ede9041e6ae1f55aa7e44de70d521e37515f109868d0a182a94e0601",
+  "format": "docx",
+  "template": "docx_table_layout_header",
+  "split": "test",
+  "domain": "human_resources",
+  "categories": [
+    "clean",
+    "docx",
+    "header_footer",
+    "images",
+    "table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Daniel Ortega",
+    "daniel.ortega@example.net | +1 555-0193",
+    "HR Business Partner",
+    "SHRM-CP certified HR business partner supporting 900 employees across operations and engineering, focused on workforce planning and employee relations.",
+    "Experience",
+    "Jan 2021 – Present",
+    "HR Business Partner",
+    "Sonoran Manufacturing Inc., Phoenix, AZ",
+    "• Partner with 6 directors on organisation design and workforce planning.",
+    "• Reduced voluntary turnover from 21% to 14% through stay interviews and career paths.",
+    "• Implemented Workday performance management for 900 employees.",
+    "Jun 2017 – Dec 2020",
+    "HR Generalist",
+    "Desert Bloom Health, Tucson, AZ",
+    "• Handled employee-relations cases and FMLA administration.",
+    "• Ran onboarding for 250 new hires per year.",
+    "Education",
+    "2013–2017",
+    "BS Human Resource Management, Arizona Mesa University",
+    "Skills",
+    "• Workforce planning",
+    "• Employee relations",
+    "• Workday HCM",
+    "• FMLA/ADA compliance",
+    "• Compensation benchmarking",
+    "Certifications",
+    "SHRM-CP",
+    "References available on request"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Daniel Ortega"
+    },
+    {
+      "type": "email",
+      "value": "daniel.ortega@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0193"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "HR Business Partner"
+    },
+    {
+      "type": "organisation",
+      "value": "Sonoran Manufacturing Inc."
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2017 – Dec 2020"
+    },
+    {
+      "type": "job_title",
+      "value": "HR Generalist"
+    },
+    {
+      "type": "organisation",
+      "value": "Desert Bloom Health"
+    },
+    {
+      "type": "degree",
+      "value": "BS Human Resource Management"
+    },
+    {
+      "type": "institution",
+      "value": "Arizona Mesa University"
+    },
+    {
+      "type": "skill",
+      "value": "Workforce planning"
+    },
+    {
+      "type": "skill",
+      "value": "Employee relations"
+    },
+    {
+      "type": "skill",
+      "value": "Workday HCM"
+    },
+    {
+      "type": "skill",
+      "value": "FMLA/ADA compliance"
+    },
+    {
+      "type": "skill",
+      "value": "Compensation benchmarking"
+    },
+    {
+      "type": "certification",
+      "value": "SHRM-CP"
+    }
+  ],
+  "technical_terms": [
+    "SHRM-CP",
+    "Workday HCM",
+    "FMLA/ADA"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "images",
+    "tables"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

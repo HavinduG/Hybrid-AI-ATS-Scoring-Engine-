@@ -1,0 +1,62 @@
+{
+  "type": "embedding",
+  "model_id": "sentence-transformers/all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "license": "apache-2.0",
+  "source": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+  "architecture": "MPNetModel",
+  "modules": [
+    "Transformer",
+    "Pooling",
+    "Normalize"
+  ],
+  "pooling": "mean",
+  "embedding_dimension": 768,
+  "max_sequence_length": 384,
+  "parameters": 109486464,
+  "dtype": "float32",
+  "tokenizer": {
+    "class": "MPNetTokenizer",
+    "vocabulary": 30527,
+    "special_tokens_added": 2
+  },
+  "device": "cpu",
+  "files": {
+    "1_Pooling/config.json": {
+      "size": 190,
+      "hash": "4e09f293dfe90bba49f87cfe7996271f07be2666"
+    },
+    "config.json": {
+      "size": 571,
+      "hash": "b9fd4298819da011007a6a4ceb728c860914fc88"
+    },
+    "config_sentence_transformers.json": {
+      "size": 116,
+      "hash": "fd1b291129c607e5d49799f87cb219b27f98acdf"
+    },
+    "model.safetensors": {
+      "size": 437971872,
+      "hash": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658"
+    },
+    "modules.json": {
+      "size": 349,
+      "hash": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    "sentence_bert_config.json": {
+      "size": 53,
+      "hash": "4eb670bb4e7f34e9031acec2b86d39e5c921198e"
+    },
+    "special_tokens_map.json": {
+      "size": 239,
+      "hash": "378d4fa393d5eaccf69c437a20f1cda6ac65c14d"
+    },
+    "tokenizer.json": {
+      "size": 466021,
+      "hash": "7c8e194053bc80e27e19bb2125469e4f289ab2b3"
+    },
+    "tokenizer_config.json": {
+      "size": 363,
+      "hash": "20ae1276042f43d1c80f4f7b7f084a8704592c1d"
+    }
+  }
+}

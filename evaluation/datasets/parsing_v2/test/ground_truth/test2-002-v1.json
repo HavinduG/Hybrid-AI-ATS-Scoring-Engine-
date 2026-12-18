@@ -1,0 +1,160 @@
+{
+  "doc_id": "test2-002-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-002-v1.pdf",
+  "sha256": "d6c84c8c336d6cdff26bd6f3e55e364cb2ddbac127a7a4801bf7c36eb80f6bcd",
+  "format": "pdf",
+  "template": "rl_banner_sidebar_right_datecol",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "test2-002",
+  "candidate_id": "elec04",
+  "domain": "skilled_trades",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Thiago Jaramillo",
+    "Senior Electrical Technician",
+    "thiago.jaramillo@example.org  •  +1 555-0122  •  Glasgow, UK",
+    "linkedin.com/in/thiago-jaramillo-example",
+    "SUMMARY",
+    "Qualified electrician with 9 years in commercial and residential installation, testing and maintenance.",
+    "EXPERIENCE",
+    "Feb 2023 – Present",
+    "Senior Electrical Technician",
+    "Northgate Facilities, Glasgow, UK",
+    "• Supervised a crew of 5 on a 12-storey residential fit-out.",
+    "• Diagnosed PLC and motor-control faults on packaging lines.",
+    "• Installed and tested 400 A three-phase distribution boards for commercial sites.",
+    "Aug 2019 – Dec 2023",
+    "Electrical Site Supervisor",
+    "Brightline Electrical Ltd, Manchester, UK",
+    "• Cut call-out response time by 30% with a planned-maintenance schedule.",
+    "• Completed EICR inspections on 250+ domestic properties.",
+    "SKILLS",
+    "EV charging, Three-phase systems, AutoCAD Electrical, Risk assessment, Fault finding, EICR testing, PLC basics",
+    "CERTIFICATIONS",
+    "• 18th Edition BS 7671",
+    "• ECS Gold Card",
+    "LANGUAGES",
+    "German (B1), English (native)",
+    "EDUCATION",
+    "Level 3 Diploma in Electrical Installation",
+    "Kingsmere Technical College, 2016 – 2019"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Thiago Jaramillo"
+    },
+    {
+      "type": "email",
+      "value": "thiago.jaramillo@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0122"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Electrical Technician"
+    },
+    {
+      "type": "organisation",
+      "value": "Northgate Facilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Electrical Site Supervisor"
+    },
+    {
+      "type": "organisation",
+      "value": "Brightline Electrical Ltd"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2019 – Dec 2023"
+    },
+    {
+      "type": "skill",
+      "value": "EV charging"
+    },
+    {
+      "type": "skill",
+      "value": "Three-phase systems"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD Electrical"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "Fault finding"
+    },
+    {
+      "type": "skill",
+      "value": "EICR testing"
+    },
+    {
+      "type": "skill",
+      "value": "PLC basics"
+    },
+    {
+      "type": "certification",
+      "value": "18th Edition BS 7671"
+    },
+    {
+      "type": "certification",
+      "value": "ECS Gold Card"
+    },
+    {
+      "type": "degree",
+      "value": "Level 3 Diploma in Electrical Installation"
+    },
+    {
+      "type": "institution",
+      "value": "Kingsmere Technical College"
+    }
+  ],
+  "technical_terms": [
+    "BS 7671",
+    "EICR",
+    "PLC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/thiago-jaramillo-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

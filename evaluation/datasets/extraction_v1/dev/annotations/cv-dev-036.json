@@ -1,0 +1,374 @@
+{
+ "doc_id": "cv-dev-036",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "marketing",
+ "level": "senior",
+ "difficult_cases": [
+  "career_gap",
+  "numeric_dates",
+  "ongoing_degree",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "pipe",
+ "date_style": "numeric_slash",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Key Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "certifications",
+   "heading": "Licenses & Certifications"
+  },
+  {
+   "type": "projects",
+   "heading": "Personal Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Jonah Castillo",
+  "emails": [
+   "jonah.castillo36@example.com"
+  ],
+  "phones": [
+   "+94 74 566 8328"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:mailchimp",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Mailchimp"
+   ]
+  },
+  {
+   "skill_id": "skill:brand_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "brand management"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:content_marketing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "work"
+   ],
+   "forms": [
+    "cert",
+    "content marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:email_marketing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "email marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:google_analytics",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Google Analytics"
+   ]
+  },
+  {
+   "skill_id": "skill:hubspot",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "HubSpot"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem solving"
+   ]
+  },
+  {
+   "skill_id": "skill:sem",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "SEM"
+   ]
+  },
+  {
+   "skill_id": "skill:seo",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "search engine optimisation"
+   ]
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "social media marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:wordpress",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "WordPress"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:brand_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:sem",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:brand_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:wordpress",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:hubspot",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:wordpress",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:content_marketing",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:content_marketing",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior Digital Marketing Executive",
+   "employer": "Brightside Media",
+   "start": {
+    "year": 2024,
+    "month": 12
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Digital Marketing Executive",
+   "employer": "Mosaic Creative Agency",
+   "start": {
+    "year": 2022,
+    "month": 3
+   },
+   "end": {
+    "year": 2024,
+    "month": 5
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Digital Marketing Executive",
+   "employer": "Coral Bay Brands (Pvt) Ltd",
+   "start": {
+    "year": 2020,
+    "month": 2
+   },
+   "end": {
+    "year": 2021,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 69,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Marketing",
+   "institution": "Southern Institute of Management",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Marketing",
+   "institution": "Royal Hill University",
+   "status": "expected"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Google Ads Search Certification",
+   "issuer": "Google",
+   "status": "completed"
+  },
+  {
+   "name": "HubSpot Content Marketing Certification",
+   "issuer": "HubSpot Academy",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to brand management",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Smart Budget Planner"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 600.0,
+   "type": "count"
+  },
+  {
+   "value": 5.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "Native"
+  },
+  {
+   "language": "Sinhala",
+   "level_text": "Professional working proficiency"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

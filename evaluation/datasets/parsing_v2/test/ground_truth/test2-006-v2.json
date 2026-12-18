@@ -1,0 +1,158 @@
+{
+  "doc_id": "test2-006-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-006-v2.pdf",
+  "sha256": "06fded69fbd4958193dc3518a1bacf66afe1783ceb3d1f60ba7cfcd2f21c5f7e",
+  "format": "pdf",
+  "template": "rl_centered_two_equal_rows",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "dates_last",
+  "variant_of": "test2-006",
+  "candidate_id": "chef04",
+  "domain": "hospitality",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Kavya Hollister",
+    "Sous Chef",
+    "kavya.hollister@example.org  •  +44 20 7946 0963  •  Edinburgh, UK",
+    "linkedin.com/in/kavya-hollister-example",
+    "SUMMARY",
+    "Classically trained chef focused on seasonal menus, kitchen efficiency and food safety.",
+    "EXPERIENCE",
+    "Sous Chef",
+    "Nov 2023 – Present",
+    "The Copper Kettle Bistro, Edinburgh, UK",
+    "• Achieved a 5-star food hygiene rating in two consecutive inspections.",
+    "• Trained 8 commis chefs in knife skills, HACCP and allergen control.",
+    "• Introduced sous-vide and fermentation programmes for the brunch menu.",
+    "Head Chef",
+    "Sep 2020 – Jan 2023",
+    "Osteria del Ponte, Toronto, ON",
+    "• Cut food costs from 34% to 28% through menu engineering and supplier reviews.",
+    "• Designed a seasonal tasting menu featuring crème brûlée and jus de veau.",
+    "EDUCATION",
+    "Diplôme de Cuisine",
+    "École Hôtelière de Valcourt, 2015 – 2018",
+    "SKILLS",
+    "Pastry, Team leadership, Menu costing, Allergen management, Sous-vide, Stock control, Butchery",
+    "CERTIFICATIONS",
+    "• Level 3 Food Safety",
+    "• Allergen Awareness Certificate",
+    "LANGUAGES",
+    "French (C1), Arabic (conversational)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Kavya Hollister"
+    },
+    {
+      "type": "email",
+      "value": "kavya.hollister@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0963"
+    },
+    {
+      "type": "job_title",
+      "value": "Sous Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "The Copper Kettle Bistro"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Head Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "Osteria del Ponte"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2020 – Jan 2023"
+    },
+    {
+      "type": "degree",
+      "value": "Diplôme de Cuisine"
+    },
+    {
+      "type": "institution",
+      "value": "École Hôtelière de Valcourt"
+    },
+    {
+      "type": "skill",
+      "value": "Pastry"
+    },
+    {
+      "type": "skill",
+      "value": "Team leadership"
+    },
+    {
+      "type": "skill",
+      "value": "Menu costing"
+    },
+    {
+      "type": "skill",
+      "value": "Allergen management"
+    },
+    {
+      "type": "skill",
+      "value": "Sous-vide"
+    },
+    {
+      "type": "skill",
+      "value": "Stock control"
+    },
+    {
+      "type": "skill",
+      "value": "Butchery"
+    },
+    {
+      "type": "certification",
+      "value": "Level 3 Food Safety"
+    },
+    {
+      "type": "certification",
+      "value": "Allergen Awareness Certificate"
+    }
+  ],
+  "technical_terms": [
+    "HACCP",
+    "sous-vide",
+    "crème brûlée"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/kavya-hollister-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

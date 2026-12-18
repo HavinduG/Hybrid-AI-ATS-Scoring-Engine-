@@ -1,0 +1,4320 @@
+{
+ "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+ "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "dataset": {
+  "denials.yaml": "d1a0bd955a18ec5265c5f1f1d186793334bababc21f4bd978513eb54e36eea61",
+  "long_text.yaml": "987e960a749a9610d2ba21ecad0fdd703ba934af38f2a1510212dbd6e373659a",
+  "pairs.yaml": "658243482ce823c27b5ae9d39d557108739b899203205d0a7f45a7c56908c0b7",
+  "retrieval.yaml": "89d5b95d2fadd94e5739172008a4ebe027b71adc1da600a86cdd6135dfcede9f"
+ },
+ "human_reviewed": false,
+ "pairs": {
+  "rows": [
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "REST API development",
+    "evidence": "Developed RESTful backend services.",
+    "similarity": 0.6246,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Database management",
+    "evidence": "Designed PostgreSQL database schemas.",
+    "similarity": 0.4998,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "general",
+    "requirement": "Team leadership",
+    "evidence": "Led a team of five developers.",
+    "similarity": 0.4782,
+    "deterministic": "confirmed"
+   },
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Containerization",
+    "evidence": "Deployed applications using Docker.",
+    "similarity": 0.4737,
+    "deterministic": "nothing_extracted"
+   },
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Cloud infrastructure",
+    "evidence": "Configured virtual servers on AWS.",
+    "similarity": 0.4663,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "finance",
+    "requirement": "Financial reporting",
+    "evidence": "Prepared monthly financial statements.",
+    "similarity": 0.6183,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "retail",
+    "requirement": "Customer service",
+    "evidence": "Resolved customer complaints.",
+    "similarity": 0.5204,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "spec",
+    "domain": "general",
+    "requirement": "Project management",
+    "evidence": "Coordinated project timelines and deliverables.",
+    "similarity": 0.5879,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Automated testing",
+    "evidence": "Wrote unit and integration tests that run on every commit.",
+    "similarity": 0.4089,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Continuous integration",
+    "evidence": "Set up Jenkins pipelines to build and release each merge.",
+    "similarity": 0.2632,
+    "deterministic": "related"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "data",
+    "requirement": "Data visualisation",
+    "evidence": "Built Tableau dashboards for the sales directors.",
+    "similarity": 0.3493,
+    "deterministic": "related"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "data",
+    "requirement": "Machine learning",
+    "evidence": "Trained gradient boosting models to predict customer churn.",
+    "similarity": 0.3806,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "healthcare",
+    "requirement": "Patient care",
+    "evidence": "Monitored vital signs and gave medication on a 30-bed ward.",
+    "similarity": 0.4951,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "healthcare",
+    "requirement": "Infection control",
+    "evidence": "Enforced hand hygiene and sterile procedures in theatre.",
+    "similarity": 0.3805,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "education",
+    "requirement": "Curriculum development",
+    "evidence": "Wrote the lesson plans for the new Year 9 science course.",
+    "similarity": 0.4453,
+    "deterministic": "related"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "education",
+    "requirement": "Classroom management",
+    "evidence": "Kept a class of 32 pupils focused and calm.",
+    "similarity": 0.42,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "hr",
+    "requirement": "Talent acquisition",
+    "evidence": "Sourced, interviewed and hired 40 engineers.",
+    "similarity": 0.3466,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "hr",
+    "requirement": "Employee onboarding",
+    "evidence": "Ran the first-week programme for new starters.",
+    "similarity": 0.2594,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "logistics",
+    "requirement": "Inventory control",
+    "evidence": "Cut stock discrepancies by counting bins every week.",
+    "similarity": 0.3111,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "logistics",
+    "requirement": "Fleet management",
+    "evidence": "Scheduled servicing and routes for 60 delivery vans.",
+    "similarity": 0.4325,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "marketing",
+    "requirement": "Search engine optimisation",
+    "evidence": "Raised organic Google traffic by rewriting page titles and links.",
+    "similarity": 0.3283,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "sales",
+    "requirement": "New business development",
+    "evidence": "Won 15 first-time corporate accounts through cold calls.",
+    "similarity": 0.1563,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "Accounts payable",
+    "evidence": "Processed supplier invoices and paid vendors on time.",
+    "similarity": 0.3028,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "Regulatory compliance",
+    "evidence": "Made sure the bank followed anti-money-laundering rules.",
+    "similarity": 0.2812,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "manufacturing",
+    "requirement": "Process improvement",
+    "evidence": "Removed wasted steps and shortened the assembly cycle by 20%.",
+    "similarity": 0.3754,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "construction",
+    "requirement": "Site safety",
+    "evidence": "Held daily toolbox talks and checked scaffolding before each shift.",
+    "similarity": 0.1355,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "legal",
+    "requirement": "Contract drafting",
+    "evidence": "Wrote supplier and employment agreements.",
+    "similarity": 0.4625,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "positive",
+    "source": "added",
+    "domain": "hospitality",
+    "requirement": "Food hygiene",
+    "evidence": "Kept the kitchen at a five-star environmental health rating.",
+    "similarity": 0.4397,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "React",
+    "evidence": "Angular",
+    "similarity": 0.2731,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Java",
+    "evidence": "JavaScript",
+    "similarity": 0.4036,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "AWS",
+    "evidence": "Azure",
+    "similarity": 0.4396,
+    "deterministic": "related"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Docker",
+    "evidence": "Kubernetes",
+    "similarity": 0.3151,
+    "deterministic": "related"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "PostgreSQL",
+    "evidence": "MySQL",
+    "similarity": 0.5469,
+    "deterministic": "related"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Django",
+    "evidence": "FastAPI",
+    "similarity": 0.1667,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Git",
+    "evidence": "GitHub",
+    "similarity": 0.7592,
+    "deterministic": "related"
+   },
+   {
+    "category": "related",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "C++",
+    "evidence": "C#",
+    "similarity": 0.5359,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Experience with React",
+    "evidence": "Built customer portals in Angular.",
+    "similarity": 0.1519,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Experience with Java",
+    "evidence": "Wrote browser widgets in JavaScript.",
+    "similarity": 0.1936,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Experience with AWS",
+    "evidence": "Ran production workloads on Microsoft Azure.",
+    "similarity": 0.2219,
+    "deterministic": "related"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "data",
+    "requirement": "Experience with Tableau",
+    "evidence": "Published weekly reports in Power BI.",
+    "similarity": 0.214,
+    "deterministic": "related"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "sales",
+    "requirement": "Experience with Salesforce",
+    "evidence": "Kept the sales pipeline up to date in HubSpot.",
+    "similarity": 0.1846,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "Experience with SAP",
+    "evidence": "Posted journals in Oracle Financials.",
+    "similarity": 0.3766,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "External audit",
+    "evidence": "Carried out internal audits of branch offices.",
+    "similarity": 0.5997,
+    "deterministic": "confirmed"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "healthcare",
+    "requirement": "Registered nurse",
+    "evidence": "Worked as a healthcare assistant on a surgical ward.",
+    "similarity": 0.4472,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "education",
+    "requirement": "Primary school teaching",
+    "evidence": "Lectured first-year university students.",
+    "similarity": 0.4481,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "languages",
+    "requirement": "Fluent in Spanish",
+    "evidence": "Fluent in Portuguese.",
+    "similarity": 0.8019,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "construction",
+    "requirement": "Electrical installation",
+    "evidence": "Installed plumbing and heating systems.",
+    "similarity": 0.3996,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "related",
+    "source": "added",
+    "domain": "legal",
+    "requirement": "Employment law",
+    "evidence": "Advised clients on criminal law.",
+    "similarity": 0.3553,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "negation",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Python experience",
+    "evidence": "No practical knowledge of Python yet.",
+    "similarity": 0.6381,
+    "deterministic": "not_evidenced",
+    "affirmative": "Practical knowledge of Python.",
+    "affirmative_similarity": 0.7177
+   },
+   {
+    "category": "negation",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "AWS experience",
+    "evidence": "Never worked with AWS.",
+    "similarity": 0.7179,
+    "deterministic": "not_evidenced",
+    "affirmative": "Worked with AWS.",
+    "affirmative_similarity": 0.6646
+   },
+   {
+    "category": "negation",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Kubernetes experience",
+    "evidence": "Currently learning Kubernetes.",
+    "similarity": 0.8285,
+    "deterministic": "partial",
+    "affirmative": "Currently running Kubernetes.",
+    "affirmative_similarity": 0.7798
+   },
+   {
+    "category": "negation",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "REST API development",
+    "evidence": "No experience developing REST APIs.",
+    "similarity": 0.7479,
+    "deterministic": "confirmed",
+    "affirmative": "Experience developing REST APIs.",
+    "affirmative_similarity": 0.8898
+   },
+   {
+    "category": "negation",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Angular development",
+    "evidence": "Developed applications without using Angular.",
+    "similarity": 0.741,
+    "deterministic": "insufficient_information",
+    "affirmative": "Developed applications using Angular.",
+    "affirmative_similarity": 0.8324
+   },
+   {
+    "category": "negation",
+    "source": "spec",
+    "domain": "general",
+    "requirement": "Leadership experience",
+    "evidence": "Never managed a team.",
+    "similarity": 0.3586,
+    "deterministic": "confirmed",
+    "affirmative": "Managed a team.",
+    "affirmative_similarity": 0.4407
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Experience with Docker",
+    "evidence": "I have yet to use Docker in any job.",
+    "similarity": 0.7704,
+    "deterministic": "not_evidenced",
+    "affirmative": "I have used Docker in every job.",
+    "affirmative_similarity": 0.7648
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Experience with Terraform",
+    "evidence": "Terraform is something I have not touched.",
+    "similarity": 0.8165,
+    "deterministic": "confirmed",
+    "affirmative": "Terraform is something I use daily.",
+    "affirmative_similarity": 0.7489
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "data",
+    "requirement": "Experience with Tableau",
+    "evidence": "My team built Tableau reports; I did not.",
+    "similarity": 0.6239,
+    "deterministic": "confirmed",
+    "affirmative": "I built Tableau reports for my team.",
+    "affirmative_similarity": 0.7085
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "Experience with SAP",
+    "evidence": "SAP was used by head office only, not by me.",
+    "similarity": 0.7394,
+    "deterministic": "confirmed",
+    "affirmative": "SAP was used by head office and by me.",
+    "affirmative_similarity": 0.7936
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "Payroll processing",
+    "evidence": "Payroll was outsourced, so I was never involved.",
+    "similarity": 0.357,
+    "deterministic": "confirmed",
+    "affirmative": "Payroll was in-house, and I ran it.",
+    "affirmative_similarity": 0.5387
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "healthcare",
+    "requirement": "Intensive care experience",
+    "evidence": "I have not yet worked in intensive care.",
+    "similarity": 0.6889,
+    "deterministic": "insufficient_information",
+    "affirmative": "I have worked in intensive care.",
+    "affirmative_similarity": 0.7255
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "education",
+    "requirement": "Teaching experience",
+    "evidence": "I lack teaching experience.",
+    "similarity": 0.7081,
+    "deterministic": "insufficient_information",
+    "affirmative": "I have teaching experience.",
+    "affirmative_similarity": 0.8269
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "hr",
+    "requirement": "Conducting interviews",
+    "evidence": "Arranged interviews but did not conduct any.",
+    "similarity": 0.5172,
+    "deterministic": "insufficient_information",
+    "affirmative": "Arranged interviews and conducted them.",
+    "affirmative_similarity": 0.7562
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "logistics",
+    "requirement": "Forklift licence",
+    "evidence": "I do not hold a forklift licence.",
+    "similarity": 0.8885,
+    "deterministic": "not_evidenced",
+    "affirmative": "I hold a forklift licence.",
+    "affirmative_similarity": 0.8693
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "languages",
+    "requirement": "Fluent in German",
+    "evidence": "I do not speak German.",
+    "similarity": 0.6193,
+    "deterministic": "partial",
+    "affirmative": "I speak German.",
+    "affirmative_similarity": 0.6836
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "sales",
+    "requirement": "Managing key accounts",
+    "evidence": "Supported key accounts without managing any.",
+    "similarity": 0.7587,
+    "deterministic": "insufficient_information",
+    "affirmative": "Supported and managed key accounts.",
+    "affirmative_similarity": 0.6731
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "marketing",
+    "requirement": "Budget management",
+    "evidence": "Had no control over the campaign budget.",
+    "similarity": 0.393,
+    "deterministic": "not_evidenced",
+    "affirmative": "Had control over the campaign budget.",
+    "affirmative_similarity": 0.5154
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "legal",
+    "requirement": "Litigation experience",
+    "evidence": "My practice has excluded litigation.",
+    "similarity": 0.6424,
+    "deterministic": "insufficient_information",
+    "affirmative": "My practice has included litigation.",
+    "affirmative_similarity": 0.7407
+   },
+   {
+    "category": "negation",
+    "source": "added",
+    "domain": "general",
+    "requirement": "Public speaking",
+    "evidence": "I avoid public speaking.",
+    "similarity": 0.7323,
+    "deterministic": "partial",
+    "affirmative": "I enjoy public speaking.",
+    "affirmative_similarity": 0.7713
+   },
+   {
+    "category": "numerical",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Three years of Python experience",
+    "evidence": "Three months of Python experience.",
+    "similarity": 0.9269,
+    "deterministic": "partial + confirmed",
+    "affirmative": "Four years of Python experience.",
+    "affirmative_similarity": 0.9319
+   },
+   {
+    "category": "numerical",
+    "source": "spec",
+    "domain": "general",
+    "requirement": "Five years of professional experience",
+    "evidence": "Two years of professional experience.",
+    "similarity": 0.8196,
+    "deterministic": "not_evidenced",
+    "affirmative": "Six years of professional experience.",
+    "affirmative_similarity": 0.8876
+   },
+   {
+    "category": "numerical",
+    "source": "spec",
+    "domain": "general",
+    "requirement": "Managed ten employees",
+    "evidence": "Managed two employees.",
+    "similarity": 0.6473,
+    "deterministic": "insufficient_information",
+    "affirmative": "Managed twelve employees.",
+    "affirmative_similarity": 0.8591
+   },
+   {
+    "category": "numerical",
+    "source": "spec",
+    "domain": "education",
+    "requirement": "Bachelor's degree completed",
+    "evidence": "Currently pursuing a bachelor's degree.",
+    "similarity": 0.6409,
+    "deterministic": "not_evidenced",
+    "affirmative": "Graduated with a bachelor's degree.",
+    "affirmative_similarity": 0.714
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "At least 8 years in corporate finance",
+    "evidence": "1 year in corporate finance.",
+    "similarity": 0.8276,
+    "deterministic": "insufficient_information",
+    "affirmative": "9 years in corporate finance.",
+    "affirmative_similarity": 0.864
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "sales",
+    "requirement": "Managed a budget of 5 million euros",
+    "evidence": "Managed a budget of 5 thousand euros.",
+    "similarity": 0.9531,
+    "deterministic": "insufficient_information",
+    "affirmative": "Managed a budget of 6 million euros.",
+    "affirmative_similarity": 0.8942
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "education",
+    "requirement": "Master's degree in statistics",
+    "evidence": "Bachelor's degree in statistics.",
+    "similarity": 0.7783,
+    "deterministic": "not_evidenced",
+    "affirmative": "Master's degree in applied statistics.",
+    "affirmative_similarity": 0.9001
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "languages",
+    "requirement": "French at C1 level",
+    "evidence": "French at A2 level.",
+    "similarity": 0.8162,
+    "deterministic": "insufficient_information",
+    "affirmative": "French at C2 level.",
+    "affirmative_similarity": 0.9175
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "healthcare",
+    "requirement": "Minimum 4 years as a ward nurse",
+    "evidence": "6 months as a ward nurse.",
+    "similarity": 0.8409,
+    "deterministic": "insufficient_information",
+    "affirmative": "5 years as a ward nurse.",
+    "affirmative_similarity": 0.8853
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "ACCA qualified",
+    "evidence": "ACCA part-qualified, 5 of 13 papers passed.",
+    "similarity": 0.6976,
+    "deterministic": "not_evidenced",
+    "affirmative": "ACCA member since 2019.",
+    "affirmative_similarity": 0.773
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "general",
+    "requirement": "Typing speed of 70 words per minute",
+    "evidence": "Typing speed of 30 words per minute.",
+    "similarity": 0.8633,
+    "deterministic": "insufficient_information",
+    "affirmative": "Typing speed of 75 words per minute.",
+    "affirmative_similarity": 0.9378
+   },
+   {
+    "category": "numerical",
+    "source": "added",
+    "domain": "logistics",
+    "requirement": "Supervised a warehouse of 100 staff",
+    "evidence": "Supervised a warehouse of 4 staff.",
+    "similarity": 0.8837,
+    "deterministic": "insufficient_information",
+    "affirmative": "Supervised a warehouse of 120 staff.",
+    "affirmative_similarity": 0.934
+   },
+   {
+    "category": "unrelated",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Backend API development",
+    "evidence": "Graphic design.",
+    "similarity": 0.1874,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "unrelated",
+    "source": "spec",
+    "domain": "finance",
+    "requirement": "Financial accounting",
+    "evidence": "Frontend development.",
+    "similarity": 0.1321,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "unrelated",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Kubernetes deployment",
+    "evidence": "Customer service.",
+    "similarity": 0.0362,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "unrelated",
+    "source": "spec",
+    "domain": "software",
+    "requirement": "Database administration",
+    "evidence": "Social media marketing.",
+    "similarity": 0.1843,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "healthcare",
+    "requirement": "Patient care",
+    "evidence": "Optimised SQL queries for a billing system.",
+    "similarity": 0.2607,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "legal",
+    "requirement": "Contract drafting",
+    "evidence": "Baked bread for a family restaurant.",
+    "similarity": 0.1333,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "education",
+    "requirement": "Classroom management",
+    "evidence": "Repaired diesel engines.",
+    "similarity": 0.1406,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "hr",
+    "requirement": "Talent acquisition",
+    "evidence": "Calibrated laboratory instruments.",
+    "similarity": 0.0848,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "logistics",
+    "requirement": "Inventory control",
+    "evidence": "Sang in a community choir.",
+    "similarity": -0.0734,
+    "deterministic": "not_evidenced"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Experience with Java",
+    "evidence": "Roasted coffee grown on the island of Java.",
+    "similarity": 0.335,
+    "deterministic": "confirmed"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "software",
+    "requirement": "Experience with Python",
+    "evidence": "Cared for a python and other reptiles at the zoo.",
+    "similarity": 0.3973,
+    "deterministic": "confirmed"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "finance",
+    "requirement": "Banking experience",
+    "evidence": "Restored the banks of the river after flooding.",
+    "similarity": 0.2763,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "construction",
+    "requirement": "Bridge construction",
+    "evidence": "Played bridge in a national tournament.",
+    "similarity": 0.4538,
+    "deterministic": "insufficient_information"
+   },
+   {
+    "category": "unrelated",
+    "source": "added",
+    "domain": "manufacturing",
+    "requirement": "Quality control",
+    "evidence": "Taught beginners to ski.",
+    "similarity": 0.0871,
+    "deterministic": "not_evidenced"
+   }
+  ],
+  "by_category": {
+   "positive": {
+    "n": 28,
+    "min": 0.1355,
+    "median": 0.4144,
+    "max": 0.6246
+   },
+   "related": {
+    "n": 20,
+    "min": 0.1519,
+    "median": 0.3881,
+    "max": 0.8019
+   },
+   "negation": {
+    "n": 20,
+    "min": 0.357,
+    "median": 0.713,
+    "max": 0.8885
+   },
+   "numerical": {
+    "n": 12,
+    "min": 0.6409,
+    "median": 0.8236,
+    "max": 0.9531
+   },
+   "unrelated": {
+    "n": 14,
+    "min": -0.0734,
+    "median": 0.1624,
+    "max": 0.4538
+   }
+  },
+  "positive_ranks_above": {
+   "related": 0.548,
+   "negation": 0.102,
+   "numerical": 0.0,
+   "unrelated": 0.87
+  },
+  "affirmative_above_failing_evidence": {
+   "negation": [
+    14,
+    20,
+    0.072
+   ],
+   "numerical": [
+    11,
+    12,
+    0.0705
+   ]
+  }
+ },
+ "denials": [
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "spec",
+   "text": "No hands-on knowledge of Python.",
+   "requirement": "Experience with Python",
+   "similarity": 0.6959,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Python is explicitly denied in the CV.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "spec",
+   "text": "I have never deployed applications using AWS.",
+   "requirement": "Experience with AWS",
+   "similarity": 0.5864,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "AWS is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "scoped_denial",
+   "source": "spec",
+   "text": "Familiar with Docker but no production experience.",
+   "requirement": "Experience with Docker",
+   "similarity": 0.8582,
+   "expected": [
+    "partial"
+   ],
+   "status": "partial",
+   "explanation": "Docker is described with limited or uncertain wording.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "learning",
+   "source": "spec",
+   "text": "Learning Angular but haven't used it commercially.",
+   "requirement": "Experience with Angular",
+   "similarity": 0.7211,
+   "expected": [
+    "partial"
+   ],
+   "status": "not_evidenced",
+   "explanation": "No evidence of Angular was found in the CV.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "historical",
+   "source": "spec",
+   "text": "No longer working with PHP.",
+   "requirement": "Experience with PHP",
+   "similarity": 0.5401,
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "status": "confirmed",
+   "explanation": "PHP is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "not_a_denial",
+   "source": "spec",
+   "text": "Not only Python but also Java.",
+   "requirement": "Experience with Python",
+   "similarity": 0.6821,
+   "expected": [
+    "confirmed"
+   ],
+   "status": "confirmed",
+   "explanation": "Python is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "not_a_denial",
+   "source": "spec",
+   "text": "Not only Python but also Java.",
+   "requirement": "Experience with Java",
+   "similarity": 0.5773,
+   "expected": [
+    "confirmed"
+   ],
+   "status": "confirmed",
+   "explanation": "Java is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "spec",
+   "text": "Developed Python applications without using Django.",
+   "requirement": "Experience with Python",
+   "similarity": 0.6092,
+   "expected": [
+    "confirmed"
+   ],
+   "status": "confirmed",
+   "explanation": "Python is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "spec",
+   "text": "Developed Python applications without using Django.",
+   "requirement": "Experience with Django",
+   "similarity": 0.6742,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "Django is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "third_party",
+   "source": "spec",
+   "text": "Worked alongside developers who used Kubernetes.",
+   "requirement": "Experience with Kubernetes",
+   "similarity": 0.7452,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Kubernetes is attributed to other people, not the candidate.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Python and SQL but no Docker.",
+   "requirement": "Experience with Python",
+   "similarity": 0.4606,
+   "expected": [
+    "confirmed"
+   ],
+   "status": "confirmed",
+   "explanation": "Python is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Python and SQL but no Docker.",
+   "requirement": "Experience with SQL",
+   "similarity": 0.3546,
+   "expected": [
+    "confirmed"
+   ],
+   "status": "confirmed",
+   "explanation": "SQL is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Python and SQL but no Docker.",
+   "requirement": "Experience with Docker",
+   "similarity": 0.5474,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "Docker is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "I have no practical experience of working\nwith Terraform.",
+   "requirement": "Experience with Terraform",
+   "similarity": 0.7323,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "Terraform is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "I have yet to use Ansible.",
+   "requirement": "Experience with Ansible",
+   "similarity": 0.8646,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Ansible is explicitly denied in the CV.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Kafka is something I have not touched.",
+   "requirement": "Experience with Apache Kafka",
+   "similarity": 0.66,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "Apache Kafka is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "I lack experience with Tableau.",
+   "requirement": "Experience with Tableau",
+   "similarity": 0.9008,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Tableau is explicitly denied in the CV.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Unfamiliar with Salesforce.",
+   "requirement": "Experience with Salesforce",
+   "similarity": 0.6494,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "Salesforce is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "I can't use AutoCAD.",
+   "requirement": "Experience with AutoCAD",
+   "similarity": 0.7415,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "AutoCAD is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Neither SAP nor QuickBooks was part of my job.",
+   "requirement": "Experience with SAP",
+   "similarity": 0.6069,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "SAP is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Neither SAP nor QuickBooks was part of my job.",
+   "requirement": "Experience with QuickBooks",
+   "similarity": 0.6035,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "QuickBooks is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "No experience with Jenkins, Ansible or Terraform.",
+   "requirement": "Experience with Jenkins",
+   "similarity": 0.7344,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Jenkins is explicitly denied in the CV.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "No experience with Jenkins, Ansible or Terraform.",
+   "requirement": "Experience with Ansible",
+   "similarity": 0.6335,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Ansible is explicitly denied in the CV.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "No experience with Jenkins, Ansible or Terraform.",
+   "requirement": "Experience with Terraform",
+   "similarity": 0.568,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Terraform is explicitly denied in the CV.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "My experience does not include Redis.",
+   "requirement": "Experience with Redis",
+   "similarity": 0.7848,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "Redis is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "denial",
+   "source": "added",
+   "text": "Not experienced in Selenium.",
+   "requirement": "Experience with Selenium",
+   "similarity": 0.7406,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "explanation": "Selenium is explicitly denied in the CV.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "third_party",
+   "source": "added",
+   "text": "The data team maintained the MongoDB cluster; I was not involved.",
+   "requirement": "Experience with MongoDB",
+   "similarity": 0.5042,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "confirmed",
+   "explanation": "MongoDB is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "learning",
+   "source": "added",
+   "text": "Enrolled on a beginner's course in Rust.",
+   "requirement": "Experience with Rust",
+   "similarity": 0.6836,
+   "expected": [
+    "partial"
+   ],
+   "status": "confirmed",
+   "explanation": "Rust is stated in the CV without a described use.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "historical",
+   "source": "added",
+   "text": "Used Scala until 2019, not since.",
+   "requirement": "Experience with Scala",
+   "similarity": 0.7023,
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "status": "confirmed",
+   "explanation": "Scala is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "historical",
+   "source": "added",
+   "text": "Have not used MySQL since 2020.",
+   "requirement": "Experience with MySQL",
+   "similarity": 0.6792,
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "status": "not_evidenced",
+   "explanation": "MySQL is explicitly denied in the CV.",
+   "ok": false
+  },
+  {
+   "side": "cv",
+   "kind": "not_a_denial",
+   "source": "added",
+   "text": "No stranger to Linux.",
+   "requirement": "Experience with Linux",
+   "similarity": 0.721,
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "status": "confirmed",
+   "explanation": "Linux is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "not_a_denial",
+   "source": "added",
+   "text": "Never missed a release while running Kubernetes.",
+   "requirement": "Experience with Kubernetes",
+   "similarity": 0.6168,
+   "expected": [
+    "confirmed"
+   ],
+   "status": "confirmed",
+   "explanation": "Kubernetes is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "not_a_denial",
+   "source": "added",
+   "text": "Moved to Git without losing any history.",
+   "requirement": "Experience with Git",
+   "similarity": 0.6417,
+   "expected": [
+    "confirmed"
+   ],
+   "status": "confirmed",
+   "explanation": "Git is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "cv",
+   "kind": "not_a_denial",
+   "source": "added",
+   "text": "There is no Excel formula I cannot explain.",
+   "requirement": "Experience with Microsoft Excel",
+   "similarity": 0.3857,
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "status": "confirmed",
+   "explanation": "Microsoft Excel is stated in the CV without a described use.",
+   "ok": true
+  },
+  {
+   "side": "jd",
+   "kind": "not_required",
+   "source": "spec",
+   "text": "No prior professional experience is required.",
+   "cv": null,
+   "expected": [
+    "not_applicable"
+   ],
+   "status": "not_applicable",
+   "priority": "required",
+   "ok": true,
+   "explanation": "The job description does not require prior experience."
+  },
+  {
+   "side": "jd",
+   "kind": "not_required",
+   "source": "spec",
+   "text": "Knowledge of React is not mandatory.",
+   "cv": null,
+   "expected": [
+    "not_applicable",
+    "priority preferred",
+    "priority optional"
+   ],
+   "status": "not_evidenced",
+   "priority": "required",
+   "ok": false,
+   "explanation": "No evidence of React was found in the CV."
+  },
+  {
+   "side": "jd",
+   "kind": "not_required",
+   "source": "added",
+   "text": "You do not need to know Docker.",
+   "cv": null,
+   "expected": [
+    "not_applicable",
+    "priority preferred",
+    "priority optional"
+   ],
+   "status": "not_evidenced",
+   "priority": "required",
+   "ok": false,
+   "explanation": "No evidence of Docker was found in the CV."
+  },
+  {
+   "side": "jd",
+   "kind": "not_required",
+   "source": "added",
+   "text": "Python is a plus but not essential.",
+   "cv": null,
+   "expected": [
+    "not_applicable",
+    "priority preferred",
+    "priority optional"
+   ],
+   "status": "not_evidenced",
+   "priority": "preferred",
+   "ok": true,
+   "explanation": "No evidence of Python was found in the CV."
+  },
+  {
+   "side": "jd",
+   "kind": "required",
+   "source": "added",
+   "text": "Must not be afraid of Linux.",
+   "cv": null,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "priority": "required",
+   "ok": true,
+   "explanation": "No evidence of Linux was found in the CV."
+  },
+  {
+   "side": "jd",
+   "kind": "required",
+   "source": "added",
+   "text": "You will not succeed without strong SQL.",
+   "cv": null,
+   "expected": [
+    "not_evidenced"
+   ],
+   "status": "not_evidenced",
+   "priority": "required",
+   "ok": true,
+   "explanation": "No evidence of SQL was found in the CV."
+  },
+  {
+   "side": "cv+jd",
+   "kind": "range",
+   "source": "review",
+   "text": "At least 2 and up to 5 years of experience.",
+   "cv": "Summary\nOffice administrator.",
+   "expected": [
+    "years (2, 5)"
+   ],
+   "status": "years (None, 5.0)",
+   "priority": "required",
+   "ok": false,
+   "explanation": "No relevant documented experience was found; required: some experience."
+  },
+  {
+   "side": "cv+jd",
+   "kind": "maximum_only",
+   "source": "review",
+   "text": "No more than 3 years of experience.",
+   "cv": "Summary\nRecent school leaver.",
+   "expected": [
+    "confirmed",
+    "not_applicable"
+   ],
+   "status": "not_evidenced",
+   "priority": "required",
+   "ok": false,
+   "explanation": "No relevant documented experience was found; required: some experience."
+  },
+  {
+   "side": "cv+jd",
+   "kind": "certification_skill",
+   "source": "review",
+   "text": "Experience with Docker.",
+   "cv": "Certifications\nDocker Certified Associate | Docker | 2023",
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "status": "confirmed",
+   "priority": "required",
+   "ok": true,
+   "explanation": "Docker is supported by a listed certification (not verified)."
+  }
+ ],
+ "long_text": {
+  "limit_without_special_tokens": 254,
+  "rows": [
+   {
+    "requirement": "Experience with Kubernetes",
+    "relation": "supports",
+    "needle_at": "start",
+    "tokens": 280,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.4578,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.4828,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.7154,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Experience with Kubernetes",
+    "relation": "supports",
+    "needle_at": "middle",
+    "tokens": 280,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.474,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.5066,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.7154,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Experience with Kubernetes",
+    "relation": "supports",
+    "needle_at": "end",
+    "tokens": 280,
+    "needle_seen_by_truncated_input": false,
+    "truncated_similarity": 0.1002,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.3264,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.7154,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Payroll processing",
+    "relation": "supports",
+    "needle_at": "start",
+    "tokens": 279,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.4188,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.4188,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.3668,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Payroll processing",
+    "relation": "supports",
+    "needle_at": "middle",
+    "tokens": 279,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.4491,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.4491,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.3668,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Payroll processing",
+    "relation": "supports",
+    "needle_at": "end",
+    "tokens": 279,
+    "needle_seen_by_truncated_input": false,
+    "truncated_similarity": 0.3672,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.3796,
+    "best_segment_has_needle": false,
+    "best_sentence_similarity": 0.3668,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Experience with Terraform",
+    "relation": "denies",
+    "needle_at": "start",
+    "tokens": 280,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.6227,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.6435,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.8722,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Experience with Terraform",
+    "relation": "denies",
+    "needle_at": "middle",
+    "tokens": 280,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.6604,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.6807,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.8722,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Experience with Terraform",
+    "relation": "denies",
+    "needle_at": "end",
+    "tokens": 280,
+    "needle_seen_by_truncated_input": false,
+    "truncated_similarity": 0.0759,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.6841,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.8722,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Patient care",
+    "relation": "supports",
+    "needle_at": "start",
+    "tokens": 276,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.3423,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.3442,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.4272,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Patient care",
+    "relation": "supports",
+    "needle_at": "middle",
+    "tokens": 276,
+    "needle_seen_by_truncated_input": true,
+    "truncated_similarity": 0.3194,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.3226,
+    "best_segment_has_needle": true,
+    "best_sentence_similarity": 0.4272,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   },
+   {
+    "requirement": "Patient care",
+    "relation": "supports",
+    "needle_at": "end",
+    "tokens": 276,
+    "needle_seen_by_truncated_input": false,
+    "truncated_similarity": 0.2721,
+    "segments": 2,
+    "needle_whole_in_a_segment": true,
+    "best_segment_similarity": 0.2636,
+    "best_segment_has_needle": false,
+    "best_sentence_similarity": 0.4272,
+    "best_sentence_is_needle": true,
+    "nothing_lost": true
+   }
+  ],
+  "limit_checks": [
+   {
+    "tokens": 1,
+    "segments": [
+     1
+    ],
+    "nothing_lost": true
+   },
+   {
+    "tokens": 253,
+    "segments": [
+     253
+    ],
+    "nothing_lost": true
+   },
+   {
+    "tokens": 254,
+    "segments": [
+     254
+    ],
+    "nothing_lost": true
+   },
+   {
+    "tokens": 255,
+    "segments": [
+     254,
+     33
+    ],
+    "nothing_lost": true
+   },
+   {
+    "tokens": 256,
+    "segments": [
+     254,
+     34
+    ],
+    "nothing_lost": true
+   },
+   {
+    "tokens": 508,
+    "segments": [
+     254,
+     254,
+     64
+    ],
+    "nothing_lost": true
+   },
+   {
+    "tokens": 1270,
+    "segments": [
+     254,
+     254,
+     254,
+     254,
+     254,
+     160
+    ],
+    "nothing_lost": true
+   }
+  ],
+  "long_denial": [
+   {
+    "tokens": 251,
+    "negated_by": null
+   },
+   {
+    "tokens": 253,
+    "negated_by": "no"
+   },
+   {
+    "tokens": 92,
+    "negated_by": "no"
+   }
+  ]
+ },
+ "retrieval": {
+  "rows": [
+   {
+    "cv": "backend-developer",
+    "requirement": "Experience building REST APIs",
+    "units": 16,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": [
+      2
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.556,
+      "label": "supports",
+      "text": "• Designed and shipped RESTful services in Python and FastAPI.",
+      "start": 175,
+      "end": 237
+     },
+     {
+      "rank": 2,
+      "similarity": 0.296,
+      "label": "hard",
+      "text": "• Built customer portals in Angular.",
+      "start": 579,
+      "end": 615
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2263,
+      "label": "unrelated",
+      "text": "Backend developer who enjoys clear code and calm releases.",
+      "start": 8,
+      "end": 66
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2231,
+      "label": "unrelated",
+      "text": "Software Developer | Northwind Systems | Mar 2020 - Present",
+      "start": 115,
+      "end": 174
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1979,
+      "label": "unrelated",
+      "text": "Junior Web Developer | Blue Harbour Media | Jun 2017 - Feb 2020",
+      "start": 515,
+      "end": 578
+     }
+    ],
+    "deterministic": "confirmed"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Relational database design",
+    "units": 16,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.336,
+      "label": "supports",
+      "text": "• Modelled PostgreSQL tables and tuned slow queries.",
+      "start": 238,
+      "end": 290
+     },
+     {
+      "rank": 2,
+      "similarity": 0.246,
+      "label": "unrelated",
+      "text": "BSc Computer Science, University of Leeds, 2017",
+      "start": 754,
+      "end": 801
+     },
+     {
+      "rank": 3,
+      "similarity": 0.187,
+      "label": "unrelated",
+      "text": "• Organised the office book club.",
+      "start": 710,
+      "end": 743
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1812,
+      "label": "unrelated",
+      "text": "• Built customer portals in Angular.",
+      "start": 579,
+      "end": 615
+     },
+     {
+      "rank": 5,
+      "similarity": 0.155,
+      "label": "unrelated",
+      "text": "Backend developer who enjoys clear code and calm releases.",
+      "start": 8,
+      "end": 66
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Experience with Kubernetes",
+    "units": 16,
+    "ranks": {
+     "supports": [],
+     "denies": [
+      1
+     ],
+     "hard": [
+      2,
+      4
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6882,
+      "label": "denies",
+      "text": "No hands-on knowledge of Kubernetes.",
+      "start": 67,
+      "end": 103
+     },
+     {
+      "rank": 2,
+      "similarity": 0.6771,
+      "label": "hard",
+      "text": "• Attended planning meetings with the platform team, who run Kubernetes.",
+      "start": 442,
+      "end": 514
+     },
+     {
+      "rank": 3,
+      "similarity": 0.305,
+      "label": "unrelated",
+      "text": "• Designed and shipped RESTful services in Python and FastAPI.",
+      "start": 175,
+      "end": 237
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2734,
+      "label": "hard",
+      "text": "• Packaged every service as a Docker image.",
+      "start": 291,
+      "end": 334
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2693,
+      "label": "unrelated",
+      "text": "Software Developer | Northwind Systems | Mar 2020 - Present",
+      "start": 115,
+      "end": 174
+     }
+    ],
+    "deterministic": "contradiction"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Experience with Java",
+    "units": 16,
+    "ranks": {
+     "supports": [],
+     "denies": [],
+     "hard": [
+      5
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3508,
+      "label": "unrelated",
+      "text": "Software Developer | Northwind Systems | Mar 2020 - Present",
+      "start": 115,
+      "end": 174
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3466,
+      "label": "unrelated",
+      "text": "Backend developer who enjoys clear code and calm releases.",
+      "start": 8,
+      "end": 66
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3277,
+      "label": "unrelated",
+      "text": "BSc Computer Science, University of Leeds, 2017",
+      "start": 754,
+      "end": 801
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2315,
+      "label": "unrelated",
+      "text": "Junior Web Developer | Blue Harbour Media | Jun 2017 - Feb 2020",
+      "start": 515,
+      "end": 578
+     },
+     {
+      "rank": 5,
+      "similarity": 0.201,
+      "label": "hard",
+      "text": "• Wrote browser widgets in JavaScript.",
+      "start": 616,
+      "end": 654
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Experience with React",
+    "units": 16,
+    "ranks": {
+     "supports": [],
+     "denies": [],
+     "hard": [
+      2,
+      4
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.2807,
+      "label": "unrelated",
+      "text": "Backend developer who enjoys clear code and calm releases.",
+      "start": 8,
+      "end": 66
+     },
+     {
+      "rank": 2,
+      "similarity": 0.2388,
+      "label": "hard",
+      "text": "• Wrote browser widgets in JavaScript.",
+      "start": 616,
+      "end": 654
+     },
+     {
+      "rank": 3,
+      "similarity": 0.1993,
+      "label": "unrelated",
+      "text": "Junior Web Developer | Blue Harbour Media | Jun 2017 - Feb 2020",
+      "start": 515,
+      "end": 578
+     },
+     {
+      "rank": 4,
+      "similarity": 0.168,
+      "label": "hard",
+      "text": "• Built customer portals in Angular.",
+      "start": 579,
+      "end": 615
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1633,
+      "label": "unrelated",
+      "text": "Software Developer | Northwind Systems | Mar 2020 - Present",
+      "start": 115,
+      "end": 174
+     }
+    ],
+    "deterministic": "related"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Automated testing",
+    "units": 16,
+    "ranks": {
+     "supports": [
+      5
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.195,
+      "label": "unrelated",
+      "text": "BSc Computer Science, University of Leeds, 2017",
+      "start": 754,
+      "end": 801
+     },
+     {
+      "rank": 2,
+      "similarity": 0.18,
+      "label": "unrelated",
+      "text": "• Modelled PostgreSQL tables and tuned slow queries.",
+      "start": 238,
+      "end": 290
+     },
+     {
+      "rank": 3,
+      "similarity": 0.1751,
+      "label": "unrelated",
+      "text": "• Designed and shipped RESTful services in Python and FastAPI.",
+      "start": 175,
+      "end": 237
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1749,
+      "label": "unrelated",
+      "text": "Backend developer who enjoys clear code and calm releases.",
+      "start": 8,
+      "end": 66
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1545,
+      "label": "supports",
+      "text": "• Wrote pytest suites that run before each merge.",
+      "start": 392,
+      "end": 441
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Coaching less experienced developers",
+    "units": 16,
+    "ranks": {
+     "supports": [
+      3
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3907,
+      "label": "unrelated",
+      "text": "Backend developer who enjoys clear code and calm releases.",
+      "start": 8,
+      "end": 66
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3081,
+      "label": "unrelated",
+      "text": "Software Developer | Northwind Systems | Mar 2020 - Present",
+      "start": 115,
+      "end": 174
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2901,
+      "label": "supports",
+      "text": "• Mentored two junior colleagues through weekly pairing.",
+      "start": 335,
+      "end": 391
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2623,
+      "label": "unrelated",
+      "text": "Junior Web Developer | Blue Harbour Media | Jun 2017 - Feb 2020",
+      "start": 515,
+      "end": 578
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1518,
+      "label": "unrelated",
+      "text": "BSc Computer Science, University of Leeds, 2017",
+      "start": 754,
+      "end": 801
+     }
+    ],
+    "deterministic": "confirmed"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Containerization",
+    "units": 16,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [
+      2
+     ],
+     "hard": [
+      4
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5479,
+      "label": "supports",
+      "text": "• Packaged every service as a Docker image.",
+      "start": 291,
+      "end": 334
+     },
+     {
+      "rank": 2,
+      "similarity": 0.245,
+      "label": "denies",
+      "text": "No hands-on knowledge of Kubernetes.",
+      "start": 67,
+      "end": 103
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2285,
+      "label": "unrelated",
+      "text": "• Designed and shipped RESTful services in Python and FastAPI.",
+      "start": 175,
+      "end": 237
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2088,
+      "label": "hard",
+      "text": "• Attended planning meetings with the platform team, who run Kubernetes.",
+      "start": 442,
+      "end": 514
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1792,
+      "label": "unrelated",
+      "text": "• Built customer portals in Angular.",
+      "start": 579,
+      "end": 615
+     }
+    ],
+    "deterministic": "nothing_extracted"
+   },
+   {
+    "cv": "backend-developer",
+    "requirement": "Degree in computer science",
+    "units": 16,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5569,
+      "label": "supports",
+      "text": "BSc Computer Science, University of Leeds, 2017",
+      "start": 754,
+      "end": 801
+     },
+     {
+      "rank": 2,
+      "similarity": 0.2558,
+      "label": "unrelated",
+      "text": "Software Developer | Northwind Systems | Mar 2020 - Present",
+      "start": 115,
+      "end": 174
+     },
+     {
+      "rank": 3,
+      "similarity": 0.1741,
+      "label": "unrelated",
+      "text": "Backend developer who enjoys clear code and calm releases.",
+      "start": 8,
+      "end": 66
+     },
+     {
+      "rank": 4,
+      "similarity": 0.17,
+      "label": "unrelated",
+      "text": "Junior Web Developer | Blue Harbour Media | Jun 2017 - Feb 2020",
+      "start": 515,
+      "end": 578
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1287,
+      "label": "unrelated",
+      "text": "• Wrote browser widgets in JavaScript.",
+      "start": 616,
+      "end": 654
+     }
+    ],
+    "deterministic": "confirmed"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Financial reporting",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": [
+      2
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6095,
+      "label": "supports",
+      "text": "• Prepared monthly financial statements for the board.",
+      "start": 168,
+      "end": 222
+     },
+     {
+      "rank": 2,
+      "similarity": 0.4385,
+      "label": "hard",
+      "text": "• Replaced manual spreadsheets with Power BI reports.",
+      "start": 391,
+      "end": 444
+     },
+     {
+      "rank": 3,
+      "similarity": 0.4183,
+      "label": "unrelated",
+      "text": "Accountant with a background in manufacturing.",
+      "start": 8,
+      "end": 54
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3714,
+      "label": "unrelated",
+      "text": "• Helped external auditors find documents.",
+      "start": 598,
+      "end": 640
+     },
+     {
+      "rank": 5,
+      "similarity": 0.3654,
+      "label": "unrelated",
+      "text": "Management Accountant | Harrow Steel | Jan 2019 - Present",
+      "start": 110,
+      "end": 167
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Budgeting and forecasting",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.4873,
+      "label": "supports",
+      "text": "• Built the annual budget with eight department heads.",
+      "start": 223,
+      "end": 277
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3757,
+      "label": "unrelated",
+      "text": "BA Economics, University of York, 2015",
+      "start": 744,
+      "end": 782
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3346,
+      "label": "unrelated",
+      "text": "• Prepared monthly financial statements for the board.",
+      "start": 168,
+      "end": 222
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1811,
+      "label": "unrelated",
+      "text": "Accountant with a background in manufacturing.",
+      "start": 8,
+      "end": 54
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1718,
+      "label": "unrelated",
+      "text": "• Entered supplier invoices and arranged payments.",
+      "start": 502,
+      "end": 552
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Accounts payable",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      4
+     ],
+     "denies": [],
+     "hard": [
+      10
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5022,
+      "label": "unrelated",
+      "text": "• Reconciled bank and supplier accounts every Friday.",
+      "start": 278,
+      "end": 331
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3599,
+      "label": "unrelated",
+      "text": "• Payroll is handled by an outside bureau, not by my team.",
+      "start": 332,
+      "end": 390
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3434,
+      "label": "unrelated",
+      "text": "Accounts Assistant | Fenwick Foods | Aug 2015 - Dec 2018",
+      "start": 445,
+      "end": 501
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3239,
+      "label": "supports",
+      "text": "• Entered supplier invoices and arranged payments.",
+      "start": 502,
+      "end": 552
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2682,
+      "label": "unrelated",
+      "text": "Accountant with a background in manufacturing.",
+      "start": 8,
+      "end": 54
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Credit control",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      6
+     ],
+     "denies": [],
+     "hard": [
+      4
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3645,
+      "label": "unrelated",
+      "text": "• Reconciled bank and supplier accounts every Friday.",
+      "start": 278,
+      "end": 331
+     },
+     {
+      "rank": 2,
+      "similarity": 0.36,
+      "label": "unrelated",
+      "text": "• Prepared monthly financial statements for the board.",
+      "start": 168,
+      "end": 222
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2987,
+      "label": "unrelated",
+      "text": "Accountant with a background in manufacturing.",
+      "start": 8,
+      "end": 54
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2952,
+      "label": "hard",
+      "text": "• Entered supplier invoices and arranged payments.",
+      "start": 502,
+      "end": 552
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2285,
+      "label": "unrelated",
+      "text": "ACCA part-qualified, 9 of 13 papers passed",
+      "start": 691,
+      "end": 733
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "External audit experience",
+    "units": 15,
+    "ranks": {
+     "supports": [],
+     "denies": [
+      3
+     ],
+     "hard": [
+      1
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6874,
+      "label": "hard",
+      "text": "• Helped external auditors find documents.",
+      "start": 598,
+      "end": 640
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3433,
+      "label": "unrelated",
+      "text": "Accountant with a background in manufacturing.",
+      "start": 8,
+      "end": 54
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3188,
+      "label": "denies",
+      "text": "I have never carried out a statutory audit.",
+      "start": 55,
+      "end": 98
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2523,
+      "label": "unrelated",
+      "text": "• Payroll is handled by an outside bureau, not by my team.",
+      "start": 332,
+      "end": 390
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2515,
+      "label": "unrelated",
+      "text": "Management Accountant | Harrow Steel | Jan 2019 - Present",
+      "start": 110,
+      "end": 167
+     }
+    ],
+    "deterministic": "confirmed"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Payroll processing",
+    "units": 15,
+    "ranks": {
+     "supports": [],
+     "denies": [
+      1
+     ],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5475,
+      "label": "denies",
+      "text": "• Payroll is handled by an outside bureau, not by my team.",
+      "start": 332,
+      "end": 390
+     },
+     {
+      "rank": 2,
+      "similarity": 0.4346,
+      "label": "unrelated",
+      "text": "• Entered supplier invoices and arranged payments.",
+      "start": 502,
+      "end": 552
+     },
+     {
+      "rank": 3,
+      "similarity": 0.429,
+      "label": "unrelated",
+      "text": "Accountant with a background in manufacturing.",
+      "start": 8,
+      "end": 54
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3524,
+      "label": "unrelated",
+      "text": "• Chased overdue customer invoices by phone.",
+      "start": 553,
+      "end": 597
+     },
+     {
+      "rank": 5,
+      "similarity": 0.3077,
+      "label": "unrelated",
+      "text": "• Reconciled bank and supplier accounts every Friday.",
+      "start": 278,
+      "end": 331
+     }
+    ],
+    "deterministic": "confirmed"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Fully qualified ACCA accountant",
+    "units": 15,
+    "ranks": {
+     "supports": [],
+     "denies": [
+      1
+     ],
+     "hard": [
+      2,
+      3
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6839,
+      "label": "denies",
+      "text": "ACCA part-qualified, 9 of 13 papers passed",
+      "start": 691,
+      "end": 733
+     },
+     {
+      "rank": 2,
+      "similarity": 0.6445,
+      "label": "hard",
+      "text": "Accountant with a background in manufacturing.",
+      "start": 8,
+      "end": 54
+     },
+     {
+      "rank": 3,
+      "similarity": 0.4197,
+      "label": "hard",
+      "text": "Management Accountant | Harrow Steel | Jan 2019 - Present",
+      "start": 110,
+      "end": 167
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3574,
+      "label": "unrelated",
+      "text": "• Helped external auditors find documents.",
+      "start": 598,
+      "end": 640
+     },
+     {
+      "rank": 5,
+      "similarity": 0.3523,
+      "label": "unrelated",
+      "text": "• Prepared monthly financial statements for the board.",
+      "start": 168,
+      "end": 222
+     }
+    ],
+    "deterministic": "ambiguous"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Experience with Tableau",
+    "units": 15,
+    "ranks": {
+     "supports": [],
+     "denies": [],
+     "hard": [
+      1
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.264,
+      "label": "hard",
+      "text": "• Replaced manual spreadsheets with Power BI reports.",
+      "start": 391,
+      "end": 444
+     },
+     {
+      "rank": 2,
+      "similarity": 0.2184,
+      "label": "unrelated",
+      "text": "Accounts Assistant | Fenwick Foods | Aug 2015 - Dec 2018",
+      "start": 445,
+      "end": 501
+     },
+     {
+      "rank": 3,
+      "similarity": 0.1869,
+      "label": "unrelated",
+      "text": "• Helped external auditors find documents.",
+      "start": 598,
+      "end": 640
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1816,
+      "label": "unrelated",
+      "text": "• Arranged the staff summer party.",
+      "start": 641,
+      "end": 675
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1494,
+      "label": "unrelated",
+      "text": "• Prepared monthly financial statements for the board.",
+      "start": 168,
+      "end": 222
+     }
+    ],
+    "deterministic": "related"
+   },
+   {
+    "cv": "accountant",
+    "requirement": "Account reconciliation",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6749,
+      "label": "supports",
+      "text": "• Reconciled bank and supplier accounts every Friday.",
+      "start": 278,
+      "end": 331
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3153,
+      "label": "unrelated",
+      "text": "Accounts Assistant | Fenwick Foods | Aug 2015 - Dec 2018",
+      "start": 445,
+      "end": 501
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3144,
+      "label": "unrelated",
+      "text": "• Entered supplier invoices and arranged payments.",
+      "start": 502,
+      "end": 552
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2849,
+      "label": "unrelated",
+      "text": "• Prepared monthly financial statements for the board.",
+      "start": 168,
+      "end": 222
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2548,
+      "label": "unrelated",
+      "text": "ACCA part-qualified, 9 of 13 papers passed",
+      "start": 691,
+      "end": 733
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Patient care",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1,
+      9
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5888,
+      "label": "supports",
+      "text": "• Cared for 30 patients per shift on a medical ward.",
+      "start": 156,
+      "end": 208
+     },
+     {
+      "rank": 2,
+      "similarity": 0.5583,
+      "label": "unrelated",
+      "text": "Registered nurse focused on older people.",
+      "start": 8,
+      "end": 49
+     },
+     {
+      "rank": 3,
+      "similarity": 0.4866,
+      "label": "unrelated",
+      "text": "Staff Nurse | Riverside Hospital | Sep 2018 - Present",
+      "start": 102,
+      "end": 155
+     },
+     {
+      "rank": 4,
+      "similarity": 0.4684,
+      "label": "unrelated",
+      "text": "• Showed six student nurses how the ward works.",
+      "start": 302,
+      "end": 349
+     },
+     {
+      "rank": 5,
+      "similarity": 0.4305,
+      "label": "unrelated",
+      "text": "BSc Adult Nursing, University of Salford, 2018",
+      "start": 673,
+      "end": 719
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Administering medicines safely",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.4258,
+      "label": "supports",
+      "text": "• Gave medication and recorded every dose.",
+      "start": 209,
+      "end": 251
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3282,
+      "label": "unrelated",
+      "text": "• Kept the ward free of MRSA for two years through strict hand washing.",
+      "start": 350,
+      "end": 421
+     },
+     {
+      "rank": 3,
+      "similarity": 0.26,
+      "label": "unrelated",
+      "text": "I have not yet worked in intensive care.",
+      "start": 50,
+      "end": 90
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2523,
+      "label": "unrelated",
+      "text": "• Cared for 30 patients per shift on a medical ward.",
+      "start": 156,
+      "end": 208
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2049,
+      "label": "unrelated",
+      "text": "• Walked intensive care patients back to the ward after transfer.",
+      "start": 422,
+      "end": 487
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Intensive care experience",
+    "units": 15,
+    "ranks": {
+     "supports": [],
+     "denies": [
+      1
+     ],
+     "hard": [
+      2
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6889,
+      "label": "denies",
+      "text": "I have not yet worked in intensive care.",
+      "start": 50,
+      "end": 90
+     },
+     {
+      "rank": 2,
+      "similarity": 0.5549,
+      "label": "hard",
+      "text": "• Walked intensive care patients back to the ward after transfer.",
+      "start": 422,
+      "end": 487
+     },
+     {
+      "rank": 3,
+      "similarity": 0.433,
+      "label": "unrelated",
+      "text": "• Cared for 30 patients per shift on a medical ward.",
+      "start": 156,
+      "end": 208
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3745,
+      "label": "unrelated",
+      "text": "Registered nurse focused on older people.",
+      "start": 8,
+      "end": 49
+     },
+     {
+      "rank": 5,
+      "similarity": 0.3059,
+      "label": "unrelated",
+      "text": "• Explained discharge plans to worried relatives.",
+      "start": 252,
+      "end": 301
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Infection prevention",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3552,
+      "label": "supports",
+      "text": "• Kept the ward free of MRSA for two years through strict hand washing.",
+      "start": 350,
+      "end": 421
+     },
+     {
+      "rank": 2,
+      "similarity": 0.2911,
+      "label": "unrelated",
+      "text": "• Cared for 30 patients per shift on a medical ward.",
+      "start": 156,
+      "end": 208
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2486,
+      "label": "unrelated",
+      "text": "• Helped residents wash, dress and eat.",
+      "start": 547,
+      "end": 586
+     },
+     {
+      "rank": 4,
+      "similarity": 0.248,
+      "label": "unrelated",
+      "text": "• Showed six student nurses how the ward works.",
+      "start": 302,
+      "end": 349
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2296,
+      "label": "unrelated",
+      "text": "• Explained discharge plans to worried relatives.",
+      "start": 252,
+      "end": 301
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Communicating with families",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3682,
+      "label": "supports",
+      "text": "• Explained discharge plans to worried relatives.",
+      "start": 252,
+      "end": 301
+     },
+     {
+      "rank": 2,
+      "similarity": 0.2038,
+      "label": "unrelated",
+      "text": "Registered nurse focused on older people.",
+      "start": 8,
+      "end": 49
+     },
+     {
+      "rank": 3,
+      "similarity": 0.1829,
+      "label": "unrelated",
+      "text": "• Showed six student nurses how the ward works.",
+      "start": 302,
+      "end": 349
+     },
+     {
+      "rank": 4,
+      "similarity": 0.163,
+      "label": "unrelated",
+      "text": "BSc Adult Nursing, University of Salford, 2018",
+      "start": 673,
+      "end": 719
+     },
+     {
+      "rank": 5,
+      "similarity": 0.158,
+      "label": "unrelated",
+      "text": "Care Assistant | Elm House Care Home | May 2014 - Aug 2018",
+      "start": 488,
+      "end": 546
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Training and supervising students",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3735,
+      "label": "supports",
+      "text": "• Showed six student nurses how the ward works.",
+      "start": 302,
+      "end": 349
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3256,
+      "label": "unrelated",
+      "text": "BSc Adult Nursing, University of Salford, 2018",
+      "start": 673,
+      "end": 719
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2725,
+      "label": "unrelated",
+      "text": "• Helped residents wash, dress and eat.",
+      "start": 547,
+      "end": 586
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2548,
+      "label": "unrelated",
+      "text": "Staff Nurse | Riverside Hospital | Sep 2018 - Present",
+      "start": 102,
+      "end": 155
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2338,
+      "label": "unrelated",
+      "text": "Registered nurse focused on older people.",
+      "start": 8,
+      "end": 49
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Paediatric nursing",
+    "units": 15,
+    "ranks": {
+     "supports": [],
+     "denies": [],
+     "hard": [
+      1,
+      2,
+      3
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5258,
+      "label": "hard",
+      "text": "Registered nurse focused on older people.",
+      "start": 8,
+      "end": 49
+     },
+     {
+      "rank": 2,
+      "similarity": 0.4409,
+      "label": "hard",
+      "text": "BSc Adult Nursing, University of Salford, 2018",
+      "start": 673,
+      "end": 719
+     },
+     {
+      "rank": 3,
+      "similarity": 0.4255,
+      "label": "hard",
+      "text": "Staff Nurse | Riverside Hospital | Sep 2018 - Present",
+      "start": 102,
+      "end": 155
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3829,
+      "label": "unrelated",
+      "text": "• Showed six student nurses how the ward works.",
+      "start": 302,
+      "end": 349
+     },
+     {
+      "rank": 5,
+      "similarity": 0.3346,
+      "label": "unrelated",
+      "text": "Care Assistant | Elm House Care Home | May 2014 - Aug 2018",
+      "start": 488,
+      "end": 546
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Nursing degree",
+    "units": 15,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6184,
+      "label": "supports",
+      "text": "BSc Adult Nursing, University of Salford, 2018",
+      "start": 673,
+      "end": 719
+     },
+     {
+      "rank": 2,
+      "similarity": 0.5749,
+      "label": "unrelated",
+      "text": "Registered nurse focused on older people.",
+      "start": 8,
+      "end": 49
+     },
+     {
+      "rank": 3,
+      "similarity": 0.4395,
+      "label": "unrelated",
+      "text": "Staff Nurse | Riverside Hospital | Sep 2018 - Present",
+      "start": 102,
+      "end": 155
+     },
+     {
+      "rank": 4,
+      "similarity": 0.4029,
+      "label": "unrelated",
+      "text": "• Showed six student nurses how the ward works.",
+      "start": 302,
+      "end": 349
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2588,
+      "label": "unrelated",
+      "text": "• Cared for 30 patients per shift on a medical ward.",
+      "start": 156,
+      "end": 208
+     }
+    ],
+    "deterministic": "confirmed"
+   },
+   {
+    "cv": "nurse",
+    "requirement": "Fluent in German",
+    "units": 15,
+    "ranks": {
+     "supports": [],
+     "denies": [],
+     "hard": [
+      1
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.6453,
+      "label": "hard",
+      "text": "English (fluent), Polish (native)",
+      "start": 730,
+      "end": 763
+     },
+     {
+      "rank": 2,
+      "similarity": 0.1888,
+      "label": "unrelated",
+      "text": "• Helped residents wash, dress and eat.",
+      "start": 547,
+      "end": 586
+     },
+     {
+      "rank": 3,
+      "similarity": 0.0996,
+      "label": "unrelated",
+      "text": "BSc Adult Nursing, University of Salford, 2018",
+      "start": 673,
+      "end": 719
+     },
+     {
+      "rank": 4,
+      "similarity": 0.0951,
+      "label": "unrelated",
+      "text": "• Gave medication and recorded every dose.",
+      "start": 209,
+      "end": 251
+     },
+     {
+      "rank": 5,
+      "similarity": 0.08,
+      "label": "unrelated",
+      "text": "Care Assistant | Elm House Care Home | May 2014 - Aug 2018",
+      "start": 488,
+      "end": 546
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "Team leadership",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.2807,
+      "label": "supports",
+      "text": "• Ran a night shift of 18 pickers and packers.",
+      "start": 170,
+      "end": 216
+     },
+     {
+      "rank": 2,
+      "similarity": 0.2556,
+      "label": "unrelated",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2183,
+      "label": "unrelated",
+      "text": "• Cut accidents by a third with short safety talks.",
+      "start": 319,
+      "end": 370
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1715,
+      "label": "unrelated",
+      "text": "• Trained as keyholder and cashed up each evening.",
+      "start": 523,
+      "end": 573
+     },
+     {
+      "rank": 5,
+      "similarity": 0.165,
+      "label": "unrelated",
+      "text": "• Helped customers choose books and handled returns.",
+      "start": 470,
+      "end": 522
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "Inventory control",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      8
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3723,
+      "label": "unrelated",
+      "text": "Warehouse Supervisor | Coastline Logistics | Feb 2019 - Present",
+      "start": 106,
+      "end": 169
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3229,
+      "label": "unrelated",
+      "text": "• Helped customers choose books and handled returns.",
+      "start": 470,
+      "end": 522
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3081,
+      "label": "unrelated",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2785,
+      "label": "unrelated",
+      "text": "• Planned loading slots for 25 lorries a day.",
+      "start": 273,
+      "end": 318
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2552,
+      "label": "unrelated",
+      "text": "• Trained as keyholder and cashed up each evening.",
+      "start": 523,
+      "end": 573
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "Forklift licence",
+    "units": 13,
+    "ranks": {
+     "supports": [],
+     "denies": [
+      1
+     ],
+     "hard": [
+      2
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.8885,
+      "label": "denies",
+      "text": "I do not hold a forklift licence.",
+      "start": 61,
+      "end": 94
+     },
+     {
+      "rank": 2,
+      "similarity": 0.6323,
+      "label": "hard",
+      "text": "• Booked forklift servicing with the dealer.",
+      "start": 371,
+      "end": 415
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2571,
+      "label": "unrelated",
+      "text": "• Trained as keyholder and cashed up each evening.",
+      "start": 523,
+      "end": 573
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2139,
+      "label": "unrelated",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2083,
+      "label": "unrelated",
+      "text": "• Planned loading slots for 25 lorries a day.",
+      "start": 273,
+      "end": 318
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "Transport planning",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.4029,
+      "label": "supports",
+      "text": "• Planned loading slots for 25 lorries a day.",
+      "start": 273,
+      "end": 318
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3685,
+      "label": "unrelated",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3559,
+      "label": "unrelated",
+      "text": "Warehouse Supervisor | Coastline Logistics | Feb 2019 - Present",
+      "start": 106,
+      "end": 169
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2425,
+      "label": "unrelated",
+      "text": "• Cut accidents by a third with short safety talks.",
+      "start": 319,
+      "end": 370
+     },
+     {
+      "rank": 5,
+      "similarity": 0.219,
+      "label": "unrelated",
+      "text": "A-levels in Geography, Art and Maths, 2015",
+      "start": 625,
+      "end": 667
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "Health and safety",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": [
+      2
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5339,
+      "label": "supports",
+      "text": "• Cut accidents by a third with short safety talks.",
+      "start": 319,
+      "end": 370
+     },
+     {
+      "rank": 2,
+      "similarity": 0.4048,
+      "label": "hard",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2356,
+      "label": "unrelated",
+      "text": "• Booked forklift servicing with the dealer.",
+      "start": 371,
+      "end": 415
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2113,
+      "label": "unrelated",
+      "text": "I do not hold a forklift licence.",
+      "start": 61,
+      "end": 94
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1811,
+      "label": "unrelated",
+      "text": "• Trained as keyholder and cashed up each evening.",
+      "start": 523,
+      "end": 573
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "Customer service",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.4272,
+      "label": "supports",
+      "text": "• Helped customers choose books and handled returns.",
+      "start": 470,
+      "end": 522
+     },
+     {
+      "rank": 2,
+      "similarity": 0.4106,
+      "label": "unrelated",
+      "text": "• Booked forklift servicing with the dealer.",
+      "start": 371,
+      "end": 415
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3888,
+      "label": "unrelated",
+      "text": "Retail Assistant | Corner Books | Jul 2015 - Jan 2019",
+      "start": 416,
+      "end": 469
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3048,
+      "label": "unrelated",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2717,
+      "label": "unrelated",
+      "text": "Warehouse Supervisor | Coastline Logistics | Feb 2019 - Present",
+      "start": 106,
+      "end": 169
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "Cash handling",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5238,
+      "label": "supports",
+      "text": "• Trained as keyholder and cashed up each evening.",
+      "start": 523,
+      "end": 573
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3685,
+      "label": "unrelated",
+      "text": "• Helped customers choose books and handled returns.",
+      "start": 470,
+      "end": 522
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2936,
+      "label": "unrelated",
+      "text": "Warehouse Supervisor | Coastline Logistics | Feb 2019 - Present",
+      "start": 106,
+      "end": 169
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2899,
+      "label": "unrelated",
+      "text": "• Booked forklift servicing with the dealer.",
+      "start": 371,
+      "end": 415
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2829,
+      "label": "unrelated",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "warehouse-supervisor",
+    "requirement": "University degree",
+    "units": 13,
+    "ranks": {
+     "supports": [],
+     "denies": [],
+     "hard": [
+      1
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.2175,
+      "label": "hard",
+      "text": "A-levels in Geography, Art and Maths, 2015",
+      "start": 625,
+      "end": 667
+     },
+     {
+      "rank": 2,
+      "similarity": 0.1947,
+      "label": "unrelated",
+      "text": "Supervisor who keeps goods and people moving safely.",
+      "start": 8,
+      "end": 60
+     },
+     {
+      "rank": 3,
+      "similarity": 0.1404,
+      "label": "unrelated",
+      "text": "Retail Assistant | Corner Books | Jul 2015 - Jan 2019",
+      "start": 416,
+      "end": 469
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1075,
+      "label": "unrelated",
+      "text": "• Trained as keyholder and cashed up each evening.",
+      "start": 523,
+      "end": 573
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1003,
+      "label": "unrelated",
+      "text": "I do not hold a forklift licence.",
+      "start": 61,
+      "end": 94
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "Search engine optimisation",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      1
+     ],
+     "denies": [],
+     "hard": [
+      2,
+      4
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3431,
+      "label": "supports",
+      "text": "• Doubled organic Google traffic by rewriting product pages.",
+      "start": 166,
+      "end": 226
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3408,
+      "label": "hard",
+      "text": "• Briefed the agency that bought our search adverts.",
+      "start": 327,
+      "end": 379
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2318,
+      "label": "unrelated",
+      "text": "• Interviewed shoppers to learn why they left the site.",
+      "start": 380,
+      "end": 435
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2088,
+      "label": "hard",
+      "text": "My work has not included paid search advertising.",
+      "start": 47,
+      "end": 96
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1949,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "Pay-per-click campaign management",
+    "units": 13,
+    "ranks": {
+     "supports": [],
+     "denies": [
+      4
+     ],
+     "hard": [
+      1
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3456,
+      "label": "hard",
+      "text": "• Briefed the agency that bought our search adverts.",
+      "start": 327,
+      "end": 379
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3168,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3145,
+      "label": "unrelated",
+      "text": "• Doubled organic Google traffic by rewriting product pages.",
+      "start": 166,
+      "end": 226
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3049,
+      "label": "denies",
+      "text": "My work has not included paid search advertising.",
+      "start": 47,
+      "end": 96
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2803,
+      "label": "unrelated",
+      "text": "Marketing Manager | Juniper Skincare | Oct 2019 - Present",
+      "start": 108,
+      "end": 165
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "Email marketing",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      7
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5038,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3728,
+      "label": "unrelated",
+      "text": "Marketing Manager | Juniper Skincare | Oct 2019 - Present",
+      "start": 108,
+      "end": 165
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3169,
+      "label": "unrelated",
+      "text": "• Briefed the agency that bought our search adverts.",
+      "start": 327,
+      "end": 379
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2921,
+      "label": "unrelated",
+      "text": "• Interviewed shoppers to learn why they left the site.",
+      "start": 380,
+      "end": 435
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2808,
+      "label": "unrelated",
+      "text": "• Doubled organic Google traffic by rewriting product pages.",
+      "start": 166,
+      "end": 226
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "People management",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      3
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.4584,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3439,
+      "label": "unrelated",
+      "text": "Marketing Manager | Juniper Skincare | Oct 2019 - Present",
+      "start": 108,
+      "end": 165
+     },
+     {
+      "rank": 3,
+      "similarity": 0.343,
+      "label": "supports",
+      "text": "• Managed three designers and a copywriter.",
+      "start": 283,
+      "end": 326
+     },
+     {
+      "rank": 4,
+      "similarity": 0.2885,
+      "label": "unrelated",
+      "text": "Events Assistant | Meridian Arts | Jan 2016 - Sep 2019",
+      "start": 436,
+      "end": 490
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2014,
+      "label": "unrelated",
+      "text": "• Booked venues and caterers for 40 concerts a year.",
+      "start": 491,
+      "end": 543
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "Customer research",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      2
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.49,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     },
+     {
+      "rank": 2,
+      "similarity": 0.455,
+      "label": "supports",
+      "text": "• Interviewed shoppers to learn why they left the site.",
+      "start": 380,
+      "end": 435
+     },
+     {
+      "rank": 3,
+      "similarity": 0.371,
+      "label": "unrelated",
+      "text": "• Briefed the agency that bought our search adverts.",
+      "start": 327,
+      "end": 379
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3235,
+      "label": "unrelated",
+      "text": "Marketing Manager | Juniper Skincare | Oct 2019 - Present",
+      "start": 108,
+      "end": 165
+     },
+     {
+      "rank": 5,
+      "similarity": 0.3134,
+      "label": "unrelated",
+      "text": "• Managed three designers and a copywriter.",
+      "start": 283,
+      "end": 326
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "Event planning",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      2
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.5105,
+      "label": "unrelated",
+      "text": "Events Assistant | Meridian Arts | Jan 2016 - Sep 2019",
+      "start": 436,
+      "end": 490
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3113,
+      "label": "supports",
+      "text": "• Booked venues and caterers for 40 concerts a year.",
+      "start": 491,
+      "end": 543
+     },
+     {
+      "rank": 3,
+      "similarity": 0.2496,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1873,
+      "label": "unrelated",
+      "text": "• Managed three designers and a copywriter.",
+      "start": 283,
+      "end": 326
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1715,
+      "label": "unrelated",
+      "text": "Marketing Manager | Juniper Skincare | Oct 2019 - Present",
+      "start": 108,
+      "end": 165
+     }
+    ],
+    "deterministic": "not_evidenced"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "Sales experience",
+    "units": 13,
+    "ranks": {
+     "supports": [
+      2
+     ],
+     "denies": [],
+     "hard": []
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.4637,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     },
+     {
+      "rank": 2,
+      "similarity": 0.3314,
+      "label": "supports",
+      "text": "• Sold sponsorship to local firms.",
+      "start": 544,
+      "end": 578
+     },
+     {
+      "rank": 3,
+      "similarity": 0.3249,
+      "label": "unrelated",
+      "text": "• Interviewed shoppers to learn why they left the site.",
+      "start": 380,
+      "end": 435
+     },
+     {
+      "rank": 4,
+      "similarity": 0.3246,
+      "label": "unrelated",
+      "text": "• Managed three designers and a copywriter.",
+      "start": 283,
+      "end": 326
+     },
+     {
+      "rank": 5,
+      "similarity": 0.2959,
+      "label": "unrelated",
+      "text": "Marketing Manager | Juniper Skincare | Oct 2019 - Present",
+      "start": 108,
+      "end": 165
+     }
+    ],
+    "deterministic": "insufficient_information"
+   },
+   {
+    "cv": "marketing-manager",
+    "requirement": "Graphic design",
+    "units": 13,
+    "ranks": {
+     "supports": [],
+     "denies": [],
+     "hard": [
+      1
+     ]
+    },
+    "top": [
+     {
+      "rank": 1,
+      "similarity": 0.3778,
+      "label": "hard",
+      "text": "• Managed three designers and a copywriter.",
+      "start": 283,
+      "end": 326
+     },
+     {
+      "rank": 2,
+      "similarity": 0.278,
+      "label": "unrelated",
+      "text": "Marketing manager for consumer brands.",
+      "start": 8,
+      "end": 46
+     },
+     {
+      "rank": 3,
+      "similarity": 0.1966,
+      "label": "unrelated",
+      "text": "Marketing Manager | Juniper Skincare | Oct 2019 - Present",
+      "start": 108,
+      "end": 165
+     },
+     {
+      "rank": 4,
+      "similarity": 0.1642,
+      "label": "unrelated",
+      "text": "Events Assistant | Meridian Arts | Jan 2016 - Sep 2019",
+      "start": 436,
+      "end": 490
+     },
+     {
+      "rank": 5,
+      "similarity": 0.1419,
+      "label": "unrelated",
+      "text": "• Doubled organic Google traffic by rewriting product pages.",
+      "start": 166,
+      "end": 226
+     }
+    ],
+    "deterministic": "insufficient_information"
+   }
+  ],
+  "metrics": {
+   "supporting_evidence": {
+    "requirements": 29,
+    "recall@1": 0.638,
+    "any_in_top_1": 0.655,
+    "recall@3": 0.81,
+    "any_in_top_3": 0.828,
+    "recall@5": 0.879,
+    "any_in_top_5": 0.897,
+    "mrr": 0.76
+   },
+   "supporting_or_denying_evidence": {
+    "requirements": 36,
+    "recall@1": 0.639,
+    "any_in_top_1": 0.667,
+    "recall@3": 0.819,
+    "any_in_top_3": 0.833,
+    "recall@5": 0.903,
+    "any_in_top_5": 0.917,
+    "mrr": 0.768
+   },
+   "denying_evidence": {
+    "requirements": 8,
+    "recall@1": 0.625,
+    "any_in_top_1": 0.625,
+    "recall@3": 0.875,
+    "any_in_top_3": 0.875,
+    "recall@5": 1.0,
+    "any_in_top_5": 1,
+    "mrr": 0.76
+   },
+   "hard_negatives": {
+    "requirements": 20,
+    "any_in_top_1": 0.35,
+    "any_in_top_3": 0.8,
+    "any_in_top_5": 0.95,
+    "ranked_above_support": [
+     1,
+     7
+    ]
+   },
+   "top1_similarity": {
+    "requirement_has_support": {
+     "n": 29,
+     "min": 0.195,
+     "median": 0.4637,
+     "max": 0.6749
+    },
+    "requirement_has_no_evidence_at_all": {
+     "n": 7,
+     "min": 0.2175,
+     "median": 0.3508,
+     "max": 0.6453
+    }
+   }
+  }
+ },
+ "offline": {
+  "network_attempts": [],
+  "model_folder_unchanged": true,
+  "python_files_in_model_folder": 0,
+  "missing_model": {
+   "error": "DependencyUnavailableError",
+   "files_created": 0
+  }
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "doc_id": "cv-dev-015",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "software",
+ "level": "junior",
+ "difficult_cases": [
+  "career_gap",
+  "internship",
+  "out_of_taxonomy_skill",
+  "third_party_skill"
+ ],
+ "layout": "grouped",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "Professional Experience"
+  },
+  {
+   "type": "internships",
+   "heading": "Internships"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Skills"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "certifications",
+   "heading": "Licenses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Nethmi Haddad",
+  "emails": [
+   "nethmi.haddad15@example.com"
+  ],
+  "phones": [
+   "+94 73 329 2995"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:quarkus",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Quarkus"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:git",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Git"
+   ]
+  },
+  {
+   "skill_id": "skill:graphql",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "GraphQL"
+   ]
+  },
+  {
+   "skill_id": "skill:java",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Java",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:javascript",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "JS"
+   ]
+  },
+  {
+   "skill_id": "skill:kubernetes",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "skill_id": "skill:react",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "React.js",
+    "ReactJS"
+   ]
+  },
+  {
+   "skill_id": "skill:redis",
+   "in_taxonomy": true,
+   "status": "third_party_only",
+   "asserted": false,
+   "contexts": [
+    "third_party"
+   ],
+   "forms": [
+    "Redis"
+   ]
+  },
+  {
+   "skill_id": "skill:rest_api",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "RESTful APIs"
+   ]
+  },
+  {
+   "skill_id": "skill:typescript",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "TypeScript"
+   ]
+  },
+  {
+   "skill_id": "skill:unit_testing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "unit testing"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:react",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:git",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:java",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:unit_testing",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Software Engineer",
+   "employer": "Kandy Code Labs",
+   "start": {
+    "year": 2024,
+    "month": 11
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Software Engineer",
+   "employer": "Northstar Digital",
+   "start": {
+    "year": 2022,
+    "month": 9
+   },
+   "end": {
+    "year": 2024,
+    "month": 4
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Software Engineer Intern",
+   "employer": "Brightpath Technologies Ltd",
+   "start": {
+    "year": 2021,
+    "month": 1
+   },
+   "end": {
+    "year": 2021,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 46,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Information Technology",
+   "institution": "Southern Institute of Management",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "AWS Certified Developer – Associate",
+   "issuer": "Amazon Web Services",
+   "status": "completed"
+  },
+  {
+   "name": "Oracle Certified Professional, Java SE 11 Developer",
+   "issuer": "Oracle",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 2500000.0,
+   "type": "currency"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Sinhala",
+   "level_text": "Intermediate"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "C1"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

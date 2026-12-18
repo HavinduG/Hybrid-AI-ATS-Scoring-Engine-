@@ -1,0 +1,303 @@
+{
+ "doc_id": "cv-dev-000",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "software",
+ "level": "entry",
+ "difficult_cases": [
+  "ongoing_degree",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "two_line",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATION"
+  },
+  {
+   "type": "certifications",
+   "heading": "Licenses & Certifications"
+  },
+  {
+   "type": "projects",
+   "heading": "Personal Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Mei Wickramasinghe",
+  "emails": [
+   "mei.wickramasinghe0@example.com"
+  ],
+  "phones": [
+   "+94 73 471 2866"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:quarkus",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Quarkus"
+   ]
+  },
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "AWS",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:docker",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Docker"
+   ]
+  },
+  {
+   "skill_id": "skill:graphql",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "GraphQL"
+   ]
+  },
+  {
+   "skill_id": "skill:java",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:microservices",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "microservices"
+   ]
+  },
+  {
+   "skill_id": "skill:mongodb",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "MongoDB"
+   ]
+  },
+  {
+   "skill_id": "skill:react",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "React",
+    "ReactJS"
+   ]
+  },
+  {
+   "skill_id": "skill:redis",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Redis"
+   ]
+  },
+  {
+   "skill_id": "skill:typescript",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "TypeScript"
+   ]
+  },
+  {
+   "skill_id": "skill:unit_testing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "unit testing"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:react",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:mongodb",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:mongodb",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Full Stack Developer",
+   "employer": "Brightpath Technologies Ltd",
+   "start": {
+    "year": 2023,
+    "month": 12
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 31,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Computer Science",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Computer Science",
+   "institution": "Colombo Institute of Technology",
+   "status": "expected"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "AWS Certified Developer – Associate",
+   "issuer": "Amazon Web Services",
+   "status": "completed"
+  },
+  {
+   "name": "Oracle Certified Professional, Java SE 11 Developer",
+   "issuer": "Oracle",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to ReactJS",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Route Optimiser"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 120000.0,
+   "type": "currency"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "C1"
+  },
+  {
+   "language": "English",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

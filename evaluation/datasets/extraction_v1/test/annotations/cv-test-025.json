@@ -1,0 +1,308 @@
+{
+ "doc_id": "cv-test-025",
+ "kind": "cv",
+ "split": "test",
+ "domain": "logistics",
+ "level": "junior",
+ "difficult_cases": [
+  "internship",
+  "numeric_dates",
+  "sri_lankan_qualification"
+ ],
+ "layout": "grouped",
+ "date_style": "numeric_dot",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "Career History"
+  },
+  {
+   "type": "internships",
+   "heading": "Industrial Training"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Proficiencies"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  }
+ ],
+ "contact": {
+  "name": "Tomas Rahman",
+  "emails": [
+   "tomas.rahman25@example.com"
+  ],
+  "phones": [
+   "+94 70 454 3808"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:excel",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Excel"
+   ]
+  },
+  {
+   "skill_id": "skill:fleet_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "fleet management"
+   ]
+  },
+  {
+   "skill_id": "skill:import_export",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "import and export documentation"
+   ]
+  },
+  {
+   "skill_id": "skill:inventory_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "inventory control",
+    "inventory management"
+   ]
+  },
+  {
+   "skill_id": "skill:logistics_planning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "logistics planning"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem solving"
+   ]
+  },
+  {
+   "skill_id": "skill:procurement",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "procurement"
+   ]
+  },
+  {
+   "skill_id": "skill:sap",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "SAP"
+   ]
+  },
+  {
+   "skill_id": "skill:supply_chain_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "cert",
+    "supply chain management"
+   ]
+  },
+  {
+   "skill_id": "skill:wms",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "warehouse management systems"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:supply_chain_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:inventory_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:supply_chain_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:supply_chain_management",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:procurement",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:logistics_planning",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:procurement",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Warehouse Supervisor",
+   "employer": "Harbour Logistics PLC",
+   "start": {
+    "year": 2023,
+    "month": 9
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Warehouse Supervisor",
+   "employer": "Eastport Distribution",
+   "start": {
+    "year": 2022,
+    "month": 1
+   },
+   "end": {
+    "year": 2023,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Warehouse Supervisor Intern",
+   "employer": "Eastport Distribution",
+   "start": {
+    "year": 2021,
+    "month": 1
+   },
+   "end": {
+    "year": 2021,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 58,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Business Management",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Trinity Grove College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "CIPS Level 4 Diploma in Procurement and Supply",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Certified Supply Chain Professional (CSCP)",
+   "issuer": "ASCM",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 18.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "doc_id": "cv-dev-029",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "engineering",
+ "level": "entry",
+ "difficult_cases": [
+  "internship",
+  "learning_skill",
+  "numeric_dates"
+ ],
+ "layout": "pipe",
+ "date_style": "numeric_slash",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "EXPERIENCE"
+  },
+  {
+   "type": "internships",
+   "heading": "Internships"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATION"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Sara Haddad",
+  "emails": [
+   "sara.haddad29@example.com"
+  ],
+  "phones": [
+   "+94 70 344 5599"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:autocad",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "AutoCAD"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:electrical_design",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "electrical design"
+   ]
+  },
+  {
+   "skill_id": "skill:health_and_safety",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "health and safety"
+   ]
+  },
+  {
+   "skill_id": "skill:matlab",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MATLAB"
+   ]
+  },
+  {
+   "skill_id": "skill:plc_programming",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PLC programming"
+   ]
+  },
+  {
+   "skill_id": "skill:project_management",
+   "in_taxonomy": true,
+   "status": "learning_only",
+   "asserted": false,
+   "contexts": [
+    "learning"
+   ],
+   "forms": [
+    "project management"
+   ]
+  },
+  {
+   "skill_id": "skill:quality_control",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "quality control"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:quality_control",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:electrical_design",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:quality_control",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Electrical Engineer",
+   "employer": "Voltline Engineering",
+   "start": {
+    "year": 2023,
+    "month": 7
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Electrical Engineer Intern",
+   "employer": "Titan Manufacturing (Pvt) Ltd",
+   "start": {
+    "year": 2022,
+    "month": 1
+   },
+   "end": {
+    "year": 2022,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 42,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mechanical Engineering",
+   "institution": "Lakeside University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 50000.0,
+   "type": "currency"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Hindi",
+   "level_text": "Intermediate"
+  },
+  {
+   "language": "French",
+   "level_text": "Professional working proficiency"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

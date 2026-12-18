@@ -1,0 +1,158 @@
+{
+  "doc_id": "test2-003-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-003-v2.pdf",
+  "sha256": "4f53ae7c018efd5ed3166414d0ef1c3ca5d8d76420afdd2b3d8d955e91c9c50b",
+  "format": "pdf",
+  "template": "rl_split_banded_stacked",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "headings_last",
+  "variant_of": "test2-003",
+  "candidate_id": "social04",
+  "domain": "social_care",
+  "categories": [
+    "clean",
+    "mixed_row_column",
+    "multi_column",
+    "out_of_order",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Hana Ashworth-Hale",
+    "Social Worker",
+    "hana.ashworth-hale@example.org",
+    "+1 555-0169",
+    "Portland, OR",
+    "linkedin.com/in/hana-ashworth-hale-example",
+    "SUMMARY",
+    "Registered social worker experienced in child protection, family support and multi-agency practice.",
+    "SKILLS",
+    "Mosaic case system, Multi-agency working, Care planning, Safeguarding, Motivational interviewing, Trauma-informed practice, Court reports",
+    "CERTIFICATIONS",
+    "• Social Work England Registration",
+    "• Practice Educator Stage 1",
+    "EXPERIENCE",
+    "Social Worker",
+    "Riverside Children's Services • Portland, OR",
+    "Mar 2023 – Present",
+    "• Delivered safeguarding training to 60 school staff.",
+    "• Wrote court reports and care plans for public-law proceedings.",
+    "• Introduced a strengths-based assessment template adopted by the team.",
+    "Family Support Worker",
+    "Harbour Lane Trust • Cardiff, UK",
+    "Jul 2021 – Jul 2023",
+    "• Chaired multi-agency child-protection conferences.",
+    "• Supported 15 care leavers into stable housing and education.",
+    "EDUCATION",
+    "BA (Hons) Social Work",
+    "University of Ellesmere, 2016 – 2019",
+    "LANGUAGES",
+    "Italian (B2), Swedish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Hana Ashworth-Hale"
+    },
+    {
+      "type": "email",
+      "value": "hana.ashworth-hale@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0169"
+    },
+    {
+      "type": "skill",
+      "value": "Mosaic case system"
+    },
+    {
+      "type": "skill",
+      "value": "Multi-agency working"
+    },
+    {
+      "type": "skill",
+      "value": "Care planning"
+    },
+    {
+      "type": "skill",
+      "value": "Safeguarding"
+    },
+    {
+      "type": "skill",
+      "value": "Motivational interviewing"
+    },
+    {
+      "type": "skill",
+      "value": "Trauma-informed practice"
+    },
+    {
+      "type": "skill",
+      "value": "Court reports"
+    },
+    {
+      "type": "certification",
+      "value": "Social Work England Registration"
+    },
+    {
+      "type": "certification",
+      "value": "Practice Educator Stage 1"
+    },
+    {
+      "type": "job_title",
+      "value": "Social Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Riverside Children's Services"
+    },
+    {
+      "type": "date_range",
+      "value": "Mar 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Family Support Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Harbour Lane Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2021 – Jul 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ellesmere"
+    }
+  ],
+  "technical_terms": [
+    "Mosaic"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/hana-ashworth-hale-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

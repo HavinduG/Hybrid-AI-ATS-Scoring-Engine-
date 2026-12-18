@@ -1,0 +1,195 @@
+{
+  "doc_id": "test2-009-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-009-v1.pdf",
+  "sha256": "07068a5069aa2a4ccda549f71a4c11845a71ba93870aa322a4cddf058d9b9d17",
+  "format": "pdf",
+  "template": "rl_multipage_datecol_ruled",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "running_first_last",
+  "variant_of": "test2-009",
+  "candidate_id": "arch05",
+  "domain": "architecture",
+  "categories": [
+    "clean",
+    "header_footer",
+    "multi_page",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "single_column",
+    "table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Farid Bergström – Curriculum Vitae",
+    "Farid Bergström",
+    "Project Architect",
+    "farid.bergstrom@example.net",
+    "+1 555-0191",
+    "Rotterdam, NL",
+    "linkedin.com/in/farid-bergstrom-example",
+    "farid-bergstrom.example.net",
+    "SUMMARY",
+    "Architect delivering residential and heritage projects from concept to completion with a focus on low-carbon design.",
+    "EXPERIENCE",
+    "Jan 2023 – Present",
+    "Project Architect",
+    "Arden & Vale Architects, Rotterdam, NL",
+    "• Led RIBA Stages 2–5 for a 48-unit Passivhaus residential scheme.",
+    "• Secured planning consent for a Grade II listed building conversion.",
+    "• Prepared fee proposals and programmes for projects up to £12M.",
+    "Jun 2021 – Jul 2023",
+    "Architect",
+    "Studio Kessling, Vancouver, BC",
+    "• Ran design workshops with clients and community groups.",
+    "• Specified CLT structures and low-carbon façades.",
+    "Page 1 of 2",
+    "Farid Bergström – Curriculum Vitae",
+    "EDUCATION",
+    "MArch Architecture (RIBA Part II)",
+    "2017 – 2020",
+    "Ravensworth School of Architecture",
+    "BA Architecture (RIBA Part I)",
+    "2014 – 2017",
+    "University of Pellham",
+    "SKILLS",
+    "Planning applications",
+    "Adobe InDesign",
+    "Rhino",
+    "SketchUp",
+    "Revit",
+    "BIM coordination",
+    "AutoCAD",
+    "CERTIFICATIONS",
+    "• ARB Registered Architect",
+    "• Certified Passivhaus Designer",
+    "• RIBA Chartered Member",
+    "LANGUAGES",
+    "English (native), French (C1)",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Farid Bergström"
+    },
+    {
+      "type": "email",
+      "value": "farid.bergstrom@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0191"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Arden & Vale Architects"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Studio Kessling"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2021 – Jul 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MArch Architecture (RIBA Part II)"
+    },
+    {
+      "type": "institution",
+      "value": "Ravensworth School of Architecture"
+    },
+    {
+      "type": "degree",
+      "value": "BA Architecture (RIBA Part I)"
+    },
+    {
+      "type": "institution",
+      "value": "University of Pellham"
+    },
+    {
+      "type": "skill",
+      "value": "Planning applications"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "Rhino"
+    },
+    {
+      "type": "skill",
+      "value": "SketchUp"
+    },
+    {
+      "type": "skill",
+      "value": "Revit"
+    },
+    {
+      "type": "skill",
+      "value": "BIM coordination"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD"
+    },
+    {
+      "type": "certification",
+      "value": "ARB Registered Architect"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Passivhaus Designer"
+    },
+    {
+      "type": "certification",
+      "value": "RIBA Chartered Member"
+    }
+  ],
+  "technical_terms": [
+    "Revit",
+    "BIM",
+    "Passivhaus",
+    "RIBA Stages 2–5"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/farid-bergstrom-example",
+    "https://farid-bergstrom.example.net"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

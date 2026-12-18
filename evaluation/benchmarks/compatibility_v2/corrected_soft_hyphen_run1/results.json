@@ -1,0 +1,83 @@
+{
+ "split": "corrected",
+ "summary": {
+  "documents": 1,
+  "all": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "concrete": {
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0
+  },
+  "concrete_supported": {
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "tp": 0,
+   "fp": 0,
+   "fn": 0
+  },
+  "false_failures": [],
+  "false_warnings": [],
+  "missed_supported": [],
+  "missed_unsupported": [],
+  "side_effects": [],
+  "answers": "0/0",
+  "answers_wrong": [],
+  "eligibility": "1/1",
+  "eligible_unjustified": [],
+  "eligible_missing": [],
+  "evidence": {
+   "pieces": 4,
+   "errors": 0
+  },
+  "repeatable": "1/1",
+  "equivalent_pairs": "0/0"
+ },
+ "documents": [
+  {
+   "doc_id": "support-soft-hyphens-corrected-1",
+   "status": "complete",
+   "found": {
+    "special_characters": "warning"
+   },
+   "correct": [
+    "special_characters"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "special_characters"
+   ],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 4,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  }
+ ],
+ "python": "3.13.1"
+}

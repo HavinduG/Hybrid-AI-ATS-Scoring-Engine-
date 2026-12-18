@@ -1,0 +1,3120 @@
+{
+ "dataset": "matching_v1",
+ "purpose": "Queue for human review of the synthetic labels. Nothing here has been reviewed by a person.",
+ "created_at": "2026-12-15T12:45:12+00:00",
+ "summary": {
+  "pairs": 225,
+  "reviewed": 0,
+  "not_reviewed": 225
+ },
+ "instructions": [
+  "Read cv_text and job_text in the pair file. Decide each status from the text and docs/MATCHING.md only, never from engine output.",
+  "Set review_status to 'reviewed_ok' or 'reviewed_corrected', fill reviewer and reviewed_at, describe corrections in notes.",
+  "A corrected label is a new dataset version. Do not overwrite matching_v1 results.",
+  "Look first at pairs where a skill labelled absent has a related skill in the same CV: the generator labels these not_evidenced, the documented policy says related."
+ ],
+ "pairs": [
+  {
+   "pair_id": "pair-dev-000",
+   "split": "dev",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "4ec65e7d692cb2f3d5664425b7c78d88d3a9756cfeed562c71fb9b6fe04364c3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-001",
+   "split": "dev",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "3242ee5e5f6002d4915ee62f97ee6cab0859c878b8fb496619a2d174f51b193a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-002",
+   "split": "dev",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "e78e251fe355da5b715c6db859e37d59d5a3acedbb52bd342340cd5182aa3db1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-003",
+   "split": "dev",
+   "domain": "security",
+   "difficult_cases": [
+    "year_only_dates",
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "61f13648af0cb3cb61b227b5f39ea3cd8c6f189e1b38cd1eb69d1a59183ae284",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-004",
+   "split": "dev",
+   "domain": "accounting",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "65875472be7b185a9c1658319ea33490f9516ff1249177178317fa55187b2d4c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-005",
+   "split": "dev",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "1853a3329d71ff8106a2a71a8125a3a3259b296708114eed57e19cdfea7b976e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-006",
+   "split": "dev",
+   "domain": "marketing",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "05e361225e09a469d12932e04b9eeb34a1a83a02ae784d3d7e3747b89bf5591a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-007",
+   "split": "dev",
+   "domain": "hr",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "8fee0420447945ca22535fa6f886a2858ef13cc55edc174307ec80e5223c0a02",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-008",
+   "split": "dev",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "fb7b0530138a5b73a8479033444c45ff611ee68f6d097f30e7e73abb6ce0b542",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-009",
+   "split": "dev",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 16,
+   "pair_sha256": "a9ca423660cc97fad95fd27df04daa697eb063910c69107057406d37be9ef492",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-010",
+   "split": "dev",
+   "domain": "logistics",
+   "difficult_cases": [
+    "incomplete_cv",
+    "year_only_dates"
+   ],
+   "decisions": 17,
+   "pair_sha256": "2db016a8a9c39f8b44307061f8e308a8314761788f063bd8496046739674b4e9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-011",
+   "split": "dev",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "86356c985e3d8b0260db06f299d1b22ba344095a7792855bbc5befcfcf35b095",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-012",
+   "split": "dev",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "4c197aef99b9f5dd40cce2a227450cbb0c817b29f55b41462e27b6839cf9d1e2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-013",
+   "split": "dev",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 14,
+   "pair_sha256": "53b22e42906769b5faa75e827333f0ff57c02b87a62b85b71bb8397d16e1da43",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-014",
+   "split": "dev",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "3182154d85361f1e0b6dbbdf435ff0a20709a032aee19bd06836f103d403b5d7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-015",
+   "split": "dev",
+   "domain": "software",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "1c195fedb5b0053d084ff97f42fc14c5bed73e6791e4f3393c46dd511fba1b83",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-016",
+   "split": "dev",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "2385d3f654a14bd7a7b17b32e88f1747ad92e6d1ffce8aaf34daffd8bd0d7022",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-017",
+   "split": "dev",
+   "domain": "devops",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "bafcd1d466108ddd829a9c81be05ec8eeb369570ee3b72c0c0283678779b805e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-018",
+   "split": "dev",
+   "domain": "security",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "4a682cf9c2d3f1b2789105f58df6e7d2fdc0fff3eeb99c275a8675f125234e7e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-019",
+   "split": "dev",
+   "domain": "accounting",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "eba27cbe49522217215b8332eef2f57dde0793dc3844cf2a71fe530cabd8e05c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-020",
+   "split": "dev",
+   "domain": "banking",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "726d77c5b7dddca4d2b2f5c61bad2af10d090a284bd45451398ea80441f9e7a3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-021",
+   "split": "dev",
+   "domain": "marketing",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "6690e7890537c3346245c766afe8a65f5a483ad03ac88b7c5705e60ab34b04cf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-022",
+   "split": "dev",
+   "domain": "hr",
+   "difficult_cases": [
+    "incomplete_cv",
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "e4c568f17df69c4fa5c7a8e3abbcfd9e38ddd3e57835d7b8fb8070253ccbdacb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-023",
+   "split": "dev",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "b4d01fa2df5b5b5436e6380cb32df80ffbf59b34ca803de27afcba38cb344a8c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-024",
+   "split": "dev",
+   "domain": "education",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 16,
+   "pair_sha256": "e807726d1d5034422310ae03c19c3997f640e76e8edb27bc428d803fc721e6fd",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-025",
+   "split": "dev",
+   "domain": "logistics",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "a7b4293bcdf985c46f8529bb646d26132004074e5432a50bc820065954d52760",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-026",
+   "split": "dev",
+   "domain": "administration",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "d2fc20663e1cedb2431bdc3e78347f54240934897878011b00943f99633f5668",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-027",
+   "split": "dev",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "df7fa6b735bcd1072a27950023c6b5a6fe5ac775ac0e3ad79d41cbb85c968f52",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-028",
+   "split": "dev",
+   "domain": "hospitality",
+   "difficult_cases": [],
+   "decisions": 12,
+   "pair_sha256": "0331ea9a24bd42c481479ec7c5980e88a62423d4a7a68d5a2021cfeb5e97f84a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-029",
+   "split": "dev",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "366516eab92f4cddad0029e2739846f8697862cbf82cd55bb07e91fd97db2a13",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-030",
+   "split": "dev",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "cd0985e917dcb856a1887d8f6eca280e007c97f36a3ab2ea2ffca0c37a4c2a4d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-031",
+   "split": "dev",
+   "domain": "data",
+   "difficult_cases": [
+    "year_only_dates",
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "9bd35b1c82cda4fa7ceed01dcb50c49d0b9b4108954534541ef1703a432f85d1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-032",
+   "split": "dev",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "45901dfaac49ccc7dc12b79da885c946bb1a72f25cc22e55facce9fb43916816",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-033",
+   "split": "dev",
+   "domain": "security",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "215196117e4dc13e6c0c362e4d1d2adb591701e6a6059367256455d69b20ef45",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-034",
+   "split": "dev",
+   "domain": "accounting",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 16,
+   "pair_sha256": "bdd7f90169bdcafb3c79018aefca758f8d3b33c50a9ab22d11ed1bcf955e91a3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-035",
+   "split": "dev",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "c8a6b1023f5b506e8cf45e830111c63b3bffca32b9bdbe244074b36ff92f362f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-036",
+   "split": "dev",
+   "domain": "marketing",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "10e9e15aba110758a5e629a595e9cd3ceffced989b455dad62f55b8ac1437984",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-037",
+   "split": "dev",
+   "domain": "hr",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "8b5cf2278ca944a784d13253006df51523992850838fd73eb3e45fec1cd77ab2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-038",
+   "split": "dev",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 15,
+   "pair_sha256": "da94961adf8e097da0c07c0b0e8ef27658ce0b2fc33ac3236aa7d97a95d53852",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-039",
+   "split": "dev",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "d45afd820fb5259c75e247d9d6b4578ed18e9a5d915c0d181b246a50b278af63",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-040",
+   "split": "dev",
+   "domain": "logistics",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "b9a56fe8fc7ef45d1d583a913656cc1d10f7f53cf8c43d09281522c815a67f2f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-041",
+   "split": "dev",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "ce4083077a3409043299b30a5e2971a5e73604ab0165c323da8e429e78ff5c9e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-042",
+   "split": "dev",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "81256a0f7659e93728e7a3b808fb2be435b06f355dfe144383d812bd3e6cb8bb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-043",
+   "split": "dev",
+   "domain": "hospitality",
+   "difficult_cases": [],
+   "decisions": 12,
+   "pair_sha256": "4833cd003a8b6abcbb329203bbae8afb02c115fd7defa75b050e50749fc18e27",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-044",
+   "split": "dev",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "99326213afaf958c2ee1df2280581f679a30d728cac263b48a2ab51a4e00eadf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-045",
+   "split": "dev",
+   "domain": "software",
+   "difficult_cases": [
+    "year_only_dates",
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "5707f8cb46ee5a9f9241e458d534ef911448dd0bd2e8bb2b7a92513e6aeffe9f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-046",
+   "split": "dev",
+   "domain": "data",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 17,
+   "pair_sha256": "44b893afcf44b42adc96dd91e6a5aeabb16c21f27b984036a386ccc96d9d6443",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-047",
+   "split": "dev",
+   "domain": "devops",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "94d45da864cb2d10a563de717f89aad1a719ab6ad392c2d7af0bf395475620be",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-048",
+   "split": "dev",
+   "domain": "security",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "4b32e4dc10f2524c9afdd3b75bca1180b409c2174c9172fd1ad60910ba90a67a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-049",
+   "split": "dev",
+   "domain": "accounting",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "ec43638bd4848c539e3ff5da625dd6238dbfcf36c360ba23a44066d1874287a7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-050",
+   "split": "dev",
+   "domain": "banking",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "298f8a251b20926994bc6fd8467f7607177cd82f51f78bc75c1de453e4957eac",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-051",
+   "split": "dev",
+   "domain": "marketing",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "c392cc71405b70deee8386e3dc99b468c2388be3b6dcc5513e98402221e507dd",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-052",
+   "split": "dev",
+   "domain": "hr",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 16,
+   "pair_sha256": "ff8af46926856cdaebcbd4cb540bed52d6f6aa1a1255d08b80c8305db7178d2a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-053",
+   "split": "dev",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "8b58dd0b09b64325dfd951e77917bf3a2f2b86d51ffff7e0d70b4e5ad3d3c718",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-054",
+   "split": "dev",
+   "domain": "education",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "40cdd9aacd21a06b57d1f7fe1eec60368192a8ac0d37806830fd98d7b7839c77",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-055",
+   "split": "dev",
+   "domain": "logistics",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "bb4c83e52b1e5565c25829d9d5cc27183e620b0058ce2355e01b300870cb47c0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-056",
+   "split": "dev",
+   "domain": "administration",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "02c98abe5d73f837ecc2c95940db068a299636d0b4089369e46123bedf7faddb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-057",
+   "split": "dev",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "ddb5e8e3575fb8ce8e7890bb860a6df3e291d3854eee1d5da5460eab0be8d031",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-058",
+   "split": "dev",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "incomplete_cv",
+    "keyword_stuffing"
+   ],
+   "decisions": 14,
+   "pair_sha256": "30c7a8642020d9d8f29c0d3614d0e594b003a22b61b2170d03dc4362b0f762aa",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-dev-059",
+   "split": "dev",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "32f25754f888aa2d49c9a3b21a39b315be27697c010dbe85416fa23c00417a61",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-000",
+   "split": "val",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "97ddedff5d6026cdcc99bf39b394e9d35c0dc2616227d0fe6c2d737d837f145a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-001",
+   "split": "val",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "a4da83a9d3ca4c7abff77ec8b1d9daed27ab9c37fcf33c3dfcc54fe2c88e95d4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-002",
+   "split": "val",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "7e5d527bcf7adef921e05b68a22a08b52e842d657eb914a27173b615f208064d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-003",
+   "split": "val",
+   "domain": "security",
+   "difficult_cases": [
+    "year_only_dates",
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "a4816fe77fc8eb75b8b0c2088a20496ce63766e7c939a2768af4a650caa0a4d5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-004",
+   "split": "val",
+   "domain": "accounting",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "31bbc2aee1315c9d45e2d076963ed3c17a0bb240c4efd5a5f9a787b237167594",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-005",
+   "split": "val",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "1f3e94aeff541349d7246e177f6458d837e228bf5c564e7e71844f813ff13581",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-006",
+   "split": "val",
+   "domain": "marketing",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "da62eb8f6231a0260692f1531c35d6e0380d1d48741effe8e6675d19efbcbfc1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-007",
+   "split": "val",
+   "domain": "hr",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "440e123f9032b8f5ecaca17af6ce41560d5365772b4c4580f42d722c1dd2e6f9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-008",
+   "split": "val",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "8c7601effba5a2ea1b04156ccd706606980584f88411c02e88f224ea3e51e662",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-009",
+   "split": "val",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 16,
+   "pair_sha256": "0b2913a2c9153a86a8bc289930d52e7c6ab81f95615a4634f702c3a05941fa4d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-010",
+   "split": "val",
+   "domain": "logistics",
+   "difficult_cases": [
+    "incomplete_cv",
+    "year_only_dates"
+   ],
+   "decisions": 17,
+   "pair_sha256": "f76a06f4632aba4e7cbd1843fed6b521f94252d0ad30c4ceddee852b9adac959",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-011",
+   "split": "val",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "5e28e4ed8ee8e42b380afc1c46a44c3fd51c1e9fe223558919949536442db2b4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-012",
+   "split": "val",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "19be546cbae6cdb3dda7fb47c946e5d97a1895ffdad1a14deee621896f78f500",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-013",
+   "split": "val",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 14,
+   "pair_sha256": "dc516ffa39f7daff4c80114f85a7f864658a8321f7ffa8c2661c2b739878a8bf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-014",
+   "split": "val",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "fe991d8766bfd5756f2b52476924a2408428f08a338f89c984d270450f5f6bd5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-015",
+   "split": "val",
+   "domain": "software",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "03c0228b075da05eef483d364fd0126fd86f7386e05eb7820d3ace30eeeb04c8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-016",
+   "split": "val",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "6e6065f1c3844800537624c1df3b5904600f91fb936e505058a476f59e076264",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-017",
+   "split": "val",
+   "domain": "devops",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "238d96fe118d0024a93fb4a7048c816affde54c5d289b3610f44e4fbc666a155",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-018",
+   "split": "val",
+   "domain": "security",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "5f05e0e917daeb7744259135cecd0b0b515457eb9eb8a21115ac3b37400f010a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-019",
+   "split": "val",
+   "domain": "accounting",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "79a535f6327144aa8c144e21363ce03ad13de7ec8ce9a4874344ed2ee1d52fa7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-020",
+   "split": "val",
+   "domain": "banking",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "3c89713977d5a29f3cc728c73b2efd80db4bd7234c8591a7a317fdcf5e5f3173",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-021",
+   "split": "val",
+   "domain": "marketing",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "2d820070c53fb7ef50d783e971cfc0792659a658de9f2f1df14cbf4ee0d95156",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-022",
+   "split": "val",
+   "domain": "hr",
+   "difficult_cases": [
+    "incomplete_cv",
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "2003f24b291613a4328f4f83078bcf9a641d4d7c40775591ad659cc03674250e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-023",
+   "split": "val",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "67630dfc8d7844f35b8fb640536cf027939bc39402a6ed54cbaf8049c26c0c96",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-024",
+   "split": "val",
+   "domain": "education",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 16,
+   "pair_sha256": "0f6954a97cccffdba835a2fff21a7d705093caa9537d2fc4fe522de6b8be5451",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-025",
+   "split": "val",
+   "domain": "logistics",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "aa7982450927a739302b950b53247b17d832d1487ed93db4d84346afdac91b5d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-026",
+   "split": "val",
+   "domain": "administration",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "3c219e5b766e43f521bdc3ace811f54f98864a971af48e9476b76dbf47d698e9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-027",
+   "split": "val",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "230c3ee7249e24cb0086f6b8c1af9ad6b08eca404e9ebe9e55c2c6ca106aa684",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-028",
+   "split": "val",
+   "domain": "hospitality",
+   "difficult_cases": [],
+   "decisions": 12,
+   "pair_sha256": "1ba7f923acc4acaa80c50c0094d6cbbc9f4b31123deb2e3c03b39e6589112236",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-029",
+   "split": "val",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "707256f8745ea268ad3cef8b881a97df259b47ffa3a5ce4f3f7077043cc8dedf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-030",
+   "split": "val",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "372da3bf86c033cb2801b16adc9e6543e289ab8a266441ce713118c90bec4d33",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-031",
+   "split": "val",
+   "domain": "data",
+   "difficult_cases": [
+    "year_only_dates",
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "1c8d70401594439279f75aa9164484033eab74da627daef8d991542732dba02b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-032",
+   "split": "val",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "93c84c1e033fd34fd204aadcbdb235a70c33b243f9d55bda03b717ee16921448",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-033",
+   "split": "val",
+   "domain": "security",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "441b2c1b9c5c42eaf42cfe1e4717dca807edbac6fff73af86beeb60aceebcba9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-034",
+   "split": "val",
+   "domain": "accounting",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 16,
+   "pair_sha256": "9062a1213b03709e20ab762bf5780545c7d2318081bdb69d46ac1cd5f50085f7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-035",
+   "split": "val",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "af0fc56e0c439018d292f05c8df2f6a60b73c6e3ff905bae3967eae63882d3c0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-036",
+   "split": "val",
+   "domain": "marketing",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "129e7631d0a06a9ee8be22d4ee51e86a08b7f36331f8193fe5d7d0235bfe85ae",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-037",
+   "split": "val",
+   "domain": "hr",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "0ab13d4008bafe4580744cc967e27f9dee5b7217711a4fe81acb54c29ed018a8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-038",
+   "split": "val",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 15,
+   "pair_sha256": "50543c7e4ade571539bedc89b583cebc9b7e6f9b8a14e532fae3d940550bd07d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-039",
+   "split": "val",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "ef5fa379316a3a0f83918d0a739d2ce905b91371af4d1ecb9dc6bff263c2b326",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-040",
+   "split": "val",
+   "domain": "logistics",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "2b03a2423c780afa9ff81926f497ebf132ff85e91756a3cb5d21652cc6cc8c17",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-041",
+   "split": "val",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "5c25f78c34c44dac6e8d5efe5ded05931a4ee5e4e523e4e574f805c1804f79de",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-042",
+   "split": "val",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "ccb7a70a023d8a8b18293e5731f6d01a96b1ca296c9e1e7a1154b144e218f027",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-043",
+   "split": "val",
+   "domain": "hospitality",
+   "difficult_cases": [],
+   "decisions": 12,
+   "pair_sha256": "90242951ca04ed67026a29f20e4d2cae57ed4fcf6fd16c438b7dc1206bb3f517",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-val-044",
+   "split": "val",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "acd00f057c89ec9e68db92e1f38b3a3700a6f945a557bccb99c7911049533d63",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-000",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "7f8b69a8017e5a49058b6c436638bcb962b9fd22bf4c9cd40a65c0cae5c73a16",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-001",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "ffb382ef5698d8f06853b58e2606383db3c0d10b4eb9f87631daaee1141b3e7a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-002",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "967fc10ef51bd57f1bffe3e1633485982a35135332459262d1dd452eb635a7ba",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-003",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "year_only_dates",
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "d00cfb84806d9105be0ad50a0a08b6e4e1316ea88e7524c14412d0554a40d0b7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-004",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "fb54bafb4ccd33e3a5dbf82f7acb31616794301deeb9bcf529eec78a6d54ad81",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-005",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "f84c1ce38d15a896dfb0f127fc24ea947f3d45bbf4a4c753b1498ed281b6e413",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-006",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "74c4253b8db25be9094cadaa0f012afa847a136dbf7c1af4e4c94c7dcd08f8c2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-007",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "1c343e997abb9910a539868e369f386c99fa501c6621f43e9085bbbb8c3de426",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-008",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "70772dce50a91bf0f31aa77f92ede19cf6cb4f1f7382bae1c42305ab29e941a2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-009",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 16,
+   "pair_sha256": "06565762dd8c23a53a25653fc831361d461cdd7b3c4922f7cd92657a03225e06",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-010",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [
+    "incomplete_cv",
+    "year_only_dates"
+   ],
+   "decisions": 17,
+   "pair_sha256": "c2a20ff10c7ced5e35a3aa6d07a5ae2ff2696b0e945f72f4aa97ebde6434299f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-011",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "fcca9079001c7fdadc4582f7cb7bdd21219c7c57636e8357a2944dccafb9515f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-012",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "f7ced692d96e8111d1338ed6172cb8118cb94a615ed52c5f67fbea1fd2a0e49b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-013",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 14,
+   "pair_sha256": "b8da0f56a86390db6c5af4a53ef3711d9f8e053a1146d7298cd4c218a8189af8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-014",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "3e51b16ab8262ad6ef19f6772da3bc85b75d801c1844109dbeb3a22e30395f94",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-015",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "ab596a17f0e68641983ab5d22002bca8fc83f192ec1666ca37bcf33a41146454",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-016",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "f87fcb164a089305929440f493f0fd1ace54aa286e3f1aa62084671e677cbaa4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-017",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "ec95ff34ba4acf7f183ada089963d08bd8aacfce459b00600c4d8b0783c5669e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-018",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "8c4c7792a1c55ed91cf3f4ca62add4f49a3b37a424a6b7fc02bd582438382ce7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-019",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "88303ee82bea270bf7cc365c45126ffff4183a2034eb81609eec73cdf461d56a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-020",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "da5ada6ef422f5a1b2470e4995a3426fd1f7247b85cec6ffbfe4b0239f9e8375",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-021",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "36e5eb5da55446a4ec8c51d69d90f1b61efc66fe72cc2c25d2bbd67fe8bd032f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-022",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [
+    "incomplete_cv",
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "1ab84814290aafddfb32f22f7d9cfeb47a1e2600543a75e51adcd1067ccbc89f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-023",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "c3d9ab0d6f7e2721753d70303bc819462a9820015204073c16c6e57e4860c094",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-024",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 16,
+   "pair_sha256": "ee755653b88f64e75ea19812a7493277356e80abb5a789d694f55b6a6c161016",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-025",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "06129b4d761e7357de71280463550b58a98b095e8d310895b8092f9ef9f58f8b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-026",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "f75949e68b2f281c95f17954924a8a4170518b20d9cea57a63d6d9cebe761531",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-027",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "da2bdca932e258acb741e5c8c4294938b0f9ba521e776e2349c04b3747687cfe",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-028",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [],
+   "decisions": 12,
+   "pair_sha256": "857d03cc06bf4fca5a2622a329fc1a56da5bddf8441243865d8a238c6daa5f21",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-029",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "7a14b6bdccf89f7278d24416f1745e3a3f0ffc522c76ce5ea7eb0d6b1bd74a54",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-030",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "203c4b4bbeb5d32ae861733e158c8a1d36d4cdd292963dc6238fb4cf6a36ae68",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-031",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [
+    "year_only_dates",
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "16d65a987d384ac5c1e6a1c367f5c8aaaa839a6987c6c7e3b692b57a3aeb86cf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-032",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "55de16c807e1e60641a36760c0733a8b0ecec36cb28d5b1d3ec54895e0d171e5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-033",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "07ad61fec8f32569c46d78c687540bda01e0a8948bfb038befabc32a1070287f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-034",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 16,
+   "pair_sha256": "bdb74a4ed020f096da3009bfc514a98bae7b260d169c1ede3b66758df2c727b2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-035",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "12360f590caefde8756b6aeb27713a7b6fe2e7f4e31dc40e983e347889444e54",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-036",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "0f4c7f4f6fb05aeeb3dd8ad78dd9250f122d205aee0c8f6c217f1b6ee84b796d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-037",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "f48b4e1f982e9a126981533c54eba3f0c70b10643df2d89c54688ef96ef810a4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-038",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 15,
+   "pair_sha256": "7826ffb7a0bc3c43f26752b4990ce770580b6ff090005438f9e77de4e28cddab",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-039",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "2e8cb8030dea87d4671364cba43c69a862e24c2082e0213c2fed8fa6c8184291",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-040",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "ba9b8df1a043a371ad1ef244effdd9024abb8271bf1c9b06154aac654476f23a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-041",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "c4729e9c7f4e6e36c513e438ee00aa342241431cf3687eb80bc0e705b21928cf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-042",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "15040c28c2308bdcb56c76a2120e1ce0294bf31b7a0f43c4b90e270e4b94a2fc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-043",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [],
+   "decisions": 12,
+   "pair_sha256": "3871d06e1b93ea94839bb081287d9575e3b8e442e277966a9cc80eeb69098c44",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-044",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "270f9e1d0b2194a05ab0c84d5e4a65dca3adf3858f7cd535e4db2f2b22634652",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-045",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "year_only_dates",
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "a0bb89c423d178c6cd3e9e1a457394075d27cbe59a530d0b3de3cee82e1e3f89",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-046",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 17,
+   "pair_sha256": "6df5e3035bf4d8410962d65301a6b5e59d130a6bbdcf8bdc9c24ca4a4bce8532",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-047",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "9aea8c16b071dec82b77d18a85344d7cf67f569f3e090863eca669ed29aa3238",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-048",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "08b5ba97570c1ddf12d388a3c919ed9663d4029b6601a856538b332c5d2a5f11",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-049",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "efa770ed26d82c50ecb7b17764b0b76366c7c358c7d4098c01d3f17b6aa876c1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-050",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "4e8ca41101a06feae075f4a38fcd4b9b1f528d845dee5e8f0488ae8a767a5ad3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-051",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "1cc373f683a23e755ca449e60e0b320d5a9163bf8e2d653c7e320081f0c537f0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-052",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 16,
+   "pair_sha256": "fb8c83e83aab1489af7f10d22b56c4c5c95fe0c7cbc74794c5ad646eab033b01",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-053",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "f133180acae76d470d30eee87a9e57c4b1e7d3eb8675c31dd0a0592c13855ee0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-054",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "dc24eb850073b53cd13209a7dc2e81e1ff213538430f054092fd3821d5fa4067",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-055",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "e8bdd3e4406469d83bf6c2d3e559e24d1bc4dbef493a7f24265e7cdb8dc71224",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-056",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "7a0347860beb60973a87891ed95e7a947571424994596afb6d7a2450e7ba7965",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-057",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "9e8012ebd9769eb7b369b4effce2ef271839d1d9d275b0a6391885efc9665020",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-058",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "incomplete_cv",
+    "keyword_stuffing"
+   ],
+   "decisions": 14,
+   "pair_sha256": "e9b20cf3e11b7bd0813d1fc64a645d27ec7d61100234355c61c524ad7b9465a1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-059",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "5fdfacf59395d86b121c354309bfb09e9515b7260802fb6a1c06c66553697795",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-060",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "dce4d676ef984ab94737b57058203c392fce7a8062410ce6c7b07be41d76521a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-061",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "868eb0644e16f728222099d719d4d643da77648b718d87849c4691ac1bca41ef",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-062",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "ff35f9cddca9d590eb4b39320b9dbde35fc0d8bf5266c49ec9c252c6c9ff3764",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-063",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "be3895e1684149e20acfff1aa2726dbbdd04a94f19602d56fabb0d78927631db",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-064",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "72162df84e4968cd14883479a6ee4715c66e94bdeb1231abea55745be637d447",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-065",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "149edcae49c4b44502ca22506308cdb3a6b1e7d35777368553e62a530ca11fd0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-066",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "year_only_dates",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "49fb0a6950612bf16db13eec58f52b937b73361d98857f34c6afb8710635f18e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-067",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "8ca8c4b6b55f446c7ed330b8972834aa2d643cc4d940c9123774d827b4422762",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-068",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "4cf3ea94a1d4a20740ddab814cf0d1bd5737b6d23232ea4cf3d68329bf0b40c4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-069",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "e015b12bdcaf652a51adeedd471d791b45811e201d00463c03b810c4402f572f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-070",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 16,
+   "pair_sha256": "6360b575280d90b44bca87901c6e0bbfb1db8a5817c5ef112a4ab00e4c783b80",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-071",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "c7867d3f979fffe35e4f70e19f80c69c790027b0c232cc1256471279c0702963",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-072",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "00e29c6b754a37f67e6d177659edb269a43af3beba5899577dcb8ebfee6a6c4a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-073",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 14,
+   "pair_sha256": "446898b30527afddd15ffbfb5449157bc44af1eb7e4ea9dec2b966fa5fbbf769",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-074",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "d89e505966b13fcf989c5d5724a09b97ffe9d04bd479f614e75773aa163ca26f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-075",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "f5a6134949998fdcdb895d2c512b97dbb490a3f573820480ca751a8506cca745",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-076",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "00b9dabf22d925de4b58b2deeeccf7f8046dea37d3f90f4e3d3180b0d425a75b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-077",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "d8aaf9c16ad0d112958156606d43b2e7c4b64b2d7a8bced460ea5c5a9604b066",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-078",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "d664c7e8f48a15b3b25c03c7059867bc61800572df02d338b6c5846382d97298",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-079",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "ae14bacbad740ec0d285e939814f82c184b11b5d37928462a6db8b3ab91ad77a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-080",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 15,
+   "pair_sha256": "8aaea22e7512f73b8555b8eda5e2e9b7d92571d13591fadb2c184325a8137ff8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-081",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "90a824baf5750c0c62bd44f7b1709c9d01873c152475d1d1c27d84eea6e95bd5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-082",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 17,
+   "pair_sha256": "7d41092bd9a8cdbce0357bfc6e7042b735c434688ba4a8bfd82d794df07eda2a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-083",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "1eb3f0b6b1db067fa681c9d5cb495636641076c187deea365f02744c77e28e14",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-084",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "8b70690c4f7267292773e7b9b13fa9a4c942fdd0662ccc2d0cddf3a7915837d4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-085",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "ecf877c451b0e9f49513813826e9fcb452fdb555bac2380725fe5d26f50d73d6",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-086",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "5442b5e13532c44273ed0588b320293be961786ddf01fd7f8aeac56fc5a04ea5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-087",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "year_only_dates",
+    "irrelevant_role"
+   ],
+   "decisions": 16,
+   "pair_sha256": "7f61fc29b70fbe8f6d9e87c2872b60f49b5abe74a850f5d1b55796e752616687",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-088",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [],
+   "decisions": 14,
+   "pair_sha256": "014684bfd8696f013b9fa52143f0c2619d99dfc22da619f1cc97b1b0a31ada7d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-089",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "6e271bb6d51f1cb7cf855066e7f61de1a0e1d950139610d22edbed230ee8483c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-090",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "related_skill",
+    "confusable_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "8c260e1be63c77c9b11e71376e9caa25352712df74319868f29b68be8693e23b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-091",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "fe8f0fcbf3e21bd74ec050697a0f581fce6f7c15d33b43b73caad7134aa1cd9f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-092",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 16,
+   "pair_sha256": "80903b71f9df471315cdf7ed6c83bf6c0dc8de4902b11b8c080add1a79390f85",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-093",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "4a49d66c1752d45fc9956ec321ff6a586b787cdab429d6157ade7f6719e52cb3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-094",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [
+    "incomplete_cv",
+    "year_only_dates",
+    "keyword_stuffing"
+   ],
+   "decisions": 16,
+   "pair_sha256": "d71de5f0ad29e807c18822050f6b59d6e49b9088e39449bff42839a8b398477b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-095",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "4e185573927366bb95692d42a98dd95bd3d259fc34a1dc246eb94920568d52b7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-096",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "related_skill"
+   ],
+   "decisions": 17,
+   "pair_sha256": "b56afdb7d9692879da51a45b78cc45336fa2733abbf85c746fe55c03f966e4f0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-097",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [],
+   "decisions": 17,
+   "pair_sha256": "ab0776bdf66a04c3064632cd7ec2704af5b1f1d94b90698f2277fa8cdec625e1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-098",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "28668e4ded044009bc500fc80643f7b81e8b41cf7ce54ca512f0db4a9e55c401",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-099",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 15,
+   "pair_sha256": "eb6127af56aa4e5b81f4380cb5512df9d5a826ae97afd7540a008a410bf1ead1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-100",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "c06e0ed6df2f5e94fcc56cbcdfa98d9ab4064df895884632b3c3241fdc7f1265",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-101",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "f743903ee7722eeaac9e16e0c30024a186cc1aee1267951b637d8ee8c3b285f0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-102",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "faf850e08ff591f02cd95f7f46485c0723f9588bf64591fd4e639b03b6a963c5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-103",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 14,
+   "pair_sha256": "4bfccc8132eda6f68aa0f5b84b3e6a9e5b19203744448e63f8f1ae25084e3cdf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-104",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "6cdd0a6be8e3d0253de2068f8fe1d2301d000cc0d166a345fa8547d8437251a3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-105",
+   "split": "test",
+   "domain": "software",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "2dd47fa756e8d5981e7ccc8f0be41aa23388ec6f3336fb2e02f810017ba10274",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-106",
+   "split": "test",
+   "domain": "data",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 16,
+   "pair_sha256": "3b838b78be908c8264f75f66feb517a64b4d3fc7b9ba37812a91cf2a1922b191",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-107",
+   "split": "test",
+   "domain": "devops",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "95c2076ac681d3c7901ce06cc6b98a2c084d87ea2d55477fbef84adc2322312c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-108",
+   "split": "test",
+   "domain": "security",
+   "difficult_cases": [
+    "year_only_dates",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "d49ef589870ab6ed4decb4d8d69158d89e4ca0006a252c34d0f61990ee3006f8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-109",
+   "split": "test",
+   "domain": "accounting",
+   "difficult_cases": [],
+   "decisions": 16,
+   "pair_sha256": "8d851723a3865e0732cb72fd674810067099e4d8375b6ec364b1369d44d38215",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-110",
+   "split": "test",
+   "domain": "banking",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "395a58a24254ae3ce951e32ef3d69483167c308ead58712f92939572ff09bba0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-111",
+   "split": "test",
+   "domain": "marketing",
+   "difficult_cases": [
+    "irrelevant_role",
+    "related_skill"
+   ],
+   "decisions": 16,
+   "pair_sha256": "bd902d3a40c69d4375a3d5e56948d058477b3b519708983c28297dddb3f9d921",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-112",
+   "split": "test",
+   "domain": "hr",
+   "difficult_cases": [
+    "keyword_stuffing"
+   ],
+   "decisions": 17,
+   "pair_sha256": "48bc80429b6ff8f0db0545ebb5865fee7ec51c8fbdb71dfc5b0ede9fd57ef133",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-113",
+   "split": "test",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 16,
+   "pair_sha256": "eae75ccc5f9a204f68d952e5ff73eeb18e973992c183b78e361faa96ba12ad03",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-114",
+   "split": "test",
+   "domain": "education",
+   "difficult_cases": [],
+   "decisions": 15,
+   "pair_sha256": "bcaea04a3eb7d22f17247e0cbc2b4a593dbf702501ba4914aef4988958f50514",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-115",
+   "split": "test",
+   "domain": "logistics",
+   "difficult_cases": [
+    "year_only_dates"
+   ],
+   "decisions": 16,
+   "pair_sha256": "8e2f4e13d03ac2b55efe4e998f6a459759e33be93f46a6d9eddf7f5c5adf05aa",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-116",
+   "split": "test",
+   "domain": "administration",
+   "difficult_cases": [
+    "overlapping_roles"
+   ],
+   "decisions": 15,
+   "pair_sha256": "56364184f857bf60ea54ed42fcae59d1456f55825674af73ad14f3b837187964",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-117",
+   "split": "test",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "irrelevant_role"
+   ],
+   "decisions": 16,
+   "pair_sha256": "fe41cbcdb0e222de1808df1f52cf4d586dafaad734a8b72e7ebac799dffa72af",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-118",
+   "split": "test",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "incomplete_cv"
+   ],
+   "decisions": 15,
+   "pair_sha256": "dc9de531e46f0b94700a60171705e265b1c87eff7faa9778f812ca410ecffd1e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "pair_id": "pair-test-119",
+   "split": "test",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship_only"
+   ],
+   "decisions": 15,
+   "pair_sha256": "34702ef5ef697f2090929ad9ec10ed387c495ee25ee6d99db8c735dfddd99b86",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  }
+ ]
+}

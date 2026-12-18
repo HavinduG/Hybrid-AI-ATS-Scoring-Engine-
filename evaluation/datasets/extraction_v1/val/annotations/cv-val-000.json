@@ -1,0 +1,285 @@
+{
+ "doc_id": "cv-val-000",
+ "kind": "cv",
+ "split": "val",
+ "domain": "software",
+ "level": "entry",
+ "difficult_cases": [
+  "ongoing_degree",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "pipe",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "About Me"
+  },
+  {
+   "type": "skills",
+   "heading": "SKILLS"
+  },
+  {
+   "type": "experience",
+   "heading": "Work History"
+  },
+  {
+   "type": "education",
+   "heading": "Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certificates"
+  },
+  {
+   "type": "projects",
+   "heading": "Key Projects"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Skills"
+  }
+ ],
+ "contact": {
+  "name": "Ruth Rahman",
+  "emails": [
+   "ruth.rahman0@example.com"
+  ],
+  "phones": [
+   "+94 71 147 1359"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:quarkus",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Quarkus"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:docker",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Docker"
+   ]
+  },
+  {
+   "skill_id": "skill:graphql",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "GraphQL"
+   ]
+  },
+  {
+   "skill_id": "skill:java",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:javascript",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "JavaScript"
+   ]
+  },
+  {
+   "skill_id": "skill:microservices",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "microservices"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem solving"
+   ]
+  },
+  {
+   "skill_id": "skill:redis",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "Redis"
+   ]
+  },
+  {
+   "skill_id": "skill:rest_api",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "REST APIs",
+    "RESTful APIs"
+   ]
+  },
+  {
+   "skill_id": "skill:unit_testing",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "unit testing"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:rest_api",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:redis",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Software Developer",
+   "employer": "Kandy Code Labs",
+   "start": {
+    "year": 2023,
+    "month": 5
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 38,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Information Technology",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Information Technology",
+   "institution": "Southern Institute of Management",
+   "status": "expected"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "AWS Certified Developer – Associate",
+   "issuer": "Amazon Web Services",
+   "status": "completed"
+  },
+  {
+   "name": "Oracle Certified Professional, Java SE 11 Developer",
+   "issuer": "Oracle",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to RESTful APIs",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Smart Budget Planner"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 600.0,
+   "type": "count"
+  }
+ ],
+ "languages": [
+  {
+   "language": "German",
+   "level_text": "B2"
+  },
+  {
+   "language": "Hindi",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

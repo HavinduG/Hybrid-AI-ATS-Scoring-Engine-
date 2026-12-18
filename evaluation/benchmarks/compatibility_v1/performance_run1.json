@@ -1,0 +1,208 @@
+{
+ "machine": {
+  "mains_power": false,
+  "battery_percent": 51,
+  "battery_saver": false,
+  "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+  "ram_total_mb": 16163,
+  "ram_free_mb": 7943,
+  "cpu_busy_percent_before": 6.9
+ },
+ "python": "3.13.1",
+ "processors": 8,
+ "runs": 10,
+ "analyzer_startup_seconds": 0.15,
+ "memory_mb": {
+  "before": {
+   "working_set": 55.5,
+   "peak": 55.5
+  },
+  "after": {
+   "working_set": 83.5,
+   "peak": 97.8
+  }
+ },
+ "ml_modules_loaded": [],
+ "documents": {
+  "PDF, small (1 page)": {
+   "size_kb": 2.1,
+   "first_ms": 2850.6,
+   "median_ms": {
+    "parsing": 2573.51,
+    "probe": 198.44,
+    "extraction": 14.91,
+    "rules_other": 1.0,
+    "rules_text": 1.26,
+    "rules_layout": 0.66,
+    "rules_structure": 1.36,
+    "total": 2800.44
+   },
+   "analysis_ms": 217.63,
+   "total_max_ms": 2916.8,
+   "parser_process_peak_mb": 62.9,
+   "report_kb": 20.0
+  },
+  "PDF, medium (3 pages)": {
+   "size_kb": 4.4,
+   "first_ms": 3171.1,
+   "median_ms": {
+    "parsing": 2639.84,
+    "probe": 207.39,
+    "extraction": 43.67,
+    "rules_other": 2.01,
+    "rules_text": 3.26,
+    "rules_layout": 1.23,
+    "rules_structure": 3.03,
+    "total": 2894.2
+   },
+   "analysis_ms": 260.59,
+   "total_max_ms": 3545.1,
+   "parser_process_peak_mb": 63.6,
+   "report_kb": 22.4
+  },
+  "PDF, large (15 pages)": {
+   "size_kb": 17.8,
+   "first_ms": 4509.2,
+   "median_ms": {
+    "parsing": 4163.39,
+    "probe": 231.63,
+    "extraction": 195.53,
+    "rules_other": 8.96,
+    "rules_text": 13.96,
+    "rules_layout": 3.7,
+    "rules_structure": 16.38,
+    "total": 4615.44
+   },
+   "analysis_ms": 470.16,
+   "total_max_ms": 4842.6,
+   "parser_process_peak_mb": 65.4,
+   "report_kb": 22.4
+  },
+  "PDF, two columns": {
+   "size_kb": 2.2,
+   "first_ms": 2598.0,
+   "median_ms": {
+    "parsing": 2584.6,
+    "probe": 199.54,
+    "extraction": 17.83,
+    "rules_other": 1.02,
+    "rules_text": 1.57,
+    "rules_layout": 0.6,
+    "rules_structure": 0.95,
+    "total": 2807.68
+   },
+   "analysis_ms": 221.51,
+   "total_max_ms": 3173.2,
+   "parser_process_peak_mb": 62.8,
+   "report_kb": 20.0
+  },
+  "PDF, text as outlines": {
+   "size_kb": 4.8,
+   "first_ms": 2730.1,
+   "median_ms": {
+    "parsing": 2539.12,
+    "probe": 202.28,
+    "extraction": 0.01,
+    "rules_other": 0.72,
+    "rules_text": 0.37,
+    "rules_layout": 0.25,
+    "rules_structure": 0.29,
+    "total": 2743.64
+   },
+   "analysis_ms": 203.92,
+   "total_max_ms": 2833.4,
+   "parser_process_peak_mb": 62.0,
+   "report_kb": 23.1
+  },
+  "PDF, scan without OCR": {
+   "size_kb": 2.0,
+   "first_ms": 2522.3,
+   "median_ms": {
+    "parsing": 2305.36,
+    "probe": 195.84,
+    "extraction": 0.01,
+    "rules_other": 0.8,
+    "rules_text": 0.39,
+    "rules_layout": 0.24,
+    "rules_structure": 0.29,
+    "total": 2488.93
+   },
+   "analysis_ms": 197.57,
+   "total_max_ms": 2739.8,
+   "parser_process_peak_mb": 61.0,
+   "report_kb": 23.2
+  },
+  "DOCX, small": {
+   "size_kb": 36.2,
+   "first_ms": 2508.9,
+   "median_ms": {
+    "parsing": 2349.26,
+    "probe": 29.82,
+    "extraction": 14.77,
+    "rules_other": 0.84,
+    "rules_text": 1.27,
+    "rules_layout": 0.24,
+    "rules_structure": 1.25,
+    "total": 2395.66
+   },
+   "analysis_ms": 48.19,
+   "total_max_ms": 2431.1,
+   "parser_process_peak_mb": 59.6,
+   "report_kb": 20.2
+  },
+  "DOCX, medium": {
+   "size_kb": 36.2,
+   "first_ms": 2480.8,
+   "median_ms": {
+    "parsing": 2353.39,
+    "probe": 37.07,
+    "extraction": 51.77,
+    "rules_other": 1.76,
+    "rules_text": 4.21,
+    "rules_layout": 0.24,
+    "rules_structure": 3.76,
+    "total": 2451.16
+   },
+   "analysis_ms": 98.81,
+   "total_max_ms": 2649.3,
+   "parser_process_peak_mb": 59.8,
+   "report_kb": 22.1
+  },
+  "DOCX, large": {
+   "size_kb": 36.4,
+   "first_ms": 2828.9,
+   "median_ms": {
+    "parsing": 2354.27,
+    "probe": 90.34,
+    "extraction": 349.96,
+    "rules_other": 12.52,
+    "rules_text": 22.89,
+    "rules_layout": 0.23,
+    "rules_structure": 28.38,
+    "total": 2865.85
+   },
+   "analysis_ms": 504.32,
+   "total_max_ms": 2997.6,
+   "parser_process_peak_mb": 62.0,
+   "report_kb": 22.1
+  },
+  "DOCX, tables and text boxes": {
+   "size_kb": 37.5,
+   "first_ms": 2550.1,
+   "median_ms": {
+    "parsing": 2375.27,
+    "probe": 80.54,
+    "extraction": 89.09,
+    "rules_other": 3.56,
+    "rules_text": 7.87,
+    "rules_layout": 1.82,
+    "rules_structure": 5.81,
+    "total": 2559.66
+   },
+   "analysis_ms": 188.69,
+   "total_max_ms": 2738.7,
+   "parser_process_peak_mb": 61.9,
+   "report_kb": 23.8
+  }
+ }
+}

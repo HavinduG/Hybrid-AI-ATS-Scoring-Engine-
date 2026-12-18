@@ -1,0 +1,240 @@
+{
+ "doc_id": "cv-test-024",
+ "kind": "cv",
+ "split": "test",
+ "domain": "education",
+ "level": "entry",
+ "difficult_cases": [
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "at_paren",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Proficiencies"
+  },
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "certifications",
+   "heading": "Credentials"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  }
+ ],
+ "contact": {
+  "name": "Arjun Kowalski",
+  "emails": [
+   "arjun.kowalski24@example.com"
+  ],
+  "phones": [
+   "+94 72 989 9363"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:blackboard",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Blackboard"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:lesson_planning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "lesson planning"
+   ]
+  },
+  {
+   "skill_id": "skill:moodle",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Moodle"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Office"
+   ]
+  },
+  {
+   "skill_id": "skill:powerpoint",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "MS PowerPoint",
+    "PowerPoint"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem-solving"
+   ]
+  },
+  {
+   "skill_id": "skill:special_education",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "special education"
+   ]
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "student assessment"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:powerpoint",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:powerpoint",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee English Teacher",
+   "employer": "Sunrise College",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 42,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "English Language",
+   "institution": "Southern Institute of Management",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Teaching Knowledge Test (TKT)",
+   "issuer": "Cambridge English",
+   "status": "completed"
+  },
+  {
+   "name": "Postgraduate Certificate in Education",
+   "issuer": "Open Learning Institute",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to PowerPoint",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 18.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [
+  {
+   "language": "English",
+   "level_text": "C1"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "C1"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

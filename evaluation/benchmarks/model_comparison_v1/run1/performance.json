@@ -1,0 +1,2306 @@
+[
+ {
+  "round": 1,
+  "model": "all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 41,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 5971,
+   "cpu_busy_percent_before": 40.4
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 90868376,
+  "disk_bytes": 91336405,
+  "import_ms": 10563.269699981902,
+  "load_cold_ms": 1597.8553000022657,
+  "load_warm_ms": 463.8279000064358,
+  "first_inference_ms": 23.320200038142502,
+  "warm_inference_ms": {
+   "median": 13.948849955340847,
+   "max": 17.53610000014305
+  },
+  "cold_start_small_request_ms": 12297.75750002591,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 14.671900018583983,
+    "max_ms": 16.697000013664365,
+    "ms_per_sentence": 14.671900018583983,
+    "sentences_per_second": 68.1574982608498,
+    "memory_mb": 520.4,
+    "peak_mb": 520.4
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 21.801299997605383,
+    "max_ms": 26.679399947170168,
+    "ms_per_sentence": 21.801299997605383,
+    "sentences_per_second": 45.86882434120159,
+    "memory_mb": 520.4,
+    "peak_mb": 520.4
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 11.83070003753528,
+    "max_ms": 15.728499973192811,
+    "ms_per_sentence": 11.83070003753528,
+    "sentences_per_second": 84.52585196372983,
+    "memory_mb": 520.4,
+    "peak_mb": 520.4
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 11.57590001821518,
+    "max_ms": 14.97610000660643,
+    "ms_per_sentence": 11.57590001821518,
+    "sentences_per_second": 86.38637155007012,
+    "memory_mb": 520.4,
+    "peak_mb": 520.4
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 56.20189994806424,
+    "max_ms": 113.7056999723427,
+    "ms_per_sentence": 5.620189994806424,
+    "sentences_per_second": 177.92992780032216,
+    "memory_mb": 521.1,
+    "peak_mb": 521.1
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 66.46580004598945,
+    "max_ms": 104.15979998651892,
+    "ms_per_sentence": 6.646580004598945,
+    "sentences_per_second": 150.45331573652516,
+    "memory_mb": 521.2,
+    "peak_mb": 521.2
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 39.35159998945892,
+    "max_ms": 81.10479998867959,
+    "ms_per_sentence": 3.935159998945892,
+    "sentences_per_second": 254.11927349024415,
+    "memory_mb": 522.1,
+    "peak_mb": 522.1
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 54.4522000127472,
+    "max_ms": 69.95540001662448,
+    "ms_per_sentence": 5.44522000127472,
+    "sentences_per_second": 183.64730897298935,
+    "memory_mb": 522.1,
+    "peak_mb": 522.1
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 138.91580002382398,
+    "max_ms": 195.4544000327587,
+    "ms_per_sentence": 5.556632000952959,
+    "sentences_per_second": 179.96512992555574,
+    "memory_mb": 518.2,
+    "peak_mb": 522.4
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 152.28570002363995,
+    "max_ms": 178.91090002376586,
+    "ms_per_sentence": 6.091428000945598,
+    "sentences_per_second": 164.16511856411432,
+    "memory_mb": 520.9,
+    "peak_mb": 522.4
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 103.14719995949417,
+    "max_ms": 152.74910000152886,
+    "ms_per_sentence": 4.125887998379767,
+    "sentences_per_second": 242.3720664236885,
+    "memory_mb": 525.9,
+    "peak_mb": 525.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 125.61689998256043,
+    "max_ms": 166.6179000167176,
+    "ms_per_sentence": 5.024675999302417,
+    "sentences_per_second": 199.01780734495745,
+    "memory_mb": 532.1,
+    "peak_mb": 532.1
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 292.21049998886883,
+    "max_ms": 479.10669998964295,
+    "ms_per_sentence": 5.844209999777377,
+    "sentences_per_second": 171.10952550269292,
+    "memory_mb": 532.7,
+    "peak_mb": 532.7
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 245.28360000113025,
+    "max_ms": 318.3833000366576,
+    "ms_per_sentence": 4.905672000022605,
+    "sentences_per_second": 203.84567088777888,
+    "memory_mb": 533.0,
+    "peak_mb": 533.0
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 174.0785999572836,
+    "max_ms": 270.93920001061633,
+    "ms_per_sentence": 3.4815719991456717,
+    "sentences_per_second": 287.2265747327316,
+    "memory_mb": 536.0,
+    "peak_mb": 536.0
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 180.59150001499802,
+    "max_ms": 248.90060001052916,
+    "ms_per_sentence": 3.6118300002999604,
+    "sentences_per_second": 276.8679588787265,
+    "memory_mb": 541.6,
+    "peak_mb": 541.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 620.1112000271678,
+    "max_ms": 801.054599985946,
+    "ms_per_sentence": 6.201112000271678,
+    "sentences_per_second": 161.26139956127042,
+    "memory_mb": 541.8,
+    "peak_mb": 541.8
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 369.9985000421293,
+    "max_ms": 422.366599959787,
+    "ms_per_sentence": 3.699985000421293,
+    "sentences_per_second": 270.2713659342231,
+    "memory_mb": 542.0,
+    "peak_mb": 542.0
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 401.76849998533726,
+    "max_ms": 478.7988999742083,
+    "ms_per_sentence": 4.017684999853373,
+    "sentences_per_second": 248.89955286103702,
+    "memory_mb": 532.3,
+    "peak_mb": 542.3
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 401.9354000338353,
+    "max_ms": 493.2795999920927,
+    "ms_per_sentence": 4.019354000338353,
+    "sentences_per_second": 248.79619956734814,
+    "memory_mb": 540.6,
+    "peak_mb": 542.3
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 4.7148000448942184,
+    "embed_evidence": 94.15589994750917,
+    "embed_requirements": 38.698700023815036,
+    "similarity": 0.08020002860575914,
+    "top_k": 0.32730004750192165,
+    "total": 138.96620000014082,
+    "max_total": 198.16249998984858
+   },
+   "medium": {
+    "preprocessing": 8.732899965252727,
+    "embed_evidence": 228.87400002218783,
+    "embed_requirements": 61.937800026498735,
+    "similarity": 0.15660002827644348,
+    "top_k": 2.5333999656140804,
+    "total": 315.4891000012867,
+    "max_total": 387.44019996374846
+   },
+   "large": {
+    "preprocessing": 18.748599977698177,
+    "embed_evidence": 380.92630001483485,
+    "embed_requirements": 124.6718000038527,
+    "similarity": 0.29390002600848675,
+    "top_k": 7.200799998827279,
+    "total": 528.6514000035822,
+    "max_total": 585.9228000044823
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 52.8,
+    "peak": 53.2
+   },
+   "imported": {
+    "working_set": 394.3,
+    "peak": 394.3
+   },
+   "loaded": {
+    "working_set": 503.6,
+    "peak": 503.6
+   },
+   "first_request": {
+    "working_set": 520.3,
+    "peak": 520.3
+   },
+   "end": {
+    "working_set": 543.9,
+    "peak": 543.9
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ },
+ {
+  "round": 1,
+  "model": "all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 41,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 5827,
+   "cpu_busy_percent_before": 15.6
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 437971872,
+  "disk_bytes": 438439774,
+  "import_ms": 10817.23129999591,
+  "load_cold_ms": 8545.204400026705,
+  "load_warm_ms": 1179.9459000467323,
+  "first_inference_ms": 93.28099997946993,
+  "warm_inference_ms": {
+   "median": 69.87219999427907,
+   "max": 103.31120004411787
+  },
+  "cold_start_small_request_ms": 19943.833300028928,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 68.97289998596534,
+    "max_ms": 101.82680003345013,
+    "ms_per_sentence": 68.97289998596534,
+    "sentences_per_second": 14.498447944098055,
+    "memory_mb": 861.6,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 68.75119998585433,
+    "max_ms": 111.63749999832362,
+    "ms_per_sentence": 68.75119998585433,
+    "sentences_per_second": 14.545200668581082,
+    "memory_mb": 861.6,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 80.01489995513111,
+    "max_ms": 114.62649999884889,
+    "ms_per_sentence": 80.01489995513111,
+    "sentences_per_second": 12.497672315540688,
+    "memory_mb": 861.7,
+    "peak_mb": 861.7
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 78.81199999246746,
+    "max_ms": 98.0190999689512,
+    "ms_per_sentence": 78.81199999246746,
+    "sentences_per_second": 12.688423083991982,
+    "memory_mb": 861.7,
+    "peak_mb": 861.7
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 317.16810003854334,
+    "max_ms": 418.9316999982111,
+    "ms_per_sentence": 31.716810003854334,
+    "sentences_per_second": 31.529021987976616,
+    "memory_mb": 861.9,
+    "peak_mb": 861.9
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 247.81990004703403,
+    "max_ms": 367.9194999858737,
+    "ms_per_sentence": 24.781990004703403,
+    "sentences_per_second": 40.35188456658278,
+    "memory_mb": 862.0,
+    "peak_mb": 862.0
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 217.56740001728758,
+    "max_ms": 234.07289996976033,
+    "ms_per_sentence": 21.756740001728758,
+    "sentences_per_second": 45.96276831549862,
+    "memory_mb": 862.7,
+    "peak_mb": 862.7
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 195.85130002815276,
+    "max_ms": 227.59340004995465,
+    "ms_per_sentence": 19.585130002815276,
+    "sentences_per_second": 51.05914537489689,
+    "memory_mb": 862.7,
+    "peak_mb": 862.7
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 786.8366000475362,
+    "max_ms": 904.9260999890976,
+    "ms_per_sentence": 31.473464001901448,
+    "sentences_per_second": 31.772797552235932,
+    "memory_mb": 863.1,
+    "peak_mb": 863.1
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 625.6381000275724,
+    "max_ms": 714.1030000057071,
+    "ms_per_sentence": 25.025524001102895,
+    "sentences_per_second": 39.95920325008696,
+    "memory_mb": 859.6,
+    "peak_mb": 863.3
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 556.9932999787852,
+    "max_ms": 695.6190000055358,
+    "ms_per_sentence": 22.27973199915141,
+    "sentences_per_second": 44.883843308262776,
+    "memory_mb": 865.6,
+    "peak_mb": 865.6
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 687.418399960734,
+    "max_ms": 773.1360000325367,
+    "ms_per_sentence": 27.496735998429358,
+    "sentences_per_second": 36.367952911106286,
+    "memory_mb": 878.5,
+    "peak_mb": 878.5
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 1341.629600035958,
+    "max_ms": 1557.986699976027,
+    "ms_per_sentence": 26.83259200071916,
+    "sentences_per_second": 37.26811036269617,
+    "memory_mb": 878.8,
+    "peak_mb": 878.8
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 1101.658099971246,
+    "max_ms": 1251.3613999472,
+    "ms_per_sentence": 22.03316199942492,
+    "sentences_per_second": 45.38613205068345,
+    "memory_mb": 866.1,
+    "peak_mb": 879.1
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 1043.1459000101313,
+    "max_ms": 1115.2250999584794,
+    "ms_per_sentence": 20.862918000202626,
+    "sentences_per_second": 47.93193358619766,
+    "memory_mb": 876.9,
+    "peak_mb": 879.1
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 1176.5565000241622,
+    "max_ms": 1222.4478000425734,
+    "ms_per_sentence": 23.531130000483245,
+    "sentences_per_second": 42.49689666324837,
+    "memory_mb": 893.9,
+    "peak_mb": 897.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 2869.0910000004806,
+    "max_ms": 3171.440799953416,
+    "ms_per_sentence": 28.690910000004806,
+    "sentences_per_second": 34.85424477647563,
+    "memory_mb": 867.2,
+    "peak_mb": 897.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 2523.5540000139736,
+    "max_ms": 2572.50860001659,
+    "ms_per_sentence": 25.235540000139736,
+    "sentences_per_second": 39.626653520965384,
+    "memory_mb": 871.1,
+    "peak_mb": 897.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 2345.974700001534,
+    "max_ms": 2407.769199984614,
+    "ms_per_sentence": 23.45974700001534,
+    "sentences_per_second": 42.626205644900864,
+    "memory_mb": 880.0,
+    "peak_mb": 897.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 2534.660699951928,
+    "max_ms": 2617.8320000180975,
+    "ms_per_sentence": 25.34660699951928,
+    "sentences_per_second": 39.453012390138284,
+    "memory_mb": 900.7,
+    "peak_mb": 901.0
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 3.7541999481618404,
+    "embed_evidence": 497.7266000350937,
+    "embed_requirements": 158.78269996028394,
+    "similarity": 0.08480000542476773,
+    "top_k": 0.3320000250823796,
+    "total": 664.9317999836057,
+    "max_total": 689.5936000510119
+   },
+   "medium": {
+    "preprocessing": 8.33529996452853,
+    "embed_evidence": 1474.6707999729551,
+    "embed_requirements": 338.2487000199035,
+    "similarity": 0.222100003156811,
+    "top_k": 2.2193000186234713,
+    "total": 1820.986400009133,
+    "max_total": 1909.7971000010148
+   },
+   "large": {
+    "preprocessing": 14.95819998672232,
+    "embed_evidence": 2554.9424000200815,
+    "embed_requirements": 628.6712000146508,
+    "similarity": 0.31370000215247273,
+    "top_k": 6.1719000223092735,
+    "total": 3224.392599950079,
+    "max_total": 3507.6900999993086
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 53.7,
+    "peak": 53.7
+   },
+   "imported": {
+    "working_set": 395.6,
+    "peak": 395.6
+   },
+   "loaded": {
+    "working_set": 835.2,
+    "peak": 835.2
+   },
+   "first_request": {
+    "working_set": 861.6,
+    "peak": 861.6
+   },
+   "end": {
+    "working_set": 894.7,
+    "peak": 903.0
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ },
+ {
+  "round": 2,
+  "model": "all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 43,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 5977,
+   "cpu_busy_percent_before": 9.6
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 437971872,
+  "disk_bytes": 438439774,
+  "import_ms": 10260.93150000088,
+  "load_cold_ms": 8975.840800034348,
+  "load_warm_ms": 991.8075000168756,
+  "first_inference_ms": 101.5066999825649,
+  "warm_inference_ms": {
+   "median": 76.55569998314604,
+   "max": 90.79250000650063
+  },
+  "cold_start_small_request_ms": 20040.560099994764,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 75.8528999867849,
+    "max_ms": 92.2734000487253,
+    "ms_per_sentence": 75.8528999867849,
+    "sentences_per_second": 13.183411579177857,
+    "memory_mb": 861.2,
+    "peak_mb": 861.2
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 74.52429999830201,
+    "max_ms": 81.20120002422482,
+    "ms_per_sentence": 74.52429999830201,
+    "sentences_per_second": 13.418442038674424,
+    "memory_mb": 861.2,
+    "peak_mb": 861.2
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 74.99799999641255,
+    "max_ms": 79.74899996770546,
+    "ms_per_sentence": 74.99799999641255,
+    "sentences_per_second": 13.333688899008427,
+    "memory_mb": 861.3,
+    "peak_mb": 861.3
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 73.13410000642762,
+    "max_ms": 78.80540000041947,
+    "ms_per_sentence": 73.13410000642762,
+    "sentences_per_second": 13.673512081397213,
+    "memory_mb": 861.3,
+    "peak_mb": 861.3
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 326.24480000231415,
+    "max_ms": 413.7722000014037,
+    "ms_per_sentence": 32.624480000231415,
+    "sentences_per_second": 30.651829546184544,
+    "memory_mb": 852.6,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 297.81909997109324,
+    "max_ms": 319.5284000248648,
+    "ms_per_sentence": 29.781909997109324,
+    "sentences_per_second": 33.57743006063283,
+    "memory_mb": 855.6,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 259.07930004177615,
+    "max_ms": 288.35430002072826,
+    "ms_per_sentence": 25.907930004177615,
+    "sentences_per_second": 38.598220692998304,
+    "memory_mb": 855.7,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 247.37130000721663,
+    "max_ms": 273.20720005081967,
+    "ms_per_sentence": 24.737130000721663,
+    "sentences_per_second": 40.42506143480779,
+    "memory_mb": 855.7,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 798.0794999748468,
+    "max_ms": 945.3749000094831,
+    "ms_per_sentence": 31.923179998993874,
+    "sentences_per_second": 31.32520005937745,
+    "memory_mb": 856.3,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 674.2320999619551,
+    "max_ms": 730.8846999658272,
+    "ms_per_sentence": 26.969283998478204,
+    "sentences_per_second": 37.07921945782569,
+    "memory_mb": 858.1,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 657.7287999680266,
+    "max_ms": 736.707000003662,
+    "ms_per_sentence": 26.309151998721063,
+    "sentences_per_second": 38.009586931901566,
+    "memory_mb": 865.3,
+    "peak_mb": 865.3
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 823.0905000236817,
+    "max_ms": 945.2945999801159,
+    "ms_per_sentence": 32.92362000094727,
+    "sentences_per_second": 30.373330756800993,
+    "memory_mb": 878.2,
+    "peak_mb": 878.2
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 1542.8539999993518,
+    "max_ms": 1633.821800001897,
+    "ms_per_sentence": 30.857079999987036,
+    "sentences_per_second": 32.407473422644664,
+    "memory_mb": 878.8,
+    "peak_mb": 878.8
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 1217.811900016386,
+    "max_ms": 1291.9320000219159,
+    "ms_per_sentence": 24.35623800032772,
+    "sentences_per_second": 41.05724373306521,
+    "memory_mb": 879.2,
+    "peak_mb": 879.2
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 1051.1881999555044,
+    "max_ms": 1356.0026999912225,
+    "ms_per_sentence": 21.023763999110088,
+    "sentences_per_second": 47.565221909945755,
+    "memory_mb": 875.7,
+    "peak_mb": 882.1
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 1237.4954999540932,
+    "max_ms": 1357.0726999896578,
+    "ms_per_sentence": 24.749909999081865,
+    "sentences_per_second": 40.40418732985682,
+    "memory_mb": 883.4,
+    "peak_mb": 895.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 2717.905800032895,
+    "max_ms": 3141.7912999750115,
+    "ms_per_sentence": 27.17905800032895,
+    "sentences_per_second": 36.793033812573526,
+    "memory_mb": 866.7,
+    "peak_mb": 895.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 2540.1999999885447,
+    "max_ms": 2601.0071000200696,
+    "ms_per_sentence": 25.401999999885447,
+    "sentences_per_second": 39.36697897821075,
+    "memory_mb": 870.2,
+    "peak_mb": 895.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 2304.5968000078574,
+    "max_ms": 2426.704299985431,
+    "ms_per_sentence": 23.045968000078574,
+    "sentences_per_second": 43.391538163924835,
+    "memory_mb": 879.2,
+    "peak_mb": 895.6
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 2382.4301999993622,
+    "max_ms": 2586.1073000123724,
+    "ms_per_sentence": 23.824301999993622,
+    "sentences_per_second": 41.97394744241689,
+    "memory_mb": 892.5,
+    "peak_mb": 901.1
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 3.351599967572838,
+    "embed_evidence": 485.05169997224584,
+    "embed_requirements": 161.58379998523742,
+    "similarity": 0.10639999527484179,
+    "top_k": 0.33740000799298286,
+    "total": 626.1266000219621,
+    "max_total": 750.3722999827005
+   },
+   "medium": {
+    "preprocessing": 6.948900001589209,
+    "embed_evidence": 1319.7475000051782,
+    "embed_requirements": 314.53459995100275,
+    "similarity": 0.2888999879360199,
+    "top_k": 1.6202999977394938,
+    "total": 1720.3794999513775,
+    "max_total": 1912.6409000018612
+   },
+   "large": {
+    "preprocessing": 13.602500024717301,
+    "embed_evidence": 2455.26079996489,
+    "embed_requirements": 618.0982000078075,
+    "similarity": 0.34629995934665203,
+    "top_k": 6.037599989213049,
+    "total": 3095.113899966236,
+    "max_total": 3338.4083000128157
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 53.0,
+    "peak": 53.1
+   },
+   "imported": {
+    "working_set": 395.5,
+    "peak": 395.5
+   },
+   "loaded": {
+    "working_set": 834.9,
+    "peak": 838.0
+   },
+   "first_request": {
+    "working_set": 861.2,
+    "peak": 861.2
+   },
+   "end": {
+    "working_set": 902.2,
+    "peak": 902.7
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ },
+ {
+  "round": 2,
+  "model": "all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 45,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 6116,
+   "cpu_busy_percent_before": 2.9
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 90868376,
+  "disk_bytes": 91336405,
+  "import_ms": 10278.520899999421,
+  "load_cold_ms": 2291.695499967318,
+  "load_warm_ms": 527.9675000347197,
+  "first_inference_ms": 36.29180003190413,
+  "warm_inference_ms": {
+   "median": 11.6565499920398,
+   "max": 13.390700041782111
+  },
+  "cold_start_small_request_ms": 12702.463299967349,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 11.620000004768372,
+    "max_ms": 20.519600016996264,
+    "ms_per_sentence": 11.620000004768372,
+    "sentences_per_second": 86.05851975814467,
+    "memory_mb": 521.6,
+    "peak_mb": 521.6
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 11.153300001751631,
+    "max_ms": 11.938100040424615,
+    "ms_per_sentence": 11.153300001751631,
+    "sentences_per_second": 89.65956262657235,
+    "memory_mb": 521.6,
+    "peak_mb": 521.6
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 12.246500002220273,
+    "max_ms": 14.085200033150613,
+    "ms_per_sentence": 12.246500002220273,
+    "sentences_per_second": 81.65598332737528,
+    "memory_mb": 521.6,
+    "peak_mb": 521.6
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 11.74609997542575,
+    "max_ms": 12.820300005842,
+    "ms_per_sentence": 11.74609997542575,
+    "sentences_per_second": 85.134640611958,
+    "memory_mb": 521.6,
+    "peak_mb": 521.6
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 49.606399959884584,
+    "max_ms": 113.61070000566542,
+    "ms_per_sentence": 4.960639995988458,
+    "sentences_per_second": 201.5868921769518,
+    "memory_mb": 522.3,
+    "peak_mb": 522.3
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 43.0039000348188,
+    "max_ms": 91.38390002772212,
+    "ms_per_sentence": 4.30039000348188,
+    "sentences_per_second": 232.53704877704905,
+    "memory_mb": 522.3,
+    "peak_mb": 522.3
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 33.19089999422431,
+    "max_ms": 39.37309997854754,
+    "ms_per_sentence": 3.319089999422431,
+    "sentences_per_second": 301.287401117178,
+    "memory_mb": 523.2,
+    "peak_mb": 523.2
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 33.29880000092089,
+    "max_ms": 50.893999985419214,
+    "ms_per_sentence": 3.329880000092089,
+    "sentences_per_second": 300.31112231442114,
+    "memory_mb": 523.3,
+    "peak_mb": 523.3
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 142.23860000493005,
+    "max_ms": 215.28000000398606,
+    "ms_per_sentence": 5.689544000197202,
+    "sentences_per_second": 175.7610100150978,
+    "memory_mb": 523.9,
+    "peak_mb": 523.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 152.45739999227226,
+    "max_ms": 172.74880001787096,
+    "ms_per_sentence": 6.09829599969089,
+    "sentences_per_second": 163.98023317508495,
+    "memory_mb": 523.0,
+    "peak_mb": 524.0
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 105.77079997165129,
+    "max_ms": 118.51150001166388,
+    "ms_per_sentence": 4.230831998866051,
+    "sentences_per_second": 236.3601297021532,
+    "memory_mb": 527.6,
+    "peak_mb": 527.6
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 118.70950000593439,
+    "max_ms": 155.0316999782808,
+    "ms_per_sentence": 4.7483800002373755,
+    "sentences_per_second": 210.59814082908468,
+    "memory_mb": 533.4,
+    "peak_mb": 533.4
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 280.3822999703698,
+    "max_ms": 377.38829996669665,
+    "ms_per_sentence": 5.607645999407396,
+    "sentences_per_second": 178.32794725374566,
+    "memory_mb": 533.9,
+    "peak_mb": 533.9
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 231.2023999984376,
+    "max_ms": 321.7270000022836,
+    "ms_per_sentence": 4.624047999968752,
+    "sentences_per_second": 216.26073085892656,
+    "memory_mb": 525.7,
+    "peak_mb": 534.3
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 178.5144999739714,
+    "max_ms": 253.74590000137687,
+    "ms_per_sentence": 3.570289999479428,
+    "sentences_per_second": 280.0892925072772,
+    "memory_mb": 534.0,
+    "peak_mb": 534.3
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 163.1811000406742,
+    "max_ms": 253.2692999811843,
+    "ms_per_sentence": 3.263622000813484,
+    "sentences_per_second": 306.40803369714445,
+    "memory_mb": 541.7,
+    "peak_mb": 541.7
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 519.4621999980882,
+    "max_ms": 681.3372999895364,
+    "ms_per_sentence": 5.194621999980882,
+    "sentences_per_second": 192.50678875261383,
+    "memory_mb": 542.0,
+    "peak_mb": 542.0
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 391.52539998758584,
+    "max_ms": 479.3396999593824,
+    "ms_per_sentence": 3.9152539998758584,
+    "sentences_per_second": 255.41127089882474,
+    "memory_mb": 542.1,
+    "peak_mb": 542.1
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 339.7716000326909,
+    "max_ms": 386.29620004212484,
+    "ms_per_sentence": 3.397716000326909,
+    "sentences_per_second": 294.3153577002273,
+    "memory_mb": 533.5,
+    "peak_mb": 542.4
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 376.0904999799095,
+    "max_ms": 786.2325999885798,
+    "ms_per_sentence": 3.760904999799095,
+    "sentences_per_second": 265.8934485325791,
+    "memory_mb": 540.1,
+    "peak_mb": 542.4
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 5.03300002310425,
+    "embed_evidence": 111.02089995983988,
+    "embed_requirements": 48.27259999001399,
+    "similarity": 0.08219998562708497,
+    "top_k": 0.39620004827156663,
+    "total": 151.081099989824,
+    "max_total": 4527.236699999776
+   },
+   "medium": {
+    "preprocessing": 7.179299951530993,
+    "embed_evidence": 194.03590000001714,
+    "embed_requirements": 48.14879997866228,
+    "similarity": 0.12139999307692051,
+    "top_k": 1.6911000129766762,
+    "total": 253.92529997043312,
+    "max_total": 265.8383999951184
+   },
+   "large": {
+    "preprocessing": 17.08289998350665,
+    "embed_evidence": 382.50999996671453,
+    "embed_requirements": 131.83299999218434,
+    "similarity": 0.34770002821460366,
+    "top_k": 9.76819999050349,
+    "total": 511.21550000971183,
+    "max_total": 650.9102000272833
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 53.7,
+    "peak": 53.7
+   },
+   "imported": {
+    "working_set": 395.3,
+    "peak": 395.3
+   },
+   "loaded": {
+    "working_set": 504.6,
+    "peak": 504.6
+   },
+   "first_request": {
+    "working_set": 521.5,
+    "peak": 521.5
+   },
+   "end": {
+    "working_set": 542.8,
+    "peak": 542.8
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ },
+ {
+  "round": 3,
+  "model": "all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 45,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 5936,
+   "cpu_busy_percent_before": 11.2
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 90868376,
+  "disk_bytes": 91336405,
+  "import_ms": 10998.944100050721,
+  "load_cold_ms": 1557.1882000076585,
+  "load_warm_ms": 430.7353000040166,
+  "first_inference_ms": 27.724699990358204,
+  "warm_inference_ms": {
+   "median": 11.627950007095933,
+   "max": 24.04510002816096
+  },
+  "cold_start_small_request_ms": 12686.52990006376,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 18.193099997006357,
+    "max_ms": 23.151100031100214,
+    "ms_per_sentence": 18.193099997006357,
+    "sentences_per_second": 54.96589367202666,
+    "memory_mb": 521.0,
+    "peak_mb": 521.0
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 11.75960002001375,
+    "max_ms": 12.469700013753027,
+    "ms_per_sentence": 11.75960002001375,
+    "sentences_per_second": 85.03690587248653,
+    "memory_mb": 521.0,
+    "peak_mb": 521.0
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 11.544100008904934,
+    "max_ms": 11.668500024825335,
+    "ms_per_sentence": 11.544100008904934,
+    "sentences_per_second": 86.62433617420292,
+    "memory_mb": 521.0,
+    "peak_mb": 521.0
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 11.556000041309744,
+    "max_ms": 11.888900015037507,
+    "ms_per_sentence": 11.556000041309744,
+    "sentences_per_second": 86.53513295476426,
+    "memory_mb": 521.0,
+    "peak_mb": 521.0
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 93.90079998411238,
+    "max_ms": 111.19329999201,
+    "ms_per_sentence": 9.390079998411238,
+    "sentences_per_second": 106.49536533971977,
+    "memory_mb": 521.5,
+    "peak_mb": 521.5
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 45.20369996316731,
+    "max_ms": 51.73619999550283,
+    "ms_per_sentence": 4.520369996316731,
+    "sentences_per_second": 221.22082944865483,
+    "memory_mb": 521.7,
+    "peak_mb": 521.7
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 40.042399952653795,
+    "max_ms": 53.37079998571426,
+    "ms_per_sentence": 4.0042399952653795,
+    "sentences_per_second": 249.73528089784872,
+    "memory_mb": 522.5,
+    "peak_mb": 522.5
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 33.53570000035688,
+    "max_ms": 66.96000002557412,
+    "ms_per_sentence": 3.3535700000356883,
+    "sentences_per_second": 298.18969038647117,
+    "memory_mb": 522.6,
+    "peak_mb": 522.6
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 117.83160001505166,
+    "max_ms": 213.5757000069134,
+    "ms_per_sentence": 4.7132640006020665,
+    "sentences_per_second": 212.1671945115447,
+    "memory_mb": 518.8,
+    "peak_mb": 522.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 137.56860001012683,
+    "max_ms": 183.0134999472648,
+    "ms_per_sentence": 5.502744000405073,
+    "sentences_per_second": 181.7275162948498,
+    "memory_mb": 521.0,
+    "peak_mb": 522.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 94.90280004683882,
+    "max_ms": 160.5818000389263,
+    "ms_per_sentence": 3.796112001873553,
+    "sentences_per_second": 263.4274224539357,
+    "memory_mb": 525.9,
+    "peak_mb": 525.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 86.60490001784638,
+    "max_ms": 105.30560003826395,
+    "ms_per_sentence": 3.464196000713855,
+    "sentences_per_second": 288.6672693444405,
+    "memory_mb": 532.9,
+    "peak_mb": 532.9
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 285.40310001699254,
+    "max_ms": 413.66840002592653,
+    "ms_per_sentence": 5.708062000339851,
+    "sentences_per_second": 175.19080905926762,
+    "memory_mb": 533.4,
+    "peak_mb": 533.4
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 199.64980002259836,
+    "max_ms": 385.23149996763095,
+    "ms_per_sentence": 3.992996000451967,
+    "sentences_per_second": 250.438517816399,
+    "memory_mb": 533.7,
+    "peak_mb": 533.7
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 193.95609997445717,
+    "max_ms": 210.13899997342378,
+    "ms_per_sentence": 3.8791219994891435,
+    "sentences_per_second": 257.790293816924,
+    "memory_mb": 536.7,
+    "peak_mb": 536.7
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 198.92080000136048,
+    "max_ms": 227.65750001417473,
+    "ms_per_sentence": 3.9784160000272095,
+    "sentences_per_second": 251.3563186939628,
+    "memory_mb": 541.8,
+    "peak_mb": 541.8
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 545.7177000353113,
+    "max_ms": 628.3527000341564,
+    "ms_per_sentence": 5.457177000353113,
+    "sentences_per_second": 183.24492680653273,
+    "memory_mb": 542.0,
+    "peak_mb": 542.0
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 437.14180000824854,
+    "max_ms": 525.2215000218712,
+    "ms_per_sentence": 4.371418000082485,
+    "sentences_per_second": 228.75872313769372,
+    "memory_mb": 542.2,
+    "peak_mb": 542.2
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 342.67010004259646,
+    "max_ms": 429.079300025478,
+    "ms_per_sentence": 3.4267010004259646,
+    "sentences_per_second": 291.82586980179843,
+    "memory_mb": 532.2,
+    "peak_mb": 542.4
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 346.30239999387413,
+    "max_ms": 360.0196000188589,
+    "ms_per_sentence": 3.4630239999387413,
+    "sentences_per_second": 288.7649638055322,
+    "memory_mb": 540.7,
+    "peak_mb": 542.4
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 3.1927000381983817,
+    "embed_evidence": 75.44409995898604,
+    "embed_requirements": 29.43490003235638,
+    "similarity": 0.07170002209022641,
+    "top_k": 0.31210004817694426,
+    "total": 109.32960000354797,
+    "max_total": 118.49299998721108
+   },
+   "medium": {
+    "preprocessing": 7.532099960371852,
+    "embed_evidence": 185.78449997585267,
+    "embed_requirements": 52.777100005187094,
+    "similarity": 0.15249999705702066,
+    "top_k": 1.6899000038392842,
+    "total": 253.71969997650012,
+    "max_total": 270.57350001996383
+   },
+   "large": {
+    "preprocessing": 14.071099983993918,
+    "embed_evidence": 323.4326000092551,
+    "embed_requirements": 86.00960002513602,
+    "similarity": 0.3664999967440963,
+    "top_k": 6.250699982047081,
+    "total": 433.1260999897495,
+    "max_total": 483.847199997399
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 53.3,
+    "peak": 53.3
+   },
+   "imported": {
+    "working_set": 395.5,
+    "peak": 395.5
+   },
+   "loaded": {
+    "working_set": 503.9,
+    "peak": 503.9
+   },
+   "first_request": {
+    "working_set": 521.0,
+    "peak": 521.0
+   },
+   "end": {
+    "working_set": 543.7,
+    "peak": 543.7
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ },
+ {
+  "round": 3,
+  "model": "all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 46,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 6083,
+   "cpu_busy_percent_before": 7.4
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 437971872,
+  "disk_bytes": 438439774,
+  "import_ms": 10593.205799988937,
+  "load_cold_ms": 8280.0538999727,
+  "load_warm_ms": 851.2550999876112,
+  "first_inference_ms": 89.294700010214,
+  "warm_inference_ms": {
+   "median": 85.1124000037089,
+   "max": 103.69859996717423
+  },
+  "cold_start_small_request_ms": 19581.897599971853,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 76.82429999113083,
+    "max_ms": 81.94559998810291,
+    "ms_per_sentence": 76.82429999113083,
+    "sentences_per_second": 13.016714764930464,
+    "memory_mb": 861.9,
+    "peak_mb": 861.9
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 81.95810002507642,
+    "max_ms": 96.82199999224395,
+    "ms_per_sentence": 81.95810002507642,
+    "sentences_per_second": 12.201356543087671,
+    "memory_mb": 861.9,
+    "peak_mb": 861.9
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 77.08780001848936,
+    "max_ms": 85.0326000363566,
+    "ms_per_sentence": 77.08780001848936,
+    "sentences_per_second": 12.972221282228212,
+    "memory_mb": 861.9,
+    "peak_mb": 861.9
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 79.76609998149797,
+    "max_ms": 88.56579998973757,
+    "ms_per_sentence": 79.76609998149797,
+    "sentences_per_second": 12.536654045163967,
+    "memory_mb": 861.9,
+    "peak_mb": 861.9
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 266.8759999796748,
+    "max_ms": 341.01119998376817,
+    "ms_per_sentence": 26.68759999796748,
+    "sentences_per_second": 37.47058559316535,
+    "memory_mb": 862.2,
+    "peak_mb": 862.2
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 214.47080001235008,
+    "max_ms": 277.1876999759115,
+    "ms_per_sentence": 21.44708000123501,
+    "sentences_per_second": 46.626393893360586,
+    "memory_mb": 862.2,
+    "peak_mb": 862.2
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 179.78649999713525,
+    "max_ms": 219.60810001473874,
+    "ms_per_sentence": 17.978649999713525,
+    "sentences_per_second": 55.6215288698503,
+    "memory_mb": 862.3,
+    "peak_mb": 862.3
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 187.39719997392967,
+    "max_ms": 252.95709999045357,
+    "ms_per_sentence": 18.739719997392967,
+    "sentences_per_second": 53.36259027024513,
+    "memory_mb": 862.3,
+    "peak_mb": 862.3
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 775.6232999963686,
+    "max_ms": 868.1167000322603,
+    "ms_per_sentence": 31.024931999854743,
+    "sentences_per_second": 32.23214155649662,
+    "memory_mb": 862.7,
+    "peak_mb": 862.7
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 601.53210000135,
+    "max_ms": 628.4065999789163,
+    "ms_per_sentence": 24.061284000054002,
+    "sentences_per_second": 41.56054182302805,
+    "memory_mb": 862.9,
+    "peak_mb": 862.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 490.167600044515,
+    "max_ms": 551.8090999685228,
+    "ms_per_sentence": 19.6067040017806,
+    "sentences_per_second": 51.00296306351053,
+    "memory_mb": 865.4,
+    "peak_mb": 865.4
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 609.13920000894,
+    "max_ms": 783.8811000110582,
+    "ms_per_sentence": 24.365568000357598,
+    "sentences_per_second": 41.04152219990618,
+    "memory_mb": 879.4,
+    "peak_mb": 879.4
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 1420.615800016094,
+    "max_ms": 1581.6615000367165,
+    "ms_per_sentence": 28.41231600032188,
+    "sentences_per_second": 35.196004436550375,
+    "memory_mb": 879.8,
+    "peak_mb": 879.8
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 993.1287999497727,
+    "max_ms": 1079.9976999987848,
+    "ms_per_sentence": 19.862575998995453,
+    "sentences_per_second": 50.34593700487665,
+    "memory_mb": 880.1,
+    "peak_mb": 880.1
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 1056.8370999535546,
+    "max_ms": 1186.386900022626,
+    "ms_per_sentence": 21.13674199907109,
+    "sentences_per_second": 47.31098104163582,
+    "memory_mb": 883.2,
+    "peak_mb": 883.2
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 1295.802700042259,
+    "max_ms": 1400.7119999732822,
+    "ms_per_sentence": 25.91605400084518,
+    "sentences_per_second": 38.58612117289877,
+    "memory_mb": 886.6,
+    "peak_mb": 897.2
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 2369.5588000118732,
+    "max_ms": 3029.2472000001,
+    "ms_per_sentence": 23.695588000118732,
+    "sentences_per_second": 42.20194915589304,
+    "memory_mb": 879.4,
+    "peak_mb": 897.2
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 2006.0594999813475,
+    "max_ms": 2215.0130000081845,
+    "ms_per_sentence": 20.060594999813475,
+    "sentences_per_second": 49.84897008335486,
+    "memory_mb": 870.9,
+    "peak_mb": 897.2
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 1904.4488000217825,
+    "max_ms": 2190.6324999872595,
+    "ms_per_sentence": 19.044488000217825,
+    "sentences_per_second": 52.50863136822383,
+    "memory_mb": 878.7,
+    "peak_mb": 897.2
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 1936.9655000045896,
+    "max_ms": 2060.3315999615006,
+    "ms_per_sentence": 19.369655000045896,
+    "sentences_per_second": 51.62714565631812,
+    "memory_mb": 900.2,
+    "peak_mb": 901.2
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 3.113200014922768,
+    "embed_evidence": 350.9252999792807,
+    "embed_requirements": 125.3852000227198,
+    "similarity": 0.08089997572824359,
+    "top_k": 0.3293000045232475,
+    "total": 477.85029996884987,
+    "max_total": 546.6597000486217
+   },
+   "medium": {
+    "preprocessing": 6.852800026535988,
+    "embed_evidence": 1122.1993000363,
+    "embed_requirements": 245.54119998356327,
+    "similarity": 0.30559999868273735,
+    "top_k": 1.7056000069715083,
+    "total": 1392.3983999993652,
+    "max_total": 1511.3263000384904
+   },
+   "large": {
+    "preprocessing": 15.692400047555566,
+    "embed_evidence": 2173.7138999742456,
+    "embed_requirements": 488.1409999798052,
+    "similarity": 0.47800003085285425,
+    "top_k": 6.4904000028036535,
+    "total": 2650.8494000299834,
+    "max_total": 3151.9523999886587
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 53.2,
+    "peak": 53.2
+   },
+   "imported": {
+    "working_set": 395.6,
+    "peak": 395.6
+   },
+   "loaded": {
+    "working_set": 835.2,
+    "peak": 835.2
+   },
+   "first_request": {
+    "working_set": 861.9,
+    "peak": 861.9
+   },
+   "end": {
+    "working_set": 893.3,
+    "peak": 902.2
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ },
+ {
+  "round": 4,
+  "model": "all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 48,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 6215,
+   "cpu_busy_percent_before": 1.6
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 437971872,
+  "disk_bytes": 438439774,
+  "import_ms": 11105.71140004322,
+  "load_cold_ms": 8364.08869997831,
+  "load_warm_ms": 1021.2475000298582,
+  "first_inference_ms": 71.92289998056367,
+  "warm_inference_ms": {
+   "median": 68.72899999143556,
+   "max": 92.92300004744902
+  },
+  "cold_start_small_request_ms": 20060.72419998236,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 66.24020001618192,
+    "max_ms": 68.36279999697581,
+    "ms_per_sentence": 66.24020001618192,
+    "sentences_per_second": 15.096572772360418,
+    "memory_mb": 861.0,
+    "peak_mb": 861.0
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 66.44860003143549,
+    "max_ms": 68.04869999177754,
+    "ms_per_sentence": 66.44860003143549,
+    "sentences_per_second": 15.049226011186393,
+    "memory_mb": 861.0,
+    "peak_mb": 861.0
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 66.04410003637895,
+    "max_ms": 73.79900000523776,
+    "ms_per_sentence": 66.04410003637895,
+    "sentences_per_second": 15.141397936366335,
+    "memory_mb": 861.1,
+    "peak_mb": 861.1
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 65.68840000545606,
+    "max_ms": 113.65280003519729,
+    "ms_per_sentence": 65.68840000545606,
+    "sentences_per_second": 15.223387994180712,
+    "memory_mb": 861.1,
+    "peak_mb": 861.1
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 252.56659998558462,
+    "max_ms": 314.21949999639764,
+    "ms_per_sentence": 25.25665999855846,
+    "sentences_per_second": 39.593517118141335,
+    "memory_mb": 861.4,
+    "peak_mb": 861.4
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 263.634099974297,
+    "max_ms": 410.42769997147843,
+    "ms_per_sentence": 26.3634099974297,
+    "sentences_per_second": 37.93136017296302,
+    "memory_mb": 861.6,
+    "peak_mb": 861.6
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 224.50559999560937,
+    "max_ms": 318.59509996138513,
+    "ms_per_sentence": 22.450559999560937,
+    "sentences_per_second": 44.54231876708451,
+    "memory_mb": 861.8,
+    "peak_mb": 861.8
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 222.79560001334175,
+    "max_ms": 239.92840002756566,
+    "ms_per_sentence": 22.279560001334175,
+    "sentences_per_second": 44.88418981075554,
+    "memory_mb": 861.8,
+    "peak_mb": 861.8
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 762.3967000399716,
+    "max_ms": 861.1787999980152,
+    "ms_per_sentence": 30.495868001598865,
+    "sentences_per_second": 32.79132766273684,
+    "memory_mb": 854.2,
+    "peak_mb": 862.1
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 618.6807000194676,
+    "max_ms": 699.5782000012696,
+    "ms_per_sentence": 24.747228000778705,
+    "sentences_per_second": 40.4085661621792,
+    "memory_mb": 858.2,
+    "peak_mb": 862.1
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 502.08950001979247,
+    "max_ms": 637.9529999685474,
+    "ms_per_sentence": 20.0835800007917,
+    "sentences_per_second": 49.791919566162,
+    "memory_mb": 864.9,
+    "peak_mb": 864.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 573.5685999970883,
+    "max_ms": 770.0053000007756,
+    "ms_per_sentence": 22.942743999883533,
+    "sentences_per_second": 43.5867653845188,
+    "memory_mb": 877.4,
+    "peak_mb": 877.4
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 1239.3337999819778,
+    "max_ms": 1369.3818000028841,
+    "ms_per_sentence": 24.786675999639556,
+    "sentences_per_second": 40.344255922598975,
+    "memory_mb": 878.0,
+    "peak_mb": 878.1
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 957.290299993474,
+    "max_ms": 1029.2568000149913,
+    "ms_per_sentence": 19.14580599986948,
+    "sentences_per_second": 52.23076009476003,
+    "memory_mb": 878.3,
+    "peak_mb": 878.3
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 1095.2855999930762,
+    "max_ms": 1182.7066999976523,
+    "ms_per_sentence": 21.905711999861524,
+    "sentences_per_second": 45.65019388579205,
+    "memory_mb": 880.8,
+    "peak_mb": 880.8
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 1415.9083999693394,
+    "max_ms": 1553.2382999663241,
+    "ms_per_sentence": 28.318167999386787,
+    "sentences_per_second": 35.31301883729394,
+    "memory_mb": 882.8,
+    "peak_mb": 893.8
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 2865.9747000201605,
+    "max_ms": 3075.010500033386,
+    "ms_per_sentence": 28.659747000201605,
+    "sentences_per_second": 34.89214332537428,
+    "memory_mb": 875.5,
+    "peak_mb": 893.8
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 1910.4879000224173,
+    "max_ms": 2427.2850999841467,
+    "ms_per_sentence": 19.104879000224173,
+    "sentences_per_second": 52.34265027212505,
+    "memory_mb": 875.8,
+    "peak_mb": 893.8
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 1804.9162999959663,
+    "max_ms": 1914.536099997349,
+    "ms_per_sentence": 18.049162999959663,
+    "sentences_per_second": 55.404231210180484,
+    "memory_mb": 878.9,
+    "peak_mb": 893.8
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 2228.8256000028923,
+    "max_ms": 2352.761099988129,
+    "ms_per_sentence": 22.288256000028923,
+    "sentences_per_second": 44.866677769615634,
+    "memory_mb": 895.5,
+    "peak_mb": 900.3
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 3.4459999878890812,
+    "embed_evidence": 455.1664000027813,
+    "embed_requirements": 163.3121999911964,
+    "similarity": 0.08739996701478958,
+    "top_k": 0.34989998675882816,
+    "total": 627.1263000089675,
+    "max_total": 683.0132000031881
+   },
+   "medium": {
+    "preprocessing": 7.759300002362579,
+    "embed_evidence": 1161.856499966234,
+    "embed_requirements": 285.3493000147864,
+    "similarity": 0.4015000304207206,
+    "top_k": 2.2713000071235,
+    "total": 1452.9729000059888,
+    "max_total": 1718.0266000214033
+   },
+   "large": {
+    "preprocessing": 13.594300020486116,
+    "embed_evidence": 1985.1740000303835,
+    "embed_requirements": 510.7729000155814,
+    "similarity": 0.44079998042434454,
+    "top_k": 6.312499986961484,
+    "total": 2530.632100009825,
+    "max_total": 2764.2227999749593
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 53.3,
+    "peak": 53.3
+   },
+   "imported": {
+    "working_set": 395.0,
+    "peak": 395.0
+   },
+   "loaded": {
+    "working_set": 834.7,
+    "peak": 834.7
+   },
+   "first_request": {
+    "working_set": 861.0,
+    "peak": 861.0
+   },
+   "end": {
+    "working_set": 900.5,
+    "peak": 901.4
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ },
+ {
+  "round": 4,
+  "model": "all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "machine": {
+   "mains_power": true,
+   "battery_percent": 49,
+   "battery_saver": false,
+   "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+   "ram_total_mb": 16163,
+   "ram_free_mb": 5797,
+   "cpu_busy_percent_before": 1.0
+  },
+  "file_cache_dropped": true,
+  "threads": 4,
+  "token_lengths": {
+   "min": 5,
+   "median": 9.0,
+   "p95": 13.1,
+   "max": 19
+  },
+  "weights_bytes": 90868376,
+  "disk_bytes": 91336405,
+  "import_ms": 10920.513299992308,
+  "load_cold_ms": 2337.1510000433773,
+  "load_warm_ms": 472.3414999898523,
+  "first_inference_ms": 16.756600001826882,
+  "warm_inference_ms": {
+   "median": 11.6973000112921,
+   "max": 12.023399991448969
+  },
+  "cold_start_small_request_ms": 13374.417800048832,
+  "batches": [
+   {
+    "sentences": 1,
+    "batch_size": 4,
+    "median_ms": 11.509299976751208,
+    "max_ms": 12.394300021696836,
+    "ms_per_sentence": 11.509299976751208,
+    "sentences_per_second": 86.88625737620885,
+    "memory_mb": 522.1,
+    "peak_mb": 522.1
+   },
+   {
+    "sentences": 1,
+    "batch_size": 8,
+    "median_ms": 11.501200031489134,
+    "max_ms": 11.762300040572882,
+    "ms_per_sentence": 11.501200031489134,
+    "sentences_per_second": 86.94744872379405,
+    "memory_mb": 522.1,
+    "peak_mb": 522.1
+   },
+   {
+    "sentences": 1,
+    "batch_size": 16,
+    "median_ms": 11.400499963201582,
+    "max_ms": 12.516899965703487,
+    "ms_per_sentence": 11.400499963201582,
+    "sentences_per_second": 87.7154513598342,
+    "memory_mb": 522.1,
+    "peak_mb": 522.1
+   },
+   {
+    "sentences": 1,
+    "batch_size": 32,
+    "median_ms": 11.65130001027137,
+    "max_ms": 13.420999981462955,
+    "ms_per_sentence": 11.65130001027137,
+    "sentences_per_second": 85.82733249666867,
+    "memory_mb": 522.1,
+    "peak_mb": 522.1
+   },
+   {
+    "sentences": 10,
+    "batch_size": 4,
+    "median_ms": 50.61350000323728,
+    "max_ms": 106.13579995697364,
+    "ms_per_sentence": 5.061350000323728,
+    "sentences_per_second": 197.57574558883286,
+    "memory_mb": 522.8,
+    "peak_mb": 522.8
+   },
+   {
+    "sentences": 10,
+    "batch_size": 8,
+    "median_ms": 40.87570001138374,
+    "max_ms": 77.49499997589737,
+    "ms_per_sentence": 4.087570001138374,
+    "sentences_per_second": 244.64412835046335,
+    "memory_mb": 522.8,
+    "peak_mb": 522.8
+   },
+   {
+    "sentences": 10,
+    "batch_size": 16,
+    "median_ms": 33.15069997915998,
+    "max_ms": 45.18269997788593,
+    "ms_per_sentence": 3.315069997915998,
+    "sentences_per_second": 301.6527556367271,
+    "memory_mb": 523.8,
+    "peak_mb": 523.8
+   },
+   {
+    "sentences": 10,
+    "batch_size": 32,
+    "median_ms": 36.811299971304834,
+    "max_ms": 81.99539995985106,
+    "ms_per_sentence": 3.6811299971304834,
+    "sentences_per_second": 271.65571462554175,
+    "memory_mb": 523.8,
+    "peak_mb": 523.8
+   },
+   {
+    "sentences": 25,
+    "batch_size": 4,
+    "median_ms": 142.1762999962084,
+    "max_ms": 183.99270001100376,
+    "ms_per_sentence": 5.687051999848336,
+    "sentences_per_second": 175.8380264549486,
+    "memory_mb": 520.0,
+    "peak_mb": 523.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 8,
+    "median_ms": 118.2684000232257,
+    "max_ms": 150.78630001517013,
+    "ms_per_sentence": 4.730736000929028,
+    "sentences_per_second": 211.3835986205146,
+    "memory_mb": 522.5,
+    "peak_mb": 523.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 16,
+    "median_ms": 89.50249996269122,
+    "max_ms": 96.48399997968227,
+    "ms_per_sentence": 3.5800999985076487,
+    "sentences_per_second": 279.3218067698797,
+    "memory_mb": 526.9,
+    "peak_mb": 526.9
+   },
+   {
+    "sentences": 25,
+    "batch_size": 32,
+    "median_ms": 106.25209996942431,
+    "max_ms": 148.1830999837257,
+    "ms_per_sentence": 4.250083998776972,
+    "sentences_per_second": 235.2894672876502,
+    "memory_mb": 533.5,
+    "peak_mb": 533.5
+   },
+   {
+    "sentences": 50,
+    "batch_size": 4,
+    "median_ms": 260.622100031469,
+    "max_ms": 390.5781999928877,
+    "ms_per_sentence": 5.21244200062938,
+    "sentences_per_second": 191.8486574774845,
+    "memory_mb": 534.2,
+    "peak_mb": 534.2
+   },
+   {
+    "sentences": 50,
+    "batch_size": 8,
+    "median_ms": 185.43339997995645,
+    "max_ms": 258.71349999215454,
+    "ms_per_sentence": 3.708667999599129,
+    "sentences_per_second": 269.6385872523748,
+    "memory_mb": 534.5,
+    "peak_mb": 534.5
+   },
+   {
+    "sentences": 50,
+    "batch_size": 16,
+    "median_ms": 185.84649998228997,
+    "max_ms": 273.1394000002183,
+    "ms_per_sentence": 3.7169299996457994,
+    "sentences_per_second": 269.03923401713075,
+    "memory_mb": 537.5,
+    "peak_mb": 537.5
+   },
+   {
+    "sentences": 50,
+    "batch_size": 32,
+    "median_ms": 193.74250003602356,
+    "max_ms": 219.27580004557967,
+    "ms_per_sentence": 3.874850000720471,
+    "sentences_per_second": 258.0745060619288,
+    "memory_mb": 543.1,
+    "peak_mb": 543.1
+   },
+   {
+    "sentences": 100,
+    "batch_size": 4,
+    "median_ms": 594.9176999856718,
+    "max_ms": 653.4370000008494,
+    "ms_per_sentence": 5.949176999856718,
+    "sentences_per_second": 168.09047705658855,
+    "memory_mb": 543.7,
+    "peak_mb": 543.7
+   },
+   {
+    "sentences": 100,
+    "batch_size": 8,
+    "median_ms": 514.6520000416785,
+    "max_ms": 617.8207999910228,
+    "ms_per_sentence": 5.1465200004167855,
+    "sentences_per_second": 194.30605533817337,
+    "memory_mb": 543.9,
+    "peak_mb": 543.9
+   },
+   {
+    "sentences": 100,
+    "batch_size": 16,
+    "median_ms": 328.63830000860617,
+    "max_ms": 399.343500030227,
+    "ms_per_sentence": 3.2863830000860617,
+    "sentences_per_second": 304.2858972839784,
+    "memory_mb": 533.1,
+    "peak_mb": 544.2
+   },
+   {
+    "sentences": 100,
+    "batch_size": 32,
+    "median_ms": 309.165499988012,
+    "max_ms": 381.39429996954277,
+    "ms_per_sentence": 3.09165499988012,
+    "sentences_per_second": 323.45135535458365,
+    "memory_mb": 543.0,
+    "peak_mb": 544.2
+   }
+  ],
+  "latency_ms": {
+   "small": {
+    "preprocessing": 3.237100027035922,
+    "embed_evidence": 69.46460000472143,
+    "embed_requirements": 28.356699971482158,
+    "similarity": 0.07360003655776381,
+    "top_k": 0.3241999656893313,
+    "total": 101.78719996474683,
+    "max_total": 128.81730002118275
+   },
+   "medium": {
+    "preprocessing": 7.338799943681806,
+    "embed_evidence": 186.2023000139743,
+    "embed_requirements": 45.9741999511607,
+    "similarity": 0.1249000197276473,
+    "top_k": 1.6874999855645,
+    "total": 240.6234000227414,
+    "max_total": 352.42020001169294
+   },
+   "large": {
+    "preprocessing": 13.678900024387985,
+    "embed_evidence": 302.91440000291914,
+    "embed_requirements": 91.1636000382714,
+    "similarity": 0.34959998447448015,
+    "top_k": 6.149300024844706,
+    "total": 406.3173999893479,
+    "max_total": 468.4362999978475
+   }
+  },
+  "memory_mb": {
+   "start": {
+    "working_set": 53.0,
+    "peak": 53.2
+   },
+   "imported": {
+    "working_set": 395.8,
+    "peak": 395.8
+   },
+   "loaded": {
+    "working_set": 505.1,
+    "peak": 505.1
+   },
+   "first_request": {
+    "working_set": 522.0,
+    "peak": 522.0
+   },
+   "end": {
+    "working_set": 544.6,
+    "peak": 544.6
+   }
+  },
+  "network_attempts": [],
+  "model_files_unchanged": true
+ }
+]

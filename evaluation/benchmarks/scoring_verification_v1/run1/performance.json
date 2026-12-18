@@ -1,0 +1,2393 @@
+{
+ "note": "Synthetic documents. Times of one laptop; not a capacity statement.",
+ "machine_before": {
+  "mains_power": true,
+  "battery_percent": 64,
+  "battery_saver": false,
+  "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+  "ram_total_mb": 16163,
+  "ram_free_mb": 6789,
+  "cpu_busy_percent_before": 12.8
+ },
+ "machine_after": {
+  "mains_power": true,
+  "battery_percent": 73,
+  "battery_saver": false,
+  "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+  "ram_total_mb": 16163,
+  "ram_free_mb": 6184,
+  "cpu_busy_percent_before": 2.6
+ },
+ "python": "3.13.1",
+ "processors": 8,
+ "runs_per_combination": 10,
+ "parser_isolation": "subprocess",
+ "max_concurrent_parses": 2,
+ "app_startup_seconds": 0.11,
+ "very_first_request_ms": 1515.8,
+ "long_job_description_lines": 125,
+ "memory_mb": {
+  "before": {
+   "working_set": 76.3,
+   "peak": 77.9
+  },
+  "after": {
+   "working_set": 592.0,
+   "peak": 592.0
+  }
+ },
+ "documents": {
+  "PDF, small (1 page)": {
+   "size_kb": 2.1,
+   "compatibility only": {
+    "first_of_combination_ms": 1386.5,
+    "warm_ms": {
+     "n": 10,
+     "median": 1338.4,
+     "p95": 1512.4,
+     "max": 1512.4
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 2.4,
+      "p95": 3.2,
+      "max": 3.2
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 4.6,
+      "p95": 8.3,
+      "max": 8.3
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1326.3,
+      "p95": 1502.5,
+      "max": 1502.5
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1223.5,
+      "p95": 1400.9,
+      "max": 1400.9
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 102.1,
+      "p95": 108.9,
+      "max": 108.9
+     },
+     "total": {
+      "n": 10,
+      "median": 1336.5,
+      "p95": 1510.5,
+      "max": 1510.5
+     }
+    },
+    "parser_process_peak_mb": 72.2,
+    "requirements": null
+   },
+   "job match only, short JD": {
+    "first_of_combination_ms": 1344.3,
+    "warm_ms": {
+     "n": 10,
+     "median": 1342.5,
+     "p95": 1423.7,
+     "max": 1423.7
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 4.8,
+      "p95": 8.4,
+      "max": 8.4
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 1.2,
+      "max": 1.2
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 1.8,
+      "max": 1.8
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 1.1,
+      "max": 1.1
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1331.2,
+      "p95": 1414.2,
+      "max": 1414.2
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1225.1,
+      "p95": 1312.7,
+      "max": 1312.7
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 100.8,
+      "p95": 118.8,
+      "max": 118.8
+     },
+     "total": {
+      "n": 10,
+      "median": 1340.4,
+      "p95": 1421.6,
+      "max": 1421.6
+     }
+    },
+    "parser_process_peak_mb": 72.4,
+    "requirements": 5
+   },
+   "job match only, long JD": {
+    "first_of_combination_ms": 1560.3,
+    "warm_ms": {
+     "n": 10,
+     "median": 1421.5,
+     "p95": 1505.0,
+     "max": 1505.0
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 5.6,
+      "p95": 17.2,
+      "max": 17.2
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 9.6,
+      "p95": 10.3,
+      "max": 10.3
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 8.8,
+      "p95": 21.5,
+      "max": 21.5
+     },
+     "matching": {
+      "n": 10,
+      "median": 11.4,
+      "p95": 64.2,
+      "max": 64.2
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1376.3,
+      "p95": 1455.3,
+      "max": 1455.3
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1261.2,
+      "p95": 1322.6,
+      "max": 1322.6
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 117.3,
+      "p95": 135.2,
+      "max": 135.2
+     },
+     "total": {
+      "n": 10,
+      "median": 1418.5,
+      "p95": 1502.4,
+      "max": 1502.4
+     }
+    },
+    "parser_process_peak_mb": 72.4,
+    "requirements": 76
+   },
+   "combined, short JD": {
+    "first_of_combination_ms": 1364.7,
+    "warm_ms": {
+     "n": 10,
+     "median": 1337.9,
+     "p95": 1358.5,
+     "max": 1358.5
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 2.8,
+      "p95": 3.7,
+      "max": 3.7
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 5.0,
+      "p95": 6.2,
+      "max": 6.2
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 1.3,
+      "max": 1.3
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 1.2,
+      "max": 1.2
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 0.9,
+      "max": 0.9
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1326.4,
+      "p95": 1344.3,
+      "max": 1344.3
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1226.2,
+      "p95": 1238.3,
+      "max": 1238.3
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 101.0,
+      "p95": 106.9,
+      "max": 106.9
+     },
+     "total": {
+      "n": 10,
+      "median": 1335.8,
+      "p95": 1356.3,
+      "max": 1356.3
+     }
+    },
+    "parser_process_peak_mb": 72.7,
+    "requirements": 5
+   },
+   "combined, long JD": {
+    "first_of_combination_ms": 1364.5,
+    "warm_ms": {
+     "n": 10,
+     "median": 1359.2,
+     "p95": 1374.0,
+     "max": 1374.0
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 3.0,
+      "p95": 4.8,
+      "max": 4.8
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 4.5,
+      "p95": 6.2,
+      "max": 6.2
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 8.6,
+      "p95": 10.9,
+      "max": 10.9
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 7.0,
+      "p95": 9.0,
+      "max": 9.0
+     },
+     "matching": {
+      "n": 10,
+      "median": 8.7,
+      "p95": 11.5,
+      "max": 11.5
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1320.6,
+      "p95": 1338.9,
+      "max": 1338.9
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1220.0,
+      "p95": 1229.5,
+      "max": 1229.5
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 101.1,
+      "p95": 109.4,
+      "max": 109.4
+     },
+     "total": {
+      "n": 10,
+      "median": 1356.7,
+      "p95": 1371.6,
+      "max": 1371.6
+     }
+    },
+    "parser_process_peak_mb": 72.5,
+    "requirements": 76
+   },
+   "combined + advisory, short JD": {
+    "first_of_combination_ms": 49198.5,
+    "warm_ms": {
+     "n": 10,
+     "median": 1492.4,
+     "p95": 1807.5,
+     "max": 1807.5
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 2.8,
+      "p95": 5.2,
+      "max": 5.2
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 5.8,
+      "p95": 15.0,
+      "max": 15.0
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.5,
+      "p95": 1.7,
+      "max": 1.7
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 2.4,
+      "max": 2.4
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.0,
+      "max": 1.0
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1406.6,
+      "p95": 1474.9,
+      "max": 1474.9
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1291.6,
+      "p95": 1335.2,
+      "max": 1335.2
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 111.2,
+      "p95": 139.3,
+      "max": 139.3
+     },
+     "semantic": {
+      "n": 10,
+      "median": 73.3,
+      "p95": 305.6,
+      "max": 305.6
+     },
+     "total": {
+      "n": 10,
+      "median": 1489.2,
+      "p95": 1804.4,
+      "max": 1804.4
+     }
+    },
+    "parser_process_peak_mb": 72.6,
+    "requirements": 5
+   }
+  },
+  "PDF, medium (3 pages)": {
+   "size_kb": 4.4,
+   "compatibility only": {
+    "first_of_combination_ms": 1450.1,
+    "warm_ms": {
+     "n": 10,
+     "median": 1463.2,
+     "p95": 1566.9,
+     "max": 1566.9
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 4.3,
+      "p95": 5.2,
+      "max": 5.2
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 11.5,
+      "p95": 14.6,
+      "max": 14.6
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1445.5,
+      "p95": 1549.5,
+      "max": 1549.5
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1326.0,
+      "p95": 1431.9,
+      "max": 1431.9
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 111.9,
+      "p95": 120.2,
+      "max": 120.2
+     },
+     "total": {
+      "n": 10,
+      "median": 1461.0,
+      "p95": 1565.1,
+      "max": 1565.1
+     }
+    },
+    "parser_process_peak_mb": 72.9,
+    "requirements": null
+   },
+   "job match only, short JD": {
+    "first_of_combination_ms": 1618.5,
+    "warm_ms": {
+     "n": 10,
+     "median": 1453.7,
+     "p95": 1556.6,
+     "max": 1556.6
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 12.1,
+      "p95": 21.0,
+      "max": 21.0
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 0.9,
+      "p95": 2.6,
+      "max": 2.6
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 1.4,
+      "max": 1.4
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.7,
+      "max": 1.7
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1437.0,
+      "p95": 1527.3,
+      "max": 1527.3
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1324.0,
+      "p95": 1405.2,
+      "max": 1405.2
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 112.9,
+      "p95": 125.0,
+      "max": 125.0
+     },
+     "total": {
+      "n": 10,
+      "median": 1451.6,
+      "p95": 1553.0,
+      "max": 1553.0
+     }
+    },
+    "parser_process_peak_mb": 73.0,
+    "requirements": 5
+   },
+   "job match only, long JD": {
+    "first_of_combination_ms": 1593.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 1531.4,
+     "p95": 1650.7,
+     "max": 1650.7
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 14.3,
+      "p95": 24.9,
+      "max": 24.9
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 9.7,
+      "p95": 11.3,
+      "max": 11.3
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 8.8,
+      "p95": 21.5,
+      "max": 21.5
+     },
+     "matching": {
+      "n": 10,
+      "median": 15.3,
+      "p95": 17.7,
+      "max": 17.7
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1479.4,
+      "p95": 1597.0,
+      "max": 1597.0
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1345.4,
+      "p95": 1462.0,
+      "max": 1462.0
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 128.5,
+      "p95": 163.5,
+      "max": 163.5
+     },
+     "total": {
+      "n": 10,
+      "median": 1528.5,
+      "p95": 1647.5,
+      "max": 1647.5
+     }
+    },
+    "parser_process_peak_mb": 72.9,
+    "requirements": 76
+   },
+   "combined, short JD": {
+    "first_of_combination_ms": 1420.7,
+    "warm_ms": {
+     "n": 10,
+     "median": 1427.3,
+     "p95": 1481.2,
+     "max": 1481.2
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 4.3,
+      "p95": 6.0,
+      "max": 6.0
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 12.9,
+      "p95": 15.5,
+      "max": 15.5
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 2.5,
+      "max": 2.5
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 0.8,
+      "max": 0.8
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 0.9,
+      "max": 0.9
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1403.3,
+      "p95": 1458.2,
+      "max": 1458.2
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1288.0,
+      "p95": 1339.6,
+      "max": 1339.6
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 113.2,
+      "p95": 120.8,
+      "max": 120.8
+     },
+     "total": {
+      "n": 10,
+      "median": 1425.1,
+      "p95": 1478.7,
+      "max": 1478.7
+     }
+    },
+    "parser_process_peak_mb": 73.1,
+    "requirements": 5
+   },
+   "combined, long JD": {
+    "first_of_combination_ms": 1454.3,
+    "warm_ms": {
+     "n": 10,
+     "median": 1453.3,
+     "p95": 1479.1,
+     "max": 1479.1
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 3.8,
+      "p95": 5.4,
+      "max": 5.4
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 11.8,
+      "p95": 14.3,
+      "max": 14.3
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 8.7,
+      "p95": 11.8,
+      "max": 11.8
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 7.3,
+      "p95": 10.5,
+      "max": 10.5
+     },
+     "matching": {
+      "n": 10,
+      "median": 13.9,
+      "p95": 17.7,
+      "max": 17.7
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1399.3,
+      "p95": 1428.4,
+      "max": 1428.4
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1285.5,
+      "p95": 1316.0,
+      "max": 1316.0
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 112.8,
+      "p95": 120.2,
+      "max": 120.2
+     },
+     "total": {
+      "n": 10,
+      "median": 1450.1,
+      "p95": 1476.5,
+      "max": 1476.5
+     }
+    },
+    "parser_process_peak_mb": 72.8,
+    "requirements": 76
+   },
+   "combined + advisory, short JD": {
+    "first_of_combination_ms": 1568.8,
+    "warm_ms": {
+     "n": 10,
+     "median": 1704.2,
+     "p95": 1855.1,
+     "max": 1855.1
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 4.8,
+      "p95": 6.7,
+      "max": 6.7
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 14.3,
+      "p95": 24.0,
+      "max": 24.0
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.6,
+      "p95": 1.7,
+      "max": 1.7
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.8,
+      "max": 1.8
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.9,
+      "p95": 2.3,
+      "max": 2.3
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1590.4,
+      "p95": 1743.0,
+      "max": 1743.0
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1450.5,
+      "p95": 1609.3,
+      "max": 1609.3
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 135.1,
+      "p95": 145.4,
+      "max": 145.4
+     },
+     "semantic": {
+      "n": 10,
+      "median": 83.0,
+      "p95": 88.3,
+      "max": 88.3
+     },
+     "total": {
+      "n": 10,
+      "median": 1700.5,
+      "p95": 1851.2,
+      "max": 1851.2
+     }
+    },
+    "parser_process_peak_mb": 73.1,
+    "requirements": 5
+   }
+  },
+  "PDF, large (15 pages)": {
+   "size_kb": 17.8,
+   "compatibility only": {
+    "first_of_combination_ms": 2109.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 2135.1,
+     "p95": 2375.7,
+     "max": 2375.7
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 15.2,
+      "p95": 16.9,
+      "max": 16.9
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 61.2,
+      "p95": 71.9,
+      "max": 71.9
+     },
+     "parsing": {
+      "n": 10,
+      "median": 2061.9,
+      "p95": 2285.3,
+      "max": 2285.3
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1875.0,
+      "p95": 2097.7,
+      "max": 2097.7
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 184.3,
+      "p95": 194.5,
+      "max": 194.5
+     },
+     "total": {
+      "n": 10,
+      "median": 2132.6,
+      "p95": 2373.1,
+      "max": 2373.1
+     }
+    },
+    "parser_process_peak_mb": 74.8,
+    "requirements": null
+   },
+   "job match only, short JD": {
+    "first_of_combination_ms": 2028.0,
+    "warm_ms": {
+     "n": 10,
+     "median": 2080.2,
+     "p95": 2454.6,
+     "max": 2454.6
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 60.3,
+      "p95": 109.6,
+      "max": 109.6
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.1,
+      "p95": 2.2,
+      "max": 2.2
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.0,
+      "max": 1.0
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.5,
+      "p95": 1.8,
+      "max": 1.8
+     },
+     "parsing": {
+      "n": 10,
+      "median": 2002.4,
+      "p95": 2385.9,
+      "max": 2385.9
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1817.1,
+      "p95": 2209.7,
+      "max": 2209.7
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 183.5,
+      "p95": 195.3,
+      "max": 195.3
+     },
+     "total": {
+      "n": 10,
+      "median": 2077.6,
+      "p95": 2450.2,
+      "max": 2450.2
+     }
+    },
+    "parser_process_peak_mb": 74.7,
+    "requirements": 5
+   },
+   "job match only, long JD": {
+    "first_of_combination_ms": 2161.8,
+    "warm_ms": {
+     "n": 10,
+     "median": 2243.2,
+     "p95": 4262.7,
+     "max": 4262.7
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 60.3,
+      "p95": 71.3,
+      "max": 71.3
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 9.8,
+      "p95": 15.1,
+      "max": 15.1
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 9.0,
+      "p95": 13.6,
+      "max": 13.6
+     },
+     "matching": {
+      "n": 10,
+      "median": 50.9,
+      "p95": 70.6,
+      "max": 70.6
+     },
+     "parsing": {
+      "n": 10,
+      "median": 2111.2,
+      "p95": 4103.1,
+      "max": 4103.1
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1940.6,
+      "p95": 3793.0,
+      "max": 3793.0
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 183.3,
+      "p95": 309.6,
+      "max": 309.6
+     },
+     "total": {
+      "n": 10,
+      "median": 2239.5,
+      "p95": 4258.3,
+      "max": 4258.3
+     }
+    },
+    "parser_process_peak_mb": 74.8,
+    "requirements": 76
+   },
+   "combined, short JD": {
+    "first_of_combination_ms": 2149.3,
+    "warm_ms": {
+     "n": 10,
+     "median": 2026.9,
+     "p95": 2157.1,
+     "max": 2157.1
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 14.8,
+      "p95": 16.7,
+      "max": 16.7
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 60.6,
+      "p95": 70.2,
+      "max": 70.2
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.1,
+      "p95": 2.3,
+      "max": 2.3
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 0.8,
+      "max": 0.8
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.4,
+      "p95": 1.6,
+      "max": 1.6
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1949.7,
+      "p95": 2067.9,
+      "max": 2067.9
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1772.6,
+      "p95": 1899.9,
+      "max": 1899.9
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 172.1,
+      "p95": 178.9,
+      "max": 178.9
+     },
+     "total": {
+      "n": 10,
+      "median": 2024.2,
+      "p95": 2154.6,
+      "max": 2154.6
+     }
+    },
+    "parser_process_peak_mb": 74.6,
+    "requirements": 5
+   },
+   "combined, long JD": {
+    "first_of_combination_ms": 2158.1,
+    "warm_ms": {
+     "n": 10,
+     "median": 2169.8,
+     "p95": 2226.9,
+     "max": 2226.9
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 13.5,
+      "p95": 16.3,
+      "max": 16.3
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 56.3,
+      "p95": 64.8,
+      "max": 64.8
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 8.9,
+      "p95": 10.5,
+      "max": 10.5
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 8.0,
+      "p95": 12.0,
+      "max": 12.0
+     },
+     "matching": {
+      "n": 10,
+      "median": 41.5,
+      "p95": 52.5,
+      "max": 52.5
+     },
+     "parsing": {
+      "n": 10,
+      "median": 2040.0,
+      "p95": 2073.8,
+      "max": 2073.8
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1871.2,
+      "p95": 1899.5,
+      "max": 1899.5
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 173.3,
+      "p95": 181.9,
+      "max": 181.9
+     },
+     "total": {
+      "n": 10,
+      "median": 2166.1,
+      "p95": 2223.9,
+      "max": 2223.9
+     }
+    },
+    "parser_process_peak_mb": 74.7,
+    "requirements": 76
+   },
+   "combined + advisory, short JD": {
+    "first_of_combination_ms": 2300.6,
+    "warm_ms": {
+     "n": 10,
+     "median": 2356.2,
+     "p95": 2405.8,
+     "max": 2405.8
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 15.6,
+      "p95": 35.4,
+      "max": 35.4
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 68.8,
+      "p95": 79.5,
+      "max": 79.5
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.6,
+      "p95": 2.0,
+      "max": 2.0
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 2.5,
+      "max": 2.5
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.5,
+      "p95": 4.1,
+      "max": 4.1
+     },
+     "parsing": {
+      "n": 10,
+      "median": 2135.1,
+      "p95": 2179.1,
+      "max": 2179.1
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1947.0,
+      "p95": 1991.5,
+      "max": 1991.5
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 192.2,
+      "p95": 212.3,
+      "max": 212.3
+     },
+     "semantic": {
+      "n": 10,
+      "median": 125.8,
+      "p95": 139.9,
+      "max": 139.9
+     },
+     "total": {
+      "n": 10,
+      "median": 2352.4,
+      "p95": 2401.7,
+      "max": 2401.7
+     }
+    },
+    "parser_process_peak_mb": 74.6,
+    "requirements": 5
+   }
+  },
+  "DOCX, small": {
+   "size_kb": 36.2,
+   "compatibility only": {
+    "first_of_combination_ms": 1208.9,
+    "warm_ms": {
+     "n": 10,
+     "median": 1225.5,
+     "p95": 1247.6,
+     "max": 1247.6
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 2.3,
+      "p95": 3.1,
+      "max": 3.1
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 4.4,
+      "p95": 4.7,
+      "max": 4.7
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1216.9,
+      "p95": 1238.4,
+      "max": 1238.4
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1205.5,
+      "p95": 1228.0,
+      "max": 1228.0
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 10.3,
+      "p95": 12.1,
+      "max": 12.1
+     },
+     "total": {
+      "n": 10,
+      "median": 1223.5,
+      "p95": 1245.6,
+      "max": 1245.6
+     }
+    },
+    "parser_process_peak_mb": 69.3,
+    "requirements": null
+   },
+   "job match only, short JD": {
+    "first_of_combination_ms": 1546.6,
+    "warm_ms": {
+     "n": 10,
+     "median": 1317.0,
+     "p95": 1510.5,
+     "max": 1510.5
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 7.3,
+      "p95": 14.0,
+      "max": 14.0
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.1,
+      "p95": 1.8,
+      "max": 1.8
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.1,
+      "max": 1.1
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 1.4,
+      "max": 1.4
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1300.3,
+      "p95": 1499.7,
+      "max": 1499.7
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1289.7,
+      "p95": 1486.8,
+      "max": 1486.8
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 10.2,
+      "p95": 16.3,
+      "max": 16.3
+     },
+     "total": {
+      "n": 10,
+      "median": 1314.2,
+      "p95": 1507.6,
+      "max": 1507.6
+     }
+    },
+    "parser_process_peak_mb": 69.3,
+    "requirements": 5
+   },
+   "job match only, long JD": {
+    "first_of_combination_ms": 1314.5,
+    "warm_ms": {
+     "n": 10,
+     "median": 1272.4,
+     "p95": 1327.1,
+     "max": 1327.1
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 5.1,
+      "p95": 7.3,
+      "max": 7.3
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 9.3,
+      "p95": 10.1,
+      "max": 10.1
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 7.6,
+      "p95": 10.7,
+      "max": 10.7
+     },
+     "matching": {
+      "n": 10,
+      "median": 10.3,
+      "p95": 62.2,
+      "max": 62.2
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1231.7,
+      "p95": 1292.7,
+      "max": 1292.7
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1220.7,
+      "p95": 1282.3,
+      "max": 1282.3
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 10.1,
+      "p95": 11.1,
+      "max": 11.1
+     },
+     "total": {
+      "n": 10,
+      "median": 1269.9,
+      "p95": 1324.7,
+      "max": 1324.7
+     }
+    },
+    "parser_process_peak_mb": 69.6,
+    "requirements": 76
+   },
+   "combined, short JD": {
+    "first_of_combination_ms": 1215.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 1229.8,
+     "p95": 1238.1,
+     "max": 1238.1
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 2.4,
+      "p95": 3.0,
+      "max": 3.0
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 4.7,
+      "p95": 8.6,
+      "max": 8.6
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.1,
+      "p95": 2.5,
+      "max": 2.5
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 0.9,
+      "max": 0.9
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.7,
+      "max": 1.7
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1214.9,
+      "p95": 1225.2,
+      "max": 1225.2
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1204.5,
+      "p95": 1215.5,
+      "max": 1215.5
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 9.9,
+      "p95": 11.7,
+      "max": 11.7
+     },
+     "total": {
+      "n": 10,
+      "median": 1226.8,
+      "p95": 1235.5,
+      "max": 1235.5
+     }
+    },
+    "parser_process_peak_mb": 69.4,
+    "requirements": 5
+   },
+   "combined, long JD": {
+    "first_of_combination_ms": 1235.9,
+    "warm_ms": {
+     "n": 10,
+     "median": 1247.2,
+     "p95": 1267.0,
+     "max": 1267.0
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 2.8,
+      "p95": 3.0,
+      "max": 3.0
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 4.4,
+      "p95": 6.1,
+      "max": 6.1
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 9.1,
+      "p95": 10.9,
+      "max": 10.9
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 7.7,
+      "p95": 9.4,
+      "max": 9.4
+     },
+     "matching": {
+      "n": 10,
+      "median": 8.9,
+      "p95": 10.8,
+      "max": 10.8
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1211.1,
+      "p95": 1231.0,
+      "max": 1231.0
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1199.8,
+      "p95": 1220.2,
+      "max": 1220.2
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 10.3,
+      "p95": 12.0,
+      "max": 12.0
+     },
+     "total": {
+      "n": 10,
+      "median": 1244.7,
+      "p95": 1264.4,
+      "max": 1264.4
+     }
+    },
+    "parser_process_peak_mb": 69.3,
+    "requirements": 76
+   },
+   "combined + advisory, short JD": {
+    "first_of_combination_ms": 1375.7,
+    "warm_ms": {
+     "n": 10,
+     "median": 1368.8,
+     "p95": 1547.1,
+     "max": 1547.1
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 2.6,
+      "p95": 5.0,
+      "max": 5.0
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 5.4,
+      "p95": 16.2,
+      "max": 16.2
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.3,
+      "p95": 1.5,
+      "max": 1.5
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 0.9,
+      "max": 0.9
+     },
+     "matching": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.0,
+      "max": 1.0
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1297.4,
+      "p95": 1469.5,
+      "max": 1469.5
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1286.7,
+      "p95": 1451.4,
+      "max": 1451.4
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 10.0,
+      "p95": 17.6,
+      "max": 17.6
+     },
+     "semantic": {
+      "n": 10,
+      "median": 55.8,
+      "p95": 57.8,
+      "max": 57.8
+     },
+     "total": {
+      "n": 10,
+      "median": 1366.0,
+      "p95": 1544.3,
+      "max": 1544.3
+     }
+    },
+    "parser_process_peak_mb": 69.1,
+    "requirements": 5
+   }
+  },
+  "DOCX, medium": {
+   "size_kb": 36.2,
+   "compatibility only": {
+    "first_of_combination_ms": 1225.9,
+    "warm_ms": {
+     "n": 10,
+     "median": 1251.0,
+     "p95": 1291.9,
+     "max": 1291.9
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 4.2,
+      "p95": 5.0,
+      "max": 5.0
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 15.6,
+      "p95": 18.0,
+      "max": 18.0
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1229.3,
+      "p95": 1271.5,
+      "max": 1271.5
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1216.5,
+      "p95": 1254.8,
+      "max": 1254.8
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 12.5,
+      "p95": 16.3,
+      "max": 16.3
+     },
+     "total": {
+      "n": 10,
+      "median": 1249.1,
+      "p95": 1290.0,
+      "max": 1290.0
+     }
+    },
+    "parser_process_peak_mb": 69.6,
+    "requirements": null
+   },
+   "job match only, short JD": {
+    "first_of_combination_ms": 1318.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 1284.8,
+     "p95": 1420.9,
+     "max": 1420.9
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 19.2,
+      "p95": 30.5,
+      "max": 30.5
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 1.8,
+      "max": 1.8
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.3,
+      "max": 1.3
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 2.1,
+      "max": 2.1
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1262.9,
+      "p95": 1396.0,
+      "max": 1396.0
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1248.6,
+      "p95": 1384.1,
+      "max": 1384.1
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 11.9,
+      "p95": 19.5,
+      "max": 19.5
+     },
+     "total": {
+      "n": 10,
+      "median": 1282.6,
+      "p95": 1418.8,
+      "max": 1418.8
+     }
+    },
+    "parser_process_peak_mb": 69.5,
+    "requirements": 5
+   },
+   "job match only, long JD": {
+    "first_of_combination_ms": 1349.0,
+    "warm_ms": {
+     "n": 10,
+     "median": 1276.2,
+     "p95": 1321.5,
+     "max": 1321.5
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 15.9,
+      "p95": 18.3,
+      "max": 18.3
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 8.6,
+      "p95": 10.8,
+      "max": 10.8
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 7.1,
+      "p95": 9.8,
+      "max": 9.8
+     },
+     "matching": {
+      "n": 10,
+      "median": 16.0,
+      "p95": 20.4,
+      "max": 20.4
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1226.2,
+      "p95": 1271.6,
+      "max": 1271.6
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1213.9,
+      "p95": 1258.7,
+      "max": 1258.7
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 12.3,
+      "p95": 13.2,
+      "max": 13.2
+     },
+     "total": {
+      "n": 10,
+      "median": 1273.4,
+      "p95": 1319.1,
+      "max": 1319.1
+     }
+    },
+    "parser_process_peak_mb": 69.6,
+    "requirements": 76
+   },
+   "combined, short JD": {
+    "first_of_combination_ms": 1241.6,
+    "warm_ms": {
+     "n": 10,
+     "median": 1251.4,
+     "p95": 1258.8,
+     "max": 1258.8
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 4.6,
+      "p95": 5.6,
+      "max": 5.6
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 16.7,
+      "p95": 19.3,
+      "max": 19.3
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 1.4,
+      "max": 1.4
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 0.8,
+      "max": 0.8
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.0,
+      "p95": 1.2,
+      "max": 1.2
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1225.1,
+      "p95": 1229.9,
+      "max": 1229.9
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1212.1,
+      "p95": 1217.0,
+      "max": 1217.0
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 12.2,
+      "p95": 13.7,
+      "max": 13.7
+     },
+     "total": {
+      "n": 10,
+      "median": 1248.6,
+      "p95": 1256.6,
+      "max": 1256.6
+     }
+    },
+    "parser_process_peak_mb": 69.5,
+    "requirements": 5
+   },
+   "combined, long JD": {
+    "first_of_combination_ms": 1275.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 1275.8,
+     "p95": 1419.5,
+     "max": 1419.5
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 4.3,
+      "p95": 5.3,
+      "max": 5.3
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 15.7,
+      "p95": 18.5,
+      "max": 18.5
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 8.6,
+      "p95": 11.4,
+      "max": 11.4
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 7.9,
+      "p95": 9.0,
+      "max": 9.0
+     },
+     "matching": {
+      "n": 10,
+      "median": 16.4,
+      "p95": 21.6,
+      "max": 21.6
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1220.8,
+      "p95": 1359.5,
+      "max": 1359.5
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1208.5,
+      "p95": 1347.1,
+      "max": 1347.1
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 12.7,
+      "p95": 16.1,
+      "max": 16.1
+     },
+     "total": {
+      "n": 10,
+      "median": 1273.2,
+      "p95": 1416.7,
+      "max": 1416.7
+     }
+    },
+    "parser_process_peak_mb": 69.4,
+    "requirements": 76
+   },
+   "combined + advisory, short JD": {
+    "first_of_combination_ms": 1428.3,
+    "warm_ms": {
+     "n": 10,
+     "median": 1459.9,
+     "p95": 1806.5,
+     "max": 1806.5
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 5.6,
+      "p95": 12.1,
+      "max": 12.1
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 19.5,
+      "p95": 28.4,
+      "max": 28.4
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.4,
+      "p95": 1.9,
+      "max": 1.9
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 1.1,
+      "p95": 1.9,
+      "max": 1.9
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.6,
+      "p95": 2.7,
+      "max": 2.7
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1361.7,
+      "p95": 1697.2,
+      "max": 1697.2
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1349.4,
+      "p95": 1675.3,
+      "max": 1675.3
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 11.7,
+      "p95": 21.5,
+      "max": 21.5
+     },
+     "semantic": {
+      "n": 10,
+      "median": 66.6,
+      "p95": 73.1,
+      "max": 73.1
+     },
+     "total": {
+      "n": 10,
+      "median": 1456.6,
+      "p95": 1803.3,
+      "max": 1803.3
+     }
+    },
+    "parser_process_peak_mb": 69.5,
+    "requirements": 5
+   }
+  },
+  "DOCX, large": {
+   "size_kb": 36.4,
+   "compatibility only": {
+    "first_of_combination_ms": 1389.9,
+    "warm_ms": {
+     "n": 10,
+     "median": 1393.7,
+     "p95": 1518.6,
+     "max": 1518.6
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 21.4,
+      "p95": 26.3,
+      "max": 26.3
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 99.7,
+      "p95": 116.3,
+      "max": 116.3
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1268.8,
+      "p95": 1374.2,
+      "max": 1374.2
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1239.2,
+      "p95": 1340.4,
+      "max": 1340.4
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 29.8,
+      "p95": 33.2,
+      "max": 33.2
+     },
+     "total": {
+      "n": 10,
+      "median": 1391.1,
+      "p95": 1515.7,
+      "max": 1515.7
+     }
+    },
+    "parser_process_peak_mb": 71.7,
+    "requirements": null
+   },
+   "job match only, short JD": {
+    "first_of_combination_ms": 1386.0,
+    "warm_ms": {
+     "n": 10,
+     "median": 1481.8,
+     "p95": 1696.0,
+     "max": 1696.0
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 124.9,
+      "p95": 183.3,
+      "max": 183.3
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.1,
+      "p95": 2.5,
+      "max": 2.5
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 1.6,
+      "max": 1.6
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.9,
+      "p95": 3.1,
+      "max": 3.1
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1343.1,
+      "p95": 1560.9,
+      "max": 1560.9
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1313.6,
+      "p95": 1516.2,
+      "max": 1516.2
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 29.4,
+      "p95": 44.1,
+      "max": 44.1
+     },
+     "total": {
+      "n": 10,
+      "median": 1478.2,
+      "p95": 1693.5,
+      "max": 1693.5
+     }
+    },
+    "parser_process_peak_mb": 71.8,
+    "requirements": 5
+   },
+   "job match only, long JD": {
+    "first_of_combination_ms": 1444.3,
+    "warm_ms": {
+     "n": 10,
+     "median": 1464.2,
+     "p95": 1520.8,
+     "max": 1520.8
+    },
+    "stages_ms": {
+     "cv_extraction": {
+      "n": 10,
+      "median": 104.3,
+      "p95": 158.1,
+      "max": 158.1
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 9.1,
+      "p95": 10.0,
+      "max": 10.0
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 7.8,
+      "p95": 11.9,
+      "max": 11.9
+     },
+     "matching": {
+      "n": 10,
+      "median": 70.6,
+      "p95": 82.4,
+      "max": 82.4
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1265.1,
+      "p95": 1285.6,
+      "max": 1285.6
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1234.2,
+      "p95": 1255.5,
+      "max": 1255.5
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 29.2,
+      "p95": 30.9,
+      "max": 30.9
+     },
+     "total": {
+      "n": 10,
+      "median": 1461.4,
+      "p95": 1517.9,
+      "max": 1517.9
+     }
+    },
+    "parser_process_peak_mb": 71.7,
+    "requirements": 76
+   },
+   "combined, short JD": {
+    "first_of_combination_ms": 1380.6,
+    "warm_ms": {
+     "n": 10,
+     "median": 1393.2,
+     "p95": 1457.0,
+     "max": 1457.0
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 20.5,
+      "p95": 25.6,
+      "max": 25.6
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 105.8,
+      "p95": 156.7,
+      "max": 156.7
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.1,
+      "p95": 1.3,
+      "max": 1.3
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.7,
+      "p95": 1.6,
+      "max": 1.6
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.7,
+      "p95": 2.1,
+      "max": 2.1
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1259.2,
+      "p95": 1273.6,
+      "max": 1273.6
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1229.6,
+      "p95": 1243.8,
+      "max": 1243.8
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 29.0,
+      "p95": 30.6,
+      "max": 30.6
+     },
+     "total": {
+      "n": 10,
+      "median": 1389.8,
+      "p95": 1454.6,
+      "max": 1454.6
+     }
+    },
+    "parser_process_peak_mb": 71.6,
+    "requirements": 5
+   },
+   "combined, long JD": {
+    "first_of_combination_ms": 1514.6,
+    "warm_ms": {
+     "n": 10,
+     "median": 1482.2,
+     "p95": 1516.1,
+     "max": 1516.1
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 20.0,
+      "p95": 21.0,
+      "max": 21.0
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 103.5,
+      "p95": 158.7,
+      "max": 158.7
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 8.6,
+      "p95": 10.5,
+      "max": 10.5
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 9.1,
+      "p95": 10.9,
+      "max": 10.9
+     },
+     "matching": {
+      "n": 10,
+      "median": 63.5,
+      "p95": 85.9,
+      "max": 85.9
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1261.5,
+      "p95": 1289.2,
+      "max": 1289.2
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1232.3,
+      "p95": 1260.9,
+      "max": 1260.9
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 28.0,
+      "p95": 29.7,
+      "max": 29.7
+     },
+     "total": {
+      "n": 10,
+      "median": 1479.3,
+      "p95": 1513.1,
+      "max": 1513.1
+     }
+    },
+    "parser_process_peak_mb": 72.0,
+    "requirements": 76
+   },
+   "combined + advisory, short JD": {
+    "first_of_combination_ms": 1676.6,
+    "warm_ms": {
+     "n": 10,
+     "median": 1687.5,
+     "p95": 1878.2,
+     "max": 1878.2
+    },
+    "stages_ms": {
+     "compatibility": {
+      "n": 10,
+      "median": 23.7,
+      "p95": 30.2,
+      "max": 30.2
+     },
+     "cv_extraction": {
+      "n": 10,
+      "median": 119.6,
+      "p95": 135.5,
+      "max": 135.5
+     },
+     "jd_extraction": {
+      "n": 10,
+      "median": 1.6,
+      "p95": 1.9,
+      "max": 1.9
+     },
+     "job_match_score": {
+      "n": 10,
+      "median": 0.8,
+      "p95": 0.9,
+      "max": 0.9
+     },
+     "matching": {
+      "n": 10,
+      "median": 1.8,
+      "p95": 2.0,
+      "max": 2.0
+     },
+     "parsing": {
+      "n": 10,
+      "median": 1316.2,
+      "p95": 1387.1,
+      "max": 1387.1
+     },
+     "parsing.parsing": {
+      "n": 10,
+      "median": 1288.1,
+      "p95": 1357.3,
+      "max": 1357.3
+     },
+     "parsing.probe": {
+      "n": 10,
+      "median": 27.7,
+      "p95": 38.5,
+      "max": 38.5
+     },
+     "semantic": {
+      "n": 10,
+      "median": 193.2,
+      "p95": 446.2,
+      "max": 446.2
+     },
+     "total": {
+      "n": 10,
+      "median": 1682.9,
+      "p95": 1874.6,
+      "max": 1874.6
+     }
+    },
+    "parser_process_peak_mb": 71.7,
+    "requirements": 5
+   }
+  }
+ },
+ "concurrency": {
+  "1": {
+   "rounds": 3,
+   "wall_ms": {
+    "n": 3,
+    "median": 1575.3,
+    "p95": 1587.4,
+    "max": 1587.4
+   },
+   "request_ms": {
+    "n": 3,
+    "median": 1574.9,
+    "p95": 1587.0,
+    "max": 1587.0
+   },
+   "identical_scores": true
+  },
+  "2": {
+   "rounds": 3,
+   "wall_ms": {
+    "n": 3,
+    "median": 1950.9,
+    "p95": 2032.1,
+    "max": 2032.1
+   },
+   "request_ms": {
+    "n": 6,
+    "median": 1940.2,
+    "p95": 2031.6,
+    "max": 2031.6
+   },
+   "identical_scores": true
+  },
+  "4": {
+   "rounds": 3,
+   "wall_ms": {
+    "n": 3,
+    "median": 3860.1,
+    "p95": 3999.7,
+    "max": 3999.7
+   },
+   "request_ms": {
+    "n": 12,
+    "median": 2874.6,
+    "p95": 3992.9,
+    "max": 3992.9
+   },
+   "identical_scores": true
+  },
+  "8": {
+   "rounds": 3,
+   "wall_ms": {
+    "n": 3,
+    "median": 7189.7,
+    "p95": 7924.7,
+    "max": 7924.7
+   },
+   "request_ms": {
+    "n": 24,
+    "median": 4430.4,
+    "p95": 7833.8,
+    "max": 7898.2
+   },
+   "identical_scores": true
+  }
+ }
+}

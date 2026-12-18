@@ -1,0 +1,185 @@
+{
+  "doc_id": "val2-007-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-007-v2.pdf",
+  "sha256": "8300863f3545e7861610a9b2eb67656c599c1e3cc41656fa0b07f69285b2c58c",
+  "format": "pdf",
+  "template": "rl_multipage_sidebar",
+  "split": "validation",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "val2-007",
+  "candidate_id": "chef03",
+  "domain": "hospitality",
+  "categories": [
+    "clean",
+    "header_footer",
+    "multi_column",
+    "multi_page",
+    "out_of_order",
+    "pdf",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Samir Whitlock",
+    "Sous Chef",
+    "samir.whitlock@example.com  •  +44 20 7946 0490  •  Edinburgh, UK",
+    "linkedin.com/in/samir-whitlock-example",
+    "samir-whitlock.example.com",
+    "SKILLS",
+    "Butchery, Allergen management, Menu costing, Pastry, Sous-vide, Team leadership, HACCP",
+    "CERTIFICATIONS",
+    "• Level 3 Food Safety",
+    "• Allergen Awareness Certificate",
+    "• First Aid at Work",
+    "LANGUAGES",
+    "Italian (B2), Japanese (N3)",
+    "SUMMARY",
+    "Classically trained chef focused on seasonal menus, kitchen efficiency and food safety.",
+    "EXPERIENCE",
+    "Sous Chef",
+    "Maison Verbena • Edinburgh, UK",
+    "Jul 2021 – Present",
+    "• Cut food costs from 34% to 28% through menu engineering and supplier reviews.",
+    "• Designed a seasonal tasting menu featuring crème brûlée and jus de veau.",
+    "• Ran a 14-cover chef's table and a 120-cover dining room on weekends.",
+    "Head Chef",
+    "The Copper Kettle Bistro • Toronto, ON",
+    "Jun 2019 – Oct 2021",
+    "• Introduced sous-vide and fermentation programmes for the brunch menu.",
+    "• Trained 8 commis chefs in knife skills, HACCP and allergen control.",
+    "Page 1 of 2",
+    "Samir Whitlock – Curriculum Vitae",
+    "EDUCATION",
+    "Diplôme de Cuisine",
+    "2016 – 2019",
+    "École Hôtelière de Valcourt",
+    "NVQ Level 3 Professional Cookery",
+    "2013 – 2016",
+    "Westbridge Catering College",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Samir Whitlock"
+    },
+    {
+      "type": "email",
+      "value": "samir.whitlock@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0490"
+    },
+    {
+      "type": "skill",
+      "value": "Butchery"
+    },
+    {
+      "type": "skill",
+      "value": "Allergen management"
+    },
+    {
+      "type": "skill",
+      "value": "Menu costing"
+    },
+    {
+      "type": "skill",
+      "value": "Pastry"
+    },
+    {
+      "type": "skill",
+      "value": "Sous-vide"
+    },
+    {
+      "type": "skill",
+      "value": "Team leadership"
+    },
+    {
+      "type": "skill",
+      "value": "HACCP"
+    },
+    {
+      "type": "certification",
+      "value": "Level 3 Food Safety"
+    },
+    {
+      "type": "certification",
+      "value": "Allergen Awareness Certificate"
+    },
+    {
+      "type": "certification",
+      "value": "First Aid at Work"
+    },
+    {
+      "type": "job_title",
+      "value": "Sous Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "Maison Verbena"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Head Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "The Copper Kettle Bistro"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2019 – Oct 2021"
+    },
+    {
+      "type": "degree",
+      "value": "Diplôme de Cuisine"
+    },
+    {
+      "type": "institution",
+      "value": "École Hôtelière de Valcourt"
+    },
+    {
+      "type": "degree",
+      "value": "NVQ Level 3 Professional Cookery"
+    },
+    {
+      "type": "institution",
+      "value": "Westbridge Catering College"
+    }
+  ],
+  "technical_terms": [
+    "HACCP",
+    "sous-vide",
+    "crème brûlée"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/samir-whitlock-example",
+    "https://samir-whitlock.example.com"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

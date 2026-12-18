@@ -1,0 +1,361 @@
+{
+ "doc_id": "cv-test-003",
+ "kind": "cv",
+ "split": "test",
+ "domain": "security",
+ "level": "senior",
+ "difficult_cases": [
+  "career_gap",
+  "out_of_taxonomy_skill",
+  "overlapping_jobs"
+ ],
+ "layout": "grouped",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "Relevant Experience"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "certifications",
+   "heading": "Credentials"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  }
+ ],
+ "contact": {
+  "name": "Elena Lindqvist",
+  "emails": [
+   "elena.lindqvist3@example.com"
+  ],
+  "phones": [
+   "+94 76 620 8529"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:kibana",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Kibana"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "skill_id": "skill:azure",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Azure"
+   ]
+  },
+  {
+   "skill_id": "skill:bash",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Bash",
+    "shell scripting"
+   ]
+  },
+  {
+   "skill_id": "skill:cybersecurity",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "cert",
+    "cybersecurity"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:linux",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Linux"
+   ]
+  },
+  {
+   "skill_id": "skill:oauth",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "OAuth"
+   ]
+  },
+  {
+   "skill_id": "skill:python",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Python",
+    "Python 3"
+   ]
+  },
+  {
+   "skill_id": "skill:risk_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "risk management"
+   ]
+  },
+  {
+   "skill_id": "skill:tcp_ip",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "TCP/IP"
+   ]
+  },
+  {
+   "skill_id": "skill:windows_server",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Windows Server"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:python",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:bash",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:bash",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:aws",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:linux",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:linux",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:risk_management",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:windows_server",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:windows_server",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:python",
+   "job_index": 3
+  },
+  {
+   "skill_id": "skill:bash",
+   "job_index": 3
+  },
+  {
+   "skill_id": "skill:bash",
+   "job_index": 3
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior Security Analyst",
+   "employer": "Sentinel Secure Systems",
+   "start": {
+    "year": 2023,
+    "month": 5
+   },
+   "end": {
+    "year": 2026,
+    "month": 1
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Security Analyst",
+   "employer": "Harbourgate Bank PLC",
+   "start": {
+    "year": 2020,
+    "month": 11
+   },
+   "end": {
+    "year": 2023,
+    "month": 4
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Security Analyst",
+   "employer": "Bastion Cyber Ltd",
+   "start": {
+    "year": 2019,
+    "month": 6
+   },
+   "end": {
+    "year": 2020,
+    "month": 10
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Part-time Security Analyst",
+   "employer": "Bastion Cyber Ltd",
+   "start": {
+    "year": 2020,
+    "month": 11
+   },
+   "end": {
+    "year": 2021,
+    "month": 11
+   },
+   "is_current": false,
+   "employment_type": "part_time"
+  }
+ ],
+ "total_months": 80,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Cyber Security",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Southern Institute of Management",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "CompTIA Security+",
+   "issuer": "CompTIA",
+   "status": "completed"
+  },
+  {
+   "name": "Certified Information Systems Security Professional (CISSP)",
+   "issuer": "ISC2",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 250.0,
+   "type": "count"
+  },
+  {
+   "value": 3.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Hindi",
+   "level_text": "B2"
+  },
+  {
+   "language": "German",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

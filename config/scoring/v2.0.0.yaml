@@ -1,0 +1,143 @@
+# ATS Engine scoring policy v2.0.0 (Phase 7.1)
+#
+# IMMUTABLE once released: change values only by adding a new version file.
+#
+# Every weight, importance and threshold here is an UNCALIBRATED engineering assumption. None was
+# fitted to data or reviewed by a person. v1.0.0 (Phase 1) is kept and is still what the API loads.
+# It cannot be used for these scores: its rule ids do not exist any more and it gives every partial
+# match half of the credit.
+#
+# Meaning of all values: docs/SCORING_CONFIGURATION.md
+
+config_version: "2.0.0"
+algorithm_version: "2.0.0"
+released: 2026-12-17
+description: >-
+  Shared mathematical policy of two independent scores: ATS compatibility (never needs a job
+  description) and job match (always needs one). There is no combined score.
+
+calibration:
+  status: uncalibrated
+  evaluation_dataset_version: null
+  human_reviewed: false
+  intended_use: Experimental CV self-assessment and improvement.
+  limitations:
+    - Weights and thresholds are engineering assumptions and were not fitted to any data.
+    - No finding or match behind a score has been reviewed by a person.
+    - Errors of parsing, extraction, matching and document analysis are not part of the bounds.
+    - The score is not a probability of an interview, of being hired or of passing a commercial ATS.
+
+shared:
+  # Unknown, not evaluated and unsupported criteria: no credit, no deduction, lower coverage.
+  unresolved_criteria: lower_coverage
+  # Criteria that do not apply leave the denominator. The other weights keep their proportions.
+  not_applicable_criteria: exclude_from_denominator
+  bounds: conditional_on_known_criteria
+  display_decimals: 1             # only for display; calculations are never rounded
+
+compatibility:
+  categories:
+    text_accessibility:
+      weight: 0.30
+      rationale: Without readable text nothing else can be processed.
+    layout_reading_order:
+      weight: 0.25
+      rationale: Mixed or cut text changes what the document says.
+    document_integrity:
+      weight: 0.20
+      rationale: Damaged, wrongly coded or doubled text reaches the reader in another form.
+    section_structure:
+      weight: 0.15
+      rationale: Headings help to place information; the text stays readable without them.
+    information_accessibility:
+      weight: 0.10
+      rationale: Contact details and dates are few fields, and a person can still find them.
+  # Below this share of evaluated weight there is no number. Not calibrated.
+  minimum_coverage: 0.5
+  # Warnings, portability risks and possible consequences of another issue. No policy for them has
+  # been validated, so `exclude` is the only value that this version accepts.
+  needs_policy_findings: exclude
+  # Every rule of compatibility configuration 1.1.0 has one category.
+  rule_categories:
+    text_accessibility: [FILE-005, TEXT-001, TEXT-002, TEXT-003, OCR-001, GRA-001, GRA-002, GRA-003, INT-003]
+    layout_reading_order: [LYT-001, LYT-002, LYT-003, ORD-001, ORD-002, ORD-003, TAB-001, TAB-002]
+    document_integrity: [FILE-001, FILE-002, FILE-003, FILE-004, FILE-006, FILE-007, GRA-004,
+                         TYP-001, TYP-002, TYP-003, TYP-004, TYP-005, TYP-006,
+                         HID-001, HID-002, HID-003, HID-004, INT-001, INT-002]
+    section_structure: [STR-001, STR-002, STR-003, STR-004]
+    information_accessibility: [HDR-001, HDR-002, CON-001, CON-002, DAT-001, DAT-002, DAT-003, DAT-004]
+  # A problem counts in the category of its cause, whichever rules found it.
+  root_cause_categories:
+    text_accessibility: [copy_restricted, no_text, scanned_pages, text_as_outlines, text_boxes,
+                         text_in_graphics, text_in_notes]
+    layout_reading_order: [page_edge, overlapping_text, column_order, stored_order, table_text, nested_tables]
+    document_integrity: [file_type, file_damaged, password_protected, engine_limit, active_content,
+                         page_failed, unmapped_text, wrong_encoding, letter_spacing, missing_spaces,
+                         special_characters, broken_words, hidden_text, low_contrast, duplicate_text,
+                         repeated_content]
+    section_structure: [section_headings]
+    information_accessibility: [content_in_header, contact_details, contact_links, date_format, date_order,
+                                detached_dates]
+
+job_match:
+  # Not universal: another industry may need another profile. Nothing selects one automatically.
+  categories:
+    skills:
+      weight: 0.40
+      rationale: Skills are the most frequent and most specific requirements.
+    experience:
+      weight: 0.30
+      rationale: Stated experience is the second most frequent kind of requirement.
+    education:
+      weight: 0.10
+      rationale: Often replaceable by experience; extraction is less certain.
+    certifications:
+      weight: 0.10
+      rationale: Rarely required; self-reported and never verified.
+    other_requirements:
+      weight: 0.10
+      rationale: Soft skills, languages and duties are hard to show in a CV.
+  minimum_coverage: 0.5
+  requirement_categories:
+    technical_skill: skills
+    domain_knowledge: skills
+    work_experience: experience
+    education: education
+    certification: certifications
+    soft_skill: other_requirements
+    language: other_requirements
+    responsibility: other_requirements
+    other: other_requirements
+  # "Python" and "3 years of Python" are one identity, so that they cannot both be counted unnoticed.
+  skill_specific_experience: same_identity_as_skill
+  # Relative weight of a criterion inside its category.
+  priority_importance:
+    required: 1.0
+    preferred: 0.5
+    optional: 0.0                 # shown, but costs and earns nothing
+    not_required: 0.0             # never a criterion
+    unspecified: 0.5              # the job description does not say: never treated as required
+    ambiguous: 0.5
+  # full: credit 1 | none: credit 0 | measured: only from validated quantities (step 7.3)
+  # none_if_analysed: 0 if the CV was read completely, otherwise unresolved
+  # unresolved: no credit, no deduction | excluded: leaves the denominator
+  status_credit:
+    confirmed: full
+    partial: measured
+    related: none
+    not_evidenced: none_if_analysed
+    contradiction: none
+    insufficient_information: unresolved
+    ambiguous: unresolved
+    not_applicable: excluded
+  logical_groups:
+    weighting: outermost_group_once    # members and nested groups get no weight of their own
+    satisfaction: matching_status      # the group decision of the matching engine is final
+    progress: reported_separately      # never turns into satisfaction
+    conditional: unresolved            # this engine cannot tell whether a condition holds
+  mandatory_gaps: reported_separately  # no cap, no gate, no rejection
+
+# Characteristics that must never influence any score.
+excluded_attributes: [age, date_of_birth, gender, sex, marital_status, family_status, pregnancy,
+                      nationality, ethnicity, race, religion, political_opinion, sexual_orientation,
+                      disability, health, photo, name, address, union_membership]

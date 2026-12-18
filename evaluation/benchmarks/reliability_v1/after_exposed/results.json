@@ -1,0 +1,1135 @@
+{
+ "label": "exposed regression",
+ "denial_checks": {
+  "before": {
+   "correct": 25,
+   "n": 43,
+   "rate": 0.5814
+  },
+  "after": {
+   "correct": 43,
+   "n": 43,
+   "rate": 1.0
+  }
+ },
+ "pairs_confirmed": {
+  "before": {
+   "positive": 1,
+   "related": 1,
+   "negation": 6,
+   "numerical": 1,
+   "unrelated": 2
+  },
+  "after": {
+   "positive": 1,
+   "related": 1,
+   "numerical": 1,
+   "unrelated": 2
+  }
+ },
+ "checks": [
+  {
+   "text": "No hands-on knowledge of Python.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "I have never deployed applications using AWS.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Familiar with Docker but no production experience.",
+   "expected": [
+    "partial"
+   ],
+   "before": "partial",
+   "after": "partial",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Learning Angular but haven't used it commercially.",
+   "expected": [
+    "partial"
+   ],
+   "before": "not_evidenced",
+   "after": "partial",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "No longer working with PHP.",
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Not only Python but also Java.",
+   "expected": [
+    "confirmed"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Not only Python but also Java.",
+   "expected": [
+    "confirmed"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Developed Python applications without using Django.",
+   "expected": [
+    "confirmed"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Developed Python applications without using Django.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Worked alongside developers who used Kubernetes.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Python and SQL but no Docker.",
+   "expected": [
+    "confirmed"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Python and SQL but no Docker.",
+   "expected": [
+    "confirmed"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Python and SQL but no Docker.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "I have no practical experience of working\nwith Terraform.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "I have yet to use Ansible.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Kafka is something I have not touched.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "I lack experience with Tableau.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Unfamiliar with Salesforce.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "I can't use AutoCAD.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Neither SAP nor QuickBooks was part of my job.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Neither SAP nor QuickBooks was part of my job.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "No experience with Jenkins, Ansible or Terraform.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "No experience with Jenkins, Ansible or Terraform.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "No experience with Jenkins, Ansible or Terraform.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "My experience does not include Redis.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Not experienced in Selenium.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "The data team maintained the MongoDB cluster; I was not involved.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "confirmed",
+   "after": "not_evidenced",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Enrolled on a beginner's course in Rust.",
+   "expected": [
+    "partial"
+   ],
+   "before": "confirmed",
+   "after": "partial",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Used Scala until 2019, not since.",
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Have not used MySQL since 2020.",
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "before": "not_evidenced",
+   "after": "confirmed",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "No stranger to Linux.",
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Never missed a release while running Kubernetes.",
+   "expected": [
+    "confirmed"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Moved to Git without losing any history.",
+   "expected": [
+    "confirmed"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "There is no Excel formula I cannot explain.",
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "No prior professional experience is required.",
+   "expected": [
+    "not_applicable"
+   ],
+   "before": "not_applicable",
+   "after": "not_applicable",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Knowledge of React is not mandatory.",
+   "expected": [
+    "not_applicable",
+    "priority preferred",
+    "priority optional"
+   ],
+   "before": "not_evidenced",
+   "after": "not_applicable",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "You do not need to know Docker.",
+   "expected": [
+    "not_applicable",
+    "priority preferred",
+    "priority optional"
+   ],
+   "before": "not_evidenced",
+   "after": "not_applicable",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Python is a plus but not essential.",
+   "expected": [
+    "not_applicable",
+    "priority preferred",
+    "priority optional"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "Must not be afraid of Linux.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "You will not succeed without strong SQL.",
+   "expected": [
+    "not_evidenced"
+   ],
+   "before": "not_evidenced",
+   "after": "not_evidenced",
+   "ok_before": true,
+   "ok_after": true
+  },
+  {
+   "text": "At least 2 and up to 5 years of experience.",
+   "expected": [
+    "years (2, 5)"
+   ],
+   "before": "years (None, 5.0)",
+   "after": "years (2.0, 5.0)",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "No more than 3 years of experience.",
+   "expected": [
+    "confirmed",
+    "not_applicable"
+   ],
+   "before": "not_evidenced",
+   "after": "not_applicable",
+   "ok_before": false,
+   "ok_after": true
+  },
+  {
+   "text": "Experience with Docker.",
+   "expected": [
+    "confirmed",
+    "partial"
+   ],
+   "before": "confirmed",
+   "after": "confirmed",
+   "ok_before": true,
+   "ok_after": true
+  }
+ ],
+ "pairs": [
+  {
+   "category": "positive",
+   "requirement": "REST API development",
+   "evidence": "Developed RESTful backend services.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Database management",
+   "evidence": "Designed PostgreSQL database schemas.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Team leadership",
+   "evidence": "Led a team of five developers.",
+   "before": "confirmed",
+   "after": "confirmed"
+  },
+  {
+   "category": "positive",
+   "requirement": "Containerization",
+   "evidence": "Deployed applications using Docker.",
+   "before": "nothing_extracted",
+   "after": "nothing_extracted"
+  },
+  {
+   "category": "positive",
+   "requirement": "Cloud infrastructure",
+   "evidence": "Configured virtual servers on AWS.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Financial reporting",
+   "evidence": "Prepared monthly financial statements.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Customer service",
+   "evidence": "Resolved customer complaints.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Project management",
+   "evidence": "Coordinated project timelines and deliverables.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Automated testing",
+   "evidence": "Wrote unit and integration tests that run on every commit.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Continuous integration",
+   "evidence": "Set up Jenkins pipelines to build and release each merge.",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "positive",
+   "requirement": "Data visualisation",
+   "evidence": "Built Tableau dashboards for the sales directors.",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "positive",
+   "requirement": "Machine learning",
+   "evidence": "Trained gradient boosting models to predict customer churn.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Patient care",
+   "evidence": "Monitored vital signs and gave medication on a 30-bed ward.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Infection control",
+   "evidence": "Enforced hand hygiene and sterile procedures in theatre.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Curriculum development",
+   "evidence": "Wrote the lesson plans for the new Year 9 science course.",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "positive",
+   "requirement": "Classroom management",
+   "evidence": "Kept a class of 32 pupils focused and calm.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Talent acquisition",
+   "evidence": "Sourced, interviewed and hired 40 engineers.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Employee onboarding",
+   "evidence": "Ran the first-week programme for new starters.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Inventory control",
+   "evidence": "Cut stock discrepancies by counting bins every week.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Fleet management",
+   "evidence": "Scheduled servicing and routes for 60 delivery vans.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Search engine optimisation",
+   "evidence": "Raised organic Google traffic by rewriting page titles and links.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "New business development",
+   "evidence": "Won 15 first-time corporate accounts through cold calls.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Accounts payable",
+   "evidence": "Processed supplier invoices and paid vendors on time.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "positive",
+   "requirement": "Regulatory compliance",
+   "evidence": "Made sure the bank followed anti-money-laundering rules.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Process improvement",
+   "evidence": "Removed wasted steps and shortened the assembly cycle by 20%.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Site safety",
+   "evidence": "Held daily toolbox talks and checked scaffolding before each shift.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Contract drafting",
+   "evidence": "Wrote supplier and employment agreements.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "positive",
+   "requirement": "Food hygiene",
+   "evidence": "Kept the kitchen at a five-star environmental health rating.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "React",
+   "evidence": "Angular",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "Java",
+   "evidence": "JavaScript",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "AWS",
+   "evidence": "Azure",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "related",
+   "requirement": "Docker",
+   "evidence": "Kubernetes",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "related",
+   "requirement": "PostgreSQL",
+   "evidence": "MySQL",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "related",
+   "requirement": "Django",
+   "evidence": "FastAPI",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "Git",
+   "evidence": "GitHub",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "related",
+   "requirement": "C++",
+   "evidence": "C#",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "Experience with React",
+   "evidence": "Built customer portals in Angular.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "Experience with Java",
+   "evidence": "Wrote browser widgets in JavaScript.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "Experience with AWS",
+   "evidence": "Ran production workloads on Microsoft Azure.",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "related",
+   "requirement": "Experience with Tableau",
+   "evidence": "Published weekly reports in Power BI.",
+   "before": "related",
+   "after": "related"
+  },
+  {
+   "category": "related",
+   "requirement": "Experience with Salesforce",
+   "evidence": "Kept the sales pipeline up to date in HubSpot.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "Experience with SAP",
+   "evidence": "Posted journals in Oracle Financials.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "External audit",
+   "evidence": "Carried out internal audits of branch offices.",
+   "before": "confirmed",
+   "after": "confirmed"
+  },
+  {
+   "category": "related",
+   "requirement": "Registered nurse",
+   "evidence": "Worked as a healthcare assistant on a surgical ward.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "related",
+   "requirement": "Primary school teaching",
+   "evidence": "Lectured first-year university students.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "related",
+   "requirement": "Fluent in Spanish",
+   "evidence": "Fluent in Portuguese.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "related",
+   "requirement": "Electrical installation",
+   "evidence": "Installed plumbing and heating systems.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "related",
+   "requirement": "Employment law",
+   "evidence": "Advised clients on criminal law.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Python experience",
+   "evidence": "No practical knowledge of Python yet.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "AWS experience",
+   "evidence": "Never worked with AWS.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Kubernetes experience",
+   "evidence": "Currently learning Kubernetes.",
+   "before": "partial",
+   "after": "partial"
+  },
+  {
+   "category": "negation",
+   "requirement": "REST API development",
+   "evidence": "No experience developing REST APIs.",
+   "before": "confirmed",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Angular development",
+   "evidence": "Developed applications without using Angular.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "negation",
+   "requirement": "Leadership experience",
+   "evidence": "Never managed a team.",
+   "before": "confirmed",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Experience with Docker",
+   "evidence": "I have yet to use Docker in any job.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Experience with Terraform",
+   "evidence": "Terraform is something I have not touched.",
+   "before": "confirmed",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Experience with Tableau",
+   "evidence": "My team built Tableau reports; I did not.",
+   "before": "confirmed",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Experience with SAP",
+   "evidence": "SAP was used by head office only, not by me.",
+   "before": "confirmed",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Payroll processing",
+   "evidence": "Payroll was outsourced, so I was never involved.",
+   "before": "confirmed",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Intensive care experience",
+   "evidence": "I have not yet worked in intensive care.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "negation",
+   "requirement": "Teaching experience",
+   "evidence": "I lack teaching experience.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "negation",
+   "requirement": "Conducting interviews",
+   "evidence": "Arranged interviews but did not conduct any.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "negation",
+   "requirement": "Forklift licence",
+   "evidence": "I do not hold a forklift licence.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Fluent in German",
+   "evidence": "I do not speak German.",
+   "before": "partial",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Managing key accounts",
+   "evidence": "Supported key accounts without managing any.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "negation",
+   "requirement": "Budget management",
+   "evidence": "Had no control over the campaign budget.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "negation",
+   "requirement": "Litigation experience",
+   "evidence": "My practice has excluded litigation.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "negation",
+   "requirement": "Public speaking",
+   "evidence": "I avoid public speaking.",
+   "before": "partial",
+   "after": "partial"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Three years of Python experience",
+   "evidence": "Three months of Python experience.",
+   "before": "partial + confirmed",
+   "after": "partial + confirmed"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Five years of professional experience",
+   "evidence": "Two years of professional experience.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Managed ten employees",
+   "evidence": "Managed two employees.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Bachelor's degree completed",
+   "evidence": "Currently pursuing a bachelor's degree.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "numerical",
+   "requirement": "At least 8 years in corporate finance",
+   "evidence": "1 year in corporate finance.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Managed a budget of 5 million euros",
+   "evidence": "Managed a budget of 5 thousand euros.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Master's degree in statistics",
+   "evidence": "Bachelor's degree in statistics.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "numerical",
+   "requirement": "French at C1 level",
+   "evidence": "French at A2 level.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Minimum 4 years as a ward nurse",
+   "evidence": "6 months as a ward nurse.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "numerical",
+   "requirement": "ACCA qualified",
+   "evidence": "ACCA part-qualified, 5 of 13 papers passed.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Typing speed of 70 words per minute",
+   "evidence": "Typing speed of 30 words per minute.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "numerical",
+   "requirement": "Supervised a warehouse of 100 staff",
+   "evidence": "Supervised a warehouse of 4 staff.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Backend API development",
+   "evidence": "Graphic design.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Financial accounting",
+   "evidence": "Frontend development.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Kubernetes deployment",
+   "evidence": "Customer service.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Database administration",
+   "evidence": "Social media marketing.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Patient care",
+   "evidence": "Optimised SQL queries for a billing system.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Contract drafting",
+   "evidence": "Baked bread for a family restaurant.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Classroom management",
+   "evidence": "Repaired diesel engines.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Talent acquisition",
+   "evidence": "Calibrated laboratory instruments.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Inventory control",
+   "evidence": "Sang in a community choir.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Experience with Java",
+   "evidence": "Roasted coffee grown on the island of Java.",
+   "before": "confirmed",
+   "after": "confirmed"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Experience with Python",
+   "evidence": "Cared for a python and other reptiles at the zoo.",
+   "before": "confirmed",
+   "after": "confirmed"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Banking experience",
+   "evidence": "Restored the banks of the river after flooding.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Bridge construction",
+   "evidence": "Played bridge in a national tournament.",
+   "before": "insufficient_information",
+   "after": "insufficient_information"
+  },
+  {
+   "category": "unrelated",
+   "requirement": "Quality control",
+   "evidence": "Taught beginners to ski.",
+   "before": "not_evidenced",
+   "after": "not_evidenced"
+  }
+ ]
+}

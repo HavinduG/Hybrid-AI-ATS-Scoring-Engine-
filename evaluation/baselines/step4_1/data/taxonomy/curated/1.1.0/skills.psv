@@ -1,0 +1,317 @@
+# Curated skills taxonomy 1.0.0 (pipe-separated). Format: docs/TAXONOMY.md
+# slug | canonical name | category/subcategory | aliases (;) | flags | parents (;) | related (;) | description
+# Alias prefixes (combinable): ^ case-sensitive, ? ambiguous (needs context), ~ deprecated.
+# Flags (canonical name only): cs = case-sensitive; amb = ambiguous with ordinary words (needs
+# technical context); abstract = hierarchy node only, never matched; nofuzzy = no fuzzy match.
+#
+# ---------------------------------------------------------------- hierarchy nodes
+programming | Programming | technical/abstract | | abstract | | |
+programming_languages | Programming Languages | technical/abstract | | abstract | programming | |
+web_development | Web Development | technical/web | Web Dev | | programming | |
+frontend_frameworks | Front-end Frameworks | technical/abstract | | abstract | web_development | |
+backend_frameworks | Back-end Frameworks | technical/abstract | | abstract | web_development | |
+databases | Databases | technical/abstract | | abstract | | |
+relational_databases | Relational Databases | technical/abstract | | abstract | databases | |
+cloud_platforms | Cloud Platforms | technical/abstract | | abstract | | |
+containers | Containerisation | technical/abstract | | abstract | | |
+office_software | Office Software | tool/abstract | | abstract | | |
+soft_skills | Soft Skills | soft/abstract | | abstract | | |
+#
+# ---------------------------------------------------------------- programming languages
+python | Python | technical/programming_language | Python3;Python 3 | | programming_languages | django;flask;fastapi;pandas |
+java | Java | technical/programming_language | Java SE;Core Java | | programming_languages | spring;spring_boot;kotlin |
+javascript | JavaScript | technical/programming_language | ^JS;ECMAScript;ES6;Javascript | | programming_languages | typescript;nodejs;react |
+typescript | TypeScript | technical/programming_language | ^TS | | programming_languages | javascript |
+c_lang | C | technical/programming_language | C language;C programming;ANSI C | cs amb nofuzzy | programming_languages | cpp |
+cpp | C++ | technical/programming_language | CPP;C plus plus | nofuzzy | programming_languages | c_lang |
+csharp | C# | technical/programming_language | C Sharp;CSharp | nofuzzy | programming_languages | dotnet |
+go_lang | Go | technical/programming_language | Golang;Go language;Go programming | cs amb nofuzzy | programming_languages | |
+rust | Rust | technical/programming_language | Rust language;Rust programming | cs amb | programming_languages | |
+r_lang | R | technical/programming_language | R programming;R language | cs amb nofuzzy | programming_languages | python;statistics |
+ruby | Ruby | technical/programming_language | | cs amb | programming_languages | rails |
+php | PHP | technical/programming_language | | | programming_languages | laravel |
+kotlin | Kotlin | technical/programming_language | | | programming_languages | java;android |
+swift | Swift | technical/programming_language | Swift language | cs amb | programming_languages | ios |
+scala | Scala | technical/programming_language | | | programming_languages | spark |
+matlab | MATLAB | technical/programming_language | Matlab | | programming_languages | |
+sql | SQL | technical/query_language | Structured Query Language | | relational_databases | postgresql;mysql;sql_server;oracle_db | Query language; related to, not equivalent to, specific database products
+tsql | T-SQL | technical/query_language | Transact-SQL;TSQL | | relational_databases | sql;sql_server |
+plsql | PL/SQL | technical/query_language | PLSQL | | relational_databases | sql;oracle_db |
+bash | Bash | technical/scripting | Shell scripting;Bash scripting;Unix shell | | programming_languages | linux;powershell |
+powershell | PowerShell | technical/scripting | | | programming_languages | bash;windows_server |
+vba | VBA | technical/scripting | Excel VBA;Visual Basic for Applications | | programming_languages | excel |
+html | HTML | technical/web | HTML5 | | web_development | css |
+css | CSS | technical/web | CSS3 | | web_development | html;sass;tailwind |
+sass | Sass | technical/web | SCSS | | web_development | css |
+#
+# ---------------------------------------------------------------- frameworks and libraries
+react | React | technical/frontend_framework | React.js;ReactJS;~React JS | cs amb | frontend_frameworks | nextjs;javascript;redux |
+angular | Angular | technical/frontend_framework | Angular 2+;~AngularJS | cs amb | frontend_frameworks | typescript |
+vue | Vue.js | technical/frontend_framework | Vue;VueJS | | frontend_frameworks | javascript |
+nextjs | Next.js | technical/frontend_framework | NextJS;Next JS | | frontend_frameworks | react;nodejs | React framework; different from Node.js
+redux | Redux | technical/frontend_framework | | | frontend_frameworks | react |
+tailwind | Tailwind CSS | technical/web | Tailwind | | web_development | css |
+bootstrap | Bootstrap | technical/web | | cs amb | web_development | css |
+jquery | jQuery | technical/web | JQuery | | web_development | javascript |
+nodejs | Node.js | technical/runtime | NodeJS;Node JS;^Node | | backend_frameworks | javascript;express | JavaScript runtime; different from Next.js
+express | Express.js | technical/backend_framework | ExpressJS;^Express | | backend_frameworks | nodejs |
+nestjs | NestJS | technical/backend_framework | Nest.js | | backend_frameworks | nodejs;typescript |
+django | Django | technical/backend_framework | | | backend_frameworks | python |
+flask | Flask | technical/backend_framework | | cs amb | backend_frameworks | python |
+fastapi | FastAPI | technical/backend_framework | Fast API | | backend_frameworks | python |
+spring | Spring Framework | technical/backend_framework | ^?Spring | | backend_frameworks | java;spring_boot |
+spring_boot | Spring Boot | technical/backend_framework | SpringBoot | | backend_frameworks | java;spring |
+rails | Ruby on Rails | technical/backend_framework | ^Rails;RoR | | backend_frameworks | ruby |
+laravel | Laravel | technical/backend_framework | | | backend_frameworks | php |
+dotnet | .NET | technical/platform | .NET Framework;dotnet;.NET Core | nofuzzy | backend_frameworks | csharp;aspnet |
+aspnet | ASP.NET | technical/backend_framework | | nofuzzy | backend_frameworks | dotnet |
+aspnet_core | ASP.NET Core | technical/backend_framework | | nofuzzy | backend_frameworks | aspnet;dotnet |
+rest_api | REST API | technical/api | RESTful API;RESTful APIs;REST APIs;RESTful services;RESTful web services;^REST | | web_development | graphql |
+graphql | GraphQL | technical/api | | | web_development | rest_api |
+grpc | gRPC | technical/api | | | web_development | |
+microservices | Microservices | technical/architecture | Microservice architecture;Micro-services | | | docker;kubernetes |
+android | Android Development | technical/mobile | Android | | | kotlin;java |
+ios | iOS Development | technical/mobile | ^iOS | | | swift |
+flutter | Flutter | technical/mobile | | | | dart |
+dart | Dart | technical/programming_language | | cs amb | programming_languages | flutter |
+react_native | React Native | technical/mobile | | | | react |
+unity_engine | Unity | technical/game_engine | Unity3D;Unity 3D | cs amb | | csharp |
+#
+# ---------------------------------------------------------------- data and AI
+pandas | pandas | technical/data_library | Pandas | | | python;numpy |
+numpy | NumPy | technical/data_library | Numpy | | | python;pandas |
+scikit_learn | scikit-learn | technical/ml_library | sklearn;Scikit-learn;scikit learn | | machine_learning | python |
+tensorflow | TensorFlow | technical/ml_library | Tensorflow | | deep_learning | keras;pytorch |
+pytorch | PyTorch | technical/ml_library | Pytorch | | deep_learning | tensorflow |
+keras | Keras | technical/ml_library | | | deep_learning | tensorflow |
+machine_learning | Machine Learning | technical/ai | ^ML | | | deep_learning;scikit_learn |
+deep_learning | Deep Learning | technical/ai | | | machine_learning | tensorflow;pytorch |
+nlp | Natural Language Processing | technical/ai | ^NLP | | machine_learning | |
+computer_vision | Computer Vision | technical/ai | | | machine_learning | |
+statistics | Statistics | technical/data | Statistical analysis;Statistical modelling;Statistical modeling | | | r_lang |
+data_analysis | Data Analysis | technical/data | Data analytics | | | |
+data_visualization | Data Visualisation | technical/data | Data visualization | | | tableau;power_bi |
+data_engineering | Data Engineering | technical/data | | | | etl;spark |
+etl | ETL | technical/data | ETL pipelines;Extract Transform Load | | data_engineering | |
+spark | Apache Spark | technical/big_data | ^Spark;PySpark | | data_engineering | hadoop;scala |
+hadoop | Hadoop | technical/big_data | Apache Hadoop | | data_engineering | spark |
+airflow | Apache Airflow | technical/data | ^?Airflow | | data_engineering | |
+kafka | Apache Kafka | technical/data | Kafka | | data_engineering | |
+dbt | dbt | technical/data | ^DBT;data build tool | | data_engineering | |
+snowflake | Snowflake | technical/data_warehouse | | cs amb | databases | |
+bigquery | BigQuery | technical/data_warehouse | Google BigQuery | | databases | gcp |
+jupyter | Jupyter | tool/data | Jupyter Notebook;Jupyter Notebooks | | | python |
+tableau | Tableau | tool/bi | | | | power_bi;data_visualization |
+power_bi | Power BI | tool/bi | PowerBI;Microsoft Power BI | | | tableau;excel |
+looker | Looker | tool/bi | | | | |
+a_b_testing | A/B Testing | technical/data | AB testing;Split testing | | | |
+#
+# ---------------------------------------------------------------- databases
+postgresql | PostgreSQL | technical/database | Postgres;Postgre SQL | | relational_databases | sql;mysql |
+mysql | MySQL | technical/database | | | relational_databases | sql;postgresql |
+sql_server | Microsoft SQL Server | technical/database | SQL Server;MS SQL Server;MSSQL | | relational_databases | sql;tsql |
+oracle_db | Oracle Database | technical/database | Oracle DB;Oracle 19c | | relational_databases | sql;plsql |
+sqlite | SQLite | technical/database | | | relational_databases | sql |
+mongodb | MongoDB | technical/database | Mongo | | databases | nosql |
+nosql | NoSQL | technical/database | | | databases | mongodb |
+redis | Redis | technical/database | | | databases | |
+elasticsearch | Elasticsearch | technical/database | Elastic Search | | databases | |
+dynamodb | DynamoDB | technical/database | Amazon DynamoDB | | databases | aws |
+#
+# ---------------------------------------------------------------- cloud and devops
+aws | AWS | technical/cloud | Amazon Web Services | | cloud_platforms | azure;gcp | Amazon cloud platform; different from Azure and GCP
+azure | Microsoft Azure | technical/cloud | Azure | | cloud_platforms | aws;gcp |
+gcp | Google Cloud Platform | technical/cloud | ^GCP;Google Cloud | | cloud_platforms | aws;azure |
+aws_lambda | AWS Lambda | technical/cloud | Lambda functions | | aws | |
+aws_ec2 | Amazon EC2 | technical/cloud | ^EC2;AWS EC2 | | aws | |
+aws_s3 | Amazon S3 | technical/cloud | ^S3;AWS S3 | | aws | |
+docker | Docker | technical/devops | Docker containers;Dockerfile | | containers | kubernetes | Container runtime; related to, not equivalent to, Kubernetes
+kubernetes | Kubernetes | technical/devops | ^K8s;~Kube | | containers | docker;helm |
+helm | Helm | technical/devops | Helm charts | cs amb | | kubernetes |
+terraform | Terraform | technical/devops | | | | ansible;aws |
+ansible | Ansible | technical/devops | | | | terraform |
+jenkins | Jenkins | technical/devops | | | | ci_cd |
+github_actions | GitHub Actions | technical/devops | | | ci_cd | github |
+gitlab_ci | GitLab CI | technical/devops | GitLab CI/CD | | ci_cd | |
+ci_cd | CI/CD | technical/devops | CICD;Continuous Integration;Continuous Delivery;Continuous Deployment;CI CD | | | jenkins |
+git | Git | technical/version_control | | | | github;gitlab | Version control system; GitHub and GitLab are separate hosting products
+github | GitHub | technical/version_control | Github | | | git |
+gitlab | GitLab | technical/version_control | Gitlab | | | git |
+linux | Linux | technical/os | Unix/Linux;GNU/Linux | | | bash;ubuntu |
+ubuntu | Ubuntu | technical/os | Ubuntu Linux | | linux | |
+windows_server | Windows Server | technical/os | | | | powershell |
+nginx | Nginx | technical/devops | NGINX | | | |
+prometheus | Prometheus | technical/devops | | cs amb | | grafana |
+grafana | Grafana | technical/devops | | | | prometheus |
+devops | DevOps | technical/devops | Dev Ops | | | ci_cd |
+sre | Site Reliability Engineering | technical/devops | ^SRE | | | devops |
+networking | Computer Networking | technical/networking | ?Networking;Network administration | | | tcp_ip |
+tcp_ip | TCP/IP | technical/networking | TCPIP | nofuzzy | networking | |
+cybersecurity | Cybersecurity | technical/security | Cyber security;Information security;InfoSec | | | |
+oauth | OAuth | technical/security | OAuth 2.0;OAuth2 | | | |
+unit_testing | Unit Testing | technical/testing | Unit tests | | | pytest;junit |
+pytest | pytest | technical/testing | PyTest | | unit_testing | python |
+junit | JUnit | technical/testing | | | unit_testing | java |
+selenium | Selenium | technical/testing | | | | |
+jest | Jest | technical/testing | | cs amb | unit_testing | javascript |
+quality_assurance | Quality Assurance | technical/testing | ^QA;Software testing | | | |
+#
+# ---------------------------------------------------------------- engineering
+autocad | AutoCAD | tool/engineering | Auto CAD | | | |
+solidworks | SolidWorks | tool/engineering | Solidworks | | | |
+plc_programming | PLC Programming | technical/engineering | ^?PLC;Programmable Logic Controllers | | | |
+hvac | HVAC | domain/engineering | Heating Ventilation and Air Conditioning | | | |
+structural_analysis | Structural Analysis | domain/engineering | | | | |
+electrical_design | Electrical Design | domain/engineering | | | | |
+preventive_maintenance | Preventive Maintenance | domain/engineering | Preventative maintenance;Planned maintenance | | | |
+quality_control | Quality Control | domain/engineering | ^QC | | | quality_assurance |
+lean_manufacturing | Lean Manufacturing | domain/engineering | Lean production | | | six_sigma |
+six_sigma | Six Sigma | domain/engineering | Lean Six Sigma | | | lean_manufacturing |
+health_and_safety | Health and Safety | domain/engineering | Occupational health and safety;OHS;HSE | | | |
+#
+# ---------------------------------------------------------------- project and process
+project_management | Project Management | domain/management | | | | agile;scrum |
+agile | Agile | domain/methodology | Agile methodologies;Agile methodology | cs amb | | scrum;kanban |
+scrum | Scrum | domain/methodology | | | agile | kanban |
+kanban | Kanban | domain/methodology | | | agile | |
+jira | Jira | tool/project | JIRA;Atlassian Jira | | | confluence |
+confluence | Confluence | tool/project | | cs amb | | jira |
+stakeholder_management | Stakeholder Management | domain/management | Stakeholder engagement | | | |
+risk_management | Risk Management | domain/management | | | | |
+change_management | Change Management | domain/management | | | | |
+budgeting | Budgeting | domain/finance | Budget management;Budget planning | | | forecasting |
+#
+# ---------------------------------------------------------------- office and business tools
+excel | Microsoft Excel | tool/office | ^Excel;MS Excel;Advanced Excel | | office_software | vba;power_bi |
+word | Microsoft Word | tool/office | MS Word | | office_software | |
+powerpoint | Microsoft PowerPoint | tool/office | PowerPoint;MS PowerPoint | | office_software | |
+ms_office | Microsoft Office | tool/office | MS Office;Microsoft 365;Office 365 | | office_software | excel;word |
+outlook | Microsoft Outlook | tool/office | ^Outlook;MS Outlook | | office_software | |
+ms_access | Microsoft Access | tool/office | MS Access | | office_software | |
+google_workspace | Google Workspace | tool/office | G Suite;GSuite | | office_software | |
+sap | SAP | tool/erp | SAP ERP;SAP S/4HANA | cs nofuzzy | | |
+quickbooks | QuickBooks | tool/accounting | Quickbooks;QuickBooks Online | | | bookkeeping |
+xero | Xero | tool/accounting | | | | bookkeeping |
+salesforce | Salesforce | tool/crm | Salesforce CRM | | | crm |
+hubspot | HubSpot | tool/crm | Hubspot | | | crm |
+zendesk | Zendesk | tool/customer_service | | | | |
+oracle_erp | Oracle ERP | tool/erp | Oracle Financials | | | |
+opera_pms | Opera PMS | tool/hospitality | Oracle Opera;Opera Property Management System | | | |
+canva | Canva | tool/design | | | | |
+adobe_photoshop | Adobe Photoshop | tool/design | Photoshop | | | |
+figma | Figma | tool/design | | | | |
+google_analytics | Google Analytics | tool/marketing | ^GA4;Universal Analytics | | | seo |
+google_ads | Google Ads | tool/marketing | Google AdWords;AdWords | | | sem |
+wordpress | WordPress | tool/web | Wordpress | | | |
+hris | HRIS | tool/hr | Human Resources Information System;HR information systems | | | |
+workday | Workday | tool/hr | | cs amb | | hris |
+ehr | Electronic Health Records | tool/healthcare | ^EHR;^EMR;Electronic medical records | | | |
+wms | Warehouse Management Systems | tool/logistics | ^WMS;Warehouse management system | | | warehouse_management |
+#
+# ---------------------------------------------------------------- finance, accounting, banking
+financial_reporting | Financial Reporting | domain/finance | Financial statements preparation | | | ifrs;gaap |
+financial_analysis | Financial Analysis | domain/finance | | | | financial_modelling |
+financial_modelling | Financial Modelling | domain/finance | Financial modeling | | | financial_analysis;excel |
+forecasting | Forecasting | domain/finance | Financial forecasting | | | budgeting |
+accounts_payable | Accounts Payable | domain/accounting | ^?AP | | | accounts_receivable |
+accounts_receivable | Accounts Receivable | domain/accounting | ^?AR | | | accounts_payable |
+bookkeeping | Bookkeeping | domain/accounting | Book keeping | | | |
+reconciliation | Account Reconciliation | domain/accounting | Bank reconciliation;Bank reconciliations;Reconciliations | | | |
+auditing | Auditing | domain/accounting | Internal audit;External audit;Statutory audit | | | |
+taxation | Taxation | domain/accounting | Tax compliance;Tax preparation | | | |
+payroll | Payroll | domain/hr | Payroll processing;Payroll administration | | | |
+ifrs | IFRS | domain/accounting | International Financial Reporting Standards | | | gaap;financial_reporting |
+gaap | GAAP | domain/accounting | US GAAP;Generally Accepted Accounting Principles | | | ifrs |
+cost_accounting | Cost Accounting | domain/accounting | Costing | | | |
+credit_analysis | Credit Analysis | domain/banking | Credit assessment;Credit risk analysis | | | risk_management |
+kyc | KYC | domain/banking | Know Your Customer | | | aml |
+aml | Anti-Money Laundering | domain/banking | ^AML | | | kyc |
+loan_processing | Loan Processing | domain/banking | Loan origination | | | |
+retail_banking | Retail Banking | domain/banking | | | | |
+treasury | Treasury Management | domain/banking | Treasury operations | | | |
+#
+# ---------------------------------------------------------------- marketing and sales
+digital_marketing | Digital Marketing | domain/marketing | Online marketing | | | seo;sem |
+seo | SEO | domain/marketing | Search Engine Optimisation;Search Engine Optimization | | digital_marketing | sem |
+sem | SEM | domain/marketing | Search Engine Marketing;PPC;Pay-per-click | | digital_marketing | seo;google_ads |
+content_marketing | Content Marketing | domain/marketing | Content strategy | | digital_marketing | |
+social_media_marketing | Social Media Marketing | domain/marketing | Social media management;^SMM | | digital_marketing | |
+email_marketing | Email Marketing | domain/marketing | E-mail marketing | | digital_marketing | |
+market_research | Market Research | domain/marketing | | | | |
+brand_management | Brand Management | domain/marketing | Branding | | | |
+copywriting | Copywriting | domain/marketing | Copy writing | | | |
+crm | Customer Relationship Management | domain/sales | ^CRM | | | salesforce;hubspot |
+lead_generation | Lead Generation | domain/sales | | | | |
+account_management | Account Management | domain/sales | Key account management | | | |
+#
+# ---------------------------------------------------------------- human resources
+recruitment | Recruitment | domain/hr | Recruiting;Talent acquisition | | | onboarding |
+onboarding | Employee Onboarding | domain/hr | Onboarding | | | recruitment |
+performance_management | Performance Management | domain/hr | | | | |
+employee_relations | Employee Relations | domain/hr | | | | |
+labour_law | Employment Law | domain/hr | Labour law;Labor law | | | |
+training_development | Training and Development | domain/hr | Learning and development;L&D | | | |
+compensation_benefits | Compensation and Benefits | domain/hr | | | | payroll |
+#
+# ---------------------------------------------------------------- healthcare
+patient_care | Patient Care | domain/healthcare | Patient-centred care;Patient-centered care | | | |
+medication_administration | Medication Administration | domain/healthcare | | | | |
+infection_control | Infection Control | domain/healthcare | Infection prevention and control | | | |
+phlebotomy | Phlebotomy | domain/healthcare | Venepuncture;Venipuncture | | | |
+wound_care | Wound Care | domain/healthcare | Wound management | | | |
+vital_signs | Vital Signs Monitoring | domain/healthcare | Vital signs | | | |
+clinical_documentation | Clinical Documentation | domain/healthcare | | | | ehr |
+triage | Triage | domain/healthcare | | | | |
+pharmacology | Pharmacology | domain/healthcare | | | | |
+#
+# ---------------------------------------------------------------- education
+lesson_planning | Lesson Planning | domain/education | Lesson plans | | | curriculum_development |
+curriculum_development | Curriculum Development | domain/education | Curriculum design | | | lesson_planning |
+classroom_management | Classroom Management | domain/education | | | | |
+student_assessment | Student Assessment | domain/education | Assessment design | | | |
+elearning | E-learning | domain/education | eLearning;Online teaching | | | moodle |
+moodle | Moodle | tool/education | | | | elearning |
+special_education | Special Educational Needs | domain/education | ^SEN;Special education | | | |
+#
+# ---------------------------------------------------------------- logistics and supply chain
+supply_chain_management | Supply Chain Management | domain/logistics | ^SCM | | | procurement;logistics_planning |
+procurement | Procurement | domain/logistics | Purchasing | | | supply_chain_management |
+inventory_management | Inventory Management | domain/logistics | Inventory control;Stock control | | | |
+warehouse_management | Warehouse Management | domain/logistics | Warehouse operations | | | wms |
+logistics_planning | Logistics Planning | domain/logistics | Logistics coordination;Logistics management | | | |
+fleet_management | Fleet Management | domain/logistics | | | | |
+demand_planning | Demand Planning | domain/logistics | | | | forecasting |
+import_export | Import and Export Documentation | domain/logistics | Customs documentation;Customs clearance | | | |
+#
+# ---------------------------------------------------------------- administration and customer service
+data_entry | Data Entry | domain/administration | | | | |
+calendar_management | Calendar Management | domain/administration | Diary management | | | |
+office_administration | Office Administration | domain/administration | Office management | | | |
+records_management | Records Management | domain/administration | Document management | | | |
+customer_service | Customer Service | domain/customer_service | Customer support;Customer care | | | |
+complaint_handling | Complaint Handling | domain/customer_service | Complaint resolution;Handling complaints | | | |
+call_centre | Call Centre Operations | domain/customer_service | Call center operations;Contact centre | | | |
+#
+# ---------------------------------------------------------------- hospitality
+food_safety | Food Safety | domain/hospitality | ^HACCP;Food hygiene | | | |
+front_office | Front Office Operations | domain/hospitality | Front desk operations;Front desk | | | opera_pms |
+guest_relations | Guest Relations | domain/hospitality | Guest services | | | |
+housekeeping | Housekeeping Management | domain/hospitality | Housekeeping | | | |
+event_planning | Event Planning | domain/hospitality | Event management;Events coordination | | | |
+food_and_beverage | Food and Beverage Service | domain/hospitality | F&B service;F&B operations | | | |
+revenue_management | Revenue Management | domain/hospitality | Yield management | | | |
+#
+# ---------------------------------------------------------------- soft skills (activity cues after "=>", separated by ";")
+communication | Communication | soft/interpersonal | Communication skills;Written communication;Verbal communication | | soft_skills | presentation | => presented to;presented findings;communicated with;liaised with;wrote reports for
+teamwork | Teamwork | soft/interpersonal | Team work;Team player;Collaboration;Team collaboration | | soft_skills | | => collaborated with;worked closely with;cross-functional team;worked as part of a team
+leadership | Leadership | soft/management | Leadership skills;Team leadership | | soft_skills | | => led a team;managed a team;supervised a team;headed a team;led a group of;led # team members;led # staff;led # people;led # employees;led # direct reports;led # colleagues;led # engineers;led # developers;led # analysts;led # nurses;managed # team members;managed # staff;managed # people;managed # employees;managed # direct reports;managed # colleagues;managed # engineers;managed # developers;managed # analysts;managed # nurses;supervised # team members;supervised # staff;supervised # people;supervised # employees;supervised # direct reports;supervised # colleagues;supervised # engineers;supervised # developers;supervised # analysts;supervised # nurses;headed # team members;headed # staff;headed # people;headed # employees;headed # direct reports;headed # colleagues;headed # engineers;headed # developers;headed # analysts;headed # nurses;managed a group of;supervised a group of;supervised staff;line-managed
+problem_solving | Problem Solving | soft/cognitive | Problem-solving;Problem solving skills | | soft_skills | critical_thinking | => resolved issues;diagnosed and resolved;solved
+critical_thinking | Critical Thinking | soft/cognitive | Analytical thinking;Analytical skills | | soft_skills | problem_solving |
+time_management | Time Management | soft/self_management | Prioritisation;Prioritization | | soft_skills | | => met deadlines;delivered on time;managed competing deadlines
+adaptability | Adaptability | soft/self_management | Flexibility;Adaptable | | soft_skills | |
+negotiation | Negotiation | soft/interpersonal | Negotiation skills | | soft_skills | | => negotiated
+conflict_resolution | Conflict Resolution | soft/interpersonal | Conflict management | | soft_skills | | => resolved conflicts;mediated disputes
+attention_to_detail | Attention to Detail | soft/self_management | Detail-oriented;Detail oriented | | soft_skills | |
+presentation | Presentation Skills | soft/interpersonal | Public speaking;Presentations | | soft_skills | communication | => delivered presentations;gave presentations
+customer_focus | Customer Focus | soft/interpersonal | Customer orientation;Customer-focused | | soft_skills | |
+mentoring | Mentoring | soft/management | Coaching | | soft_skills | leadership | => mentored;coached

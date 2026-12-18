@@ -1,0 +1,20 @@
+# Written before MPNet was run on any retrieval case and before the new cases were scored.
+# Never edit after a run; a change needs a new dataset version.
+decision_sets: [retrieval_v1, stress_100]   # 43 old requirements; 30 requirements in 100-line CVs
+quality_metrics:                            # macro average over eligible requirements
+  - {relevant: supports, metric: "recall@5"}
+  - {relevant: supports_or_denies, metric: "recall@5"}
+  - {relevant: supports, metric: mrr}
+  - {relevant: supports, metric: "ndcg@5"}
+# MPNet is meaningfully better only if all of these hold, on the mean of the two sets:
+min_gain: 0.05            # gain needed ...
+min_metrics_with_gain: 3  # ... in at least this many of the four metrics
+max_loss: 0.02            # and no metric may fall by more than this
+interval_metric: "ndcg@5" # paired bootstrap 95% interval of the gain (supports) must exclude 0
+max_extra_hard_negative_failures: 0  # requirements where a hard negative outranks all support
+# and it is affordable only if:
+max_medium_request_ms: 2000  # warm, 50 passages and 25 requirements
+max_peak_memory_mb: 2000
+# Otherwise: all-MiniLM-L6-v2. The choice is provisional until a human-reviewed set exists.
+bootstrap: {seed: 7, samples: 10000}
+tie_tolerance: 0.01  # contrast pairs closer than this count as a tie

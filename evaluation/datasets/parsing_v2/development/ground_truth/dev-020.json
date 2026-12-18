@@ -1,0 +1,158 @@
+{
+  "doc_id": "dev-020",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-020.pdf",
+  "sha256": "f6138f88af21eae10e1cbac345beecf3126823429edb0cf9cfe1ccf7007f9b16",
+  "format": "pdf",
+  "template": "word_table_rows",
+  "split": "development",
+  "producer": "word",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "arch02",
+  "domain": "architecture",
+  "categories": [
+    "clean",
+    "header_footer",
+    "pdf",
+    "table",
+    "word_export"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Thiago Szabó – Curriculum Vitae",
+    "Thiago Szabó",
+    "Project Architect",
+    "thiago.szabo@example.net | +1 555-0181 | Rotterdam, NL | linkedin.com/in/thiago-szabo-example",
+    "Profile",
+    "Architect delivering residential and heritage projects from concept to completion with a focus on low-carbon design.",
+    "Experience",
+    "Jun 2023 – Present",
+    "Project Architect",
+    "Arden & Vale Architects, Rotterdam, NL",
+    "• Ran design workshops with clients and community groups.",
+    "• Prepared fee proposals and programmes for projects up to £12M.",
+    "• Specified CLT structures and low-carbon façades.",
+    "Sep 2021 – Sep 2023",
+    "Architectural Assistant (Part II)",
+    "Northlight Design Collective, London, UK",
+    "• Secured planning consent for a Grade II listed building conversion.",
+    "• Produced construction drawings in Revit and coordinated BIM models with engineers.",
+    "Education",
+    "MArch Architecture (RIBA Part II), Ravensworth School of Architecture (2018–2021)",
+    "Skills",
+    "AutoCAD, Rhino, SketchUp, Passivhaus, BIM coordination, Adobe InDesign, Planning applications",
+    "Certifications",
+    "• ARB Registered Architect",
+    "• Certified Passivhaus Designer",
+    "Languages",
+    "English (native), Arabic (conversational)",
+    "References available on request"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Thiago Szabó"
+    },
+    {
+      "type": "email",
+      "value": "thiago.szabo@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0181"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Arden & Vale Architects"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Architectural Assistant (Part II)"
+    },
+    {
+      "type": "organisation",
+      "value": "Northlight Design Collective"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2021 – Sep 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MArch Architecture (RIBA Part II)"
+    },
+    {
+      "type": "institution",
+      "value": "Ravensworth School of Architecture"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD"
+    },
+    {
+      "type": "skill",
+      "value": "Rhino"
+    },
+    {
+      "type": "skill",
+      "value": "SketchUp"
+    },
+    {
+      "type": "skill",
+      "value": "Passivhaus"
+    },
+    {
+      "type": "skill",
+      "value": "BIM coordination"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "Planning applications"
+    },
+    {
+      "type": "certification",
+      "value": "ARB Registered Architect"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Passivhaus Designer"
+    }
+  ],
+  "technical_terms": [
+    "Revit",
+    "BIM",
+    "Passivhaus"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/thiago-szabo-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

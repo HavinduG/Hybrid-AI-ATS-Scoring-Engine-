@@ -1,0 +1,258 @@
+{
+ "doc_id": "cv-test-029",
+ "kind": "cv",
+ "split": "test",
+ "domain": "engineering",
+ "level": "entry",
+ "difficult_cases": [
+  "date_first_layout",
+  "internship",
+  "learning_skill"
+ ],
+ "layout": "date_first",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Personal Statement"
+  },
+  {
+   "type": "experience",
+   "heading": "Relevant Experience"
+  },
+  {
+   "type": "internships",
+   "heading": "Industrial Training"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Proficiencies"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  }
+ ],
+ "contact": {
+  "name": "Priya Castillo",
+  "emails": [
+   "priya.castillo29@example.com"
+  ],
+  "phones": [
+   "+94 72 896 7599"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:autocad",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "AutoCAD"
+   ]
+  },
+  {
+   "skill_id": "skill:electrical_design",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "electrical design"
+   ]
+  },
+  {
+   "skill_id": "skill:health_and_safety",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "health and safety"
+   ]
+  },
+  {
+   "skill_id": "skill:matlab",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MATLAB"
+   ]
+  },
+  {
+   "skill_id": "skill:plc_programming",
+   "in_taxonomy": true,
+   "status": "learning_only",
+   "asserted": false,
+   "contexts": [
+    "learning"
+   ],
+   "forms": [
+    "PLC programming"
+   ]
+  },
+  {
+   "skill_id": "skill:preventive_maintenance",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "preventive maintenance"
+   ]
+  },
+  {
+   "skill_id": "skill:quality_control",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "quality control"
+   ]
+  },
+  {
+   "skill_id": "skill:six_sigma",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Six Sigma"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:six_sigma",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:preventive_maintenance",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:preventive_maintenance",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:six_sigma",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:six_sigma",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Mechanical Engineer",
+   "employer": "Ceylon Steelworks PLC",
+   "start": {
+    "year": 2024,
+    "month": 5
+   },
+   "end": {
+    "year": 2026,
+    "month": 4
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Mechanical Engineer Intern",
+   "employer": "Titan Manufacturing (Pvt) Ltd",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2023,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 30,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mechanical Engineering",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 30.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Tamil",
+   "level_text": "B2"
+  },
+  {
+   "language": "French",
+   "level_text": "Basic"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,353 @@
+{
+ "doc_id": "cv-val-018",
+ "kind": "cv",
+ "split": "val",
+ "domain": "security",
+ "level": "lead",
+ "difficult_cases": [
+  "career_gap",
+  "negated_skill",
+  "ongoing_degree",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "two_line",
+ "date_style": "iso_month",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Profile"
+  },
+  {
+   "type": "skills",
+   "heading": "Core Competencies"
+  },
+  {
+   "type": "experience",
+   "heading": "Work History"
+  },
+  {
+   "type": "education",
+   "heading": "Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Professional Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "LANGUAGES"
+  }
+ ],
+ "contact": {
+  "name": "Leila Perera",
+  "emails": [
+   "leila.perera18@example.com"
+  ],
+  "phones": [
+   "+94 71 200 3178"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:kibana",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Kibana"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "AWS",
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "skill_id": "skill:azure",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Azure",
+    "Microsoft Azure"
+   ]
+  },
+  {
+   "skill_id": "skill:bash",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Bash"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:cybersecurity",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "work"
+   ],
+   "forms": [
+    "cert",
+    "cyber security"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:linux",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Linux"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem-solving"
+   ]
+  },
+  {
+   "skill_id": "skill:python",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Python"
+   ]
+  },
+  {
+   "skill_id": "skill:risk_management",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "risk management"
+   ]
+  },
+  {
+   "skill_id": "skill:tcp_ip",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "TCP/IP"
+   ]
+  },
+  {
+   "skill_id": "skill:windows_server",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Windows Server"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:azure",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:linux",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:azure",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:azure",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:windows_server",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:python",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:windows_server",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:cybersecurity",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:aws",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:aws",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Cybersecurity Engineer",
+   "employer": "Harbourgate Bank PLC",
+   "start": {
+    "year": 2023,
+    "month": 7
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Cybersecurity Engineer",
+   "employer": "Bastion Cyber Ltd",
+   "start": {
+    "year": 2021,
+    "month": 9
+   },
+   "end": {
+    "year": 2023,
+    "month": 4
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Cybersecurity Engineer",
+   "employer": "Sentinel Secure Systems",
+   "start": {
+    "year": 2018,
+    "month": 2
+   },
+   "end": {
+    "year": 2021,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 93,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Information Systems",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Information Systems",
+   "institution": "Lakeside University",
+   "status": "expected"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "CompTIA Security+",
+   "issuer": "CompTIA",
+   "status": "completed"
+  },
+  {
+   "name": "Certified Information Systems Security Professional (CISSP)",
+   "issuer": "ISC2",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 30.0,
+   "type": "percentage_change"
+  },
+  {
+   "value": 3.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Tamil",
+   "level_text": "Basic"
+  },
+  {
+   "language": "German",
+   "level_text": "Fluent"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

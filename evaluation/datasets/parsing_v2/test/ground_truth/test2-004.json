@@ -1,0 +1,159 @@
+{
+  "doc_id": "test2-004",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-004.pdf",
+  "sha256": "c3bd61a0eef709813a011cf6c50f907b041b5bd35e4d0d21060145903f63b91f",
+  "format": "pdf",
+  "template": "rl_split_banded_stacked",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pm04",
+  "domain": "project_management",
+  "categories": [
+    "clean",
+    "mixed_row_column",
+    "multi_column",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Chiara Thorne",
+    "Senior Programme Manager",
+    "chiara.thorne@example.org",
+    "+44 20 7946 0299",
+    "Wellington, NZ",
+    "linkedin.com/in/chiara-thorne-example",
+    "SUMMARY",
+    "Project manager delivering technology and infrastructure programmes using PRINCE2 and Agile/Scrum.",
+    "SKILLS",
+    "Risk management, MS Project, Jira, Vendor management, Budget control, Agile/Scrum, PRINCE2",
+    "CERTIFICATIONS",
+    "• PMP",
+    "• PRINCE2 Practitioner",
+    "EXPERIENCE",
+    "Senior Programme Manager",
+    "Brennick Consulting • Wellington, NZ",
+    "Jul 2023 – Present",
+    "• Coordinated 40 stakeholders across procurement, legal and engineering.",
+    "• Delivered a £6.5M hospital IT rollout on time and 4% under budget.",
+    "• Ran PRINCE2 governance for a portfolio of 9 projects.",
+    "Project Coordinator",
+    "Aurelia Health Systems • Boston, MA",
+    "May 2021 – Feb 2023",
+    "• Reduced change-request turnaround from 15 to 6 days.",
+    "• Managed RAID logs and weekly reporting to a steering committee.",
+    "EDUCATION",
+    "MSc Project Management",
+    "Calderwood University, 2018 – 2021",
+    "LANGUAGES",
+    "Swedish (native), Arabic (conversational)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Chiara Thorne"
+    },
+    {
+      "type": "email",
+      "value": "chiara.thorne@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0299"
+    },
+    {
+      "type": "skill",
+      "value": "Risk management"
+    },
+    {
+      "type": "skill",
+      "value": "MS Project"
+    },
+    {
+      "type": "skill",
+      "value": "Jira"
+    },
+    {
+      "type": "skill",
+      "value": "Vendor management"
+    },
+    {
+      "type": "skill",
+      "value": "Budget control"
+    },
+    {
+      "type": "skill",
+      "value": "Agile/Scrum"
+    },
+    {
+      "type": "skill",
+      "value": "PRINCE2"
+    },
+    {
+      "type": "certification",
+      "value": "PMP"
+    },
+    {
+      "type": "certification",
+      "value": "PRINCE2 Practitioner"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Programme Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Brennick Consulting"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Coordinator"
+    },
+    {
+      "type": "organisation",
+      "value": "Aurelia Health Systems"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2021 – Feb 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Project Management"
+    },
+    {
+      "type": "institution",
+      "value": "Calderwood University"
+    }
+  ],
+  "technical_terms": [
+    "PRINCE2",
+    "Agile/Scrum",
+    "PMP",
+    "£6.5M"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/chiara-thorne-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

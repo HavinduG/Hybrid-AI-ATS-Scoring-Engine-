@@ -1,0 +1,177 @@
+{
+  "doc_id": "dev-001",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-001.pdf",
+  "sha256": "f11daf59ab7f40b323de42cf60341a6aa2796a852f49ca1805de3df43991c3d6",
+  "format": "pdf",
+  "template": "rl_centered_rows",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pharm01",
+  "domain": "pharmacy",
+  "categories": [
+    "clean",
+    "pdf",
+    "row_layout",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Sanna Achterberg",
+    "Clinical Pharmacist",
+    "sanna.achterberg@example.org  •  +1 555-0134  •  Norwich, UK",
+    "linkedin.com/in/sanna-achterberg-example",
+    "sanna-achterberg.example.org",
+    "SUMMARY",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "EXPERIENCE",
+    "Clinical Pharmacist",
+    "Sep 2023 – Present",
+    "Halberd Medical Centre",
+    "Norwich, UK",
+    "• Managed controlled-drug audits in line with CQC requirements.",
+    "• Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "• Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "Pharmacy Technician Lead",
+    "May 2021 – Mar 2023",
+    "St. Aldric Hospital Trust",
+    "Leeds, UK",
+    "• Reduced stock wastage by 18% through expiry-date tracking.",
+    "• Introduced a medicines-reconciliation checklist adopted across 4 wards.",
+    "EDUCATION",
+    "MPharm Pharmacy",
+    "2018 – 2021",
+    "University of Westmoor",
+    "PgDip Clinical Pharmacy",
+    "2015 – 2018",
+    "Thornbury College of Health",
+    "SKILLS",
+    "Patient counselling, Pharmacovigilance, CQC compliance, Anticoagulation, Antimicrobial stewardship, EPMA systems, Aseptic technique",
+    "CERTIFICATIONS",
+    "• GPhC Registered Pharmacist",
+    "• Independent Prescriber (IP)",
+    "• Immunisation Training Certificate",
+    "LANGUAGES",
+    "Turkish (native), Swedish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Sanna Achterberg"
+    },
+    {
+      "type": "email",
+      "value": "sanna.achterberg@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0134"
+    },
+    {
+      "type": "job_title",
+      "value": "Clinical Pharmacist"
+    },
+    {
+      "type": "organisation",
+      "value": "Halberd Medical Centre"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Pharmacy Technician Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "St. Aldric Hospital Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2021 – Mar 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MPharm Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "University of Westmoor"
+    },
+    {
+      "type": "degree",
+      "value": "PgDip Clinical Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "Thornbury College of Health"
+    },
+    {
+      "type": "skill",
+      "value": "Patient counselling"
+    },
+    {
+      "type": "skill",
+      "value": "Pharmacovigilance"
+    },
+    {
+      "type": "skill",
+      "value": "CQC compliance"
+    },
+    {
+      "type": "skill",
+      "value": "Anticoagulation"
+    },
+    {
+      "type": "skill",
+      "value": "Antimicrobial stewardship"
+    },
+    {
+      "type": "skill",
+      "value": "EPMA systems"
+    },
+    {
+      "type": "skill",
+      "value": "Aseptic technique"
+    },
+    {
+      "type": "certification",
+      "value": "GPhC Registered Pharmacist"
+    },
+    {
+      "type": "certification",
+      "value": "Independent Prescriber (IP)"
+    },
+    {
+      "type": "certification",
+      "value": "Immunisation Training Certificate"
+    }
+  ],
+  "technical_terms": [
+    "DOACs",
+    "EPMA",
+    "CQC",
+    "GPhC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/sanna-achterberg-example",
+    "https://sanna-achterberg.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

@@ -1,0 +1,269 @@
+{
+ "doc_id": "cv-dev-034",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "accounting",
+ "level": "junior",
+ "difficult_cases": [
+  "multi_role_same_employer",
+  "negated_skill",
+  "sri_lankan_qualification"
+ ],
+ "layout": "two_line",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "PROFILE"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "Work Experience"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATION"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certifications"
+  }
+ ],
+ "contact": {
+  "name": "Tharushi Novak",
+  "emails": [
+   "tharushi.novak34@example.com"
+  ],
+  "phones": [
+   "+94 74 173 4733"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:accounts_receivable",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "accounts receivable"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:auditing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "internal audit"
+   ]
+  },
+  {
+   "skill_id": "skill:bookkeeping",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "bookkeeping"
+   ]
+  },
+  {
+   "skill_id": "skill:cost_accounting",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "cost accounting"
+   ]
+  },
+  {
+   "skill_id": "skill:excel",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Excel"
+   ]
+  },
+  {
+   "skill_id": "skill:ifrs",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "IFRS"
+   ]
+  },
+  {
+   "skill_id": "skill:quickbooks",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "QuickBooks"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  },
+  {
+   "skill_id": "skill:xero",
+   "in_taxonomy": true,
+   "status": "negated_only",
+   "asserted": false,
+   "contexts": [
+    "negated"
+   ],
+   "forms": [
+    "Xero"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:bookkeeping",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:accounts_receivable",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:accounts_receivable",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:bookkeeping",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:auditing",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:quickbooks",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:auditing",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Accounts Executive",
+   "employer": "Ashford & Co. Chartered Accountants",
+   "start": {
+    "year": 2022,
+    "month": 10
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Accounts Executive",
+   "employer": "Ashford & Co. Chartered Accountants",
+   "start": {
+    "year": 2021,
+    "month": 5
+   },
+   "end": {
+    "year": 2022,
+    "month": 9
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 62,
+ "education": [
+  {
+   "qualification_type": "higher_diploma",
+   "field": "Business Administration",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "St. Mary's College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "ACCA Affiliate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Certificate in Accounting and Business (CAB)",
+   "issuer": "CA Sri Lanka",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 12.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

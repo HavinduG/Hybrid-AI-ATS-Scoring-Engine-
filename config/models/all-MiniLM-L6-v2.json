@@ -1,0 +1,62 @@
+{
+  "type": "embedding",
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "license": "apache-2.0",
+  "source": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+  "architecture": "BertModel",
+  "modules": [
+    "Transformer",
+    "Pooling",
+    "Normalize"
+  ],
+  "pooling": "mean",
+  "embedding_dimension": 384,
+  "max_sequence_length": 256,
+  "parameters": 22713216,
+  "dtype": "float32",
+  "tokenizer": {
+    "class": "BertTokenizer",
+    "vocabulary": 30522,
+    "special_tokens_added": 2
+  },
+  "device": "cpu",
+  "files": {
+    "1_Pooling/config.json": {
+      "size": 190,
+      "hash": "d1514c3162bbe87b343f565fadc62e6c06f04f03"
+    },
+    "config.json": {
+      "size": 612,
+      "hash": "72b987fd805cfa2b58c4c8c952b274a11bfd5a00"
+    },
+    "config_sentence_transformers.json": {
+      "size": 116,
+      "hash": "fd1b291129c607e5d49799f87cb219b27f98acdf"
+    },
+    "model.safetensors": {
+      "size": 90868376,
+      "hash": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    },
+    "modules.json": {
+      "size": 349,
+      "hash": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    "sentence_bert_config.json": {
+      "size": 53,
+      "hash": "59d594003bf59880a884c574bf88ef7555bb0202"
+    },
+    "special_tokens_map.json": {
+      "size": 112,
+      "hash": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5"
+    },
+    "tokenizer.json": {
+      "size": 466247,
+      "hash": "cb202bfe2e3c98645018a6d12f182a434c9d3e02"
+    },
+    "tokenizer_config.json": {
+      "size": 350,
+      "hash": "c79f2b6a0cea6f4b564fed1938984bace9d30ff0"
+    }
+  }
+}

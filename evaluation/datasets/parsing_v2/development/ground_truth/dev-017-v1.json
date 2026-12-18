@@ -1,0 +1,163 @@
+{
+  "doc_id": "dev-017-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-017-v1.pdf",
+  "sha256": "f7307ee68cce8470e3c06d88ef1b38588f8b62af9c5c03415a7a1087d22095a0",
+  "format": "pdf",
+  "template": "html_single_centered",
+  "split": "development",
+  "producer": "chromium",
+  "drawing_order": "dom_shuffled",
+  "variant_of": "dev-017",
+  "candidate_id": "pm02",
+  "domain": "project_management",
+  "categories": [
+    "clean",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Yusuf Jaramillo",
+    "Project Coordinator",
+    "yusuf.jaramillo@example.net  •  +44 20 7946 0784  •  Wellington, NZ",
+    "linkedin.com/in/yusuf-jaramillo-example",
+    "SUMMARY",
+    "Project manager delivering technology and infrastructure programmes using PRINCE2 and Agile/Scrum.",
+    "EXPERIENCE",
+    "Project Coordinator",
+    "Apr 2022 – Present",
+    "Calder Rail Partners, Wellington, NZ",
+    "• Coordinated 40 stakeholders across procurement, legal and engineering.",
+    "• Ran PRINCE2 governance for a portfolio of 9 projects.",
+    "• Reduced change-request turnaround from 15 to 6 days.",
+    "Project Manager",
+    "Sep 2019 – Mar 2022",
+    "Brennick Consulting, London, UK",
+    "• Managed RAID logs and weekly reporting to a steering committee.",
+    "• Introduced Scrum ceremonies and Jira dashboards for 3 delivery teams.",
+    "SKILLS",
+    "• Jira",
+    "• Agile/Scrum",
+    "• PRINCE2",
+    "• Risk management",
+    "• MS Project",
+    "• Stakeholder management",
+    "• Budget control",
+    "CERTIFICATIONS",
+    "• PMP",
+    "• PRINCE2 Practitioner",
+    "LANGUAGES",
+    "German (B1), Swedish (native)",
+    "EDUCATION",
+    "MSc Project Management",
+    "Calderwood University, 2014 – 2017"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Yusuf Jaramillo"
+    },
+    {
+      "type": "email",
+      "value": "yusuf.jaramillo@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0784"
+    },
+    {
+      "type": "skill",
+      "value": "Jira"
+    },
+    {
+      "type": "skill",
+      "value": "Agile/Scrum"
+    },
+    {
+      "type": "skill",
+      "value": "PRINCE2"
+    },
+    {
+      "type": "skill",
+      "value": "Risk management"
+    },
+    {
+      "type": "skill",
+      "value": "MS Project"
+    },
+    {
+      "type": "skill",
+      "value": "Stakeholder management"
+    },
+    {
+      "type": "skill",
+      "value": "Budget control"
+    },
+    {
+      "type": "certification",
+      "value": "PMP"
+    },
+    {
+      "type": "certification",
+      "value": "PRINCE2 Practitioner"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Coordinator"
+    },
+    {
+      "type": "organisation",
+      "value": "Calder Rail Partners"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Brennick Consulting"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2019 – Mar 2022"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Project Management"
+    },
+    {
+      "type": "institution",
+      "value": "Calderwood University"
+    }
+  ],
+  "technical_terms": [
+    "PRINCE2",
+    "Agile/Scrum",
+    "PMP"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/yusuf-jaramillo-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

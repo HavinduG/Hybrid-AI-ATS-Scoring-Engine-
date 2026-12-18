@@ -1,0 +1,310 @@
+{
+ "doc_id": "cv-dev-008",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "healthcare",
+ "level": "senior",
+ "difficult_cases": [
+  "ongoing_degree"
+ ],
+ "layout": "pipe",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "PROFILE"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Ruth Moreau",
+  "emails": [
+   "ruth.moreau8@example.com"
+  ],
+  "phones": [
+   "+94 77 510 2724"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:clinical_documentation",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "clinical documentation"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:ehr",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "EHR systems"
+   ]
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "infection control"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "medication administration"
+   ]
+  },
+  {
+   "skill_id": "skill:patient_care",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "patient care"
+   ]
+  },
+  {
+   "skill_id": "skill:phlebotomy",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "phlebotomy"
+   ]
+  },
+  {
+   "skill_id": "skill:triage",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "triage"
+   ]
+  },
+  {
+   "skill_id": "skill:vital_signs",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "vital signs monitoring"
+   ]
+  },
+  {
+   "skill_id": "skill:wound_care",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "wound care"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:phlebotomy",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:triage",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:ehr",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:phlebotomy",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:triage",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:triage",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior Staff Nurse",
+   "employer": "Greenleaf General Hospital",
+   "start": {
+    "year": 2024,
+    "month": 11
+   },
+   "end": {
+    "year": 2026,
+    "month": 1
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Staff Nurse",
+   "employer": "St. Aurelia Nursing Home",
+   "start": {
+    "year": 2022,
+    "month": 11
+   },
+   "end": {
+    "year": 2024,
+    "month": 9
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Staff Nurse",
+   "employer": "Lakeside Medical Centre",
+   "start": {
+    "year": 2020,
+    "month": 4
+   },
+   "end": {
+    "year": 2022,
+    "month": 10
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 69,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Health Sciences",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Health Sciences",
+   "institution": "Northfield Metropolitan University",
+   "status": "expected"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 2500000.0,
+   "type": "currency"
+  },
+  {
+   "value": 5.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Tamil",
+   "level_text": "B2"
+  },
+  {
+   "language": "Hindi",
+   "level_text": "Fluent"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,736 @@
+{
+ "machine": {
+  "mains_power": false,
+  "battery_percent": 31,
+  "battery_saver": false,
+  "power_plan": "Power Scheme GUID: b671cc4b-7a0e-4087-8a3e-627ed5c26a7f  (Acer)",
+  "ram_total_mb": 16163,
+  "ram_free_mb": 5985,
+  "cpu_busy_percent_before": 0.4
+ },
+ "python": "3.13.1",
+ "processors": 8,
+ "runs": 5,
+ "parser_isolation": "subprocess",
+ "max_concurrent_parses": 2,
+ "app_startup_seconds": 0.37,
+ "ml_modules_before_advisory": [],
+ "memory_mb": {
+  "before": {
+   "working_set": 77.5,
+   "peak": 77.5
+  },
+  "after": {
+   "working_set": 592.4,
+   "peak": 592.5
+  }
+ },
+ "documents": {
+  "PDF, small (1 page)": {
+   "size_kb": 2.1,
+   "compatibility": {
+    "first_ms": 3755.8,
+    "first_semantic": null,
+    "median_ms": 3559.2,
+    "max_ms": 3587.6,
+    "stage_median_ms": {
+     "compatibility": 8.97,
+     "cv_extraction": 17.84,
+     "parsing": 3528.27,
+     "parsing.parsing": 3292.39,
+     "parsing.probe": 241.31,
+     "total": 3553.35
+    },
+    "parser_process_peak_mb": 72.4,
+    "response_kb": 16.3,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 0,
+     "semantic_requested": false
+    }
+   },
+   "job_match": {
+    "first_ms": 3686.4,
+    "first_semantic": null,
+    "median_ms": 3446.9,
+    "max_ms": 3811.8,
+    "stage_median_ms": {
+     "cv_extraction": 18.57,
+     "jd_extraction": 3.48,
+     "job_match_score": 2.62,
+     "matching": 2.62,
+     "parsing": 3414.28,
+     "parsing.parsing": 3174.82,
+     "parsing.probe": 231.93,
+     "total": 3440.34
+    },
+    "parser_process_peak_mb": 72.2,
+    "response_kb": 12.2,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined": {
+    "first_ms": 3426.5,
+    "first_semantic": null,
+    "median_ms": 3445.1,
+    "max_ms": 3475.8,
+    "stage_median_ms": {
+     "compatibility": 9.04,
+     "cv_extraction": 15.71,
+     "jd_extraction": 3.32,
+     "job_match_score": 2.46,
+     "matching": 2.44,
+     "parsing": 3406.28,
+     "parsing.parsing": 3170.61,
+     "parsing.probe": 234.98,
+     "total": 3438.86
+    },
+    "parser_process_peak_mb": 72.1,
+    "response_kb": 26.2,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined_advisory": {
+    "first_ms": 25218.8,
+    "first_semantic": "completed",
+    "median_ms": 3703.2,
+    "max_ms": 3808.0,
+    "stage_median_ms": {
+     "compatibility": 9.25,
+     "cv_extraction": 19.66,
+     "jd_extraction": 4.34,
+     "job_match_score": 2.32,
+     "matching": 2.46,
+     "parsing": 3464.0,
+     "parsing.parsing": 3238.28,
+     "parsing.probe": 233.33,
+     "semantic": 198.78,
+     "total": 3695.03
+    },
+    "parser_process_peak_mb": 72.5,
+    "response_kb": 50.1,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": true
+    }
+   }
+  },
+  "PDF, medium (3 pages)": {
+   "size_kb": 4.4,
+   "compatibility": {
+    "first_ms": 3919.4,
+    "first_semantic": null,
+    "median_ms": 3919.7,
+    "max_ms": 4061.5,
+    "stage_median_ms": {
+     "compatibility": 14.55,
+     "cv_extraction": 49.59,
+     "parsing": 3850.87,
+     "parsing.parsing": 3524.95,
+     "parsing.probe": 279.5,
+     "total": 3913.9
+    },
+    "parser_process_peak_mb": 72.7,
+    "response_kb": 17.5,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 0,
+     "semantic_requested": false
+    }
+   },
+   "job_match": {
+    "first_ms": 3724.8,
+    "first_semantic": null,
+    "median_ms": 3751.6,
+    "max_ms": 3957.8,
+    "stage_median_ms": {
+     "cv_extraction": 50.28,
+     "jd_extraction": 3.36,
+     "job_match_score": 2.53,
+     "matching": 2.72,
+     "parsing": 3685.67,
+     "parsing.parsing": 3409.27,
+     "parsing.probe": 266.71,
+     "total": 3745.22
+    },
+    "parser_process_peak_mb": 72.9,
+    "response_kb": 13.2,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined": {
+    "first_ms": 3691.1,
+    "first_semantic": null,
+    "median_ms": 3803.2,
+    "max_ms": 3850.1,
+    "stage_median_ms": {
+     "compatibility": 14.76,
+     "cv_extraction": 46.32,
+     "jd_extraction": 3.47,
+     "job_match_score": 2.48,
+     "matching": 2.69,
+     "parsing": 3726.2,
+     "parsing.parsing": 3445.41,
+     "parsing.probe": 275.22,
+     "total": 3796.7
+    },
+    "parser_process_peak_mb": 72.7,
+    "response_kb": 28.4,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined_advisory": {
+    "first_ms": 4226.0,
+    "first_semantic": "completed",
+    "median_ms": 4011.7,
+    "max_ms": 4102.1,
+    "stage_median_ms": {
+     "compatibility": 13.32,
+     "cv_extraction": 47.27,
+     "jd_extraction": 4.04,
+     "job_match_score": 2.36,
+     "matching": 2.67,
+     "parsing": 3734.85,
+     "parsing.parsing": 3461.59,
+     "parsing.probe": 271.93,
+     "semantic": 203.32,
+     "total": 4001.94
+    },
+    "parser_process_peak_mb": 73.1,
+    "response_kb": 54.9,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": true
+    }
+   }
+  },
+  "PDF, large (15 pages)": {
+   "size_kb": 17.8,
+   "compatibility": {
+    "first_ms": 6159.6,
+    "first_semantic": null,
+    "median_ms": 6306.3,
+    "max_ms": 6499.3,
+    "stage_median_ms": {
+     "compatibility": 46.92,
+     "cv_extraction": 231.68,
+     "parsing": 6007.1,
+     "parsing.parsing": 5533.55,
+     "parsing.probe": 522.77,
+     "total": 6297.84
+    },
+    "parser_process_peak_mb": 74.4,
+    "response_kb": 17.5,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 0,
+     "semantic_requested": false
+    }
+   },
+   "job_match": {
+    "first_ms": 5794.5,
+    "first_semantic": null,
+    "median_ms": 5854.2,
+    "max_ms": 7035.5,
+    "stage_median_ms": {
+     "cv_extraction": 213.39,
+     "jd_extraction": 3.47,
+     "job_match_score": 2.62,
+     "matching": 5.16,
+     "parsing": 5628.2,
+     "parsing.parsing": 5124.9,
+     "parsing.probe": 502.52,
+     "total": 5845.64
+    },
+    "parser_process_peak_mb": 74.1,
+    "response_kb": 14.6,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined": {
+    "first_ms": 5901.8,
+    "first_semantic": null,
+    "median_ms": 5775.8,
+    "max_ms": 6458.6,
+    "stage_median_ms": {
+     "compatibility": 53.18,
+     "cv_extraction": 208.57,
+     "jd_extraction": 3.63,
+     "job_match_score": 2.11,
+     "matching": 3.99,
+     "parsing": 5504.65,
+     "parsing.parsing": 5001.63,
+     "parsing.probe": 502.22,
+     "total": 5768.64
+    },
+    "parser_process_peak_mb": 74.3,
+    "response_kb": 29.8,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined_advisory": {
+    "first_ms": 6236.0,
+    "first_semantic": "completed",
+    "median_ms": 6143.6,
+    "max_ms": 6235.1,
+    "stage_median_ms": {
+     "compatibility": 51.65,
+     "cv_extraction": 221.61,
+     "jd_extraction": 4.68,
+     "job_match_score": 2.25,
+     "matching": 4.83,
+     "parsing": 5515.88,
+     "parsing.parsing": 5030.4,
+     "parsing.probe": 484.79,
+     "semantic": 339.66,
+     "total": 6131.36
+    },
+    "parser_process_peak_mb": 74.5,
+    "response_kb": 74.0,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": true
+    }
+   }
+  },
+  "DOCX, small": {
+   "size_kb": 36.2,
+   "compatibility": {
+    "first_ms": 3342.8,
+    "first_semantic": null,
+    "median_ms": 3580.5,
+    "max_ms": 3838.3,
+    "stage_median_ms": {
+     "compatibility": 10.72,
+     "cv_extraction": 23.18,
+     "parsing": 3537.12,
+     "parsing.parsing": 3492.41,
+     "parsing.probe": 41.78,
+     "total": 3573.32
+    },
+    "parser_process_peak_mb": 68.9,
+    "response_kb": 16.2,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 0,
+     "semantic_requested": false
+    }
+   },
+   "job_match": {
+    "first_ms": 3140.1,
+    "first_semantic": null,
+    "median_ms": 3168.9,
+    "max_ms": 3200.4,
+    "stage_median_ms": {
+     "cv_extraction": 15.99,
+     "jd_extraction": 3.19,
+     "job_match_score": 2.4,
+     "matching": 2.29,
+     "parsing": 3136.73,
+     "parsing.parsing": 3106.53,
+     "parsing.probe": 30.46,
+     "total": 3162.45
+    },
+    "parser_process_peak_mb": 69.0,
+    "response_kb": 12.3,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined": {
+    "first_ms": 3296.4,
+    "first_semantic": null,
+    "median_ms": 3145.0,
+    "max_ms": 3154.9,
+    "stage_median_ms": {
+     "compatibility": 7.37,
+     "cv_extraction": 15.48,
+     "jd_extraction": 3.32,
+     "job_match_score": 2.37,
+     "matching": 2.35,
+     "parsing": 3104.31,
+     "parsing.parsing": 3071.21,
+     "parsing.probe": 32.56,
+     "total": 3138.49
+    },
+    "parser_process_peak_mb": 69.0,
+    "response_kb": 26.2,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined_advisory": {
+    "first_ms": 3291.4,
+    "first_semantic": "completed",
+    "median_ms": 3330.0,
+    "max_ms": 3366.1,
+    "stage_median_ms": {
+     "compatibility": 8.1,
+     "cv_extraction": 16.28,
+     "jd_extraction": 4.05,
+     "job_match_score": 2.12,
+     "matching": 2.1,
+     "parsing": 3132.73,
+     "parsing.parsing": 3098.37,
+     "parsing.probe": 31.23,
+     "semantic": 141.61,
+     "total": 3321.28
+    },
+    "parser_process_peak_mb": 69.4,
+    "response_kb": 50.2,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": true
+    }
+   }
+  },
+  "DOCX, medium": {
+   "size_kb": 36.2,
+   "compatibility": {
+    "first_ms": 3692.8,
+    "first_semantic": null,
+    "median_ms": 3661.9,
+    "max_ms": 3958.7,
+    "stage_median_ms": {
+     "compatibility": 16.84,
+     "cv_extraction": 59.12,
+     "parsing": 3579.69,
+     "parsing.parsing": 3538.84,
+     "parsing.probe": 41.55,
+     "total": 3654.73
+    },
+    "parser_process_peak_mb": 69.3,
+    "response_kb": 17.4,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 0,
+     "semantic_requested": false
+    }
+   },
+   "job_match": {
+    "first_ms": 3196.9,
+    "first_semantic": null,
+    "median_ms": 3205.3,
+    "max_ms": 3226.8,
+    "stage_median_ms": {
+     "cv_extraction": 57.38,
+     "jd_extraction": 3.37,
+     "job_match_score": 2.55,
+     "matching": 3.32,
+     "parsing": 3137.96,
+     "parsing.parsing": 3098.75,
+     "parsing.probe": 40.48,
+     "total": 3199.26
+    },
+    "parser_process_peak_mb": 69.3,
+    "response_kb": 13.7,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined": {
+    "first_ms": 3253.3,
+    "first_semantic": null,
+    "median_ms": 3218.1,
+    "max_ms": 3682.8,
+    "stage_median_ms": {
+     "compatibility": 14.94,
+     "cv_extraction": 51.98,
+     "jd_extraction": 2.95,
+     "job_match_score": 2.46,
+     "matching": 3.12,
+     "parsing": 3135.34,
+     "parsing.parsing": 3094.43,
+     "parsing.probe": 39.89,
+     "total": 3211.62
+    },
+    "parser_process_peak_mb": 69.4,
+    "response_kb": 28.8,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined_advisory": {
+    "first_ms": 3356.9,
+    "first_semantic": "completed",
+    "median_ms": 3425.1,
+    "max_ms": 3496.7,
+    "stage_median_ms": {
+     "compatibility": 14.33,
+     "cv_extraction": 56.26,
+     "jd_extraction": 4.32,
+     "job_match_score": 2.09,
+     "matching": 2.8,
+     "parsing": 3161.56,
+     "parsing.parsing": 3121.81,
+     "parsing.probe": 38.02,
+     "semantic": 167.26,
+     "total": 3416.5
+    },
+    "parser_process_peak_mb": 69.2,
+    "response_kb": 57.1,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": true
+    }
+   }
+  },
+  "DOCX, large": {
+   "size_kb": 36.4,
+   "compatibility": {
+    "first_ms": 3867.1,
+    "first_semantic": null,
+    "median_ms": 3933.1,
+    "max_ms": 3999.5,
+    "stage_median_ms": {
+     "compatibility": 75.19,
+     "cv_extraction": 373.6,
+     "parsing": 3396.36,
+     "parsing.parsing": 3294.15,
+     "parsing.probe": 94.51,
+     "total": 3926.6
+    },
+    "parser_process_peak_mb": 71.6,
+    "response_kb": 17.4,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 0,
+     "semantic_requested": false
+    }
+   },
+   "job_match": {
+    "first_ms": 3689.8,
+    "first_semantic": null,
+    "median_ms": 3698.3,
+    "max_ms": 3785.0,
+    "stage_median_ms": {
+     "cv_extraction": 364.92,
+     "jd_extraction": 3.4,
+     "job_match_score": 2.58,
+     "matching": 6.08,
+     "parsing": 3308.54,
+     "parsing.parsing": 3211.53,
+     "parsing.probe": 94.29,
+     "total": 3690.68
+    },
+    "parser_process_peak_mb": 71.6,
+    "response_kb": 14.7,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined": {
+    "first_ms": 4484.5,
+    "first_semantic": null,
+    "median_ms": 3912.1,
+    "max_ms": 4238.1,
+    "stage_median_ms": {
+     "compatibility": 74.94,
+     "cv_extraction": 394.63,
+     "jd_extraction": 3.62,
+     "job_match_score": 2.57,
+     "matching": 6.6,
+     "parsing": 3430.82,
+     "parsing.parsing": 3313.54,
+     "parsing.probe": 116.5,
+     "total": 3904.75
+    },
+    "parser_process_peak_mb": 71.8,
+    "response_kb": 29.8,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    }
+   },
+   "combined_advisory": {
+    "first_ms": 4319.5,
+    "first_semantic": "completed",
+    "median_ms": 4387.0,
+    "max_ms": 4432.0,
+    "stage_median_ms": {
+     "compatibility": 74.62,
+     "cv_extraction": 365.17,
+     "jd_extraction": 4.78,
+     "job_match_score": 2.61,
+     "matching": 6.2,
+     "parsing": 3328.11,
+     "parsing.parsing": 3227.9,
+     "parsing.probe": 98.87,
+     "semantic": 592.25,
+     "total": 4375.7
+    },
+    "parser_process_peak_mb": 71.7,
+    "response_kb": 90.6,
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": true
+    }
+   }
+  }
+ },
+ "two_requests_vs_combined": {
+  "PDF, small (1 page)": {
+   "two_requests_median_ms": 7006.1,
+   "combined_median_ms": 3445.1,
+   "two_requests_parser_runs": 2,
+   "combined_parser_runs": 1,
+   "two_requests_cv_extractions": 2,
+   "combined_cv_extractions": 1,
+   "peak_parser_mb": {
+    "compatibility": 72.4,
+    "job_match": 72.2,
+    "combined": 72.1
+   }
+  },
+  "PDF, medium (3 pages)": {
+   "two_requests_median_ms": 7671.3,
+   "combined_median_ms": 3803.2,
+   "two_requests_parser_runs": 2,
+   "combined_parser_runs": 1,
+   "two_requests_cv_extractions": 2,
+   "combined_cv_extractions": 1,
+   "peak_parser_mb": {
+    "compatibility": 72.7,
+    "job_match": 72.9,
+    "combined": 72.7
+   }
+  },
+  "PDF, large (15 pages)": {
+   "two_requests_median_ms": 12160.5,
+   "combined_median_ms": 5775.8,
+   "two_requests_parser_runs": 2,
+   "combined_parser_runs": 1,
+   "two_requests_cv_extractions": 2,
+   "combined_cv_extractions": 1,
+   "peak_parser_mb": {
+    "compatibility": 74.4,
+    "job_match": 74.1,
+    "combined": 74.3
+   }
+  },
+  "DOCX, small": {
+   "two_requests_median_ms": 6749.4,
+   "combined_median_ms": 3145.0,
+   "two_requests_parser_runs": 2,
+   "combined_parser_runs": 1,
+   "two_requests_cv_extractions": 2,
+   "combined_cv_extractions": 1,
+   "peak_parser_mb": {
+    "compatibility": 68.9,
+    "job_match": 69.0,
+    "combined": 69.0
+   }
+  },
+  "DOCX, medium": {
+   "two_requests_median_ms": 6867.2,
+   "combined_median_ms": 3218.1,
+   "two_requests_parser_runs": 2,
+   "combined_parser_runs": 1,
+   "two_requests_cv_extractions": 2,
+   "combined_cv_extractions": 1,
+   "peak_parser_mb": {
+    "compatibility": 69.3,
+    "job_match": 69.3,
+    "combined": 69.4
+   }
+  },
+  "DOCX, large": {
+   "two_requests_median_ms": 7631.4,
+   "combined_median_ms": 3912.1,
+   "two_requests_parser_runs": 2,
+   "combined_parser_runs": 1,
+   "two_requests_cv_extractions": 2,
+   "combined_cv_extractions": 1,
+   "peak_parser_mb": {
+    "compatibility": 71.6,
+    "job_match": 71.6,
+    "combined": 71.8
+   }
+  }
+ },
+ "concurrency": {
+  "1": {
+   "wall_ms": 3777.6,
+   "median_request_ms": 3775.6,
+   "max_request_ms": 3775.6,
+   "identical_scores": true
+  },
+  "2": {
+   "wall_ms": 4532.6,
+   "median_request_ms": 4493.0,
+   "max_request_ms": 4525.6,
+   "identical_scores": true
+  },
+  "4": {
+   "wall_ms": 9471.9,
+   "median_request_ms": 7144.0,
+   "max_request_ms": 9449.6,
+   "identical_scores": true
+  },
+  "8": {
+   "wall_ms": 18572.8,
+   "median_request_ms": 11569.5,
+   "max_request_ms": 18525.7,
+   "identical_scores": true
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+  "doc_id": "test-018",
+  "file": "docs/test-018.docx",
+  "sha256": "bdc3f871e174999ba42cb84db475281ab58fccfdf3af59bf7a35116ccf2a28a9",
+  "format": "docx",
+  "template": "docx_textbox_fieldlinks",
+  "split": "test",
+  "domain": "design",
+  "categories": [
+    "clean",
+    "docx",
+    "header_footer",
+    "hyperlinks",
+    "single_column",
+    "text_box"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Curriculum Vitae – Noor Haddad",
+    "Noor Haddad",
+    "+1 555-0108 | noor.haddad@example.org",
+    "Profile",
+    "Product designer with 7 years designing B2B SaaS, accessible design systems (WCAG 2.2 AA) and research-led prototypes in Figma.",
+    "Key skills",
+    "Figma",
+    "Design systems",
+    "WCAG 2.2 AA",
+    "Usability testing",
+    "Prototyping",
+    "UX/UI",
+    "Employment",
+    "Senior UX Designer at Summitline SaaS (Jun 2020 – Present)",
+    "1. Built a Figma design system of 140 components meeting WCAG 2.2 AA.",
+    "2. Ran 60+ usability sessions that informed a checkout redesign (+11% conversion).",
+    "3. Partnered with engineers on React design tokens.",
+    "UX/UI Designer at Foothill Digital Studio (Jan 2017 – May 2020)",
+    "4. Designed mobile apps for 9 clients from discovery to launch.",
+    "Education",
+    "BFA Interaction Design, Rocky Plains College of Art, 2016",
+    "Certifications",
+    "NN/g UX Certification",
+    "Noor Haddad – page footer"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Noor Haddad"
+    },
+    {
+      "type": "email",
+      "value": "noor.haddad@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0108"
+    },
+    {
+      "type": "skill",
+      "value": "Figma"
+    },
+    {
+      "type": "skill",
+      "value": "Design systems"
+    },
+    {
+      "type": "skill",
+      "value": "WCAG 2.2 AA"
+    },
+    {
+      "type": "skill",
+      "value": "Usability testing"
+    },
+    {
+      "type": "skill",
+      "value": "Prototyping"
+    },
+    {
+      "type": "skill",
+      "value": "UX/UI"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior UX Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Summitline SaaS"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2020 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "UX/UI Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Foothill Digital Studio"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2017 – May 2020"
+    },
+    {
+      "type": "degree",
+      "value": "BFA Interaction Design"
+    },
+    {
+      "type": "institution",
+      "value": "Rocky Plains College of Art"
+    },
+    {
+      "type": "certification",
+      "value": "NN/g UX Certification"
+    }
+  ],
+  "technical_terms": [
+    "WCAG 2.2 AA",
+    "UX/UI",
+    "NN/g",
+    "Figma"
+  ],
+  "expected_hyperlinks": [
+    "mailto:noor.haddad@example.org"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "text_boxes"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

@@ -1,0 +1,29 @@
+{
+ "variant": "B-contradiction",
+ "contradiction": 0.8,
+ "neutral": 0.99,
+ "entailment": 0.99,
+ "margin": 0.5,
+ "frozen_before_test": true,
+ "selected_on": "dev (thresholds), val (variant)",
+ "variants": {
+  "B-contradiction": {
+   "contradiction": 0.8,
+   "neutral": 0.99,
+   "entailment": 0.99,
+   "margin": 0.5
+  },
+  "B-neutral": {
+   "contradiction": 0.8,
+   "neutral": 0.99,
+   "entailment": 0.99,
+   "margin": 0.5
+  },
+  "C": {
+   "contradiction": 0.8,
+   "neutral": 0.99,
+   "entailment": 0.99,
+   "margin": 0.5
+  }
+ }
+}

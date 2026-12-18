@@ -1,0 +1,1009 @@
+{
+ "label": "exposed regression, synthetic, not human-reviewed",
+ "policies": {
+  "A": "frozen Step 4.1",
+  "B": "unclassified is partial",
+  "C": "positive evidence"
+ },
+ "metrics": {
+  "matching_v1": {
+   "A": {
+    "decisions": 3528,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 100.0,
+    "confirmed_f1": 100.0,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 0,
+    "confirmed_downgraded": 0,
+    "macro_f1": 98.09,
+    "insufficient_information_rate": 9.01,
+    "partial_rate": 34.33,
+    "confirmation_coverage": 28.23,
+    "abstention_rate": 9.78,
+    "positives_preserved": "996/996"
+   },
+   "B": {
+    "decisions": 3528,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 100.0,
+    "confirmed_f1": 100.0,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 0,
+    "confirmed_downgraded": 0,
+    "macro_f1": 96.84,
+    "insufficient_information_rate": 10.35,
+    "partial_rate": 34.33,
+    "confirmation_coverage": 28.23,
+    "abstention_rate": 11.11,
+    "positives_preserved": "996/996"
+   },
+   "C": {
+    "decisions": 3528,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 100.0,
+    "confirmed_f1": 100.0,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 0,
+    "confirmed_downgraded": 0,
+    "macro_f1": 96.84,
+    "insufficient_information_rate": 10.35,
+    "partial_rate": 34.33,
+    "confirmation_coverage": 28.23,
+    "abstention_rate": 11.11,
+    "positives_preserved": "996/996"
+   }
+  },
+  "reliability_v1": {
+   "A": {
+    "decisions": 252,
+    "confirmed_precision": 83.33,
+    "confirmed_recall": 96.77,
+    "confirmed_f1": 89.55,
+    "false_confirmed": 18,
+    "denied_but_confirmed": 9,
+    "false_downgrade": 2,
+    "confirmed_downgraded": 3,
+    "macro_f1": 95.5,
+    "insufficient_information_rate": 0.79,
+    "partial_rate": 12.7,
+    "confirmation_coverage": 42.86,
+    "abstention_rate": 1.19,
+    "positives_preserved": "90/94"
+   },
+   "B": {
+    "decisions": 252,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 98.91,
+    "confirmed_f1": 99.45,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 1,
+    "confirmed_downgraded": 1,
+    "macro_f1": 96.66,
+    "insufficient_information_rate": 5.16,
+    "partial_rate": 20.24,
+    "confirmation_coverage": 36.11,
+    "abstention_rate": 5.56,
+    "positives_preserved": "91/94"
+   },
+   "C": {
+    "decisions": 252,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 98.91,
+    "confirmed_f1": 99.45,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 1,
+    "confirmed_downgraded": 1,
+    "macro_f1": 87.48,
+    "insufficient_information_rate": 9.92,
+    "partial_rate": 15.48,
+    "confirmation_coverage": 36.11,
+    "abstention_rate": 10.32,
+    "positives_preserved": "91/94"
+   }
+  },
+  "step4_checks": {
+   "A": {
+    "decisions": 39,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 100.0,
+    "confirmed_f1": 100.0,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 0,
+    "confirmed_downgraded": 0,
+    "macro_f1": 100.0,
+    "insufficient_information_rate": 0.0,
+    "partial_rate": 7.69,
+    "confirmation_coverage": 33.33,
+    "abstention_rate": 0.0,
+    "positives_preserved": "13/14"
+   },
+   "B": {
+    "decisions": 39,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 100.0,
+    "confirmed_f1": 100.0,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 0,
+    "confirmed_downgraded": 0,
+    "macro_f1": 99.39,
+    "insufficient_information_rate": 2.56,
+    "partial_rate": 7.69,
+    "confirmation_coverage": 33.33,
+    "abstention_rate": 2.56,
+    "positives_preserved": "13/14"
+   },
+   "C": {
+    "decisions": 39,
+    "confirmed_precision": 100.0,
+    "confirmed_recall": 100.0,
+    "confirmed_f1": 100.0,
+    "false_confirmed": 0,
+    "denied_but_confirmed": 0,
+    "false_downgrade": 0,
+    "confirmed_downgraded": 0,
+    "macro_f1": 99.39,
+    "insufficient_information_rate": 2.56,
+    "partial_rate": 7.69,
+    "confirmation_coverage": 33.33,
+    "abstention_rate": 2.56,
+    "positives_preserved": "13/14"
+   }
+  }
+ },
+ "evidence_reliability_v1": {
+  "A": {
+   "valid": 155,
+   "total": 155
+  },
+  "B": {
+   "valid": 157,
+   "total": 157
+  },
+  "C": {
+   "valid": 145,
+   "total": 145
+  }
+ },
+ "different_decisions": [
+  {
+   "set": "reliability_v1",
+   "text": "Worked alongside developers who used Kubernetes.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Managed a team responsible for AWS infrastructure.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Our company uses Salesforce.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Collaborated with an Angular development team.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Supported a project where another team managed PostgreSQL.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "The client ran its website on AWS.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Recruited Java developers for three banks.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "A colleague looked after Jenkins.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "In eleven years of nursing I have never once opened Excel.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "partial",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Haven't had any cause to open AutoCAD.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "not_evidenced",
+   "C": "not_evidenced"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "No formal or informal experience of SAP.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "MongoDB is completely new territory for me.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "My CV is devoid of any Java work.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "I would need training before using AutoCAD.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "The absence of Python experience is my weak point.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Kubernetes has passed me by.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Anything involving Terraform was left to other people.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information",
+    "partial"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Git yes, Jenkins no.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Plenty of React work; nothing in Angular.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Basic Linux skills but no professional use.",
+   "accepted": [
+    "partial"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "No colleague wrote more Python than I did.",
+   "accepted": [
+    "confirmed"
+   ],
+   "A": "not_evidenced",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "I am not unfamiliar with Ansible.",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "A": "not_evidenced",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Working towards an Azure certification.",
+   "accepted": [
+    "partial",
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "I would love to learn Kafka.",
+   "accepted": [
+    "not_evidenced",
+    "partial"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Attended an introductory workshop on Docker.",
+   "accepted": [
+    "partial"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Starting a Python course in September.",
+   "accepted": [
+    "partial",
+    "not_evidenced"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "The marketing department relied on Salesforce.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Sat next to the Java team for two years.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Payroll was run by an external bureau.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "My employer is an AWS partner.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "Arranged travel for consultants who implemented SAP.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "My colleagues have never used Kubernetes, so I run the clusters in Kubernetes myself.",
+   "accepted": [
+    "confirmed",
+    "partial",
+    "ambiguous"
+   ],
+   "A": "not_evidenced",
+   "B": "confirmed",
+   "C": "confirmed"
+  },
+  {
+   "set": "reliability_v1",
+   "text": "PMP certification.",
+   "accepted": [
+    "partial",
+    "not_evidenced",
+    "ambiguous"
+   ],
+   "A": "confirmed",
+   "B": "partial",
+   "C": "partial"
+  },
+  {
+   "set": "step4_checks",
+   "text": "Worked alongside developers who used Kubernetes.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-005:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-013:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-020:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-021:req-012",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-029:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-036:req-016",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-037:req-004",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-037:req-012",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-045:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-052:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-053:req-004",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-dev-053:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-004:req-013",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-005:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-005:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-013:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-021:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-021:req-007",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-029:req-009",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-036:req-007",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-037:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-val-037:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-005:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-005:req-011",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-013:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-021:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-021:req-007",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-029:req-011",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-036:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-037:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-037:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-045:req-015",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-053:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-053:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-069:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-069:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-077:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-085:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-085:req-006",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-093:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-100:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-101:req-004",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-101:req-012",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-109:req-004",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-116:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-117:req-004",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  },
+  {
+   "set": "matching_v1",
+   "text": "pair-test-117:req-005",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "A": "not_evidenced",
+   "B": "insufficient_information",
+   "C": "insufficient_information"
+  }
+ ]
+}

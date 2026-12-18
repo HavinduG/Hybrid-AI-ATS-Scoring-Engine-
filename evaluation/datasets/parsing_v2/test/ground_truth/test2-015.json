@@ -1,0 +1,177 @@
+{
+  "doc_id": "test2-015",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-015.pdf",
+  "sha256": "37553c4e9c20aa8386967325553f8a279460b66bf5d23fbdc21c6d0827b20d2e",
+  "format": "pdf",
+  "template": "html_single_stacked",
+  "split": "test",
+  "producer": "chromium",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "elec05",
+  "domain": "skilled_trades",
+  "categories": [
+    "clean",
+    "pdf",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Priya Achterberg",
+    "Electrical Site Supervisor",
+    "priya.achterberg@example.net  •  +44 20 7946 0411  •  Calgary, AB",
+    "linkedin.com/in/priya-achterberg-example",
+    "priya-achterberg.example.net",
+    "SUMMARY",
+    "Qualified electrician with 9 years in commercial and residential installation, testing and maintenance.",
+    "EXPERIENCE",
+    "Electrical Site Supervisor",
+    "Voltwise Building Services • Calgary, AB",
+    "May 2022 – Present",
+    "• Diagnosed PLC and motor-control faults on packaging lines.",
+    "• Completed EICR inspections on 250+ domestic properties.",
+    "• Supervised a crew of 5 on a 12-storey residential fit-out.",
+    "Senior Electrical Technician",
+    "Brightline Electrical Ltd • Manchester, UK",
+    "Jan 2018 – Aug 2022",
+    "• Installed and tested 400 A three-phase distribution boards for commercial sites.",
+    "• Cut call-out response time by 30% with a planned-maintenance schedule.",
+    "SKILLS",
+    "• Three-phase systems",
+    "• AutoCAD Electrical",
+    "• EICR testing",
+    "• Fault finding",
+    "• Risk assessment",
+    "• EV charging",
+    "• Fire alarm systems",
+    "CERTIFICATIONS",
+    "• 18th Edition BS 7671",
+    "• ECS Gold Card",
+    "• IPAF 3a/3b",
+    "LANGUAGES",
+    "Japanese (N3), French (C1)",
+    "EDUCATION",
+    "Level 3 Diploma in Electrical Installation",
+    "Kingsmere Technical College, 2014 – 2017",
+    "HNC Electrical Engineering",
+    "Ashford Institute of Technology, 2011 – 2014"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Priya Achterberg"
+    },
+    {
+      "type": "email",
+      "value": "priya.achterberg@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0411"
+    },
+    {
+      "type": "skill",
+      "value": "Three-phase systems"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD Electrical"
+    },
+    {
+      "type": "skill",
+      "value": "EICR testing"
+    },
+    {
+      "type": "skill",
+      "value": "Fault finding"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "EV charging"
+    },
+    {
+      "type": "skill",
+      "value": "Fire alarm systems"
+    },
+    {
+      "type": "certification",
+      "value": "18th Edition BS 7671"
+    },
+    {
+      "type": "certification",
+      "value": "ECS Gold Card"
+    },
+    {
+      "type": "certification",
+      "value": "IPAF 3a/3b"
+    },
+    {
+      "type": "job_title",
+      "value": "Electrical Site Supervisor"
+    },
+    {
+      "type": "organisation",
+      "value": "Voltwise Building Services"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Electrical Technician"
+    },
+    {
+      "type": "organisation",
+      "value": "Brightline Electrical Ltd"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2018 – Aug 2022"
+    },
+    {
+      "type": "degree",
+      "value": "Level 3 Diploma in Electrical Installation"
+    },
+    {
+      "type": "institution",
+      "value": "Kingsmere Technical College"
+    },
+    {
+      "type": "degree",
+      "value": "HNC Electrical Engineering"
+    },
+    {
+      "type": "institution",
+      "value": "Ashford Institute of Technology"
+    }
+  ],
+  "technical_terms": [
+    "BS 7671",
+    "EICR",
+    "PLC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/priya-achterberg-example",
+    "https://priya-achterberg.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

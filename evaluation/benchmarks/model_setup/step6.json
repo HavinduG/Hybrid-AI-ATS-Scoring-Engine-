@@ -1,0 +1,409 @@
+{
+ "recorded": "2026-12-16",
+ "conditions": "i5-1135G7, 4 torch threads, 16 GB RAM, model files on a hard disk, laptop on battery, browser open; models run alternately, each run in its own process",
+ "command": "scripts/embedding_model.py check --model NAME",
+ "runs": [
+  {
+   "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+   "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+   "bad_files": [],
+   "ok": true,
+   "checks": {
+    "registry_matches": true,
+    "dimension": true,
+    "finite": true,
+    "normalized": true,
+    "similarity_in_range": true,
+    "repeatable": true,
+    "no_network_attempt": true,
+    "model_files_unchanged": true
+   },
+   "actual": {
+    "architecture": "BertModel",
+    "modules": [
+     "Transformer",
+     "Pooling",
+     "Normalize"
+    ],
+    "pooling": "mean",
+    "embedding_dimension": 384,
+    "max_sequence_length": 256,
+    "parameters": 22713216,
+    "dtype": "float32",
+    "tokenizer": {
+     "class": "BertTokenizer",
+     "vocabulary": 30522,
+     "special_tokens_added": 2
+    },
+    "device": "cpu"
+   },
+   "smoke_raw_cosine": {
+    "relevant": 0.5826,
+    "unrelated": 0.0605,
+    "contradictory": 0.9365,
+    "similar technology": 0.2629
+   },
+   "seconds": {
+    "import": 18.6617,
+    "load_cold": 2.6594,
+    "first_encode": 0.0351,
+    "warm_encode_median_of_20": 0.0239,
+    "load_warm": 0.3566
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 34.9,
+     "peak": 35.7
+    },
+    "imported": {
+     "working_set": 390.0,
+     "peak": 390.0
+    },
+    "loaded": {
+     "working_set": 498.6,
+     "peak": 498.6
+    },
+    "encoded": {
+     "working_set": 502.5,
+     "peak": 502.5
+    }
+   },
+   "threads": 4
+  },
+  {
+   "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+   "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+   "bad_files": [],
+   "ok": true,
+   "checks": {
+    "registry_matches": true,
+    "dimension": true,
+    "finite": true,
+    "normalized": true,
+    "similarity_in_range": true,
+    "repeatable": true,
+    "no_network_attempt": true,
+    "model_files_unchanged": true
+   },
+   "actual": {
+    "architecture": "BertModel",
+    "modules": [
+     "Transformer",
+     "Pooling",
+     "Normalize"
+    ],
+    "pooling": "mean",
+    "embedding_dimension": 384,
+    "max_sequence_length": 256,
+    "parameters": 22713216,
+    "dtype": "float32",
+    "tokenizer": {
+     "class": "BertTokenizer",
+     "vocabulary": 30522,
+     "special_tokens_added": 2
+    },
+    "device": "cpu"
+   },
+   "smoke_raw_cosine": {
+    "relevant": 0.5826,
+    "unrelated": 0.0605,
+    "contradictory": 0.9365,
+    "similar technology": 0.2629
+   },
+   "seconds": {
+    "import": 18.3259,
+    "load_cold": 4.2884,
+    "first_encode": 0.0381,
+    "warm_encode_median_of_20": 0.0234,
+    "load_warm": 0.429
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 34.8,
+     "peak": 35.6
+    },
+    "imported": {
+     "working_set": 389.8,
+     "peak": 389.8
+    },
+    "loaded": {
+     "working_set": 498.8,
+     "peak": 498.8
+    },
+    "encoded": {
+     "working_set": 502.8,
+     "peak": 502.8
+    }
+   },
+   "threads": 4
+  },
+  {
+   "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+   "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+   "bad_files": [],
+   "ok": true,
+   "checks": {
+    "registry_matches": true,
+    "dimension": true,
+    "finite": true,
+    "normalized": true,
+    "similarity_in_range": true,
+    "repeatable": true,
+    "no_network_attempt": true,
+    "model_files_unchanged": true
+   },
+   "actual": {
+    "architecture": "BertModel",
+    "modules": [
+     "Transformer",
+     "Pooling",
+     "Normalize"
+    ],
+    "pooling": "mean",
+    "embedding_dimension": 384,
+    "max_sequence_length": 256,
+    "parameters": 22713216,
+    "dtype": "float32",
+    "tokenizer": {
+     "class": "BertTokenizer",
+     "vocabulary": 30522,
+     "special_tokens_added": 2
+    },
+    "device": "cpu"
+   },
+   "smoke_raw_cosine": {
+    "relevant": 0.5826,
+    "unrelated": 0.0605,
+    "contradictory": 0.9365,
+    "similar technology": 0.2629
+   },
+   "seconds": {
+    "import": 19.6768,
+    "load_cold": 4.3449,
+    "first_encode": 0.0365,
+    "warm_encode_median_of_20": 0.0232,
+    "load_warm": 0.3898
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 35.0,
+     "peak": 35.8
+    },
+    "imported": {
+     "working_set": 390.1,
+     "peak": 390.1
+    },
+    "loaded": {
+     "working_set": 500.3,
+     "peak": 500.3
+    },
+    "encoded": {
+     "working_set": 504.4,
+     "peak": 504.4
+    }
+   },
+   "threads": 4
+  },
+  {
+   "model_id": "sentence-transformers/all-mpnet-base-v2",
+   "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+   "bad_files": [],
+   "ok": true,
+   "checks": {
+    "registry_matches": true,
+    "dimension": true,
+    "finite": true,
+    "normalized": true,
+    "similarity_in_range": true,
+    "repeatable": true,
+    "no_network_attempt": true,
+    "model_files_unchanged": true
+   },
+   "actual": {
+    "architecture": "MPNetModel",
+    "modules": [
+     "Transformer",
+     "Pooling",
+     "Normalize"
+    ],
+    "pooling": "mean",
+    "embedding_dimension": 768,
+    "max_sequence_length": 384,
+    "parameters": 109486464,
+    "dtype": "float32",
+    "tokenizer": {
+     "class": "MPNetTokenizer",
+     "vocabulary": 30527,
+     "special_tokens_added": 2
+    },
+    "device": "cpu"
+   },
+   "smoke_raw_cosine": {
+    "relevant": 0.7608,
+    "unrelated": 0.0872,
+    "contradictory": 0.8337,
+    "similar technology": 0.4904
+   },
+   "seconds": {
+    "import": 18.4279,
+    "load_cold": 10.6399,
+    "first_encode": 0.0989,
+    "warm_encode_median_of_20": 0.0861,
+    "load_warm": 0.9839
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 34.9,
+     "peak": 35.7
+    },
+    "imported": {
+     "working_set": 390.9,
+     "peak": 390.9
+    },
+    "loaded": {
+     "working_set": 830.6,
+     "peak": 830.6
+    },
+    "encoded": {
+     "working_set": 835.1,
+     "peak": 835.1
+    }
+   },
+   "threads": 4
+  },
+  {
+   "model_id": "sentence-transformers/all-mpnet-base-v2",
+   "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+   "bad_files": [],
+   "ok": true,
+   "checks": {
+    "registry_matches": true,
+    "dimension": true,
+    "finite": true,
+    "normalized": true,
+    "similarity_in_range": true,
+    "repeatable": true,
+    "no_network_attempt": true,
+    "model_files_unchanged": true
+   },
+   "actual": {
+    "architecture": "MPNetModel",
+    "modules": [
+     "Transformer",
+     "Pooling",
+     "Normalize"
+    ],
+    "pooling": "mean",
+    "embedding_dimension": 768,
+    "max_sequence_length": 384,
+    "parameters": 109486464,
+    "dtype": "float32",
+    "tokenizer": {
+     "class": "MPNetTokenizer",
+     "vocabulary": 30527,
+     "special_tokens_added": 2
+    },
+    "device": "cpu"
+   },
+   "smoke_raw_cosine": {
+    "relevant": 0.7608,
+    "unrelated": 0.0872,
+    "contradictory": 0.8337,
+    "similar technology": 0.4904
+   },
+   "seconds": {
+    "import": 19.5644,
+    "load_cold": 12.2704,
+    "first_encode": 0.0968,
+    "warm_encode_median_of_20": 0.0872,
+    "load_warm": 1.0312
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 34.8,
+     "peak": 35.6
+    },
+    "imported": {
+     "working_set": 389.8,
+     "peak": 389.8
+    },
+    "loaded": {
+     "working_set": 829.7,
+     "peak": 830.4
+    },
+    "encoded": {
+     "working_set": 834.2,
+     "peak": 834.2
+    }
+   },
+   "threads": 4
+  },
+  {
+   "model_id": "sentence-transformers/all-mpnet-base-v2",
+   "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+   "bad_files": [],
+   "ok": true,
+   "checks": {
+    "registry_matches": true,
+    "dimension": true,
+    "finite": true,
+    "normalized": true,
+    "similarity_in_range": true,
+    "repeatable": true,
+    "no_network_attempt": true,
+    "model_files_unchanged": true
+   },
+   "actual": {
+    "architecture": "MPNetModel",
+    "modules": [
+     "Transformer",
+     "Pooling",
+     "Normalize"
+    ],
+    "pooling": "mean",
+    "embedding_dimension": 768,
+    "max_sequence_length": 384,
+    "parameters": 109486464,
+    "dtype": "float32",
+    "tokenizer": {
+     "class": "MPNetTokenizer",
+     "vocabulary": 30527,
+     "special_tokens_added": 2
+    },
+    "device": "cpu"
+   },
+   "smoke_raw_cosine": {
+    "relevant": 0.7608,
+    "unrelated": 0.0872,
+    "contradictory": 0.8337,
+    "similar technology": 0.4904
+   },
+   "seconds": {
+    "import": 19.1884,
+    "load_cold": 10.7488,
+    "first_encode": 0.0955,
+    "warm_encode_median_of_20": 0.0861,
+    "load_warm": 0.9988
+   },
+   "memory_mb": {
+    "start": {
+     "working_set": 34.9,
+     "peak": 35.7
+    },
+    "imported": {
+     "working_set": 389.8,
+     "peak": 389.8
+    },
+    "loaded": {
+     "working_set": 829.5,
+     "peak": 829.5
+    },
+    "encoded": {
+     "working_set": 834.0,
+     "peak": 834.0
+    }
+   },
+   "threads": 4
+  }
+ ]
+}

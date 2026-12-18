@@ -1,0 +1,246 @@
+{
+ "doc_id": "cv-test-010",
+ "kind": "cv",
+ "split": "test",
+ "domain": "logistics",
+ "level": "entry",
+ "difficult_cases": [
+  "career_gap",
+  "date_first_layout",
+  "ongoing_degree",
+  "sri_lankan_qualification"
+ ],
+ "layout": "date_first",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Proficiencies"
+  },
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Background"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  }
+ ],
+ "contact": {
+  "name": "Tomas Castillo",
+  "emails": [
+   "tomas.castillo10@example.com"
+  ],
+  "phones": [
+   "+94 78 378 8403"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:demand_planning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "demand planning"
+   ]
+  },
+  {
+   "skill_id": "skill:excel",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Excel"
+   ]
+  },
+  {
+   "skill_id": "skill:fleet_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "fleet management"
+   ]
+  },
+  {
+   "skill_id": "skill:import_export",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "import and export documentation"
+   ]
+  },
+  {
+   "skill_id": "skill:inventory_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "inventory management"
+   ]
+  },
+  {
+   "skill_id": "skill:logistics_planning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "logistics planning"
+   ]
+  },
+  {
+   "skill_id": "skill:supply_chain_management",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "cert",
+    "supply chain management"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  },
+  {
+   "skill_id": "skill:wms",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "warehouse management systems"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:wms",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:logistics_planning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:wms",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Logistics Coordinator",
+   "employer": "Eastport Distribution",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 42,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Transport Management",
+   "institution": "Westbrook University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Transport Management",
+   "institution": "Northfield Metropolitan University",
+   "status": "expected"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Hillwood College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "CIPS Level 4 Diploma in Procurement and Supply",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Certified Supply Chain Professional (CSCP)",
+   "issuer": "ASCM",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "count"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

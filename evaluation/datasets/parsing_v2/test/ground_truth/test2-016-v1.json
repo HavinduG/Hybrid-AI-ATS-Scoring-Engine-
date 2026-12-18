@@ -1,0 +1,163 @@
+{
+  "doc_id": "test2-016-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-016-v1.pdf",
+  "sha256": "989a6fd9244980910d8e4bf8910c0d4bc64946d940ac741d71fb9d39a6d48249",
+  "format": "pdf",
+  "template": "html_single_stacked",
+  "split": "test",
+  "producer": "chromium",
+  "drawing_order": "dom_shuffled",
+  "variant_of": "test2-016",
+  "candidate_id": "arch06",
+  "domain": "architecture",
+  "categories": [
+    "clean",
+    "out_of_order",
+    "pdf",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Chiara Nakamura",
+    "Project Architect",
+    "chiara.nakamura@example.com  •  +1 555-0169  •  London, UK",
+    "linkedin.com/in/chiara-nakamura-example",
+    "SUMMARY",
+    "Architect delivering residential and heritage projects from concept to completion with a focus on low-carbon design.",
+    "EXPERIENCE",
+    "Project Architect",
+    "Arden & Vale Architects • London, UK",
+    "Aug 2023 – Present",
+    "• Ran design workshops with clients and community groups.",
+    "• Produced construction drawings in Revit and coordinated BIM models with engineers.",
+    "• Led RIBA Stages 2–5 for a 48-unit Passivhaus residential scheme.",
+    "Architectural Assistant (Part II)",
+    "Northlight Design Collective • Rotterdam, NL",
+    "Jun 2021 – Jun 2023",
+    "• Prepared fee proposals and programmes for projects up to £12M.",
+    "• Secured planning consent for a Grade II listed building conversion.",
+    "SKILLS",
+    "• Rhino",
+    "• Adobe InDesign",
+    "• Revit",
+    "• BIM coordination",
+    "• Passivhaus",
+    "• SketchUp",
+    "• AutoCAD",
+    "CERTIFICATIONS",
+    "• ARB Registered Architect",
+    "• Certified Passivhaus Designer",
+    "LANGUAGES",
+    "Turkish (native), Swedish (native)",
+    "EDUCATION",
+    "MArch Architecture (RIBA Part II)",
+    "Ravensworth School of Architecture, 2016 – 2019"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Chiara Nakamura"
+    },
+    {
+      "type": "email",
+      "value": "chiara.nakamura@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0169"
+    },
+    {
+      "type": "skill",
+      "value": "Rhino"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "Revit"
+    },
+    {
+      "type": "skill",
+      "value": "BIM coordination"
+    },
+    {
+      "type": "skill",
+      "value": "Passivhaus"
+    },
+    {
+      "type": "skill",
+      "value": "SketchUp"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD"
+    },
+    {
+      "type": "certification",
+      "value": "ARB Registered Architect"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Passivhaus Designer"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Arden & Vale Architects"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Architectural Assistant (Part II)"
+    },
+    {
+      "type": "organisation",
+      "value": "Northlight Design Collective"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2021 – Jun 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MArch Architecture (RIBA Part II)"
+    },
+    {
+      "type": "institution",
+      "value": "Ravensworth School of Architecture"
+    }
+  ],
+  "technical_terms": [
+    "Revit",
+    "BIM",
+    "Passivhaus",
+    "RIBA Stages 2–5"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/chiara-nakamura-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

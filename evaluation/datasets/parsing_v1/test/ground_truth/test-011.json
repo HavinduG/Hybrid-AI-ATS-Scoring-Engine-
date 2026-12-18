@@ -1,0 +1,148 @@
+{
+  "doc_id": "test-011",
+  "file": "docs/test-011.pdf",
+  "sha256": "26980ae8795ced68dfa8c815d46022c78ff7e00fa41b6c7660fb5c2eb2cafb87",
+  "format": "pdf",
+  "template": "pdf_complex_order",
+  "split": "test",
+  "domain": "marketing",
+  "categories": [
+    "clean",
+    "complex_order",
+    "hyperlinks",
+    "multi_column",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Léa Fontaine",
+    "Digital Marketing Manager",
+    "About",
+    "Marketing manager with 7 years leading B2B demand generation, SEO/SEM and marketing automation in HubSpot and Salesforce.",
+    "Contact",
+    "lea.fontaine@example.net",
+    "+1 555-0118",
+    "Montréal, QC",
+    "linkedin.com/in/lea-fontaine-example",
+    "Experience",
+    "Digital Marketing Manager, Copperleaf Software",
+    "May 2021 – Present",
+    "• Grew marketing-qualified leads by 74% year over year through SEO/SEM and webinars.",
+    "• Managed a CAD $1.2m annual budget across Google Ads and LinkedIn.",
+    "• Implemented lead scoring in HubSpot synced with Salesforce.",
+    "Marketing Specialist, Atelier Nord Agency",
+    "Aug 2017 – Apr 2021",
+    "• Produced bilingual campaigns for 12 consumer brands.",
+    "• Reported on campaign ROI with Google Analytics 4.",
+    "Education",
+    "BCom Marketing",
+    "Université du Saint-Laurent, 2017",
+    "Certifications",
+    "HubSpot Marketing Hub Certification",
+    "Google Ads Search Certification",
+    "Skills",
+    "SEO/SEM, HubSpot, Salesforce, Google Ads, Google Analytics 4, Content strategy, A/B testing",
+    "Languages",
+    "French (native)",
+    "English (C2)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Léa Fontaine"
+    },
+    {
+      "type": "email",
+      "value": "lea.fontaine@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0118"
+    },
+    {
+      "type": "job_title",
+      "value": "Digital Marketing Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Copperleaf Software"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Marketing Specialist"
+    },
+    {
+      "type": "organisation",
+      "value": "Atelier Nord Agency"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2017 – Apr 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BCom Marketing"
+    },
+    {
+      "type": "institution",
+      "value": "Université du Saint-Laurent"
+    },
+    {
+      "type": "certification",
+      "value": "HubSpot Marketing Hub Certification"
+    },
+    {
+      "type": "certification",
+      "value": "Google Ads Search Certification"
+    },
+    {
+      "type": "skill",
+      "value": "SEO/SEM"
+    },
+    {
+      "type": "skill",
+      "value": "HubSpot"
+    },
+    {
+      "type": "skill",
+      "value": "Salesforce"
+    },
+    {
+      "type": "skill",
+      "value": "Google Ads"
+    },
+    {
+      "type": "skill",
+      "value": "Google Analytics 4"
+    },
+    {
+      "type": "skill",
+      "value": "Content strategy"
+    },
+    {
+      "type": "skill",
+      "value": "A/B testing"
+    }
+  ],
+  "technical_terms": [
+    "SEO/SEM",
+    "HubSpot",
+    "Google Analytics 4",
+    "B2B"
+  ],
+  "expected_hyperlinks": [
+    "https://www.linkedin.com/in/lea-fontaine-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

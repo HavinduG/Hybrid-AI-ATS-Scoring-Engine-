@@ -1,0 +1,5532 @@
+{
+ "note": "Known synthetic cases, labels by the author of the engine, uncalibrated policy. Diagnostic, no accuracy.",
+ "policy": "2.2.0",
+ "scores": {
+  "jobs": 225,
+  "status": {
+   "incomplete": 198,
+   "insufficient_information": 27
+  },
+  "score": {
+   "n": 198,
+   "min": 0.0,
+   "median": 37.42,
+   "mean": 38.73,
+   "max": 86.05
+  },
+  "coverage": {
+   "n": 225,
+   "min": 0.0,
+   "median": 0.71,
+   "mean": 0.68,
+   "max": 0.99
+  },
+  "with_bounds": 225,
+  "width_of_bounds": {
+   "n": 225,
+   "min": 1.43,
+   "median": 28.67,
+   "mean": 31.86,
+   "max": 100.0
+  },
+  "units_per_job": {
+   "n": 225,
+   "min": 10,
+   "median": 12,
+   "mean": 11.95,
+   "max": 14
+  },
+  "category_value": {
+   "certifications": {
+    "n": 198,
+    "min": 0.0,
+    "median": 0.0,
+    "mean": 0.19,
+    "max": 1.0
+   },
+   "education": {
+    "n": 179,
+    "min": 0.0,
+    "median": 0.0,
+    "mean": 0.32,
+    "max": 1.0
+   },
+   "experience": {
+    "n": 194,
+    "min": 0.0,
+    "median": 0.5,
+    "mean": 0.48,
+    "max": 1.0
+   },
+   "other_requirements": {
+    "n": 186,
+    "min": 0.0,
+    "median": 0.33,
+    "mean": 0.37,
+    "max": 1.0
+   },
+   "skills": {
+    "n": 198,
+    "min": 0.0,
+    "median": 0.5,
+    "mean": 0.45,
+    "max": 1.0
+   }
+  },
+  "credit": {
+   "1": 661,
+   "0": 997,
+   "open": 1011
+  },
+  "open_by_match_status": {
+   "partial": 593,
+   "insufficient_information": 348,
+   "ambiguous": 27,
+   "confirmed": 27,
+   "not_evidenced": 13,
+   "related": 3
+  },
+  "merged": {
+   "extraction_artifact": 474,
+   "subsumed": 2
+  },
+  "warnings": {
+   "SCO-103": 2,
+   "SCO-104": 207,
+   "SCO-105": 27
+  },
+  "mandatory": {
+   "confirmed": 477,
+   "unsatisfied": 779,
+   "unresolved": 493
+  },
+  "months_short": 139,
+  "score_at_least_80_with_unmet_required": 2
+ },
+ "oracle": {
+  "oracle_scores": {
+   "jobs": 225,
+   "status": {
+    "incomplete": 200,
+    "insufficient_information": 20,
+    "computed": 5
+   },
+   "score": {
+    "n": 205,
+    "min": 0.0,
+    "median": 36.84,
+    "mean": 37.88,
+    "max": 86.21
+   },
+   "coverage": {
+    "n": 225,
+    "min": 0.0,
+    "median": 0.76,
+    "mean": 0.72,
+    "max": 1.0
+   },
+   "with_bounds": 225,
+   "width_of_bounds": {
+    "n": 225,
+    "min": 0.0,
+    "median": 24.05,
+    "mean": 27.78,
+    "max": 100.0
+   },
+   "units_per_job": {
+    "n": 225,
+    "min": 9,
+    "median": 11,
+    "mean": 10.95,
+    "max": 13
+   },
+   "category_value": {
+    "certifications": {
+     "n": 205,
+     "min": 0.0,
+     "median": 0.0,
+     "mean": 0.19,
+     "max": 1.0
+    },
+    "education": {
+     "n": 183,
+     "min": 0.0,
+     "median": 0.0,
+     "mean": 0.32,
+     "max": 1.0
+    },
+    "experience": {
+     "n": 195,
+     "min": 0.0,
+     "median": 0.5,
+     "mean": 0.49,
+     "max": 1.0
+    },
+    "other_requirements": {
+     "n": 192,
+     "min": 0.0,
+     "median": 0.33,
+     "mean": 0.37,
+     "max": 1.0
+    },
+    "skills": {
+     "n": 205,
+     "min": 0.0,
+     "median": 0.33,
+     "mean": 0.42,
+     "max": 1.0
+    }
+   },
+   "credit": {
+    "1": 661,
+    "0": 1043,
+    "open": 740
+   },
+   "open_by_match_status": {
+    "partial": 594,
+    "insufficient_information": 76,
+    "ambiguous": 27,
+    "confirmed": 27,
+    "not_evidenced": 13,
+    "related": 3
+   },
+   "merged": {
+    "extraction_artifact": 429
+   },
+   "warnings": {
+    "SCO-104": 205,
+    "SCO-105": 27
+   },
+   "mandatory": {
+    "confirmed": 467,
+    "unsatisfied": 783,
+    "unresolved": 414
+   },
+   "months_short": 126,
+   "score_at_least_80_with_unmet_required": 2
+  },
+  "stages": {
+   "structured": {
+    "jobs": 225,
+    "both_have_a_score": 200,
+    "only_engine": 0,
+    "only_oracle": 5,
+    "mean_absolute": 0.89,
+    "median_absolute": 0.0,
+    "largest": 20.8,
+    "mean_signed": 0.89,
+    "same": 170,
+    "overestimated": 30,
+    "underestimated": 0,
+    "coverage_mean_signed": -0.0195,
+    "errors": {
+     "decisions": 3528,
+     "false confirmation": 0,
+     "missed confirmation": 0,
+     "other status": 75,
+     "other priority": 0,
+     "extra requirements": 0
+    }
+   },
+   "text": {
+    "jobs": 225,
+    "both_have_a_score": 198,
+    "only_engine": 0,
+    "only_oracle": 7,
+    "mean_absolute": 1.84,
+    "median_absolute": 0.77,
+    "largest": 13.41,
+    "mean_signed": 0.36,
+    "same": 8,
+    "overestimated": 109,
+    "underestimated": 81,
+    "coverage_mean_signed": -0.0376,
+    "errors": {
+     "decisions": 3528,
+     "false confirmation": 0,
+     "missed confirmation": 0,
+     "other status": 76,
+     "other priority": 193,
+     "extra requirements": 47
+    }
+   },
+   "pdf": {
+    "jobs": 225,
+    "both_have_a_score": 198,
+    "only_engine": 0,
+    "only_oracle": 7,
+    "mean_absolute": 1.84,
+    "median_absolute": 0.77,
+    "largest": 13.41,
+    "mean_signed": 0.36,
+    "same": 8,
+    "overestimated": 109,
+    "underestimated": 81,
+    "coverage_mean_signed": -0.0376,
+    "errors": {
+     "decisions": 3528,
+     "false confirmation": 0,
+     "missed confirmation": 0,
+     "other status": 76,
+     "other priority": 193,
+     "extra requirements": 47
+    }
+   },
+   "docx": {
+    "jobs": 207,
+    "both_have_a_score": 198,
+    "only_engine": 0,
+    "only_oracle": 7,
+    "mean_absolute": 1.84,
+    "median_absolute": 0.77,
+    "largest": 13.41,
+    "mean_signed": 0.36,
+    "same": 8,
+    "overestimated": 109,
+    "underestimated": 81,
+    "coverage_mean_signed": -0.0376,
+    "errors": {
+     "decisions": 3239,
+     "false confirmation": 0,
+     "missed confirmation": 0,
+     "other status": 76,
+     "other priority": 180,
+     "extra requirements": 45
+    }
+   }
+  },
+  "causes_in_text": {
+   "false confirmations corrected": {
+    "engine_minus_corrected": {
+     "jobs": 225,
+     "both_have_a_score": 198,
+     "only_engine": 0,
+     "only_oracle": 0,
+     "mean_absolute": 0.0,
+     "median_absolute": 0.0,
+     "largest": 0.0,
+     "mean_signed": 0.0,
+     "same": 198,
+     "overestimated": 0,
+     "underestimated": 0,
+     "coverage_mean_signed": 0.0
+    },
+    "corrected_minus_oracle": {
+     "jobs": 225,
+     "both_have_a_score": 198,
+     "only_engine": 0,
+     "only_oracle": 7,
+     "mean_absolute": 1.84,
+     "median_absolute": 0.77,
+     "largest": 13.41,
+     "mean_signed": 0.36,
+     "same": 8,
+     "overestimated": 109,
+     "underestimated": 81,
+     "coverage_mean_signed": -0.0376
+    }
+   },
+   "missed confirmations corrected": {
+    "engine_minus_corrected": {
+     "jobs": 225,
+     "both_have_a_score": 198,
+     "only_engine": 0,
+     "only_oracle": 0,
+     "mean_absolute": 0.0,
+     "median_absolute": 0.0,
+     "largest": 0.0,
+     "mean_signed": 0.0,
+     "same": 198,
+     "overestimated": 0,
+     "underestimated": 0,
+     "coverage_mean_signed": 0.0
+    },
+    "corrected_minus_oracle": {
+     "jobs": 225,
+     "both_have_a_score": 198,
+     "only_engine": 0,
+     "only_oracle": 7,
+     "mean_absolute": 1.84,
+     "median_absolute": 0.77,
+     "largest": 13.41,
+     "mean_signed": 0.36,
+     "same": 8,
+     "overestimated": 109,
+     "underestimated": 81,
+     "coverage_mean_signed": -0.0376
+    }
+   },
+   "all decisions corrected": {
+    "engine_minus_corrected": {
+     "jobs": 225,
+     "both_have_a_score": 198,
+     "only_engine": 0,
+     "only_oracle": 7,
+     "mean_absolute": 0.78,
+     "median_absolute": 0.0,
+     "largest": 14.36,
+     "mean_signed": 0.78,
+     "same": 170,
+     "overestimated": 28,
+     "underestimated": 0,
+     "coverage_mean_signed": -0.0179
+    },
+    "corrected_minus_oracle": {
+     "jobs": 225,
+     "both_have_a_score": 205,
+     "only_engine": 0,
+     "only_oracle": 0,
+     "mean_absolute": 1.31,
+     "median_absolute": 0.71,
+     "largest": 7.17,
+     "mean_signed": -0.43,
+     "same": 10,
+     "overestimated": 96,
+     "underestimated": 99,
+     "coverage_mean_signed": -0.0199
+    }
+   }
+  }
+ },
+ "single_requirement_sets": {
+  "nli_v1_pairs": {
+   "cases": {
+    "cases": 216,
+    "credit 1.0, label 1.0": 57,
+    "false confirmation": 22,
+    "confirmed": 85,
+    "false confirmation left open by the score": 1,
+    "credit 0.0, label 0.0": 58,
+    "credit None, label None": 61,
+    "credit 1.0, label None": 18,
+    "credit 0.0, label 1.0": 5,
+    "credit None, label 1.0": 9,
+    "credit 0.0, label None": 3,
+    "credit 1.0, label 0.0": 3,
+    "credit None, label 0.0": 2
+   },
+   "composites_of_10": {
+    "jobs": 500,
+    "both_have_a_score": 364,
+    "only_engine": 51,
+    "only_oracle": 22,
+    "mean_absolute": 10.17,
+    "median_absolute": 7.18,
+    "largest": 55.22,
+    "mean_signed": -2.33,
+    "same": 71,
+    "overestimated": 144,
+    "underestimated": 149,
+    "coverage_mean_signed": 0.0387
+   },
+   "engine_score": {
+    "n": 415,
+    "min": 0.0,
+    "median": 47.06,
+    "mean": 47.86,
+    "max": 100.0
+   },
+   "label_score": {
+    "n": 386,
+    "min": 0.0,
+    "median": 50.0,
+    "mean": 49.97,
+    "max": 100.0
+   }
+  },
+  "challenge_82": {
+   "cases": {
+    "cases": 82,
+    "credit 1.0, label 1.0": 33,
+    "false confirmation": 8,
+    "confirmed": 41,
+    "false confirmation left open by the score": 1,
+    "credit None, label 1.0": 3,
+    "credit None, label None": 25,
+    "credit 0.0, label 0.0": 13,
+    "credit 1.0, label 0.0": 2,
+    "credit 1.0, label None": 5,
+    "credit None, label 0.0": 1
+   },
+   "composites_of_10": {
+    "jobs": 500,
+    "both_have_a_score": 353,
+    "only_engine": 30,
+    "only_oracle": 45,
+    "mean_absolute": 5.5,
+    "median_absolute": 3.33,
+    "largest": 32.14,
+    "mean_signed": 4.23,
+    "same": 120,
+    "overestimated": 190,
+    "underestimated": 43,
+    "coverage_mean_signed": 0.006
+   },
+   "engine_score": {
+    "n": 383,
+    "min": 8.51,
+    "median": 80.0,
+    "mean": 75.08,
+    "max": 100.0
+   },
+   "label_score": {
+    "n": 398,
+    "min": 7.84,
+    "median": 75.0,
+    "mean": 71.27,
+    "max": 100.0
+   }
+  },
+  "reliability_v1": {
+   "cases": {
+    "cases": 222,
+    "credit 0.0, label 0.0": 89,
+    "false confirmation": 0,
+    "confirmed": 84,
+    "false confirmation left open by the score": 0,
+    "credit 1.0, label 1.0": 84,
+    "credit None, label None": 39,
+    "credit None, label 0.0": 9,
+    "credit None, label 1.0": 1
+   },
+   "composites_of_10": {
+    "jobs": 500,
+    "both_have_a_score": 493,
+    "only_engine": 0,
+    "only_oracle": 3,
+    "mean_absolute": 2.35,
+    "median_absolute": 0.0,
+    "largest": 25.0,
+    "mean_signed": 1.92,
+    "same": 314,
+    "overestimated": 161,
+    "underestimated": 18,
+    "coverage_mean_signed": -0.044
+   },
+   "engine_score": {
+    "n": 493,
+    "min": 0.0,
+    "median": 50.0,
+    "mean": 47.37,
+    "max": 100.0
+   },
+   "label_score": {
+    "n": 496,
+    "min": 0.0,
+    "median": 44.44,
+    "mean": 45.45,
+    "max": 90.0
+   }
+  }
+ },
+ "experience_policies": [
+  {
+   "months": 3,
+   "of": 36,
+   "binary": 57.14,
+   "unmet required": 1,
+   "proportional": 60.71
+  },
+  {
+   "months": 12,
+   "of": 36,
+   "binary": 57.14,
+   "unmet required": 1,
+   "proportional": 71.43
+  },
+  {
+   "months": 24,
+   "of": 36,
+   "binary": 57.14,
+   "unmet required": 1,
+   "proportional": 85.71
+  },
+  {
+   "months": 35,
+   "of": 36,
+   "binary": 57.14,
+   "unmet required": 1,
+   "proportional": 98.81
+  },
+  {
+   "months": 36,
+   "of": 36,
+   "binary": 100.0,
+   "unmet required": 0,
+   "proportional": 100.0
+  }
+ ],
+ "sensitivity": {
+  "skills -20%": {
+   "with_score": 197,
+   "mean_change": -0.49,
+   "mean_absolute_change": 2.59,
+   "largest_change": 7.69,
+   "changed": 193
+  },
+  "skills +20%": {
+   "with_score": 197,
+   "mean_change": 0.56,
+   "mean_absolute_change": 2.67,
+   "largest_change": 7.85,
+   "changed": 194
+  },
+  "experience -20%": {
+   "with_score": 200,
+   "mean_change": -0.61,
+   "mean_absolute_change": 2.7,
+   "largest_change": 6.27,
+   "changed": 193
+  },
+  "experience +20%": {
+   "with_score": 194,
+   "mean_change": 0.65,
+   "mean_absolute_change": 2.75,
+   "largest_change": 5.99,
+   "changed": 193
+  },
+  "education -20%": {
+   "with_score": 196,
+   "mean_change": 0.18,
+   "mean_absolute_change": 1.12,
+   "largest_change": 3.37,
+   "changed": 176
+  },
+  "education +20%": {
+   "with_score": 196,
+   "mean_change": -0.19,
+   "mean_absolute_change": 1.11,
+   "largest_change": 3.25,
+   "changed": 178
+  },
+  "certifications -20%": {
+   "with_score": 194,
+   "mean_change": 0.61,
+   "mean_absolute_change": 1.19,
+   "largest_change": 3.24,
+   "changed": 193
+  },
+  "certifications +20%": {
+   "with_score": 198,
+   "mean_change": -0.6,
+   "mean_absolute_change": 1.19,
+   "largest_change": 3.12,
+   "changed": 197
+  },
+  "other_requirements -20%": {
+   "with_score": 197,
+   "mean_change": 0.04,
+   "mean_absolute_change": 0.5,
+   "largest_change": 1.6,
+   "changed": 184
+  },
+  "other_requirements +20%": {
+   "with_score": 197,
+   "mean_change": -0.04,
+   "mean_absolute_change": 0.5,
+   "largest_change": 1.57,
+   "changed": 184
+  },
+  "equal category weights": {
+   "with_score": 204,
+   "mean_change": -5.01,
+   "mean_absolute_change": 9.61,
+   "largest_change": 26.64,
+   "changed": 195
+  },
+  "preferred counts 0.25": {
+   "with_score": 196,
+   "mean_change": 0.3,
+   "mean_absolute_change": 1.65,
+   "largest_change": 8.15,
+   "changed": 164
+  },
+  "preferred counts 0.75": {
+   "with_score": 197,
+   "mean_change": -0.19,
+   "mean_absolute_change": 1.2,
+   "largest_change": 5.9,
+   "changed": 164
+  },
+  "unspecified counts 0.25": {
+   "with_score": 200,
+   "mean_change": -0.53,
+   "mean_absolute_change": 0.93,
+   "largest_change": 4.1,
+   "changed": 196
+  },
+  "unspecified counts 0.75": {
+   "with_score": 194,
+   "mean_change": 0.47,
+   "mean_absolute_change": 0.83,
+   "largest_change": 3.32,
+   "changed": 193
+  },
+  "proportional experience": {
+   "with_score": 198,
+   "mean_change": 7.42,
+   "mean_absolute_change": 7.42,
+   "largest_change": 34.72,
+   "changed": 76
+  },
+  "group members share credit": {
+   "with_score": 194,
+   "mean_change": 2.78,
+   "mean_absolute_change": 2.78,
+   "largest_change": 12.25,
+   "changed": 124
+  },
+  "no condition safeguard": {
+   "with_score": 198,
+   "mean_change": 0.0,
+   "mean_absolute_change": 0.0,
+   "largest_change": 0.0,
+   "changed": 0
+  },
+  "no level safeguard": {
+   "with_score": 198,
+   "mean_change": 0.0,
+   "mean_absolute_change": 0.0,
+   "largest_change": 0.0,
+   "changed": 0
+  },
+  "minimum coverage 0.25": {
+   "with_score": 210,
+   "mean_change": 0.0,
+   "mean_absolute_change": 0.0,
+   "largest_change": 0.0,
+   "changed": 0
+  },
+  "minimum coverage 0.75": {
+   "with_score": 95,
+   "mean_change": 0.0,
+   "mean_absolute_change": 0.0,
+   "largest_change": 0.0,
+   "changed": 0
+  },
+  "minimum coverage 0.9": {
+   "with_score": 25,
+   "mean_change": 0.0,
+   "mean_absolute_change": 0.0,
+   "largest_change": 0.0,
+   "changed": 0
+  },
+  "repetitions counted": {
+   "with_score": 202,
+   "mean_change": 3.73,
+   "mean_absolute_change": 5.59,
+   "largest_change": 20.6,
+   "changed": 186
+  },
+  "open counts as 0": {
+   "with_score": 225,
+   "mean_change": -10.05,
+   "mean_absolute_change": 10.05,
+   "largest_change": 34.15,
+   "changed": 197
+  },
+  "open counts as 1": {
+   "with_score": 225,
+   "mean_change": 15.58,
+   "mean_absolute_change": 15.58,
+   "largest_change": 38.1,
+   "changed": 198
+  }
+ },
+ "speed": [
+  {
+   "kind": "skills, years, repetitions",
+   "requirements": 10,
+   "groups": 0,
+   "or_groups": 0,
+   "units": 7,
+   "merged": 3,
+   "median_ms": 0.96,
+   "maximum_ms": 1.13,
+   "peak_kib": 64
+  },
+  {
+   "kind": "skills, years, repetitions",
+   "requirements": 26,
+   "groups": 0,
+   "or_groups": 0,
+   "units": 16,
+   "merged": 10,
+   "median_ms": 2.23,
+   "maximum_ms": 2.91,
+   "peak_kib": 131
+  },
+  {
+   "kind": "skills, years, repetitions",
+   "requirements": 50,
+   "groups": 0,
+   "or_groups": 0,
+   "units": 31,
+   "merged": 19,
+   "median_ms": 4.51,
+   "maximum_ms": 11.19,
+   "peak_kib": 247
+  },
+  {
+   "kind": "skills, years, repetitions",
+   "requirements": 100,
+   "groups": 0,
+   "or_groups": 0,
+   "units": 61,
+   "merged": 39,
+   "median_ms": 10.95,
+   "maximum_ms": 32.61,
+   "peak_kib": 493
+  },
+  {
+   "kind": "groups and repetitions",
+   "requirements": 51,
+   "groups": 24,
+   "or_groups": 24,
+   "units": 22,
+   "merged": 5,
+   "median_ms": 4.34,
+   "maximum_ms": 11.5,
+   "peak_kib": 216
+  },
+  {
+   "kind": "groups and repetitions",
+   "requirements": 101,
+   "groups": 49,
+   "or_groups": 49,
+   "units": 42,
+   "merged": 10,
+   "median_ms": 10.74,
+   "maximum_ms": 26.66,
+   "peak_kib": 427
+  }
+ ],
+ "python": "3.13.1",
+ "documents": [
+  {
+   "id": "pair-dev-000",
+   "engine": {
+    "score": 86.047,
+    "status": "incomplete",
+    "coverage": 0.86,
+    "bounds": [
+     74.0,
+     88.0
+    ]
+   },
+   "oracle": {
+    "score": 86.207,
+    "status": "incomplete",
+    "coverage": 0.87,
+    "bounds": [
+     75.0,
+     88.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-001",
+   "engine": {
+    "score": 34.078,
+    "status": "incomplete",
+    "coverage": 0.8524,
+    "bounds": [
+     29.048,
+     43.81
+    ]
+   },
+   "oracle": {
+    "score": 34.615,
+    "status": "incomplete",
+    "coverage": 0.8667,
+    "bounds": [
+     30.0,
+     43.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-002",
+   "engine": {
+    "score": 52.083,
+    "status": "incomplete",
+    "coverage": 0.64,
+    "bounds": [
+     33.333,
+     69.333
+    ]
+   },
+   "oracle": {
+    "score": 51.282,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     33.333,
+     68.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-003",
+   "engine": {
+    "score": 20.898,
+    "status": "incomplete",
+    "coverage": 0.7178,
+    "bounds": [
+     15.0,
+     43.222
+    ]
+   },
+   "oracle": {
+    "score": 20.611,
+    "status": "incomplete",
+    "coverage": 0.7278,
+    "bounds": [
+     15.0,
+     42.222
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-004",
+   "engine": {
+    "score": 16.667,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     13.333,
+     33.333
+    ]
+   },
+   "oracle": {
+    "score": 12.319,
+    "status": "incomplete",
+    "coverage": 0.7886,
+    "bounds": [
+     9.714,
+     30.857
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-005",
+   "engine": {
+    "score": 27.528,
+    "status": "incomplete",
+    "coverage": 0.5086,
+    "bounds": [
+     14.0,
+     63.143
+    ]
+   },
+   "oracle": {
+    "score": 23.684,
+    "status": "incomplete",
+    "coverage": 0.6333,
+    "bounds": [
+     15.0,
+     51.667
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-006",
+   "engine": {
+    "score": 31.324,
+    "status": "incomplete",
+    "coverage": 0.94,
+    "bounds": [
+     29.444,
+     35.444
+    ]
+   },
+   "oracle": {
+    "score": 30.994,
+    "status": "incomplete",
+    "coverage": 0.95,
+    "bounds": [
+     29.444,
+     34.444
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-007",
+   "engine": {
+    "score": 36.567,
+    "status": "incomplete",
+    "coverage": 0.9571,
+    "bounds": [
+     35.0,
+     39.286
+    ]
+   },
+   "oracle": {
+    "score": 36.7,
+    "status": "incomplete",
+    "coverage": 0.9667,
+    "bounds": [
+     35.476,
+     38.81
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-008",
+   "engine": {
+    "score": 37.005,
+    "status": "incomplete",
+    "coverage": 0.6456,
+    "bounds": [
+     23.889,
+     59.333
+    ]
+   },
+   "oracle": {
+    "score": 36.441,
+    "status": "incomplete",
+    "coverage": 0.6556,
+    "bounds": [
+     23.889,
+     58.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-009",
+   "engine": {
+    "score": 53.383,
+    "status": "incomplete",
+    "coverage": 0.8867,
+    "bounds": [
+     47.333,
+     58.667
+    ]
+   },
+   "oracle": {
+    "score": 53.261,
+    "status": "incomplete",
+    "coverage": 0.92,
+    "bounds": [
+     49.0,
+     57.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-010",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.4833,
+    "bounds": [
+     48.333,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.49,
+    "bounds": [
+     49.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-011",
+   "engine": {
+    "score": 33.058,
+    "status": "incomplete",
+    "coverage": 0.8067,
+    "bounds": [
+     26.667,
+     46.0
+    ]
+   },
+   "oracle": {
+    "score": 29.358,
+    "status": "incomplete",
+    "coverage": 0.7786,
+    "bounds": [
+     22.857,
+     45.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-012",
+   "engine": {
+    "score": 45.161,
+    "status": "incomplete",
+    "coverage": 0.775,
+    "bounds": [
+     35.0,
+     57.5
+    ]
+   },
+   "oracle": {
+    "score": 44.681,
+    "status": "incomplete",
+    "coverage": 0.7833,
+    "bounds": [
+     35.0,
+     56.667
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-013",
+   "engine": {
+    "score": 15.758,
+    "status": "incomplete",
+    "coverage": 0.7857,
+    "bounds": [
+     12.381,
+     33.81
+    ]
+   },
+   "oracle": {
+    "score": 14.286,
+    "status": "incomplete",
+    "coverage": 0.9333,
+    "bounds": [
+     13.333,
+     20.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-014",
+   "engine": {
+    "score": 37.5,
+    "status": "incomplete",
+    "coverage": 0.8444,
+    "bounds": [
+     31.667,
+     47.222
+    ]
+   },
+   "oracle": {
+    "score": 35.294,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     30.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-015",
+   "engine": {
+    "score": 51.797,
+    "status": "incomplete",
+    "coverage": 0.6757,
+    "bounds": [
+     35.0,
+     67.429
+    ]
+   },
+   "oracle": {
+    "score": 51.042,
+    "status": "incomplete",
+    "coverage": 0.6857,
+    "bounds": [
+     35.0,
+     66.429
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-016",
+   "engine": {
+    "score": 45.833,
+    "status": "incomplete",
+    "coverage": 0.7886,
+    "bounds": [
+     36.143,
+     57.286
+    ]
+   },
+   "oracle": {
+    "score": 46.222,
+    "status": "incomplete",
+    "coverage": 0.8036,
+    "bounds": [
+     37.143,
+     56.786
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-017",
+   "engine": {
+    "score": 32.143,
+    "status": "incomplete",
+    "coverage": 0.7467,
+    "bounds": [
+     24.0,
+     49.333
+    ]
+   },
+   "oracle": {
+    "score": 32.609,
+    "status": "incomplete",
+    "coverage": 0.7667,
+    "bounds": [
+     25.0,
+     48.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-018",
+   "engine": {
+    "score": 34.982,
+    "status": "incomplete",
+    "coverage": 0.6432,
+    "bounds": [
+     22.5,
+     58.182
+    ]
+   },
+   "oracle": {
+    "score": 35.814,
+    "status": "incomplete",
+    "coverage": 0.6515,
+    "bounds": [
+     23.333,
+     58.182
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-019",
+   "engine": {
+    "score": 30.864,
+    "status": "incomplete",
+    "coverage": 0.6943,
+    "bounds": [
+     21.429,
+     52.0
+    ]
+   },
+   "oracle": {
+    "score": 30.0,
+    "status": "incomplete",
+    "coverage": 0.7143,
+    "bounds": [
+     21.429,
+     50.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-020",
+   "engine": {
+    "score": 36.232,
+    "status": "incomplete",
+    "coverage": 0.69,
+    "bounds": [
+     25.0,
+     56.0
+    ]
+   },
+   "oracle": {
+    "score": 31.25,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     25.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-021",
+   "engine": {
+    "score": 41.071,
+    "status": "incomplete",
+    "coverage": 0.7467,
+    "bounds": [
+     30.667,
+     56.0
+    ]
+   },
+   "oracle": {
+    "score": 38.0,
+    "status": "incomplete",
+    "coverage": 0.8333,
+    "bounds": [
+     31.667,
+     48.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-022",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0571,
+    "bounds": [
+     5.714,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0667,
+    "bounds": [
+     6.667,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-023",
+   "engine": {
+    "score": 27.839,
+    "status": "incomplete",
+    "coverage": 0.975,
+    "bounds": [
+     27.143,
+     29.643
+    ]
+   },
+   "oracle": {
+    "score": 27.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     27.143,
+     27.143
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-024",
+   "engine": {
+    "score": 62.963,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     47.222,
+     72.222
+    ]
+   },
+   "oracle": {
+    "score": 62.963,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     47.222,
+     72.222
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-025",
+   "engine": {
+    "score": 21.818,
+    "status": "incomplete",
+    "coverage": 0.9167,
+    "bounds": [
+     20.0,
+     28.333
+    ]
+   },
+   "oracle": {
+    "score": 22.143,
+    "status": "incomplete",
+    "coverage": 0.9333,
+    "bounds": [
+     20.667,
+     27.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-026",
+   "engine": {
+    "score": 76.415,
+    "status": "incomplete",
+    "coverage": 0.7067,
+    "bounds": [
+     54.0,
+     83.333
+    ]
+   },
+   "oracle": {
+    "score": 76.842,
+    "status": "incomplete",
+    "coverage": 0.6786,
+    "bounds": [
+     52.143,
+     84.286
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-027",
+   "engine": {
+    "score": 37.129,
+    "status": "incomplete",
+    "coverage": 0.8657,
+    "bounds": [
+     32.143,
+     45.571
+    ]
+   },
+   "oracle": {
+    "score": 36.29,
+    "status": "incomplete",
+    "coverage": 0.8857,
+    "bounds": [
+     32.143,
+     43.571
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-028",
+   "engine": {
+    "score": 43.262,
+    "status": "incomplete",
+    "coverage": 0.8057,
+    "bounds": [
+     34.857,
+     54.286
+    ]
+   },
+   "oracle": {
+    "score": 43.612,
+    "status": "incomplete",
+    "coverage": 0.8107,
+    "bounds": [
+     35.357,
+     54.286
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-029",
+   "engine": {
+    "score": 68.376,
+    "status": "incomplete",
+    "coverage": 0.78,
+    "bounds": [
+     53.333,
+     75.333
+    ]
+   },
+   "oracle": {
+    "score": 57.143,
+    "status": "incomplete",
+    "coverage": 0.9333,
+    "bounds": [
+     53.333,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-030",
+   "engine": {
+    "score": 41.622,
+    "status": "incomplete",
+    "coverage": 0.8409,
+    "bounds": [
+     35.0,
+     50.909
+    ]
+   },
+   "oracle": {
+    "score": 43.307,
+    "status": "incomplete",
+    "coverage": 0.8467,
+    "bounds": [
+     36.667,
+     52.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-031",
+   "engine": {
+    "score": 18.225,
+    "status": "incomplete",
+    "coverage": 0.5957,
+    "bounds": [
+     10.857,
+     51.286
+    ]
+   },
+   "oracle": {
+    "score": 18.579,
+    "status": "incomplete",
+    "coverage": 0.61,
+    "bounds": [
+     11.333,
+     50.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-032",
+   "engine": {
+    "score": 47.826,
+    "status": "incomplete",
+    "coverage": 0.7667,
+    "bounds": [
+     36.667,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 47.826,
+    "status": "incomplete",
+    "coverage": 0.7667,
+    "bounds": [
+     36.667,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-033",
+   "engine": {
+    "score": 57.143,
+    "status": "incomplete",
+    "coverage": 0.875,
+    "bounds": [
+     50.0,
+     62.5
+    ]
+   },
+   "oracle": {
+    "score": 55.556,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     50.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-034",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0333,
+    "bounds": [
+     3.333,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.04,
+    "bounds": [
+     4.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-035",
+   "engine": {
+    "score": 38.356,
+    "status": "incomplete",
+    "coverage": 0.6083,
+    "bounds": [
+     23.333,
+     62.5
+    ]
+   },
+   "oracle": {
+    "score": 36.842,
+    "status": "incomplete",
+    "coverage": 0.6333,
+    "bounds": [
+     23.333,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-036",
+   "engine": {
+    "score": 31.081,
+    "status": "incomplete",
+    "coverage": 0.74,
+    "bounds": [
+     23.0,
+     49.0
+    ]
+   },
+   "oracle": {
+    "score": 29.487,
+    "status": "incomplete",
+    "coverage": 0.78,
+    "bounds": [
+     23.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-037",
+   "engine": {
+    "score": 16.216,
+    "status": "incomplete",
+    "coverage": 0.6167,
+    "bounds": [
+     10.0,
+     48.333
+    ]
+   },
+   "oracle": {
+    "score": 12.0,
+    "status": "incomplete",
+    "coverage": 0.8333,
+    "bounds": [
+     10.0,
+     26.667
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-038",
+   "engine": {
+    "score": 32.188,
+    "status": "incomplete",
+    "coverage": 0.79,
+    "bounds": [
+     25.429,
+     46.429
+    ]
+   },
+   "oracle": {
+    "score": 33.036,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     26.429,
+     46.429
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-039",
+   "engine": {
+    "score": 35.409,
+    "status": "incomplete",
+    "coverage": 0.9179,
+    "bounds": [
+     32.5,
+     40.714
+    ]
+   },
+   "oracle": {
+    "score": 35.354,
+    "status": "incomplete",
+    "coverage": 0.9429,
+    "bounds": [
+     33.333,
+     39.048
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-040",
+   "engine": {
+    "score": 53.211,
+    "status": "incomplete",
+    "coverage": 0.7786,
+    "bounds": [
+     41.429,
+     63.571
+    ]
+   },
+   "oracle": {
+    "score": 53.495,
+    "status": "incomplete",
+    "coverage": 0.7833,
+    "bounds": [
+     41.905,
+     63.571
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-041",
+   "engine": {
+    "score": 12.451,
+    "status": "incomplete",
+    "coverage": 0.9179,
+    "bounds": [
+     11.429,
+     19.643
+    ]
+   },
+   "oracle": {
+    "score": 12.121,
+    "status": "incomplete",
+    "coverage": 0.9429,
+    "bounds": [
+     11.429,
+     17.143
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-042",
+   "engine": {
+    "score": 69.697,
+    "status": "incomplete",
+    "coverage": 0.825,
+    "bounds": [
+     57.5,
+     75.0
+    ]
+   },
+   "oracle": {
+    "score": 70.0,
+    "status": "incomplete",
+    "coverage": 0.8333,
+    "bounds": [
+     58.333,
+     75.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-043",
+   "engine": {
+    "score": 38.486,
+    "status": "incomplete",
+    "coverage": 0.9057,
+    "bounds": [
+     34.857,
+     44.286
+    ]
+   },
+   "oracle": {
+    "score": 38.406,
+    "status": "incomplete",
+    "coverage": 0.92,
+    "bounds": [
+     35.333,
+     43.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-044",
+   "engine": {
+    "score": 40.541,
+    "status": "incomplete",
+    "coverage": 0.74,
+    "bounds": [
+     30.0,
+     56.0
+    ]
+   },
+   "oracle": {
+    "score": 40.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     30.0,
+     55.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-045",
+   "engine": {
+    "score": 69.825,
+    "status": "incomplete",
+    "coverage": 0.8911,
+    "bounds": [
+     62.222,
+     73.111
+    ]
+   },
+   "oracle": {
+    "score": 62.222,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     62.222,
+     62.222
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-046",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1286,
+    "bounds": [
+     12.857,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1333,
+    "bounds": [
+     13.333,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-047",
+   "engine": {
+    "score": 38.612,
+    "status": "incomplete",
+    "coverage": 0.6586,
+    "bounds": [
+     25.429,
+     59.571
+    ]
+   },
+   "oracle": {
+    "score": 38.947,
+    "status": "incomplete",
+    "coverage": 0.6786,
+    "bounds": [
+     26.429,
+     58.571
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-048",
+   "engine": {
+    "score": 53.488,
+    "status": "incomplete",
+    "coverage": 0.86,
+    "bounds": [
+     46.0,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 52.874,
+    "status": "incomplete",
+    "coverage": 0.87,
+    "bounds": [
+     46.0,
+     59.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-049",
+   "engine": {
+    "score": 14.545,
+    "status": "incomplete",
+    "coverage": 0.7857,
+    "bounds": [
+     11.429,
+     32.857
+    ]
+   },
+   "oracle": {
+    "score": 14.371,
+    "status": "incomplete",
+    "coverage": 0.7952,
+    "bounds": [
+     11.429,
+     31.905
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-050",
+   "engine": {
+    "score": 73.913,
+    "status": "incomplete",
+    "coverage": 0.575,
+    "bounds": [
+     42.5,
+     85.0
+    ]
+   },
+   "oracle": {
+    "score": 71.304,
+    "status": "incomplete",
+    "coverage": 0.5476,
+    "bounds": [
+     39.048,
+     84.286
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-051",
+   "engine": {
+    "score": 35.484,
+    "status": "incomplete",
+    "coverage": 0.775,
+    "bounds": [
+     27.5,
+     50.0
+    ]
+   },
+   "oracle": {
+    "score": 35.417,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     28.333,
+     48.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-052",
+   "engine": {
+    "score": 11.905,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     8.333,
+     38.333
+    ]
+   },
+   "oracle": {
+    "score": 11.111,
+    "status": "incomplete",
+    "coverage": 0.81,
+    "bounds": [
+     9.0,
+     28.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-053",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.2964,
+    "bounds": [
+     5.714,
+     76.071
+    ]
+   },
+   "oracle": {
+    "score": 10.714,
+    "status": "incomplete",
+    "coverage": 0.5333,
+    "bounds": [
+     5.714,
+     52.381
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-054",
+   "engine": {
+    "score": 22.222,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     20.0,
+     30.0
+    ]
+   },
+   "oracle": {
+    "score": 21.818,
+    "status": "incomplete",
+    "coverage": 0.9167,
+    "bounds": [
+     20.0,
+     28.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-055",
+   "engine": {
+    "score": 49.091,
+    "status": "incomplete",
+    "coverage": 0.9167,
+    "bounds": [
+     45.0,
+     53.333
+    ]
+   },
+   "oracle": {
+    "score": 48.571,
+    "status": "incomplete",
+    "coverage": 0.9333,
+    "bounds": [
+     45.333,
+     52.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-056",
+   "engine": {
+    "score": 44.164,
+    "status": "incomplete",
+    "coverage": 0.8806,
+    "bounds": [
+     38.889,
+     50.833
+    ]
+   },
+   "oracle": {
+    "score": 45.283,
+    "status": "incomplete",
+    "coverage": 0.8833,
+    "bounds": [
+     40.0,
+     51.667
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-057",
+   "engine": {
+    "score": 53.435,
+    "status": "incomplete",
+    "coverage": 0.8733,
+    "bounds": [
+     46.667,
+     59.333
+    ]
+   },
+   "oracle": {
+    "score": 52.83,
+    "status": "incomplete",
+    "coverage": 0.8833,
+    "bounds": [
+     46.667,
+     58.333
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-058",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1133,
+    "bounds": [
+     11.333,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.12,
+    "bounds": [
+     12.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-dev-059",
+   "engine": {
+    "score": 40.876,
+    "status": "incomplete",
+    "coverage": 0.9133,
+    "bounds": [
+     37.333,
+     46.0
+    ]
+   },
+   "oracle": {
+    "score": 41.071,
+    "status": "incomplete",
+    "coverage": 0.9333,
+    "bounds": [
+     38.333,
+     45.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-000",
+   "engine": {
+    "score": 81.679,
+    "status": "incomplete",
+    "coverage": 0.655,
+    "bounds": [
+     53.5,
+     88.0
+    ]
+   },
+   "oracle": {
+    "score": 81.91,
+    "status": "incomplete",
+    "coverage": 0.6633,
+    "bounds": [
+     54.333,
+     88.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-001",
+   "engine": {
+    "score": 42.384,
+    "status": "incomplete",
+    "coverage": 0.719,
+    "bounds": [
+     30.476,
+     58.571
+    ]
+   },
+   "oracle": {
+    "score": 42.33,
+    "status": "incomplete",
+    "coverage": 0.7357,
+    "bounds": [
+     31.143,
+     57.571
+    ]
+   }
+  },
+  {
+   "id": "pair-test-002",
+   "engine": {
+    "score": 43.216,
+    "status": "incomplete",
+    "coverage": 0.5528,
+    "bounds": [
+     23.889,
+     68.611
+    ]
+   },
+   "oracle": {
+    "score": 42.574,
+    "status": "incomplete",
+    "coverage": 0.5611,
+    "bounds": [
+     23.889,
+     67.778
+    ]
+   }
+  },
+  {
+   "id": "pair-test-003",
+   "engine": {
+    "score": 21.084,
+    "status": "incomplete",
+    "coverage": 0.7114,
+    "bounds": [
+     15.0,
+     43.857
+    ]
+   },
+   "oracle": {
+    "score": 27.723,
+    "status": "incomplete",
+    "coverage": 0.7214,
+    "bounds": [
+     20.0,
+     47.857
+    ]
+   }
+  },
+  {
+   "id": "pair-test-004",
+   "engine": {
+    "score": 19.704,
+    "status": "incomplete",
+    "coverage": 0.6767,
+    "bounds": [
+     13.333,
+     45.667
+    ]
+   },
+   "oracle": {
+    "score": 19.277,
+    "status": "incomplete",
+    "coverage": 0.6917,
+    "bounds": [
+     13.333,
+     44.167
+    ]
+   }
+  },
+  {
+   "id": "pair-test-005",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.4133,
+    "bounds": [
+     14.0,
+     72.667
+    ]
+   },
+   "oracle": {
+    "score": 24.194,
+    "status": "incomplete",
+    "coverage": 0.62,
+    "bounds": [
+     15.0,
+     53.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-006",
+   "engine": {
+    "score": 27.916,
+    "status": "incomplete",
+    "coverage": 0.8956,
+    "bounds": [
+     25.0,
+     35.444
+    ]
+   },
+   "oracle": {
+    "score": 27.607,
+    "status": "incomplete",
+    "coverage": 0.9056,
+    "bounds": [
+     25.0,
+     34.444
+    ]
+   }
+  },
+  {
+   "id": "pair-test-007",
+   "engine": {
+    "score": 15.595,
+    "status": "incomplete",
+    "coverage": 0.7329,
+    "bounds": [
+     11.429,
+     38.143
+    ]
+   },
+   "oracle": {
+    "score": 15.385,
+    "status": "incomplete",
+    "coverage": 0.7429,
+    "bounds": [
+     11.429,
+     37.143
+    ]
+   }
+  },
+  {
+   "id": "pair-test-008",
+   "engine": {
+    "score": 38.462,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     25.0,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 41.86,
+    "status": "incomplete",
+    "coverage": 0.7167,
+    "bounds": [
+     30.0,
+     58.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-009",
+   "engine": {
+    "score": 52.041,
+    "status": "incomplete",
+    "coverage": 0.98,
+    "bounds": [
+     51.0,
+     53.0
+    ]
+   },
+   "oracle": {
+    "score": 50.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     50.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-010",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.2889,
+    "bounds": [
+     28.889,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.2889,
+    "bounds": [
+     28.889,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-011",
+   "engine": {
+    "score": 36.952,
+    "status": "incomplete",
+    "coverage": 0.6186,
+    "bounds": [
+     22.857,
+     61.0
+    ]
+   },
+   "oracle": {
+    "score": 33.684,
+    "status": "incomplete",
+    "coverage": 0.6786,
+    "bounds": [
+     22.857,
+     55.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-012",
+   "engine": {
+    "score": 43.75,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     35.0,
+     55.0
+    ]
+   },
+   "oracle": {
+    "score": 42.857,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     35.0,
+     53.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-013",
+   "engine": {
+    "score": 20.235,
+    "status": "incomplete",
+    "coverage": 0.8119,
+    "bounds": [
+     16.429,
+     35.238
+    ]
+   },
+   "oracle": {
+    "score": 18.485,
+    "status": "incomplete",
+    "coverage": 0.9429,
+    "bounds": [
+     17.429,
+     23.143
+    ]
+   }
+  },
+  {
+   "id": "pair-test-014",
+   "engine": {
+    "score": 41.126,
+    "status": "incomplete",
+    "coverage": 0.6417,
+    "bounds": [
+     26.389,
+     62.222
+    ]
+   },
+   "oracle": {
+    "score": 41.88,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     27.222,
+     62.222
+    ]
+   }
+  },
+  {
+   "id": "pair-test-015",
+   "engine": {
+    "score": 56.26,
+    "status": "incomplete",
+    "coverage": 0.7011,
+    "bounds": [
+     39.444,
+     69.333
+    ]
+   },
+   "oracle": {
+    "score": 55.469,
+    "status": "incomplete",
+    "coverage": 0.7111,
+    "bounds": [
+     39.444,
+     68.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-016",
+   "engine": {
+    "score": 28.788,
+    "status": "incomplete",
+    "coverage": 0.66,
+    "bounds": [
+     19.0,
+     53.0
+    ]
+   },
+   "oracle": {
+    "score": 27.586,
+    "status": "incomplete",
+    "coverage": 0.725,
+    "bounds": [
+     20.0,
+     47.5
+    ]
+   }
+  },
+  {
+   "id": "pair-test-017",
+   "engine": {
+    "score": 56.0,
+    "status": "incomplete",
+    "coverage": 0.5,
+    "bounds": [
+     28.0,
+     78.0
+    ]
+   },
+   "oracle": {
+    "score": 55.769,
+    "status": "incomplete",
+    "coverage": 0.52,
+    "bounds": [
+     29.0,
+     77.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-018",
+   "engine": {
+    "score": 32.203,
+    "status": "incomplete",
+    "coverage": 0.59,
+    "bounds": [
+     19.0,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 33.333,
+    "status": "incomplete",
+    "coverage": 0.6,
+    "bounds": [
+     20.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-019",
+   "engine": {
+    "score": 42.553,
+    "status": "incomplete",
+    "coverage": 0.7833,
+    "bounds": [
+     33.333,
+     55.0
+    ]
+   },
+   "oracle": {
+    "score": 42.5,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     34.0,
+     54.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-020",
+   "engine": {
+    "score": 38.071,
+    "status": "incomplete",
+    "coverage": 0.6567,
+    "bounds": [
+     25.0,
+     59.333
+    ]
+   },
+   "oracle": {
+    "score": 37.5,
+    "status": "incomplete",
+    "coverage": 0.6667,
+    "bounds": [
+     25.0,
+     58.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-021",
+   "engine": {
+    "score": 45.794,
+    "status": "incomplete",
+    "coverage": 0.5944,
+    "bounds": [
+     27.222,
+     67.778
+    ]
+   },
+   "oracle": {
+    "score": 35.862,
+    "status": "incomplete",
+    "coverage": 0.8056,
+    "bounds": [
+     28.889,
+     48.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-022",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0286,
+    "bounds": [
+     2.857,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0333,
+    "bounds": [
+     3.333,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-023",
+   "engine": {
+    "score": 24.096,
+    "status": "incomplete",
+    "coverage": 0.83,
+    "bounds": [
+     20.0,
+     37.0
+    ]
+   },
+   "oracle": {
+    "score": 23.529,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     20.0,
+     35.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-024",
+   "engine": {
+    "score": 60.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     45.0,
+     70.0
+    ]
+   },
+   "oracle": {
+    "score": 60.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     45.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-025",
+   "engine": {
+    "score": 32.117,
+    "status": "incomplete",
+    "coverage": 0.9133,
+    "bounds": [
+     29.333,
+     38.0
+    ]
+   },
+   "oracle": {
+    "score": 33.036,
+    "status": "incomplete",
+    "coverage": 0.9333,
+    "bounds": [
+     30.833,
+     37.5
+    ]
+   }
+  },
+  {
+   "id": "pair-test-026",
+   "engine": {
+    "score": 68.794,
+    "status": "incomplete",
+    "coverage": 0.5036,
+    "bounds": [
+     34.643,
+     84.286
+    ]
+   },
+   "oracle": {
+    "score": 72.034,
+    "status": "incomplete",
+    "coverage": 0.5619,
+    "bounds": [
+     40.476,
+     84.286
+    ]
+   }
+  },
+  {
+   "id": "pair-test-027",
+   "engine": {
+    "score": 45.946,
+    "status": "incomplete",
+    "coverage": 0.6167,
+    "bounds": [
+     28.333,
+     66.667
+    ]
+   },
+   "oracle": {
+    "score": 47.619,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     33.333,
+     63.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-028",
+   "engine": {
+    "score": 36.564,
+    "status": "incomplete",
+    "coverage": 0.8107,
+    "bounds": [
+     29.643,
+     48.571
+    ]
+   },
+   "oracle": {
+    "score": 37.209,
+    "status": "incomplete",
+    "coverage": 0.819,
+    "bounds": [
+     30.476,
+     48.571
+    ]
+   }
+  },
+  {
+   "id": "pair-test-029",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.475,
+    "bounds": [
+     20.0,
+     72.5
+    ]
+   },
+   "oracle": {
+    "score": 33.333,
+    "status": "incomplete",
+    "coverage": 0.6,
+    "bounds": [
+     20.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-030",
+   "engine": {
+    "score": 42.714,
+    "status": "incomplete",
+    "coverage": 0.6633,
+    "bounds": [
+     28.333,
+     62.0
+    ]
+   },
+   "oracle": {
+    "score": 47.945,
+    "status": "incomplete",
+    "coverage": 0.73,
+    "bounds": [
+     35.0,
+     62.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-031",
+   "engine": {
+    "score": 28.713,
+    "status": "incomplete",
+    "coverage": 0.6733,
+    "bounds": [
+     19.333,
+     52.0
+    ]
+   },
+   "oracle": {
+    "score": 27.027,
+    "status": "incomplete",
+    "coverage": 0.74,
+    "bounds": [
+     20.0,
+     46.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-032",
+   "engine": {
+    "score": 41.463,
+    "status": "incomplete",
+    "coverage": 0.6833,
+    "bounds": [
+     28.333,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 45.455,
+    "status": "incomplete",
+    "coverage": 0.7333,
+    "bounds": [
+     33.333,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-033",
+   "engine": {
+    "score": 58.824,
+    "status": "incomplete",
+    "coverage": 0.68,
+    "bounds": [
+     40.0,
+     72.0
+    ]
+   },
+   "oracle": {
+    "score": 60.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     45.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-034",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.06,
+    "bounds": [
+     6.0,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.075,
+    "bounds": [
+     7.5,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-035",
+   "engine": {
+    "score": 41.989,
+    "status": "incomplete",
+    "coverage": 0.6464,
+    "bounds": [
+     27.143,
+     62.5
+    ]
+   },
+   "oracle": {
+    "score": 40.426,
+    "status": "incomplete",
+    "coverage": 0.6714,
+    "bounds": [
+     27.143,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-036",
+   "engine": {
+    "score": 36.364,
+    "status": "incomplete",
+    "coverage": 0.55,
+    "bounds": [
+     20.0,
+     65.0
+    ]
+   },
+   "oracle": {
+    "score": 35.714,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     25.0,
+     55.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-037",
+   "engine": {
+    "score": 28.74,
+    "status": "incomplete",
+    "coverage": 0.6048,
+    "bounds": [
+     17.381,
+     56.905
+    ]
+   },
+   "oracle": {
+    "score": 19.683,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     17.714,
+     27.714
+    ]
+   }
+  },
+  {
+   "id": "pair-test-038",
+   "engine": {
+    "score": 33.333,
+    "status": "incomplete",
+    "coverage": 0.775,
+    "bounds": [
+     25.833,
+     48.333
+    ]
+   },
+   "oracle": {
+    "score": 34.043,
+    "status": "incomplete",
+    "coverage": 0.7833,
+    "bounds": [
+     26.667,
+     48.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-039",
+   "engine": {
+    "score": 24.584,
+    "status": "incomplete",
+    "coverage": 0.7729,
+    "bounds": [
+     19.0,
+     41.714
+    ]
+   },
+   "oracle": {
+    "score": 25.225,
+    "status": "incomplete",
+    "coverage": 0.7929,
+    "bounds": [
+     20.0,
+     40.714
+    ]
+   }
+  },
+  {
+   "id": "pair-test-040",
+   "engine": {
+    "score": 45.269,
+    "status": "incomplete",
+    "coverage": 0.77,
+    "bounds": [
+     34.857,
+     57.857
+    ]
+   },
+   "oracle": {
+    "score": 45.622,
+    "status": "incomplete",
+    "coverage": 0.775,
+    "bounds": [
+     35.357,
+     57.857
+    ]
+   }
+  },
+  {
+   "id": "pair-test-041",
+   "engine": {
+    "score": 7.339,
+    "status": "incomplete",
+    "coverage": 0.9083,
+    "bounds": [
+     6.667,
+     15.833
+    ]
+   },
+   "oracle": {
+    "score": 8.696,
+    "status": "incomplete",
+    "coverage": 0.92,
+    "bounds": [
+     8.0,
+     16.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-042",
+   "engine": {
+    "score": 56.12,
+    "status": "incomplete",
+    "coverage": 0.6186,
+    "bounds": [
+     34.714,
+     72.857
+    ]
+   },
+   "oracle": {
+    "score": 56.818,
+    "status": "incomplete",
+    "coverage": 0.6286,
+    "bounds": [
+     35.714,
+     72.857
+    ]
+   }
+  },
+  {
+   "id": "pair-test-043",
+   "engine": {
+    "score": 42.222,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     38.0,
+     48.0
+    ]
+   },
+   "oracle": {
+    "score": 42.935,
+    "status": "incomplete",
+    "coverage": 0.92,
+    "bounds": [
+     39.5,
+     47.5
+    ]
+   }
+  },
+  {
+   "id": "pair-test-044",
+   "engine": {
+    "score": 30.526,
+    "status": "incomplete",
+    "coverage": 0.6786,
+    "bounds": [
+     20.714,
+     52.857
+    ]
+   },
+   "oracle": {
+    "score": 29.795,
+    "status": "incomplete",
+    "coverage": 0.6952,
+    "bounds": [
+     20.714,
+     51.19
+    ]
+   }
+  },
+  {
+   "id": "pair-test-045",
+   "engine": {
+    "score": 61.644,
+    "status": "incomplete",
+    "coverage": 0.73,
+    "bounds": [
+     45.0,
+     72.0
+    ]
+   },
+   "oracle": {
+    "score": 58.824,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     50.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-046",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1167,
+    "bounds": [
+     11.667,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.12,
+    "bounds": [
+     12.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-047",
+   "engine": {
+    "score": 32.804,
+    "status": "incomplete",
+    "coverage": 0.63,
+    "bounds": [
+     20.667,
+     57.667
+    ]
+   },
+   "oracle": {
+    "score": 30.952,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     21.667,
+     51.667
+    ]
+   }
+  },
+  {
+   "id": "pair-test-048",
+   "engine": {
+    "score": 43.86,
+    "status": "incomplete",
+    "coverage": 0.7329,
+    "bounds": [
+     32.143,
+     58.857
+    ]
+   },
+   "oracle": {
+    "score": 43.269,
+    "status": "incomplete",
+    "coverage": 0.7429,
+    "bounds": [
+     32.143,
+     57.857
+    ]
+   }
+  },
+  {
+   "id": "pair-test-049",
+   "engine": {
+    "score": 21.176,
+    "status": "incomplete",
+    "coverage": 0.6071,
+    "bounds": [
+     12.857,
+     52.143
+    ]
+   },
+   "oracle": {
+    "score": 21.622,
+    "status": "incomplete",
+    "coverage": 0.6167,
+    "bounds": [
+     13.333,
+     51.667
+    ]
+   }
+  },
+  {
+   "id": "pair-test-050",
+   "engine": {
+    "score": 66.732,
+    "status": "incomplete",
+    "coverage": 0.5678,
+    "bounds": [
+     37.889,
+     81.111
+    ]
+   },
+   "oracle": {
+    "score": 67.308,
+    "status": "incomplete",
+    "coverage": 0.5778,
+    "bounds": [
+     38.889,
+     81.111
+    ]
+   }
+  },
+  {
+   "id": "pair-test-051",
+   "engine": {
+    "score": 37.333,
+    "status": "incomplete",
+    "coverage": 0.8036,
+    "bounds": [
+     30.0,
+     49.643
+    ]
+   },
+   "oracle": {
+    "score": 38.218,
+    "status": "incomplete",
+    "coverage": 0.8286,
+    "bounds": [
+     31.667,
+     48.81
+    ]
+   }
+  },
+  {
+   "id": "pair-test-052",
+   "engine": {
+    "score": 14.286,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     10.0,
+     40.0
+    ]
+   },
+   "oracle": {
+    "score": 14.085,
+    "status": "incomplete",
+    "coverage": 0.71,
+    "bounds": [
+     10.0,
+     39.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-053",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.3114,
+    "bounds": [
+     5.714,
+     74.571
+    ]
+   },
+   "oracle": {
+    "score": 10.39,
+    "status": "incomplete",
+    "coverage": 0.55,
+    "bounds": [
+     5.714,
+     50.714
+    ]
+   }
+  },
+  {
+   "id": "pair-test-054",
+   "engine": {
+    "score": 16.99,
+    "status": "incomplete",
+    "coverage": 0.8829,
+    "bounds": [
+     15.0,
+     26.714
+    ]
+   },
+   "oracle": {
+    "score": 16.8,
+    "status": "incomplete",
+    "coverage": 0.8929,
+    "bounds": [
+     15.0,
+     25.714
+    ]
+   }
+  },
+  {
+   "id": "pair-test-055",
+   "engine": {
+    "score": 47.863,
+    "status": "incomplete",
+    "coverage": 0.8357,
+    "bounds": [
+     40.0,
+     56.429
+    ]
+   },
+   "oracle": {
+    "score": 47.619,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     40.476,
+     55.476
+    ]
+   }
+  },
+  {
+   "id": "pair-test-056",
+   "engine": {
+    "score": 40.541,
+    "status": "incomplete",
+    "coverage": 0.74,
+    "bounds": [
+     30.0,
+     56.0
+    ]
+   },
+   "oracle": {
+    "score": 40.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     30.0,
+     55.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-057",
+   "engine": {
+    "score": 45.349,
+    "status": "incomplete",
+    "coverage": 0.86,
+    "bounds": [
+     39.0,
+     53.0
+    ]
+   },
+   "oracle": {
+    "score": 50.575,
+    "status": "incomplete",
+    "coverage": 0.87,
+    "bounds": [
+     44.0,
+     57.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-058",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1429,
+    "bounds": [
+     14.286,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1476,
+    "bounds": [
+     14.762,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-059",
+   "engine": {
+    "score": 45.783,
+    "status": "incomplete",
+    "coverage": 0.6917,
+    "bounds": [
+     31.667,
+     62.5
+    ]
+   },
+   "oracle": {
+    "score": 43.478,
+    "status": "incomplete",
+    "coverage": 0.7667,
+    "bounds": [
+     33.333,
+     56.667
+    ]
+   }
+  },
+  {
+   "id": "pair-test-060",
+   "engine": {
+    "score": 58.621,
+    "status": "incomplete",
+    "coverage": 0.87,
+    "bounds": [
+     51.0,
+     64.0
+    ]
+   },
+   "oracle": {
+    "score": 57.519,
+    "status": "incomplete",
+    "coverage": 0.8867,
+    "bounds": [
+     51.0,
+     62.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-061",
+   "engine": {
+    "score": 19.048,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     14.286,
+     39.286
+    ]
+   },
+   "oracle": {
+    "score": 19.436,
+    "status": "incomplete",
+    "coverage": 0.7595,
+    "bounds": [
+     14.762,
+     38.81
+    ]
+   }
+  },
+  {
+   "id": "pair-test-062",
+   "engine": {
+    "score": 44.103,
+    "status": "incomplete",
+    "coverage": 0.5417,
+    "bounds": [
+     23.889,
+     69.722
+    ]
+   },
+   "oracle": {
+    "score": 48.148,
+    "status": "incomplete",
+    "coverage": 0.6,
+    "bounds": [
+     28.889,
+     68.889
+    ]
+   }
+  },
+  {
+   "id": "pair-test-063",
+   "engine": {
+    "score": 25.926,
+    "status": "incomplete",
+    "coverage": 0.675,
+    "bounds": [
+     17.5,
+     50.0
+    ]
+   },
+   "oracle": {
+    "score": 26.19,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     18.333,
+     48.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-064",
+   "engine": {
+    "score": 50.505,
+    "status": "incomplete",
+    "coverage": 0.7071,
+    "bounds": [
+     35.714,
+     65.0
+    ]
+   },
+   "oracle": {
+    "score": 47.826,
+    "status": "incomplete",
+    "coverage": 0.7667,
+    "bounds": [
+     36.667,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-065",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.48,
+    "bounds": [
+     28.0,
+     80.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.49,
+    "bounds": [
+     28.0,
+     79.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-066",
+   "engine": {
+    "score": 25.424,
+    "status": "incomplete",
+    "coverage": 0.59,
+    "bounds": [
+     15.0,
+     56.0
+    ]
+   },
+   "oracle": {
+    "score": 25.0,
+    "status": "incomplete",
+    "coverage": 0.6,
+    "bounds": [
+     15.0,
+     55.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-067",
+   "engine": {
+    "score": 23.256,
+    "status": "incomplete",
+    "coverage": 0.7167,
+    "bounds": [
+     16.667,
+     45.0
+    ]
+   },
+   "oracle": {
+    "score": 23.636,
+    "status": "incomplete",
+    "coverage": 0.7333,
+    "bounds": [
+     17.333,
+     44.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-068",
+   "engine": {
+    "score": 33.723,
+    "status": "incomplete",
+    "coverage": 0.7329,
+    "bounds": [
+     24.714,
+     51.429
+    ]
+   },
+   "oracle": {
+    "score": 38.739,
+    "status": "incomplete",
+    "coverage": 0.7929,
+    "bounds": [
+     30.714,
+     51.429
+    ]
+   }
+  },
+  {
+   "id": "pair-test-069",
+   "engine": {
+    "score": 48.556,
+    "status": "incomplete",
+    "coverage": 0.5443,
+    "bounds": [
+     26.429,
+     72.0
+    ]
+   },
+   "oracle": {
+    "score": 37.288,
+    "status": "incomplete",
+    "coverage": 0.8429,
+    "bounds": [
+     31.429,
+     47.143
+    ]
+   }
+  },
+  {
+   "id": "pair-test-070",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1,
+    "bounds": [
+     10.0,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.1,
+    "bounds": [
+     10.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-071",
+   "engine": {
+    "score": 28.571,
+    "status": "incomplete",
+    "coverage": 0.7167,
+    "bounds": [
+     20.476,
+     48.81
+    ]
+   },
+   "oracle": {
+    "score": 27.679,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     22.143,
+     42.143
+    ]
+   }
+  },
+  {
+   "id": "pair-test-072",
+   "engine": {
+    "score": 48.872,
+    "status": "incomplete",
+    "coverage": 0.7389,
+    "bounds": [
+     36.111,
+     62.222
+    ]
+   },
+   "oracle": {
+    "score": 50.0,
+    "status": "incomplete",
+    "coverage": 0.7556,
+    "bounds": [
+     37.778,
+     62.222
+    ]
+   }
+  },
+  {
+   "id": "pair-test-073",
+   "engine": {
+    "score": 19.926,
+    "status": "incomplete",
+    "coverage": 0.9033,
+    "bounds": [
+     18.0,
+     27.667
+    ]
+   },
+   "oracle": {
+    "score": 19.565,
+    "status": "incomplete",
+    "coverage": 0.92,
+    "bounds": [
+     18.0,
+     26.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-074",
+   "engine": {
+    "score": 71.429,
+    "status": "incomplete",
+    "coverage": 0.6611,
+    "bounds": [
+     47.222,
+     81.111
+    ]
+   },
+   "oracle": {
+    "score": 71.429,
+    "status": "incomplete",
+    "coverage": 0.6611,
+    "bounds": [
+     47.222,
+     81.111
+    ]
+   }
+  },
+  {
+   "id": "pair-test-075",
+   "engine": {
+    "score": 54.472,
+    "status": "incomplete",
+    "coverage": 0.6833,
+    "bounds": [
+     37.222,
+     68.889
+    ]
+   },
+   "oracle": {
+    "score": 54.264,
+    "status": "incomplete",
+    "coverage": 0.7167,
+    "bounds": [
+     38.889,
+     67.222
+    ]
+   }
+  },
+  {
+   "id": "pair-test-076",
+   "engine": {
+    "score": 33.333,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     30.0,
+     40.0
+    ]
+   },
+   "oracle": {
+    "score": 34.066,
+    "status": "incomplete",
+    "coverage": 0.91,
+    "bounds": [
+     31.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-077",
+   "engine": {
+    "score": 22.472,
+    "status": "incomplete",
+    "coverage": 0.5086,
+    "bounds": [
+     11.429,
+     60.571
+    ]
+   },
+   "oracle": {
+    "score": 17.778,
+    "status": "incomplete",
+    "coverage": 0.6429,
+    "bounds": [
+     11.429,
+     47.143
+    ]
+   }
+  },
+  {
+   "id": "pair-test-078",
+   "engine": {
+    "score": 23.596,
+    "status": "incomplete",
+    "coverage": 0.6357,
+    "bounds": [
+     15.0,
+     51.429
+    ]
+   },
+   "oracle": {
+    "score": 23.596,
+    "status": "incomplete",
+    "coverage": 0.6357,
+    "bounds": [
+     15.0,
+     51.429
+    ]
+   }
+  },
+  {
+   "id": "pair-test-079",
+   "engine": {
+    "score": 38.255,
+    "status": "incomplete",
+    "coverage": 0.745,
+    "bounds": [
+     28.5,
+     54.0
+    ]
+   },
+   "oracle": {
+    "score": 38.095,
+    "status": "incomplete",
+    "coverage": 0.77,
+    "bounds": [
+     29.333,
+     52.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-080",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.3917,
+    "bounds": [
+     21.389,
+     82.222
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.4,
+    "bounds": [
+     22.222,
+     82.222
+    ]
+   }
+  },
+  {
+   "id": "pair-test-081",
+   "engine": {
+    "score": 53.266,
+    "status": "incomplete",
+    "coverage": 0.7107,
+    "bounds": [
+     37.857,
+     66.786
+    ]
+   },
+   "oracle": {
+    "score": 48.837,
+    "status": "incomplete",
+    "coverage": 0.7167,
+    "bounds": [
+     35.0,
+     63.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-082",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.12,
+    "bounds": [
+     12.0,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.125,
+    "bounds": [
+     12.5,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-083",
+   "engine": {
+    "score": 32.71,
+    "status": "incomplete",
+    "coverage": 0.7133,
+    "bounds": [
+     23.333,
+     52.0
+    ]
+   },
+   "oracle": {
+    "score": 31.818,
+    "status": "incomplete",
+    "coverage": 0.7333,
+    "bounds": [
+     23.333,
+     50.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-084",
+   "engine": {
+    "score": 39.954,
+    "status": "incomplete",
+    "coverage": 0.6186,
+    "bounds": [
+     24.714,
+     62.857
+    ]
+   },
+   "oracle": {
+    "score": 40.909,
+    "status": "incomplete",
+    "coverage": 0.6286,
+    "bounds": [
+     25.714,
+     62.857
+    ]
+   }
+  },
+  {
+   "id": "pair-test-085",
+   "engine": {
+    "score": 22.047,
+    "status": "incomplete",
+    "coverage": 0.5443,
+    "bounds": [
+     12.0,
+     57.571
+    ]
+   },
+   "oracle": {
+    "score": 15.766,
+    "status": "incomplete",
+    "coverage": 0.7929,
+    "bounds": [
+     12.5,
+     33.214
+    ]
+   }
+  },
+  {
+   "id": "pair-test-086",
+   "engine": {
+    "score": 27.922,
+    "status": "incomplete",
+    "coverage": 0.8556,
+    "bounds": [
+     23.889,
+     38.333
+    ]
+   },
+   "oracle": {
+    "score": 27.922,
+    "status": "incomplete",
+    "coverage": 0.8556,
+    "bounds": [
+     23.889,
+     38.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-087",
+   "engine": {
+    "score": 0.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     0.0,
+     25.0
+    ]
+   },
+   "oracle": {
+    "score": 0.0,
+    "status": "incomplete",
+    "coverage": 0.8333,
+    "bounds": [
+     0.0,
+     16.667
+    ]
+   }
+  },
+  {
+   "id": "pair-test-088",
+   "engine": {
+    "score": 36.196,
+    "status": "incomplete",
+    "coverage": 0.9056,
+    "bounds": [
+     32.778,
+     42.222
+    ]
+   },
+   "oracle": {
+    "score": 36.893,
+    "status": "incomplete",
+    "coverage": 0.9156,
+    "bounds": [
+     33.778,
+     42.222
+    ]
+   }
+  },
+  {
+   "id": "pair-test-089",
+   "engine": {
+    "score": 16.718,
+    "status": "incomplete",
+    "coverage": 0.9229,
+    "bounds": [
+     15.429,
+     23.143
+    ]
+   },
+   "oracle": {
+    "score": 17.424,
+    "status": "incomplete",
+    "coverage": 0.9429,
+    "bounds": [
+     16.429,
+     22.143
+    ]
+   }
+  },
+  {
+   "id": "pair-test-090",
+   "engine": {
+    "score": 52.113,
+    "status": "incomplete",
+    "coverage": 0.71,
+    "bounds": [
+     37.0,
+     66.0
+    ]
+   },
+   "oracle": {
+    "score": 55.263,
+    "status": "incomplete",
+    "coverage": 0.76,
+    "bounds": [
+     42.0,
+     66.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-091",
+   "engine": {
+    "score": 53.968,
+    "status": "incomplete",
+    "coverage": 0.63,
+    "bounds": [
+     34.0,
+     71.0
+    ]
+   },
+   "oracle": {
+    "score": 53.846,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     35.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-092",
+   "engine": {
+    "score": 47.619,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     38.889,
+     57.222
+    ]
+   },
+   "oracle": {
+    "score": 48.667,
+    "status": "incomplete",
+    "coverage": 0.8333,
+    "bounds": [
+     40.556,
+     57.222
+    ]
+   }
+  },
+  {
+   "id": "pair-test-093",
+   "engine": {
+    "score": 57.353,
+    "status": "incomplete",
+    "coverage": 0.68,
+    "bounds": [
+     39.0,
+     71.0
+    ]
+   },
+   "oracle": {
+    "score": 50.0,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     40.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-094",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0,
+    "bounds": [
+     0.0,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0,
+    "bounds": [
+     0.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-095",
+   "engine": {
+    "score": 33.21,
+    "status": "incomplete",
+    "coverage": 0.6452,
+    "bounds": [
+     21.429,
+     56.905
+    ]
+   },
+   "oracle": {
+    "score": 29.412,
+    "status": "incomplete",
+    "coverage": 0.7286,
+    "bounds": [
+     21.429,
+     48.571
+    ]
+   }
+  },
+  {
+   "id": "pair-test-096",
+   "engine": {
+    "score": 51.417,
+    "status": "incomplete",
+    "coverage": 0.6861,
+    "bounds": [
+     35.278,
+     66.667
+    ]
+   },
+   "oracle": {
+    "score": 48.78,
+    "status": "incomplete",
+    "coverage": 0.6833,
+    "bounds": [
+     33.333,
+     65.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-097",
+   "engine": {
+    "score": 39.928,
+    "status": "incomplete",
+    "coverage": 0.6619,
+    "bounds": [
+     26.429,
+     60.238
+    ]
+   },
+   "oracle": {
+    "score": 45.128,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     29.333,
+     64.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-098",
+   "engine": {
+    "score": 36.896,
+    "status": "incomplete",
+    "coverage": 0.5614,
+    "bounds": [
+     20.714,
+     64.571
+    ]
+   },
+   "oracle": {
+    "score": 41.379,
+    "status": "incomplete",
+    "coverage": 0.6214,
+    "bounds": [
+     25.714,
+     63.571
+    ]
+   }
+  },
+  {
+   "id": "pair-test-099",
+   "engine": {
+    "score": 33.854,
+    "status": "incomplete",
+    "coverage": 0.64,
+    "bounds": [
+     21.667,
+     57.667
+    ]
+   },
+   "oracle": {
+    "score": 41.026,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     26.667,
+     61.667
+    ]
+   }
+  },
+  {
+   "id": "pair-test-100",
+   "engine": {
+    "score": 60.987,
+    "status": "incomplete",
+    "coverage": 0.531,
+    "bounds": [
+     32.381,
+     79.286
+    ]
+   },
+   "oracle": {
+    "score": 47.581,
+    "status": "incomplete",
+    "coverage": 0.7086,
+    "bounds": [
+     33.714,
+     62.857
+    ]
+   }
+  },
+  {
+   "id": "pair-test-101",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.355,
+    "bounds": [
+     12.5,
+     77.0
+    ]
+   },
+   "oracle": {
+    "score": 21.505,
+    "status": "incomplete",
+    "coverage": 0.62,
+    "bounds": [
+     13.333,
+     51.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-102",
+   "engine": {
+    "score": 16.667,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     15.0,
+     25.0
+    ]
+   },
+   "oracle": {
+    "score": 16.492,
+    "status": "incomplete",
+    "coverage": 0.9095,
+    "bounds": [
+     15.0,
+     24.048
+    ]
+   }
+  },
+  {
+   "id": "pair-test-103",
+   "engine": {
+    "score": 12.698,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     11.429,
+     21.429
+    ]
+   },
+   "oracle": {
+    "score": 12.565,
+    "status": "incomplete",
+    "coverage": 0.9095,
+    "bounds": [
+     11.429,
+     20.476
+    ]
+   }
+  },
+  {
+   "id": "pair-test-104",
+   "engine": {
+    "score": 32.701,
+    "status": "incomplete",
+    "coverage": 0.7033,
+    "bounds": [
+     23.0,
+     52.667
+    ]
+   },
+   "oracle": {
+    "score": 31.944,
+    "status": "incomplete",
+    "coverage": 0.72,
+    "bounds": [
+     23.0,
+     51.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-105",
+   "engine": {
+    "score": 52.727,
+    "status": "incomplete",
+    "coverage": 0.9167,
+    "bounds": [
+     48.333,
+     56.667
+    ]
+   },
+   "oracle": {
+    "score": 52.632,
+    "status": "incomplete",
+    "coverage": 0.95,
+    "bounds": [
+     50.0,
+     55.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-106",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.2,
+    "bounds": [
+     20.0,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.2,
+    "bounds": [
+     20.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-107",
+   "engine": {
+    "score": 36.364,
+    "status": "incomplete",
+    "coverage": 0.6286,
+    "bounds": [
+     22.857,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 35.424,
+    "status": "incomplete",
+    "coverage": 0.6452,
+    "bounds": [
+     22.857,
+     58.333
+    ]
+   }
+  },
+  {
+   "id": "pair-test-108",
+   "engine": {
+    "score": 43.972,
+    "status": "incomplete",
+    "coverage": 0.705,
+    "bounds": [
+     31.0,
+     60.5
+    ]
+   },
+   "oracle": {
+    "score": 43.458,
+    "status": "incomplete",
+    "coverage": 0.7133,
+    "bounds": [
+     31.0,
+     59.667
+    ]
+   }
+  },
+  {
+   "id": "pair-test-109",
+   "engine": {
+    "score": 27.751,
+    "status": "incomplete",
+    "coverage": 0.6967,
+    "bounds": [
+     19.333,
+     49.667
+    ]
+   },
+   "oracle": {
+    "score": 24.51,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     20.833,
+     35.833
+    ]
+   }
+  },
+  {
+   "id": "pair-test-110",
+   "engine": {
+    "score": 60.254,
+    "status": "incomplete",
+    "coverage": 0.6757,
+    "bounds": [
+     40.714,
+     73.143
+    ]
+   },
+   "oracle": {
+    "score": 62.136,
+    "status": "incomplete",
+    "coverage": 0.7357,
+    "bounds": [
+     45.714,
+     72.143
+    ]
+   }
+  },
+  {
+   "id": "pair-test-111",
+   "engine": {
+    "score": 23.438,
+    "status": "incomplete",
+    "coverage": 0.64,
+    "bounds": [
+     15.0,
+     51.0
+    ]
+   },
+   "oracle": {
+    "score": 23.077,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     15.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-112",
+   "engine": {
+    "score": 33.803,
+    "status": "incomplete",
+    "coverage": 0.71,
+    "bounds": [
+     24.0,
+     53.0
+    ]
+   },
+   "oracle": {
+    "score": 31.156,
+    "status": "incomplete",
+    "coverage": 0.7107,
+    "bounds": [
+     22.143,
+     51.071
+    ]
+   }
+  },
+  {
+   "id": "pair-test-113",
+   "engine": {
+    "score": 23.077,
+    "status": "incomplete",
+    "coverage": 0.52,
+    "bounds": [
+     12.0,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 30.0,
+    "status": "incomplete",
+    "coverage": 0.5,
+    "bounds": [
+     15.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-114",
+   "engine": {
+    "score": 33.464,
+    "status": "incomplete",
+    "coverage": 0.5678,
+    "bounds": [
+     19.0,
+     62.222
+    ]
+   },
+   "oracle": {
+    "score": 34.615,
+    "status": "incomplete",
+    "coverage": 0.5778,
+    "bounds": [
+     20.0,
+     62.222
+    ]
+   }
+  },
+  {
+   "id": "pair-test-115",
+   "engine": {
+    "score": 43.75,
+    "status": "incomplete",
+    "coverage": 0.64,
+    "bounds": [
+     28.0,
+     64.0
+    ]
+   },
+   "oracle": {
+    "score": 42.748,
+    "status": "incomplete",
+    "coverage": 0.655,
+    "bounds": [
+     28.0,
+     62.5
+    ]
+   }
+  },
+  {
+   "id": "pair-test-116",
+   "engine": {
+    "score": 27.451,
+    "status": "incomplete",
+    "coverage": 0.5464,
+    "bounds": [
+     15.0,
+     60.357
+    ]
+   },
+   "oracle": {
+    "score": 22.42,
+    "status": "incomplete",
+    "coverage": 0.669,
+    "bounds": [
+     15.0,
+     48.095
+    ]
+   }
+  },
+  {
+   "id": "pair-test-117",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.4393,
+    "bounds": [
+     28.929,
+     85.0
+    ]
+   },
+   "oracle": {
+    "score": 46.795,
+    "status": "incomplete",
+    "coverage": 0.7429,
+    "bounds": [
+     34.762,
+     60.476
+    ]
+   }
+  },
+  {
+   "id": "pair-test-118",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.05,
+    "bounds": [
+     5.0,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.06,
+    "bounds": [
+     6.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-test-119",
+   "engine": {
+    "score": 27.907,
+    "status": "incomplete",
+    "coverage": 0.7679,
+    "bounds": [
+     21.429,
+     44.643
+    ]
+   },
+   "oracle": {
+    "score": 27.027,
+    "status": "incomplete",
+    "coverage": 0.7929,
+    "bounds": [
+     21.429,
+     42.143
+    ]
+   }
+  },
+  {
+   "id": "pair-val-000",
+   "engine": {
+    "score": 78.738,
+    "status": "incomplete",
+    "coverage": 0.8361,
+    "bounds": [
+     65.833,
+     82.222
+    ]
+   },
+   "oracle": {
+    "score": 78.947,
+    "status": "incomplete",
+    "coverage": 0.8444,
+    "bounds": [
+     66.667,
+     82.222
+    ]
+   }
+  },
+  {
+   "id": "pair-val-001",
+   "engine": {
+    "score": 34.078,
+    "status": "incomplete",
+    "coverage": 0.8524,
+    "bounds": [
+     29.048,
+     43.81
+    ]
+   },
+   "oracle": {
+    "score": 34.615,
+    "status": "incomplete",
+    "coverage": 0.8667,
+    "bounds": [
+     30.0,
+     43.333
+    ]
+   }
+  },
+  {
+   "id": "pair-val-002",
+   "engine": {
+    "score": 42.725,
+    "status": "incomplete",
+    "coverage": 0.6186,
+    "bounds": [
+     26.429,
+     64.571
+    ]
+   },
+   "oracle": {
+    "score": 46.316,
+    "status": "incomplete",
+    "coverage": 0.6786,
+    "bounds": [
+     31.429,
+     63.571
+    ]
+   }
+  },
+  {
+   "id": "pair-val-003",
+   "engine": {
+    "score": 20.27,
+    "status": "incomplete",
+    "coverage": 0.74,
+    "bounds": [
+     15.0,
+     41.0
+    ]
+   },
+   "oracle": {
+    "score": 26.667,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     20.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-004",
+   "engine": {
+    "score": 23.457,
+    "status": "incomplete",
+    "coverage": 0.81,
+    "bounds": [
+     19.0,
+     38.0
+    ]
+   },
+   "oracle": {
+    "score": 22.857,
+    "status": "incomplete",
+    "coverage": 0.875,
+    "bounds": [
+     20.0,
+     32.5
+    ]
+   }
+  },
+  {
+   "id": "pair-val-005",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.3943,
+    "bounds": [
+     14.0,
+     74.571
+    ]
+   },
+   "oracle": {
+    "score": 23.333,
+    "status": "incomplete",
+    "coverage": 0.6429,
+    "bounds": [
+     15.0,
+     50.714
+    ]
+   }
+  },
+  {
+   "id": "pair-val-006",
+   "engine": {
+    "score": 31.25,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     25.0,
+     45.0
+    ]
+   },
+   "oracle": {
+    "score": 33.129,
+    "status": "incomplete",
+    "coverage": 0.9056,
+    "bounds": [
+     30.0,
+     39.444
+    ]
+   }
+  },
+  {
+   "id": "pair-val-007",
+   "engine": {
+    "score": 38.599,
+    "status": "incomplete",
+    "coverage": 0.8771,
+    "bounds": [
+     33.857,
+     46.143
+    ]
+   },
+   "oracle": {
+    "score": 38.722,
+    "status": "incomplete",
+    "coverage": 0.8867,
+    "bounds": [
+     34.333,
+     45.667
+    ]
+   }
+  },
+  {
+   "id": "pair-val-008",
+   "engine": {
+    "score": 39.062,
+    "status": "incomplete",
+    "coverage": 0.64,
+    "bounds": [
+     25.0,
+     61.0
+    ]
+   },
+   "oracle": {
+    "score": 42.857,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     30.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-009",
+   "engine": {
+    "score": 45.169,
+    "status": "incomplete",
+    "coverage": 0.9857,
+    "bounds": [
+     44.524,
+     45.952
+    ]
+   },
+   "oracle": {
+    "score": 49.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     49.0,
+     49.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-010",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.4389,
+    "bounds": [
+     43.889,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.45,
+    "bounds": [
+     45.0,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-011",
+   "engine": {
+    "score": 29.74,
+    "status": "incomplete",
+    "coverage": 0.7686,
+    "bounds": [
+     22.857,
+     46.0
+    ]
+   },
+   "oracle": {
+    "score": 29.358,
+    "status": "incomplete",
+    "coverage": 0.7786,
+    "bounds": [
+     22.857,
+     45.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-012",
+   "engine": {
+    "score": 43.226,
+    "status": "incomplete",
+    "coverage": 0.8611,
+    "bounds": [
+     37.222,
+     51.111
+    ]
+   },
+   "oracle": {
+    "score": 48.101,
+    "status": "incomplete",
+    "coverage": 0.8778,
+    "bounds": [
+     42.222,
+     54.444
+    ]
+   }
+  },
+  {
+   "id": "pair-val-013",
+   "engine": {
+    "score": 23.404,
+    "status": "incomplete",
+    "coverage": 0.7833,
+    "bounds": [
+     18.333,
+     40.0
+    ]
+   },
+   "oracle": {
+    "score": 20.714,
+    "status": "incomplete",
+    "coverage": 0.9333,
+    "bounds": [
+     19.333,
+     26.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-014",
+   "engine": {
+    "score": 34.573,
+    "status": "incomplete",
+    "coverage": 0.8067,
+    "bounds": [
+     27.889,
+     47.222
+    ]
+   },
+   "oracle": {
+    "score": 35.374,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     28.889,
+     47.222
+    ]
+   }
+  },
+  {
+   "id": "pair-val-015",
+   "engine": {
+    "score": 50.725,
+    "status": "incomplete",
+    "coverage": 0.69,
+    "bounds": [
+     35.0,
+     66.0
+    ]
+   },
+   "oracle": {
+    "score": 50.0,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     35.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-016",
+   "engine": {
+    "score": 45.098,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     38.333,
+     53.333
+    ]
+   },
+   "oracle": {
+    "score": 45.349,
+    "status": "incomplete",
+    "coverage": 0.86,
+    "bounds": [
+     39.0,
+     53.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-017",
+   "engine": {
+    "score": 32.258,
+    "status": "incomplete",
+    "coverage": 0.775,
+    "bounds": [
+     25.0,
+     47.5
+    ]
+   },
+   "oracle": {
+    "score": 33.333,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     26.667,
+     46.667
+    ]
+   }
+  },
+  {
+   "id": "pair-val-018",
+   "engine": {
+    "score": 29.302,
+    "status": "incomplete",
+    "coverage": 0.5972,
+    "bounds": [
+     17.5,
+     57.778
+    ]
+   },
+   "oracle": {
+    "score": 35.593,
+    "status": "incomplete",
+    "coverage": 0.6556,
+    "bounds": [
+     23.333,
+     57.778
+    ]
+   }
+  },
+  {
+   "id": "pair-val-019",
+   "engine": {
+    "score": 38.783,
+    "status": "incomplete",
+    "coverage": 0.7514,
+    "bounds": [
+     29.143,
+     54.0
+    ]
+   },
+   "oracle": {
+    "score": 38.426,
+    "status": "incomplete",
+    "coverage": 0.7714,
+    "bounds": [
+     29.643,
+     52.5
+    ]
+   }
+  },
+  {
+   "id": "pair-val-020",
+   "engine": {
+    "score": 30.277,
+    "status": "incomplete",
+    "coverage": 0.8257,
+    "bounds": [
+     25.0,
+     42.429
+    ]
+   },
+   "oracle": {
+    "score": 29.915,
+    "status": "incomplete",
+    "coverage": 0.8357,
+    "bounds": [
+     25.0,
+     41.429
+    ]
+   }
+  },
+  {
+   "id": "pair-val-021",
+   "engine": {
+    "score": 43.779,
+    "status": "incomplete",
+    "coverage": 0.6028,
+    "bounds": [
+     26.389,
+     66.111
+    ]
+   },
+   "oracle": {
+    "score": 37.662,
+    "status": "incomplete",
+    "coverage": 0.8556,
+    "bounds": [
+     32.222,
+     46.667
+    ]
+   }
+  },
+  {
+   "id": "pair-val-022",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0857,
+    "bounds": [
+     8.571,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0905,
+    "bounds": [
+     9.048,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-023",
+   "engine": {
+    "score": 28.912,
+    "status": "incomplete",
+    "coverage": 0.98,
+    "bounds": [
+     28.333,
+     30.333
+    ]
+   },
+   "oracle": {
+    "score": 28.333,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     28.333,
+     28.333
+    ]
+   }
+  },
+  {
+   "id": "pair-val-024",
+   "engine": {
+    "score": 59.775,
+    "status": "incomplete",
+    "coverage": 0.79,
+    "bounds": [
+     47.222,
+     68.222
+    ]
+   },
+   "oracle": {
+    "score": 62.963,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     47.222,
+     72.222
+    ]
+   }
+  },
+  {
+   "id": "pair-val-025",
+   "engine": {
+    "score": 23.616,
+    "status": "incomplete",
+    "coverage": 0.9033,
+    "bounds": [
+     21.333,
+     31.0
+    ]
+   },
+   "oracle": {
+    "score": 26.667,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     24.0,
+     34.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-026",
+   "engine": {
+    "score": 75.904,
+    "status": "incomplete",
+    "coverage": 0.6917,
+    "bounds": [
+     52.5,
+     83.333
+    ]
+   },
+   "oracle": {
+    "score": 76.19,
+    "status": "incomplete",
+    "coverage": 0.7,
+    "bounds": [
+     53.333,
+     83.333
+    ]
+   }
+  },
+  {
+   "id": "pair-val-027",
+   "engine": {
+    "score": 37.709,
+    "status": "incomplete",
+    "coverage": 0.8524,
+    "bounds": [
+     32.143,
+     46.905
+    ]
+   },
+   "oracle": {
+    "score": 36.29,
+    "status": "incomplete",
+    "coverage": 0.8857,
+    "bounds": [
+     32.143,
+     43.571
+    ]
+   }
+  },
+  {
+   "id": "pair-val-028",
+   "engine": {
+    "score": 33.14,
+    "status": "incomplete",
+    "coverage": 0.819,
+    "bounds": [
+     27.143,
+     45.238
+    ]
+   },
+   "oracle": {
+    "score": 32.872,
+    "status": "incomplete",
+    "coverage": 0.8257,
+    "bounds": [
+     27.143,
+     44.571
+    ]
+   }
+  },
+  {
+   "id": "pair-val-029",
+   "engine": {
+    "score": 65.217,
+    "status": "incomplete",
+    "coverage": 0.7667,
+    "bounds": [
+     50.0,
+     73.333
+    ]
+   },
+   "oracle": {
+    "score": 55.556,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     50.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-030",
+   "engine": {
+    "score": 36.735,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     30.0,
+     48.333
+    ]
+   },
+   "oracle": {
+    "score": 38.0,
+    "status": "incomplete",
+    "coverage": 0.8333,
+    "bounds": [
+     31.667,
+     48.333
+    ]
+   }
+  },
+  {
+   "id": "pair-val-031",
+   "engine": {
+    "score": 17.266,
+    "status": "incomplete",
+    "coverage": 0.6619,
+    "bounds": [
+     11.429,
+     45.238
+    ]
+   },
+   "oracle": {
+    "score": 16.842,
+    "status": "incomplete",
+    "coverage": 0.6786,
+    "bounds": [
+     11.429,
+     43.571
+    ]
+   }
+  },
+  {
+   "id": "pair-val-032",
+   "engine": {
+    "score": 46.667,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     35.0,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 46.667,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     35.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-033",
+   "engine": {
+    "score": 52.993,
+    "status": "incomplete",
+    "coverage": 0.8911,
+    "bounds": [
+     47.222,
+     58.111
+    ]
+   },
+   "oracle": {
+    "score": 51.829,
+    "status": "incomplete",
+    "coverage": 0.9111,
+    "bounds": [
+     47.222,
+     56.111
+    ]
+   }
+  },
+  {
+   "id": "pair-val-034",
+   "engine": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0571,
+    "bounds": [
+     5.714,
+     100.0
+    ]
+   },
+   "oracle": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.0667,
+    "bounds": [
+     6.667,
+     100.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-035",
+   "engine": {
+    "score": 38.043,
+    "status": "incomplete",
+    "coverage": 0.6133,
+    "bounds": [
+     23.333,
+     62.0
+    ]
+   },
+   "oracle": {
+    "score": 36.842,
+    "status": "incomplete",
+    "coverage": 0.6333,
+    "bounds": [
+     23.333,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-036",
+   "engine": {
+    "score": 31.081,
+    "status": "incomplete",
+    "coverage": 0.74,
+    "bounds": [
+     23.0,
+     49.0
+    ]
+   },
+   "oracle": {
+    "score": 34.146,
+    "status": "incomplete",
+    "coverage": 0.82,
+    "bounds": [
+     28.0,
+     46.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-037",
+   "engine": {
+    "score": 18.182,
+    "status": "incomplete",
+    "coverage": 0.55,
+    "bounds": [
+     10.0,
+     55.0
+    ]
+   },
+   "oracle": {
+    "score": 12.613,
+    "status": "incomplete",
+    "coverage": 0.7929,
+    "bounds": [
+     10.0,
+     30.714
+    ]
+   }
+  },
+  {
+   "id": "pair-val-038",
+   "engine": {
+    "score": 31.25,
+    "status": "incomplete",
+    "coverage": 0.8,
+    "bounds": [
+     25.0,
+     45.0
+    ]
+   },
+   "oracle": {
+    "score": 34.783,
+    "status": "incomplete",
+    "coverage": 0.7667,
+    "bounds": [
+     26.667,
+     50.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-039",
+   "engine": {
+    "score": 40.0,
+    "status": "incomplete",
+    "coverage": 0.875,
+    "bounds": [
+     35.0,
+     47.5
+    ]
+   },
+   "oracle": {
+    "score": 40.741,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     36.667,
+     46.667
+    ]
+   }
+  },
+  {
+   "id": "pair-val-040",
+   "engine": {
+    "score": 48.052,
+    "status": "incomplete",
+    "coverage": 0.77,
+    "bounds": [
+     37.0,
+     60.0
+    ]
+   },
+   "oracle": {
+    "score": 48.387,
+    "status": "incomplete",
+    "coverage": 0.775,
+    "bounds": [
+     37.5,
+     60.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-041",
+   "engine": {
+    "score": 7.339,
+    "status": "incomplete",
+    "coverage": 0.9083,
+    "bounds": [
+     6.667,
+     15.833
+    ]
+   },
+   "oracle": {
+    "score": 8.696,
+    "status": "incomplete",
+    "coverage": 0.92,
+    "bounds": [
+     8.0,
+     16.0
+    ]
+   }
+  },
+  {
+   "id": "pair-val-042",
+   "engine": {
+    "score": 65.565,
+    "status": "incomplete",
+    "coverage": 0.8067,
+    "bounds": [
+     52.889,
+     72.222
+    ]
+   },
+   "oracle": {
+    "score": 65.986,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     53.889,
+     72.222
+    ]
+   }
+  },
+  {
+   "id": "pair-val-043",
+   "engine": {
+    "score": 37.989,
+    "status": "incomplete",
+    "coverage": 0.8524,
+    "bounds": [
+     32.381,
+     47.143
+    ]
+   },
+   "oracle": {
+    "score": 38.462,
+    "status": "incomplete",
+    "coverage": 0.8667,
+    "bounds": [
+     33.333,
+     46.667
+    ]
+   }
+  },
+  {
+   "id": "pair-val-044",
+   "engine": {
+    "score": 33.805,
+    "status": "incomplete",
+    "coverage": 0.7067,
+    "bounds": [
+     23.889,
+     53.222
+    ]
+   },
+   "oracle": {
+    "score": 33.333,
+    "status": "incomplete",
+    "coverage": 0.7167,
+    "bounds": [
+     23.889,
+     52.222
+    ]
+   }
+  }
+ ]
+}

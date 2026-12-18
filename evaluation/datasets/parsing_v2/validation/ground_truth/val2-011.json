@@ -1,0 +1,168 @@
+{
+  "doc_id": "val2-011",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-011.pdf",
+  "sha256": "8d70e8b028c20c07b8c6cd5858364b6799205510e973fbb37e65fd89f1e676af",
+  "format": "pdf",
+  "template": "word_two_col_section",
+  "split": "validation",
+  "producer": "word",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "sec03",
+  "domain": "cybersecurity",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "word_export"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 0.9867,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Quentin Castellano",
+    "Security Analyst",
+    "quentin.castellano@example.com | +1 555-0104 | Reading, UK | linkedin.com/in/quentin-castellano-example | quentin-castellano.example.com",
+    "Profile",
+    "Security analyst with SOC, incident-response and penetration-testing experience in regulated industries.",
+    "Experience",
+    "Security Analyst – Fernwood Insurance",
+    "Reading, UK | Sep 2022 – Present",
+    "• Performed web and network penetration tests against OWASP Top 10 and MITRE ATT&CK.",
+    "• Hardened 300 Linux and Windows servers to CIS Benchmarks.",
+    "• Implemented ISO 27001 controls and supported the certification audit.",
+    "SOC Team Lead – Cobalt Ridge Bank",
+    "Washington, DC | Oct 2020 – Aug 2022",
+    "• Automated IOC enrichment with Python and the VirusTotal API.",
+    "• Led incident response for a ransomware containment within 4 hours.",
+    "Education",
+    "BSc Cyber Security, University of Gresham Vale (2017–2020)",
+    "MSc Information Security, Rowanmoor University (2014–2017)",
+    "Skills",
+    "Splunk, Burp Suite, Microsoft Sentinel, TCP/IP, ISO 27001, Incident response, Nmap",
+    "Certifications",
+    "• OSCP",
+    "• CISSP",
+    "• CompTIA Security+",
+    "Languages",
+    "English (fluent), Portuguese (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Quentin Castellano"
+    },
+    {
+      "type": "email",
+      "value": "quentin.castellano@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0104"
+    },
+    {
+      "type": "job_title",
+      "value": "Security Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Fernwood Insurance"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "SOC Team Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Cobalt Ridge Bank"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2020 – Aug 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Cyber Security"
+    },
+    {
+      "type": "institution",
+      "value": "University of Gresham Vale"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Information Security"
+    },
+    {
+      "type": "institution",
+      "value": "Rowanmoor University"
+    },
+    {
+      "type": "skill",
+      "value": "Splunk"
+    },
+    {
+      "type": "skill",
+      "value": "Burp Suite"
+    },
+    {
+      "type": "skill",
+      "value": "Microsoft Sentinel"
+    },
+    {
+      "type": "skill",
+      "value": "TCP/IP"
+    },
+    {
+      "type": "skill",
+      "value": "ISO 27001"
+    },
+    {
+      "type": "skill",
+      "value": "Incident response"
+    },
+    {
+      "type": "skill",
+      "value": "Nmap"
+    },
+    {
+      "type": "certification",
+      "value": "OSCP"
+    },
+    {
+      "type": "certification",
+      "value": "CISSP"
+    },
+    {
+      "type": "certification",
+      "value": "CompTIA Security+"
+    }
+  ],
+  "technical_terms": [
+    "MITRE ATT&CK",
+    "ISO 27001",
+    "TCP/IP",
+    "OSCP"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/quentin-castellano-example",
+    "https://quentin-castellano.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

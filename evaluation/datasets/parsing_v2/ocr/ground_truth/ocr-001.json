@@ -1,0 +1,158 @@
+{
+  "doc_id": "ocr-001",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/ocr-001.pdf",
+  "sha256": "d521d5e4a65898610ed735b77d78eee01a97faa0b423dd54efe34ad2530ddabd",
+  "format": "pdf",
+  "template": "ocr_clean_300",
+  "split": "ocr",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pm06",
+  "domain": "project_management",
+  "categories": [
+    "ocr_clean",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Priya Montague",
+    "Project Manager",
+    "priya.montague@example.com  •  +1 555-0163  •  Wellington, NZ",
+    "linkedin.com/in/priya-montague-example",
+    "SUMMARY",
+    "Project manager delivering technology and infrastructure programmes using PRINCE2 and Agile/Scrum.",
+    "EXPERIENCE",
+    "Project Manager",
+    "Mar 2021 – Present",
+    "Halcyon Infrastructure Group",
+    "Wellington, NZ",
+    "• Managed RAID logs and weekly reporting to a steering committee.",
+    "• Coordinated 40 stakeholders across procurement, legal and engineering.",
+    "• Delivered a £6.5M hospital IT rollout on time and 4% under budget.",
+    "Project Coordinator",
+    "Oct 2017 – Dec 2021",
+    "Brennick Consulting",
+    "London, UK",
+    "• Reduced change-request turnaround from 15 to 6 days.",
+    "• Ran PRINCE2 governance for a portfolio of 9 projects.",
+    "EDUCATION",
+    "MSc Project Management",
+    "2013 – 2016",
+    "Calderwood University",
+    "SKILLS",
+    "Risk management, MS Project, Jira, Agile/Scrum, Stakeholder management, Vendor management, Budget control",
+    "CERTIFICATIONS",
+    "• PMP",
+    "• PRINCE2 Practitioner",
+    "LANGUAGES",
+    "Arabic (conversational), Swedish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Priya Montague"
+    },
+    {
+      "type": "email",
+      "value": "priya.montague@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0163"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Halcyon Infrastructure Group"
+    },
+    {
+      "type": "date_range",
+      "value": "Mar 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Coordinator"
+    },
+    {
+      "type": "organisation",
+      "value": "Brennick Consulting"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2017 – Dec 2021"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Project Management"
+    },
+    {
+      "type": "institution",
+      "value": "Calderwood University"
+    },
+    {
+      "type": "skill",
+      "value": "Risk management"
+    },
+    {
+      "type": "skill",
+      "value": "MS Project"
+    },
+    {
+      "type": "skill",
+      "value": "Jira"
+    },
+    {
+      "type": "skill",
+      "value": "Agile/Scrum"
+    },
+    {
+      "type": "skill",
+      "value": "Stakeholder management"
+    },
+    {
+      "type": "skill",
+      "value": "Vendor management"
+    },
+    {
+      "type": "skill",
+      "value": "Budget control"
+    },
+    {
+      "type": "certification",
+      "value": "PMP"
+    },
+    {
+      "type": "certification",
+      "value": "PRINCE2 Practitioner"
+    }
+  ],
+  "technical_terms": [
+    "PRINCE2",
+    "Agile/Scrum",
+    "PMP",
+    "£6.5M"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

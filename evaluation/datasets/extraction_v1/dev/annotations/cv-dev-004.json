@@ -1,0 +1,316 @@
+{
+ "doc_id": "cv-dev-004",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "accounting",
+ "level": "lead",
+ "difficult_cases": [
+  "career_gap",
+  "multi_role_same_employer",
+  "numeric_dates",
+  "ongoing_degree",
+  "sri_lankan_qualification"
+ ],
+ "layout": "pipe",
+ "date_style": "numeric_slash",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Professional Summary"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "Professional Experience"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certifications"
+  }
+ ],
+ "contact": {
+  "name": "Dilan Lindqvist",
+  "emails": [
+   "dilan.lindqvist4@example.com"
+  ],
+  "phones": [
+   "+94 70 502 9172"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:accounts_payable",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "accounts payable"
+   ]
+  },
+  {
+   "skill_id": "skill:auditing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "internal audit"
+   ]
+  },
+  {
+   "skill_id": "skill:bookkeeping",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "bookkeeping"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:cost_accounting",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "cost accounting"
+   ]
+  },
+  {
+   "skill_id": "skill:excel",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MS Excel"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:sap",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "SAP"
+   ]
+  },
+  {
+   "skill_id": "skill:taxation",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "tax compliance"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  },
+  {
+   "skill_id": "skill:xero",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Xero"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:auditing",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:accounts_payable",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:auditing",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:cost_accounting",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:taxation",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:taxation",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:xero",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:sap",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Financial Accountant",
+   "employer": "Palmyra Traders (Pvt) Ltd",
+   "start": {
+    "year": 2024,
+    "month": 3
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Financial Accountant",
+   "employer": "Palmyra Traders (Pvt) Ltd",
+   "start": {
+    "year": 2022,
+    "month": 9
+   },
+   "end": {
+    "year": 2024,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Financial Accountant",
+   "employer": "Greenfield Holdings PLC",
+   "start": {
+    "year": 2020,
+    "month": 1
+   },
+   "end": {
+    "year": 2022,
+    "month": 7
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 77,
+ "education": [
+  {
+   "qualification_type": "higher_diploma",
+   "field": "Accounting and Finance",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Accounting and Finance",
+   "institution": "Lakeside University",
+   "status": "expected"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Hillwood College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "ACCA Affiliate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Certificate in Accounting and Business (CAB)",
+   "issuer": "CA Sri Lanka",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to auditing",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 120000.0,
+   "type": "currency"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

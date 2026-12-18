@@ -1,0 +1,158 @@
+{
+  "doc_id": "dev-019",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-019.pdf",
+  "sha256": "308bf702934a4a1460289aff069e239c80677913b5f5122e356e2de7864b8c4a",
+  "format": "pdf",
+  "template": "word_table_rows",
+  "split": "development",
+  "producer": "word",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "fin02",
+  "domain": "finance",
+  "categories": [
+    "clean",
+    "header_footer",
+    "pdf",
+    "table",
+    "word_export"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Hiroshi Haddad – Curriculum Vitae",
+    "Hiroshi Haddad",
+    "Investment Operations Analyst",
+    "hiroshi.haddad@example.net | +44 20 7946 0420 | New York, NY | linkedin.com/in/hiroshi-haddad-example",
+    "Profile",
+    "Finance professional specialising in forecasting, financial modelling and management reporting.",
+    "Experience",
+    "Apr 2024 – Present",
+    "Investment Operations Analyst",
+    "Lumen Retail Holdings, New York, NY",
+    "• Automated month-end variance reporting with Python and Power BI, saving 3 days.",
+    "• Prepared board packs and KPI dashboards for the CFO.",
+    "• Reconciled intercompany balances across 7 legal entities under IFRS 16.",
+    "Aug 2020 – Dec 2024",
+    "Financial Analyst",
+    "Oakhurst Manufacturing plc, Singapore",
+    "• Built a 3-statement model in Excel/VBA used for the annual budget of $420M.",
+    "• Led a reforecast that identified $3.1M of cost savings.",
+    "Education",
+    "BSc Economics, University of Elmsworth (2017–2020)",
+    "Skills",
+    "Variance analysis, Excel/VBA, SAP S/4HANA, Power BI, IFRS, Financial modelling, SQL",
+    "Certifications",
+    "• CFA Level II Candidate",
+    "• ACCA Affiliate",
+    "Languages",
+    "Swedish (native), English (fluent)",
+    "References available on request"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Hiroshi Haddad"
+    },
+    {
+      "type": "email",
+      "value": "hiroshi.haddad@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0420"
+    },
+    {
+      "type": "job_title",
+      "value": "Investment Operations Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Lumen Retail Holdings"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Financial Analyst"
+    },
+    {
+      "type": "organisation",
+      "value": "Oakhurst Manufacturing plc"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2020 – Dec 2024"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Economics"
+    },
+    {
+      "type": "institution",
+      "value": "University of Elmsworth"
+    },
+    {
+      "type": "skill",
+      "value": "Variance analysis"
+    },
+    {
+      "type": "skill",
+      "value": "Excel/VBA"
+    },
+    {
+      "type": "skill",
+      "value": "SAP S/4HANA"
+    },
+    {
+      "type": "skill",
+      "value": "Power BI"
+    },
+    {
+      "type": "skill",
+      "value": "IFRS"
+    },
+    {
+      "type": "skill",
+      "value": "Financial modelling"
+    },
+    {
+      "type": "skill",
+      "value": "SQL"
+    },
+    {
+      "type": "certification",
+      "value": "CFA Level II Candidate"
+    },
+    {
+      "type": "certification",
+      "value": "ACCA Affiliate"
+    }
+  ],
+  "technical_terms": [
+    "Excel/VBA",
+    "IFRS 16",
+    "SAP S/4HANA"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/hiroshi-haddad-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

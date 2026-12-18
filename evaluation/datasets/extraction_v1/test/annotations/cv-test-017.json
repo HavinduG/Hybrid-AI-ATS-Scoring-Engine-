@@ -1,0 +1,340 @@
+{
+ "doc_id": "cv-test-017",
+ "kind": "cv",
+ "split": "test",
+ "domain": "devops",
+ "level": "senior",
+ "difficult_cases": [
+  "learning_skill",
+  "numeric_distractors"
+ ],
+ "layout": "pipe",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "Career History"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  }
+ ],
+ "contact": {
+  "name": "Tomas Moreau",
+  "emails": [
+   "tomas.moreau17@example.com"
+  ],
+  "phones": [
+   "+94 70 162 2546"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:ansible",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Ansible"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "skill_id": "skill:azure",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Azure"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:gcp",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Google Cloud Platform"
+   ]
+  },
+  {
+   "skill_id": "skill:grafana",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Grafana"
+   ]
+  },
+  {
+   "skill_id": "skill:helm",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Helm charts"
+   ]
+  },
+  {
+   "skill_id": "skill:jenkins",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Jenkins"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:linux",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Linux"
+   ]
+  },
+  {
+   "skill_id": "skill:nginx",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "NGINX"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem solving"
+   ]
+  },
+  {
+   "skill_id": "skill:prometheus",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Prometheus"
+   ]
+  },
+  {
+   "skill_id": "skill:python",
+   "in_taxonomy": true,
+   "status": "learning_only",
+   "asserted": false,
+   "contexts": [
+    "learning"
+   ],
+   "forms": [
+    "Python 3"
+   ]
+  },
+  {
+   "skill_id": "skill:terraform",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Terraform"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:terraform",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:helm",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:gcp",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:grafana",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:nginx",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:linux",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior Site Reliability Engineer",
+   "employer": "Stratus Cloud Services",
+   "start": {
+    "year": 2023,
+    "month": 9
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Site Reliability Engineer",
+   "employer": "Ironclad Infrastructure Ltd",
+   "start": {
+    "year": 2021,
+    "month": 10
+   },
+   "end": {
+    "year": 2023,
+    "month": 8
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Site Reliability Engineer",
+   "employer": "Skyline Hosting (Pvt) Ltd",
+   "start": {
+    "year": 2018,
+    "month": 10
+   },
+   "end": {
+    "year": 2021,
+    "month": 8
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 92,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Computer Science",
+   "institution": "Lakeside University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Royal Hill University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 250.0,
+   "type": "count"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Hindi",
+   "level_text": "B2"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "Native"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

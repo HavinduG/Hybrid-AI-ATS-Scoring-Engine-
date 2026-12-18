@@ -1,0 +1,612 @@
+{
+  "dataset_version": "parsing-v1.1.0",
+  "generator_version": "1.0.0",
+  "generated_on": "deterministic (see generator_version)",
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "notes": "Synthetic documents; all people, organisations and contact details are fictional. Ground truth is derived from the rendering specification, not from parser output. No document has been reviewed by a human yet.",
+  "documents": [
+    {
+      "doc_id": "val-001",
+      "split": "validation",
+      "file": "docs/val-001.pdf",
+      "format": "pdf",
+      "template": "pdf_classic",
+      "domain": "software_engineering",
+      "categories": [
+        "clean",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "068954359816bc6f67130dcf3f1dbe947c1748692ac7dd4385cb00c063263b5b"
+    },
+    {
+      "doc_id": "val-002",
+      "split": "validation",
+      "file": "docs/val-002.pdf",
+      "format": "pdf",
+      "template": "pdf_classic",
+      "domain": "data_science",
+      "categories": [
+        "clean",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "3600caa51aa0ee11925eeda75bb02e7b5ce9fd6a8e78a00f1eff5ea69f9b25e6"
+    },
+    {
+      "doc_id": "val-003",
+      "split": "validation",
+      "file": "docs/val-003.pdf",
+      "format": "pdf",
+      "template": "pdf_sidebar_left",
+      "domain": "healthcare",
+      "categories": [
+        "clean",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "2b16994af11a688f1f94fccc82741ee847f7543ce256a35e447af52970e12756"
+    },
+    {
+      "doc_id": "val-004",
+      "split": "validation",
+      "file": "docs/val-004.pdf",
+      "format": "pdf",
+      "template": "pdf_sidebar_left",
+      "domain": "finance",
+      "categories": [
+        "clean",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "8dd0ba790667b5039d9eff69271deacfc594c8a6756fcd61015cc16f663302f2"
+    },
+    {
+      "doc_id": "val-005",
+      "split": "validation",
+      "file": "docs/val-005.pdf",
+      "format": "pdf",
+      "template": "pdf_ruled_tables",
+      "domain": "marketing",
+      "categories": [
+        "clean",
+        "pdf",
+        "table"
+      ],
+      "sha256": "ca114540be7022992fdeec576d37de2cd4a1254a658250ff9e157a014619d0fb"
+    },
+    {
+      "doc_id": "val-006",
+      "split": "validation",
+      "file": "docs/val-006.pdf",
+      "format": "pdf",
+      "template": "pdf_ruled_tables",
+      "domain": "civil_engineering",
+      "categories": [
+        "clean",
+        "pdf",
+        "table"
+      ],
+      "sha256": "8fa7549d75ecfcb9e2591ef02243bd5c6baffd797ddd1c9f5e626e05e2f6818b"
+    },
+    {
+      "doc_id": "val-007",
+      "split": "validation",
+      "file": "docs/val-007.pdf",
+      "format": "pdf",
+      "template": "pdf_multipage_running",
+      "domain": "education",
+      "categories": [
+        "clean",
+        "header_footer",
+        "multi_page",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "9262eced49d8dfb45d23f118bf147d9b4b07cbf2d2a7a2ad70900a3de906bd99"
+    },
+    {
+      "doc_id": "val-008",
+      "split": "validation",
+      "file": "docs/val-008.pdf",
+      "format": "pdf",
+      "template": "pdf_multipage_running",
+      "domain": "human_resources",
+      "categories": [
+        "clean",
+        "header_footer",
+        "multi_page",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "3ce10e4e47cff96e0cb1d31710ae1119ac5e08ec4acc8750a8183457c84430af"
+    },
+    {
+      "doc_id": "val-009",
+      "split": "validation",
+      "file": "docs/val-009.pdf",
+      "format": "pdf",
+      "template": "pdf_scanned",
+      "domain": "mechanical_engineering",
+      "categories": [
+        "pdf",
+        "scanned"
+      ],
+      "sha256": "f8a72d358ddb0216c70b238ebe10aad5b7378a83889591b93fb23da74c3ff409"
+    },
+    {
+      "doc_id": "val-010",
+      "split": "validation",
+      "file": "docs/val-010.pdf",
+      "format": "pdf",
+      "template": "pdf_scanned",
+      "domain": "legal",
+      "categories": [
+        "pdf",
+        "scanned"
+      ],
+      "sha256": "e076e941d2838da80b6d81877dc87e76ac4edc8286befcd3b7e1291f6076df49"
+    },
+    {
+      "doc_id": "val-011",
+      "split": "validation",
+      "file": "docs/val-011.pdf",
+      "format": "pdf",
+      "template": "pdf_unicode_links",
+      "domain": "logistics",
+      "categories": [
+        "clean",
+        "hyperlinks",
+        "pdf",
+        "single_column",
+        "unicode"
+      ],
+      "sha256": "728021f302d10612f52b4e3f5f3b0be0bc75700a7ea0be0dbcc0954861ad061a"
+    },
+    {
+      "doc_id": "val-012",
+      "split": "validation",
+      "file": "docs/val-012.pdf",
+      "format": "pdf",
+      "template": "pdf_unicode_links",
+      "domain": "design",
+      "categories": [
+        "clean",
+        "hyperlinks",
+        "pdf",
+        "single_column",
+        "unicode"
+      ],
+      "sha256": "21a40b62d164c2b5baa449ca1e21baa394e799935d631501c19896b06119aaef"
+    },
+    {
+      "doc_id": "val-013",
+      "split": "validation",
+      "file": "docs/val-013.docx",
+      "format": "docx",
+      "template": "docx_standard",
+      "domain": "software_engineering",
+      "categories": [
+        "clean",
+        "docx",
+        "hyperlinks",
+        "single_column"
+      ],
+      "sha256": "bbc562b6602e7bc17742050f1003f507ddeb5fadab6ad746f3f26cbe69abf71e"
+    },
+    {
+      "doc_id": "val-014",
+      "split": "validation",
+      "file": "docs/val-014.docx",
+      "format": "docx",
+      "template": "docx_standard",
+      "domain": "data_science",
+      "categories": [
+        "clean",
+        "docx",
+        "hyperlinks",
+        "single_column"
+      ],
+      "sha256": "39f54aa03ad16fdf44371b6c08c2699d873ba1aab7fdc2069649d15109f48644"
+    },
+    {
+      "doc_id": "val-015",
+      "split": "validation",
+      "file": "docs/val-015.docx",
+      "format": "docx",
+      "template": "docx_textbox_sidebar",
+      "domain": "healthcare",
+      "categories": [
+        "clean",
+        "docx",
+        "single_column",
+        "text_box"
+      ],
+      "sha256": "eec07b2a95fda56d42207fbecde797cb486d05b713d7f45d345bfdf9b5094e48"
+    },
+    {
+      "doc_id": "val-016",
+      "split": "validation",
+      "file": "docs/val-016.docx",
+      "format": "docx",
+      "template": "docx_textbox_sidebar",
+      "domain": "finance",
+      "categories": [
+        "clean",
+        "docx",
+        "single_column",
+        "text_box"
+      ],
+      "sha256": "60bc73df7ac342196872a24b0861d2f49d044c4d407106068b4c4c42c49237dd"
+    },
+    {
+      "doc_id": "val-017",
+      "split": "validation",
+      "file": "docs/val-017.docx",
+      "format": "docx",
+      "template": "docx_nested_tables",
+      "domain": "marketing",
+      "categories": [
+        "clean",
+        "docx",
+        "nested_table",
+        "table"
+      ],
+      "sha256": "7548ee27d8cfbbde3daab733d94108151718fab54713f6b607496b34219ca1d6"
+    },
+    {
+      "doc_id": "val-018",
+      "split": "validation",
+      "file": "docs/val-018.docx",
+      "format": "docx",
+      "template": "docx_nested_tables",
+      "domain": "civil_engineering",
+      "categories": [
+        "clean",
+        "docx",
+        "nested_table",
+        "table"
+      ],
+      "sha256": "325ac83061d9916ff3af503ab55f5244800e254a15cd8e8bd7d9f125f2788832"
+    },
+    {
+      "doc_id": "test-001",
+      "split": "test",
+      "file": "docs/test-001.pdf",
+      "format": "pdf",
+      "template": "pdf_modern_rows",
+      "domain": "education",
+      "categories": [
+        "clean",
+        "complex_order",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "32e3e5113633a9f6233e71e3a2c4561b1e0fd47b5ca7811d8582fab504ceb15e"
+    },
+    {
+      "doc_id": "test-002",
+      "split": "test",
+      "file": "docs/test-002.pdf",
+      "format": "pdf",
+      "template": "pdf_modern_rows",
+      "domain": "human_resources",
+      "categories": [
+        "clean",
+        "complex_order",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "94a03bc49afdcbb26c5f4ee0863387bf25f287c53e325826bf0eb0cd0673da8b"
+    },
+    {
+      "doc_id": "test-003",
+      "split": "test",
+      "file": "docs/test-003.pdf",
+      "format": "pdf",
+      "template": "pdf_sidebar_right",
+      "domain": "mechanical_engineering",
+      "categories": [
+        "clean",
+        "images",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "032538d7fd7644f07e27e34dfe8e91f735f8095958b491330a2c8be000b242ca"
+    },
+    {
+      "doc_id": "test-004",
+      "split": "test",
+      "file": "docs/test-004.pdf",
+      "format": "pdf",
+      "template": "pdf_sidebar_right",
+      "domain": "legal",
+      "categories": [
+        "clean",
+        "images",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "9af1648ed6afce9b175c8b265f2d81546286494881866e2c989ffbc45ccbf6d2"
+    },
+    {
+      "doc_id": "test-005",
+      "split": "test",
+      "file": "docs/test-005.pdf",
+      "format": "pdf",
+      "template": "pdf_three_column",
+      "domain": "logistics",
+      "categories": [
+        "clean",
+        "complex_order",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "a27c8516e785a55e8896f6b226b75335db96f1855b7d8d19f4768cc52729da88"
+    },
+    {
+      "doc_id": "test-006",
+      "split": "test",
+      "file": "docs/test-006.pdf",
+      "format": "pdf",
+      "template": "pdf_three_column",
+      "domain": "design",
+      "categories": [
+        "clean",
+        "complex_order",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "c0d788bc2d43648fe345b7b3eac57fa208c689db40cf550e797f527d76213421"
+    },
+    {
+      "doc_id": "test-007",
+      "split": "test",
+      "file": "docs/test-007.pdf",
+      "format": "pdf",
+      "template": "pdf_multipage_numbers",
+      "domain": "software_engineering",
+      "categories": [
+        "clean",
+        "header_footer",
+        "multi_page",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "634ed3c4e46172c503d932af74e86a69a32e41173183dcf3cd78b78c63dc6118"
+    },
+    {
+      "doc_id": "test-008",
+      "split": "test",
+      "file": "docs/test-008.pdf",
+      "format": "pdf",
+      "template": "pdf_multipage_numbers",
+      "domain": "data_science",
+      "categories": [
+        "clean",
+        "header_footer",
+        "multi_page",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "fc34d136dac88559c1e52e49bf178b8f35bff94c29741af9035ed86757c2a1f0"
+    },
+    {
+      "doc_id": "test-009",
+      "split": "test",
+      "file": "docs/test-009.pdf",
+      "format": "pdf",
+      "template": "pdf_mixed_scanned",
+      "domain": "healthcare",
+      "categories": [
+        "mixed_scanned",
+        "pdf"
+      ],
+      "sha256": "6f217d71aeab1138dab7d84ebde76595f38fe515a5dabb7e31ca4e27a6027f82"
+    },
+    {
+      "doc_id": "test-010",
+      "split": "test",
+      "file": "docs/test-010.pdf",
+      "format": "pdf",
+      "template": "pdf_mixed_scanned",
+      "domain": "finance",
+      "categories": [
+        "mixed_scanned",
+        "pdf"
+      ],
+      "sha256": "bb4e9511f723e76ea792481b52755cae3d9948b584c7e395a7d948578e5a96af"
+    },
+    {
+      "doc_id": "test-011",
+      "split": "test",
+      "file": "docs/test-011.pdf",
+      "format": "pdf",
+      "template": "pdf_complex_order",
+      "domain": "marketing",
+      "categories": [
+        "clean",
+        "complex_order",
+        "hyperlinks",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "26980ae8795ced68dfa8c815d46022c78ff7e00fa41b6c7660fb5c2eb2cafb87"
+    },
+    {
+      "doc_id": "test-012",
+      "split": "test",
+      "file": "docs/test-012.pdf",
+      "format": "pdf",
+      "template": "pdf_complex_order",
+      "domain": "civil_engineering",
+      "categories": [
+        "clean",
+        "complex_order",
+        "hyperlinks",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "5cc7e103ed8d9ed732c67c0081d28e24af8fd05e152461721c69ebdd33d56601"
+    },
+    {
+      "doc_id": "test-013",
+      "split": "test",
+      "file": "docs/test-013.docx",
+      "format": "docx",
+      "template": "docx_table_layout_header",
+      "domain": "education",
+      "categories": [
+        "clean",
+        "docx",
+        "header_footer",
+        "images",
+        "table"
+      ],
+      "sha256": "8bd107644acb7e1afe5aae7272f2668f2073a44f3b35edbe9468f41dd7555a2f"
+    },
+    {
+      "doc_id": "test-014",
+      "split": "test",
+      "file": "docs/test-014.docx",
+      "format": "docx",
+      "template": "docx_table_layout_header",
+      "domain": "human_resources",
+      "categories": [
+        "clean",
+        "docx",
+        "header_footer",
+        "images",
+        "table"
+      ],
+      "sha256": "96866759ede9041e6ae1f55aa7e44de70d521e37515f109868d0a182a94e0601"
+    },
+    {
+      "doc_id": "test-015",
+      "split": "test",
+      "file": "docs/test-015.docx",
+      "format": "docx",
+      "template": "docx_two_column_section",
+      "domain": "mechanical_engineering",
+      "categories": [
+        "clean",
+        "docx",
+        "hyperlinks",
+        "multi_column",
+        "unicode"
+      ],
+      "sha256": "ebce18eb3f009b582617c01f6d0cac5d11392d1a255fb19f03c5377790fc0d58"
+    },
+    {
+      "doc_id": "test-016",
+      "split": "test",
+      "file": "docs/test-016.docx",
+      "format": "docx",
+      "template": "docx_two_column_section",
+      "domain": "legal",
+      "categories": [
+        "clean",
+        "docx",
+        "hyperlinks",
+        "multi_column",
+        "unicode"
+      ],
+      "sha256": "cbb68ab65e43027050583e513c8ec1bb88adf44704b41eef1f9c824735a99034"
+    },
+    {
+      "doc_id": "test-017",
+      "split": "test",
+      "file": "docs/test-017.docx",
+      "format": "docx",
+      "template": "docx_textbox_fieldlinks",
+      "domain": "logistics",
+      "categories": [
+        "clean",
+        "docx",
+        "header_footer",
+        "hyperlinks",
+        "single_column",
+        "text_box"
+      ],
+      "sha256": "8556d05638438e3d83c216b2b5d257a4410ee245098938e6ff6fbd7dd32cb3f7"
+    },
+    {
+      "doc_id": "test-018",
+      "split": "test",
+      "file": "docs/test-018.docx",
+      "format": "docx",
+      "template": "docx_textbox_fieldlinks",
+      "domain": "design",
+      "categories": [
+        "clean",
+        "docx",
+        "header_footer",
+        "hyperlinks",
+        "single_column",
+        "text_box"
+      ],
+      "sha256": "bdc3f871e174999ba42cb84db475281ab58fccfdf3af59bf7a35116ccf2a28a9"
+    },
+    {
+      "doc_id": "val-019",
+      "split": "validation",
+      "file": "docs/val-019.pdf",
+      "format": "pdf",
+      "template": "pdf_rows_compact",
+      "domain": "software_engineering",
+      "categories": [
+        "clean",
+        "complex_order",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "64d3c38fa1cc6eb32718b1c1c11db45181f697f074bada1f1c7c2dc582456cd6"
+    },
+    {
+      "doc_id": "val-020",
+      "split": "validation",
+      "file": "docs/val-020.pdf",
+      "format": "pdf",
+      "template": "pdf_rows_compact",
+      "domain": "data_science",
+      "categories": [
+        "clean",
+        "complex_order",
+        "pdf",
+        "single_column"
+      ],
+      "sha256": "a5b3bb09b89cc1e38ac229015586e88ba29661ef0cb35c68023643752598a59a"
+    },
+    {
+      "doc_id": "val-021",
+      "split": "validation",
+      "file": "docs/val-021.pdf",
+      "format": "pdf",
+      "template": "pdf_banded_columns",
+      "domain": "healthcare",
+      "categories": [
+        "clean",
+        "complex_order",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "a7f433d8530370fa538ae66ff58665b98ab210e186f75ce0c4fab51529d7b399"
+    },
+    {
+      "doc_id": "val-022",
+      "split": "validation",
+      "file": "docs/val-022.pdf",
+      "format": "pdf",
+      "template": "pdf_banded_columns",
+      "domain": "finance",
+      "categories": [
+        "clean",
+        "complex_order",
+        "multi_column",
+        "pdf"
+      ],
+      "sha256": "69c71132126b5e811e88ee8bc48f17395e5e8d5691be5847eee59a8b6100e731"
+    }
+  ]
+}

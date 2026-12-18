@@ -1,0 +1,178 @@
+{
+  "doc_id": "test2-014",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-014.pdf",
+  "sha256": "e0916b369445da89e8a42f2c20b38950cf3b1effe38cd711fa392083c076458b",
+  "format": "pdf",
+  "template": "html_sidebar_left_datecol",
+  "split": "test",
+  "producer": "chromium",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "social05",
+  "domain": "social_care",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Kofi Kowalczyk",
+    "Family Support Worker",
+    "kofi.kowalczyk@example.net  •  +44 20 7946 0218  •  Cardiff, UK",
+    "linkedin.com/in/kofi-kowalczyk-example",
+    "kofi-kowalczyk.example.net",
+    "SKILLS",
+    "• Multi-agency working",
+    "• Safeguarding",
+    "• Care planning",
+    "• Risk assessment",
+    "• Trauma-informed practice",
+    "• Court reports",
+    "• Motivational interviewing",
+    "CERTIFICATIONS",
+    "• Social Work England Registration",
+    "• Practice Educator Stage 1",
+    "• DBS Enhanced",
+    "LANGUAGES",
+    "Swedish (native), Arabic (conversational)",
+    "EDUCATION",
+    "BA (Hons) Social Work",
+    "University of Ellesmere, 2015 – 2018",
+    "MA Social Work",
+    "Corrigan University, 2012 – 2015",
+    "SUMMARY",
+    "Registered social worker experienced in child protection, family support and multi-agency practice.",
+    "EXPERIENCE",
+    "Dec 2022 – Present",
+    "Family Support Worker",
+    "Brightpath Family Services, Cardiff, UK",
+    "• Chaired multi-agency child-protection conferences.",
+    "• Delivered safeguarding training to 60 school staff.",
+    "• Wrote court reports and care plans for public-law proceedings.",
+    "Oct 2018 – Jun 2022",
+    "Senior Practitioner",
+    "Harbour Lane Trust, Portland, OR",
+    "• Held a caseload of 22 children and families under Section 17 and Section 47.",
+    "• Supported 15 care leavers into stable housing and education."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Kofi Kowalczyk"
+    },
+    {
+      "type": "email",
+      "value": "kofi.kowalczyk@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0218"
+    },
+    {
+      "type": "skill",
+      "value": "Multi-agency working"
+    },
+    {
+      "type": "skill",
+      "value": "Safeguarding"
+    },
+    {
+      "type": "skill",
+      "value": "Care planning"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "Trauma-informed practice"
+    },
+    {
+      "type": "skill",
+      "value": "Court reports"
+    },
+    {
+      "type": "skill",
+      "value": "Motivational interviewing"
+    },
+    {
+      "type": "certification",
+      "value": "Social Work England Registration"
+    },
+    {
+      "type": "certification",
+      "value": "Practice Educator Stage 1"
+    },
+    {
+      "type": "certification",
+      "value": "DBS Enhanced"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ellesmere"
+    },
+    {
+      "type": "degree",
+      "value": "MA Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "Corrigan University"
+    },
+    {
+      "type": "job_title",
+      "value": "Family Support Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Brightpath Family Services"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Practitioner"
+    },
+    {
+      "type": "organisation",
+      "value": "Harbour Lane Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2018 – Jun 2022"
+    }
+  ],
+  "technical_terms": [
+    "Section 47"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/kofi-kowalczyk-example",
+    "https://kofi-kowalczyk.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

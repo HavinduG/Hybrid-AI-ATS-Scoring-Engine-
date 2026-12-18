@@ -1,0 +1,167 @@
+{
+  "doc_id": "test2-018",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-018.pdf",
+  "sha256": "0d239ad6bbb414a0553f74d61e8dbd69f51844d08318a1d318fc813404a687ec",
+  "format": "pdf",
+  "template": "word_plain",
+  "split": "test",
+  "producer": "word",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pm05",
+  "domain": "project_management",
+  "categories": [
+    "clean",
+    "pdf",
+    "single_column",
+    "word_export"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 0.9934,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Ximena Hollister",
+    "Senior Programme Manager",
+    "ximena.hollister@example.net | +44 20 7946 0093 | London, UK | linkedin.com/in/ximena-hollister-example | ximena-hollister.example.net",
+    "Profile",
+    "Project manager delivering technology and infrastructure programmes using PRINCE2 and Agile/Scrum.",
+    "Experience",
+    "Senior Programme Manager – Calder Rail Partners",
+    "London, UK | Sep 2022 – Present",
+    "• Coordinated 40 stakeholders across procurement, legal and engineering.",
+    "• Managed RAID logs and weekly reporting to a steering committee.",
+    "• Delivered a £6.5M hospital IT rollout on time and 4% under budget.",
+    "Project Coordinator – Brennick Consulting",
+    "Sydney, NSW | Sep 2018 – Oct 2022",
+    "• Reduced change-request turnaround from 15 to 6 days.",
+    "• Introduced Scrum ceremonies and Jira dashboards for 3 delivery teams.",
+    "Education",
+    "MSc Project Management, Calderwood University (2014–2017)",
+    "BEng Civil Engineering, University of Ravensholt (2011–2014)",
+    "Skills",
+    "Stakeholder management, MS Project, Risk management, PRINCE2, Budget control, Agile/Scrum, Jira",
+    "Certifications",
+    "• PMP",
+    "• PRINCE2 Practitioner",
+    "• Certified ScrumMaster (CSM)",
+    "Languages",
+    "Spanish (B2), Turkish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Ximena Hollister"
+    },
+    {
+      "type": "email",
+      "value": "ximena.hollister@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0093"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Programme Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Calder Rail Partners"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Coordinator"
+    },
+    {
+      "type": "organisation",
+      "value": "Brennick Consulting"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2018 – Oct 2022"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Project Management"
+    },
+    {
+      "type": "institution",
+      "value": "Calderwood University"
+    },
+    {
+      "type": "degree",
+      "value": "BEng Civil Engineering"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ravensholt"
+    },
+    {
+      "type": "skill",
+      "value": "Stakeholder management"
+    },
+    {
+      "type": "skill",
+      "value": "MS Project"
+    },
+    {
+      "type": "skill",
+      "value": "Risk management"
+    },
+    {
+      "type": "skill",
+      "value": "PRINCE2"
+    },
+    {
+      "type": "skill",
+      "value": "Budget control"
+    },
+    {
+      "type": "skill",
+      "value": "Agile/Scrum"
+    },
+    {
+      "type": "skill",
+      "value": "Jira"
+    },
+    {
+      "type": "certification",
+      "value": "PMP"
+    },
+    {
+      "type": "certification",
+      "value": "PRINCE2 Practitioner"
+    },
+    {
+      "type": "certification",
+      "value": "Certified ScrumMaster (CSM)"
+    }
+  ],
+  "technical_terms": [
+    "PRINCE2",
+    "Agile/Scrum",
+    "PMP",
+    "£6.5M"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/ximena-hollister-example",
+    "https://ximena-hollister.example.net"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

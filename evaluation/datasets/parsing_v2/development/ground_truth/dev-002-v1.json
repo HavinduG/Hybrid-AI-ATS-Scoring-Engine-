@@ -1,0 +1,179 @@
+{
+  "doc_id": "dev-002-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-002-v1.pdf",
+  "sha256": "130a78ab8075fba689e3b25c1c4afa706bf808d3fff2dfee014462bb73ebace7",
+  "format": "pdf",
+  "template": "rl_centered_rows",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "dev-002",
+  "candidate_id": "elec01",
+  "domain": "skilled_trades",
+  "categories": [
+    "clean",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Mei Abernathy",
+    "Senior Electrical Technician",
+    "mei.abernathy@example.org  •  +1 555-0118  •  Denver, CO",
+    "linkedin.com/in/mei-abernathy-example",
+    "mei-abernathy.example.org",
+    "SUMMARY",
+    "Qualified electrician with 9 years in commercial and residential installation, testing and maintenance.",
+    "EXPERIENCE",
+    "Senior Electrical Technician",
+    "Jul 2023 – Present",
+    "Corran & Webb Contractors",
+    "Denver, CO",
+    "• Commissioned EV charging points (7 kW and 22 kW) to IET Wiring Regulations.",
+    "• Installed and tested 400 A three-phase distribution boards for commercial sites.",
+    "• Cut call-out response time by 30% with a planned-maintenance schedule.",
+    "Electrical Site Supervisor",
+    "Sep 2021 – Aug 2023",
+    "Voltwise Building Services",
+    "Glasgow, UK",
+    "• Diagnosed PLC and motor-control faults on packaging lines.",
+    "• Completed EICR inspections on 250+ domestic properties.",
+    "EDUCATION",
+    "Level 3 Diploma in Electrical Installation",
+    "2016 – 2019",
+    "Kingsmere Technical College",
+    "HNC Electrical Engineering",
+    "2013 – 2016",
+    "Ashford Institute of Technology",
+    "SKILLS",
+    "Fault finding, EICR testing, EV charging, PLC basics, Three-phase systems, Risk assessment, Fire alarm systems",
+    "CERTIFICATIONS",
+    "• 18th Edition BS 7671",
+    "• ECS Gold Card",
+    "• IPAF 3a/3b",
+    "LANGUAGES",
+    "Italian (B2), Polish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Mei Abernathy"
+    },
+    {
+      "type": "email",
+      "value": "mei.abernathy@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0118"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Electrical Technician"
+    },
+    {
+      "type": "organisation",
+      "value": "Corran & Webb Contractors"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Electrical Site Supervisor"
+    },
+    {
+      "type": "organisation",
+      "value": "Voltwise Building Services"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2021 – Aug 2023"
+    },
+    {
+      "type": "degree",
+      "value": "Level 3 Diploma in Electrical Installation"
+    },
+    {
+      "type": "institution",
+      "value": "Kingsmere Technical College"
+    },
+    {
+      "type": "degree",
+      "value": "HNC Electrical Engineering"
+    },
+    {
+      "type": "institution",
+      "value": "Ashford Institute of Technology"
+    },
+    {
+      "type": "skill",
+      "value": "Fault finding"
+    },
+    {
+      "type": "skill",
+      "value": "EICR testing"
+    },
+    {
+      "type": "skill",
+      "value": "EV charging"
+    },
+    {
+      "type": "skill",
+      "value": "PLC basics"
+    },
+    {
+      "type": "skill",
+      "value": "Three-phase systems"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "Fire alarm systems"
+    },
+    {
+      "type": "certification",
+      "value": "18th Edition BS 7671"
+    },
+    {
+      "type": "certification",
+      "value": "ECS Gold Card"
+    },
+    {
+      "type": "certification",
+      "value": "IPAF 3a/3b"
+    }
+  ],
+  "technical_terms": [
+    "BS 7671",
+    "EICR",
+    "PLC",
+    "IET"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/mei-abernathy-example",
+    "https://mei-abernathy.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

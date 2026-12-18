@@ -1,0 +1,126 @@
+{
+  "doc_id": "test-009",
+  "file": "docs/test-009.pdf",
+  "sha256": "6f217d71aeab1138dab7d84ebde76595f38fe515a5dabb7e31ca4e27a6027f82",
+  "format": "pdf",
+  "template": "pdf_mixed_scanned",
+  "split": "test",
+  "domain": "healthcare",
+  "categories": [
+    "mixed_scanned",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Sam Whitcombe",
+    "Registered Nurse (Critical Care) | s.whitcombe@example.org | +44 20 7946 0456",
+    "SUMMARY",
+    "Registered nurse with 6 years in adult intensive care, experienced in ventilated patients, sepsis management and mentoring student nurses.",
+    "EXPERIENCE",
+    "Senior Staff Nurse, ICU, Avonmere General Hospital",
+    "Apr 2021 – Present",
+    "• Care for up to 2 ventilated patients per shift in a 24-bed intensive care unit.",
+    "• Lead the unit's sepsis audit; compliance with the 1-hour bundle rose to 92%.",
+    "• Mentor 6 student nurses per year as a practice assessor.",
+    "Staff Nurse, Severnside Community Hospital",
+    "Sep 2018 – Mar 2021",
+    "• Delivered post-operative care on a 30-bed surgical ward.",
+    "• Administered IV therapy and managed central venous catheters.",
+    "EDUCATION",
+    "BSc (Hons) Adult Nursing, University of the Severn",
+    "SKILLS",
+    "Critical care, Mechanical ventilation, Sepsis management, IV therapy, Patient assessment (NEWS2), Clinical audit",
+    "LANGUAGES",
+    "English (native), Welsh (basic)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Sam Whitcombe"
+    },
+    {
+      "type": "email",
+      "value": "s.whitcombe@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0456"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Staff Nurse, ICU"
+    },
+    {
+      "type": "organisation",
+      "value": "Avonmere General Hospital"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Staff Nurse"
+    },
+    {
+      "type": "organisation",
+      "value": "Severnside Community Hospital"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2018 – Mar 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BSc (Hons) Adult Nursing"
+    },
+    {
+      "type": "institution",
+      "value": "University of the Severn"
+    },
+    {
+      "type": "skill",
+      "value": "Critical care"
+    },
+    {
+      "type": "skill",
+      "value": "Mechanical ventilation"
+    },
+    {
+      "type": "skill",
+      "value": "Sepsis management"
+    },
+    {
+      "type": "skill",
+      "value": "IV therapy"
+    },
+    {
+      "type": "skill",
+      "value": "Patient assessment (NEWS2)"
+    },
+    {
+      "type": "skill",
+      "value": "Clinical audit"
+    }
+  ],
+  "technical_terms": [
+    "NEWS2",
+    "ICU",
+    "IV therapy"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "mixed_content",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "scanned"
+  },
+  "ocr_required_pages": [
+    2
+  ],
+  "expected_status_without_ocr": "partial"
+}

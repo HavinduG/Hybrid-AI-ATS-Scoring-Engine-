@@ -1,0 +1,177 @@
+{
+  "doc_id": "test2-010-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/test2-010-v1.pdf",
+  "sha256": "9d8d793da0ab8304824e1f43cbc3b4240c23cb066967e13bdc557f2d703e4962",
+  "format": "pdf",
+  "template": "rl_multipage_datecol_ruled",
+  "split": "test",
+  "producer": "reportlab",
+  "drawing_order": "running_first_last",
+  "variant_of": "test2-010",
+  "candidate_id": "support04",
+  "domain": "customer_support",
+  "categories": [
+    "clean",
+    "header_footer",
+    "multi_page",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "single_column",
+    "table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Aisha Delacroix – Curriculum Vitae",
+    "Aisha Delacroix",
+    "Technical Support Agent",
+    "aisha.delacroix@example.org",
+    "+44 20 7946 0814",
+    "Manila, PH",
+    "linkedin.com/in/aisha-delacroix-example",
+    "SUMMARY",
+    "Support lead focused on customer satisfaction, clear documentation and efficient escalation handling.",
+    "EXPERIENCE",
+    "Nov 2024 – Present",
+    "Technical Support Agent",
+    "Bramblewood Online Retail, Manila, PH",
+    "• Raised CSAT from 82% to 94% and cut first-response time to 2 hours.",
+    "• Ran QA reviews and weekly coaching sessions.",
+    "• Wrote 80 knowledge-base articles that deflected 15% of tickets.",
+    "Oct 2021 – Jul 2024",
+    "Customer Success Specialist",
+    "Sunvale Utilities, Glasgow, UK",
+    "• Led a team of 12 agents handling 3,000 tickets per week in Zendesk.",
+    "• Handled escalations for enterprise customers under a 99.9% SLA.",
+    "Page 1 of 2",
+    "Aisha Delacroix – Curriculum Vitae",
+    "EDUCATION",
+    "BA Communication Studies",
+    "2017 – 2020",
+    "University of Calloway",
+    "SKILLS",
+    "Knowledge base",
+    "Intercom",
+    "SLA management",
+    "Jira Service Management",
+    "Escalation handling",
+    "SQL basics",
+    "Coaching",
+    "CERTIFICATIONS",
+    "• ITIL 4 Foundation",
+    "• HDI Support Center Analyst",
+    "LANGUAGES",
+    "French (C1), Spanish (B2)",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Aisha Delacroix"
+    },
+    {
+      "type": "email",
+      "value": "aisha.delacroix@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0814"
+    },
+    {
+      "type": "job_title",
+      "value": "Technical Support Agent"
+    },
+    {
+      "type": "organisation",
+      "value": "Bramblewood Online Retail"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Customer Success Specialist"
+    },
+    {
+      "type": "organisation",
+      "value": "Sunvale Utilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2021 – Jul 2024"
+    },
+    {
+      "type": "degree",
+      "value": "BA Communication Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Calloway"
+    },
+    {
+      "type": "skill",
+      "value": "Knowledge base"
+    },
+    {
+      "type": "skill",
+      "value": "Intercom"
+    },
+    {
+      "type": "skill",
+      "value": "SLA management"
+    },
+    {
+      "type": "skill",
+      "value": "Jira Service Management"
+    },
+    {
+      "type": "skill",
+      "value": "Escalation handling"
+    },
+    {
+      "type": "skill",
+      "value": "SQL basics"
+    },
+    {
+      "type": "skill",
+      "value": "Coaching"
+    },
+    {
+      "type": "certification",
+      "value": "ITIL 4 Foundation"
+    },
+    {
+      "type": "certification",
+      "value": "HDI Support Center Analyst"
+    }
+  ],
+  "technical_terms": [
+    "Zendesk",
+    "CSAT",
+    "ITIL 4",
+    "SLA"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/aisha-delacroix-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

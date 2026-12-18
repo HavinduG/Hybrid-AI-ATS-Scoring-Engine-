@@ -1,0 +1,320 @@
+{
+ "doc_id": "cv-test-008",
+ "kind": "cv",
+ "split": "test",
+ "domain": "healthcare",
+ "level": "senior",
+ "difficult_cases": [
+  "date_first_layout",
+  "numeric_dates",
+  "ongoing_degree"
+ ],
+ "layout": "date_first",
+ "date_style": "numeric_dot",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "OBJECTIVE"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Proficiencies"
+  },
+  {
+   "type": "experience",
+   "heading": "Career History"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages Spoken"
+  }
+ ],
+ "contact": {
+  "name": "Amaya Lindqvist",
+  "emails": [
+   "amaya.lindqvist8@example.com"
+  ],
+  "phones": [
+   "+94 72 175 4539"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:clinical_documentation",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "clinical documentation"
+   ]
+  },
+  {
+   "skill_id": "skill:ehr",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "electronic health records"
+   ]
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "infection control"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "medication administration"
+   ]
+  },
+  {
+   "skill_id": "skill:patient_care",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "patient care"
+   ]
+  },
+  {
+   "skill_id": "skill:phlebotomy",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "phlebotomy"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  },
+  {
+   "skill_id": "skill:triage",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "triage"
+   ]
+  },
+  {
+   "skill_id": "skill:vital_signs",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "vital signs monitoring"
+   ]
+  },
+  {
+   "skill_id": "skill:wound_care",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "wound care"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:patient_care",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:vital_signs",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:vital_signs",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:medication_administration",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:infection_control",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior Staff Nurse",
+   "employer": "Lakeside Medical Centre",
+   "start": {
+    "year": 2025,
+    "month": 4
+   },
+   "end": {
+    "year": 2026,
+    "month": 4
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Staff Nurse",
+   "employer": "St. Aurelia Nursing Home",
+   "start": {
+    "year": 2023,
+    "month": 3
+   },
+   "end": {
+    "year": 2025,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Staff Nurse",
+   "employer": "Greenleaf General Hospital",
+   "start": {
+    "year": 2020,
+    "month": 10
+   },
+   "end": {
+    "year": 2023,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 66,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Nursing Science",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": "Nursing Science",
+   "institution": "Royal Hill University",
+   "status": "expected"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 50000.0,
+   "type": "currency"
+  },
+  {
+   "value": 8.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "B2"
+  },
+  {
+   "language": "German",
+   "level_text": "C1"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

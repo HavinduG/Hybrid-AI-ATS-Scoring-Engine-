@@ -1,0 +1,69 @@
+"""FastAPI application factory."""
+
+from __future__ import annotations
+
+import asyncio
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
+
+from ats_engine import __version__
+from ats_engine.api.errors import register_exception_handlers
+from ats_engine.api.middleware import RequestContextMiddleware
+from ats_engine.api.routes import documents, health
+from ats_engine.core.config import Settings, get_settings
+from ats_engine.core.logging import configure_logging, get_logger
+from ats_engine.parsing.config import load_parsing_config
+from ats_engine.parsing.service import DocumentParsingService
+from ats_engine.scoring.config import load_scoring_config
+
+logger = get_logger(__name__)
+
+
+def create_app(settings: Settings | None = None) -> FastAPI:
+    settings = settings or get_settings()
+    configure_logging(settings.log_level, settings.log_format)
+
+    # Fail fast: an invalid scoring config must prevent startup, not yield odd scores.
+    scoring_config = load_scoring_config(
+        settings.scoring_config_dir, settings.scoring_config_version
+    )
+    parsing_config = load_parsing_config(
+        settings.parsing_config_dir, settings.parsing_config_version
+    )
+
+    @asynccontextmanager
+    async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+        logger.info(
+            "engine started",
+            extra={
+                "event": "startup",
+                "version": __version__,
+                "environment": settings.environment.value,
+                "scoring_config_version": scoring_config.config_version,
+            },
+        )
+        yield
+        logger.info("engine stopped", extra={"event": "shutdown"})
+
+    docs = settings.expose_docs and not settings.is_production
+    app = FastAPI(
+        title=settings.app_name,
+        version=__version__,
+        lifespan=lifespan,
+        docs_url="/docs" if docs else None,
+        redoc_url=None,
+        openapi_url="/openapi.json" if docs else None,
+    )
+    app.state.settings = settings
+    app.state.scoring_config = scoring_config
+    app.state.parsing_config = parsing_config
+    app.state.parsing_service = DocumentParsingService(settings, parsing_config)
+    app.state.parse_semaphore = asyncio.Semaphore(settings.max_concurrent_parses)
+
+    app.add_middleware(RequestContextMiddleware)
+    register_exception_handlers(app)
+    app.include_router(health.router)
+    app.include_router(documents.router)
+    return app

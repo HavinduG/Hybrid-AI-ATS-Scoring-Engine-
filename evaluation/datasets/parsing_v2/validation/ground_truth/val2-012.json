@@ -1,0 +1,168 @@
+{
+  "doc_id": "val2-012",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-012.pdf",
+  "sha256": "e8f11753e9aeb4d50fa46391ff79827b4effc7b23ffa4e38f9a8006131b2af48",
+  "format": "pdf",
+  "template": "word_two_col_section",
+  "split": "validation",
+  "producer": "word",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "support03",
+  "domain": "customer_support",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "word_export"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 0.994,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Søren Vasquez",
+    "Customer Support Team Lead",
+    "sren.vasquez@example.com | +44 20 7946 0794 | Lisbon, PT | linkedin.com/in/sren-vasquez-example | sren-vasquez.example.com",
+    "Profile",
+    "Support lead focused on customer satisfaction, clear documentation and efficient escalation handling.",
+    "Experience",
+    "Customer Support Team Lead – Quill Software Ltd",
+    "Lisbon, PT | Nov 2022 – Present",
+    "• Raised CSAT from 82% to 94% and cut first-response time to 2 hours.",
+    "• Wrote 80 knowledge-base articles that deflected 15% of tickets.",
+    "• Ran QA reviews and weekly coaching sessions.",
+    "Customer Success Specialist – Sunvale Utilities",
+    "Glasgow, UK | Nov 2019 – Oct 2022",
+    "• Handled escalations for enterprise customers under a 99.9% SLA.",
+    "• Led a team of 12 agents handling 3,000 tickets per week in Zendesk.",
+    "Education",
+    "BA Communication Studies, University of Calloway (2014–2017)",
+    "Certificate in IT Support, Brightwater College (2011–2014)",
+    "Skills",
+    "Intercom, Coaching, Knowledge base, SLA management, Escalation handling, Jira Service Management, SQL basics",
+    "Certifications",
+    "• ITIL 4 Foundation",
+    "• HDI Support Center Analyst",
+    "• Zendesk Support Administrator",
+    "Languages",
+    "Swedish (native), English (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Søren Vasquez"
+    },
+    {
+      "type": "email",
+      "value": "sren.vasquez@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0794"
+    },
+    {
+      "type": "job_title",
+      "value": "Customer Support Team Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Quill Software Ltd"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Customer Success Specialist"
+    },
+    {
+      "type": "organisation",
+      "value": "Sunvale Utilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2019 – Oct 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BA Communication Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Calloway"
+    },
+    {
+      "type": "degree",
+      "value": "Certificate in IT Support"
+    },
+    {
+      "type": "institution",
+      "value": "Brightwater College"
+    },
+    {
+      "type": "skill",
+      "value": "Intercom"
+    },
+    {
+      "type": "skill",
+      "value": "Coaching"
+    },
+    {
+      "type": "skill",
+      "value": "Knowledge base"
+    },
+    {
+      "type": "skill",
+      "value": "SLA management"
+    },
+    {
+      "type": "skill",
+      "value": "Escalation handling"
+    },
+    {
+      "type": "skill",
+      "value": "Jira Service Management"
+    },
+    {
+      "type": "skill",
+      "value": "SQL basics"
+    },
+    {
+      "type": "certification",
+      "value": "ITIL 4 Foundation"
+    },
+    {
+      "type": "certification",
+      "value": "HDI Support Center Analyst"
+    },
+    {
+      "type": "certification",
+      "value": "Zendesk Support Administrator"
+    }
+  ],
+  "technical_terms": [
+    "Zendesk",
+    "CSAT",
+    "ITIL 4",
+    "SLA"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/sren-vasquez-example",
+    "https://sren-vasquez.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

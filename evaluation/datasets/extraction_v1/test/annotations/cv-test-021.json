@@ -1,0 +1,355 @@
+{
+ "doc_id": "cv-test-021",
+ "kind": "cv",
+ "split": "test",
+ "domain": "marketing",
+ "level": "mid",
+ "difficult_cases": [
+  "career_gap",
+  "learning_skill",
+  "out_of_taxonomy_skill",
+  "overlapping_jobs"
+ ],
+ "layout": "pipe",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "OBJECTIVE"
+  },
+  {
+   "type": "experience",
+   "heading": "Relevant Experience"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Proficiencies"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATIONAL QUALIFICATIONS"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  }
+ ],
+ "contact": {
+  "name": "Ruth Kowalski",
+  "emails": [
+   "ruth.kowalski21@example.com"
+  ],
+  "phones": [
+   "+94 74 648 3281"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:hootsuite",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Hootsuite"
+   ]
+  },
+  {
+   "skill_id": "skill:adobe_photoshop",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Photoshop"
+   ]
+  },
+  {
+   "skill_id": "skill:canva",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Canva"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:content_marketing",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "learning"
+   ],
+   "forms": [
+    "cert",
+    "content marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:email_marketing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "email marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:google_ads",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "Google Ads",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:hubspot",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "HubSpot"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:market_research",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "market research"
+   ]
+  },
+  {
+   "skill_id": "skill:seo",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "SEO"
+   ]
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "social media marketing"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  },
+  {
+   "skill_id": "skill:wordpress",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "WordPress"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:seo",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:canva",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:seo",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:hubspot",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:market_research",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:hubspot",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:social_media_marketing",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:email_marketing",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:email_marketing",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Brand Executive",
+   "employer": "Coral Bay Brands (Pvt) Ltd",
+   "start": {
+    "year": 2023,
+    "month": 8
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Brand Executive",
+   "employer": "Brightside Media",
+   "start": {
+    "year": 2020,
+    "month": 12
+   },
+   "end": {
+    "year": 2023,
+    "month": 1
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Part-time Brand Executive",
+   "employer": "Mosaic Creative Agency",
+   "start": {
+    "year": 2020,
+    "month": 12
+   },
+   "end": {
+    "year": 2021,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "part_time"
+  }
+ ],
+ "total_months": 61,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mass Communication",
+   "institution": "Lakeside University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Google Ads Search Certification",
+   "issuer": "Google",
+   "status": "completed"
+  },
+  {
+   "name": "HubSpot Content Marketing Certification",
+   "issuer": "HubSpot Academy",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 18.0,
+   "type": "percentage_change"
+  },
+  {
+   "value": 12.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "German",
+   "level_text": "Professional working proficiency"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "C1"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

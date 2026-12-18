@@ -1,0 +1,173 @@
+{
+  "doc_id": "ocr-006",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/ocr-006.pdf",
+  "sha256": "d3c6790a5d2c5b228a18f67334d911456b03cb1c13bbad4ee8c196759a701c00",
+  "format": "pdf",
+  "template": "ocr_multicolumn",
+  "split": "ocr",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "arch07",
+  "domain": "architecture",
+  "categories": [
+    "multi_column",
+    "ocr_multi_column",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Ximena Ashworth-Hale",
+    "Project Architect",
+    "ximena.ashworth-hale@example.org  •  +44 20 7946 0515  •  Rotterdam, NL",
+    "linkedin.com/in/ximena-ashworth-hale-example",
+    "ximena-ashworth-hale.example.org",
+    "SKILLS",
+    "Planning applications, SketchUp, Passivhaus, Revit, AutoCAD, BIM coordination, Rhino",
+    "CERTIFICATIONS",
+    "• ARB Registered Architect",
+    "• Certified Passivhaus Designer",
+    "• RIBA Chartered Member",
+    "LANGUAGES",
+    "English (fluent), Turkish (native)",
+    "EDUCATION",
+    "MArch Architecture (RIBA Part II)",
+    "Ravensworth School of Architecture, 2015 – 2018",
+    "BA Architecture (RIBA Part I)",
+    "University of Pellham, 2012 – 2015",
+    "SUMMARY",
+    "Architect delivering residential and heritage projects from concept to completion with a focus on low-carbon design.",
+    "EXPERIENCE",
+    "Project Architect",
+    "Marlow Partnership • Rotterdam, NL",
+    "Sep 2021 – Present",
+    "• Ran design workshops with clients and community groups.",
+    "• Prepared fee proposals and programmes for projects up to £12M.",
+    "• Secured planning consent for a Grade II listed building conversion.",
+    "Architect",
+    "Studio Kessling • London, UK",
+    "Mar 2019 – Oct 2021",
+    "• Produced construction drawings in Revit and coordinated BIM models with engineers.",
+    "• Led RIBA Stages 2–5 for a 48-unit Passivhaus residential scheme."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Ximena Ashworth-Hale"
+    },
+    {
+      "type": "email",
+      "value": "ximena.ashworth-hale@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0515"
+    },
+    {
+      "type": "skill",
+      "value": "Planning applications"
+    },
+    {
+      "type": "skill",
+      "value": "SketchUp"
+    },
+    {
+      "type": "skill",
+      "value": "Passivhaus"
+    },
+    {
+      "type": "skill",
+      "value": "Revit"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD"
+    },
+    {
+      "type": "skill",
+      "value": "BIM coordination"
+    },
+    {
+      "type": "skill",
+      "value": "Rhino"
+    },
+    {
+      "type": "certification",
+      "value": "ARB Registered Architect"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Passivhaus Designer"
+    },
+    {
+      "type": "certification",
+      "value": "RIBA Chartered Member"
+    },
+    {
+      "type": "degree",
+      "value": "MArch Architecture (RIBA Part II)"
+    },
+    {
+      "type": "institution",
+      "value": "Ravensworth School of Architecture"
+    },
+    {
+      "type": "degree",
+      "value": "BA Architecture (RIBA Part I)"
+    },
+    {
+      "type": "institution",
+      "value": "University of Pellham"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Marlow Partnership"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Studio Kessling"
+    },
+    {
+      "type": "date_range",
+      "value": "Mar 2019 – Oct 2021"
+    }
+  ],
+  "technical_terms": [
+    "Revit",
+    "BIM",
+    "Passivhaus",
+    "RIBA Stages 2–5"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "multi_column",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

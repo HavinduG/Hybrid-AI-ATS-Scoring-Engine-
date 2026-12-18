@@ -1,0 +1,300 @@
+{
+ "doc_id": "cv-val-016",
+ "kind": "cv",
+ "split": "val",
+ "domain": "data",
+ "level": "mid",
+ "difficult_cases": [
+  "keyword_stuffing",
+  "multi_role_same_employer",
+  "sri_lankan_qualification",
+  "volunteer"
+ ],
+ "layout": "two_line",
+ "date_style": "iso_month",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Profile"
+  },
+  {
+   "type": "skills",
+   "heading": "Core Competencies"
+  },
+  {
+   "type": "experience",
+   "heading": "Work History"
+  },
+  {
+   "type": "education",
+   "heading": "Education"
+  },
+  {
+   "type": "certifications",
+   "heading": "Professional Certifications"
+  },
+  {
+   "type": "projects",
+   "heading": "Key Projects"
+  },
+  {
+   "type": "volunteering",
+   "heading": "Volunteering"
+  }
+ ],
+ "contact": {
+  "name": "Leila Rahman",
+  "emails": [
+   "leila.rahman16@example.com"
+  ],
+  "phones": [
+   "+94 70 260 9931"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:data_visualization",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "data visualization"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:machine_learning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "machine learning"
+   ]
+  },
+  {
+   "skill_id": "skill:numpy",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "project",
+    "work"
+   ],
+   "forms": [
+    "NumPy"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem-solving"
+   ]
+  },
+  {
+   "skill_id": "skill:pytorch",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PyTorch"
+   ]
+  },
+  {
+   "skill_id": "skill:scikit_learn",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "scikit-learn",
+    "sklearn"
+   ]
+  },
+  {
+   "skill_id": "skill:sql",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "SQL"
+   ]
+  },
+  {
+   "skill_id": "skill:tableau",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:numpy",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:data_visualization",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:scikit_learn",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:sql",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:sql",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Data Engineer",
+   "employer": "Ceylon Metrics Ltd",
+   "start": {
+    "year": 2024,
+    "month": 11
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Data Engineer",
+   "employer": "Ceylon Metrics Ltd",
+   "start": {
+    "year": 2023,
+    "month": 8
+   },
+   "end": {
+    "year": 2024,
+    "month": 10
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Volunteer Tutor",
+   "employer": "Community Learning Trust",
+   "start": {
+    "year": 2017,
+    "month": 3
+   },
+   "end": {
+    "year": 2018,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "volunteer"
+  }
+ ],
+ "total_months": 35,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Mathematics",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "Visakha Vidyalaya",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Microsoft Certified: Power BI Data Analyst Associate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Tableau Desktop Specialist",
+   "issuer": "Tableau",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to NumPy",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Inventory Tracker"
+  }
+ ],
+ "achievements": [
+  {
+   "value": 120.0,
+   "type": "count"
+  },
+  {
+   "value": 3.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

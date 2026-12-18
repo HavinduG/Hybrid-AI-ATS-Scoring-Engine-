@@ -1,0 +1,458 @@
+# ATS Engine compatibility configuration v1.0.0 (Phase 6)
+#
+# Policies for "can software read this document?". IMMUTABLE once released: add a new version
+# file to change values. There are no scores, weights or deductions here.
+#
+# UNCALIBRATED: every threshold is an engineering choice, set on synthetic development and
+# validation files. None comes from a commercial applicant tracking system. Severities are a
+# policy of this project, not an industry standard.
+
+config_version: "1.0.0"
+calibrated: false
+supported_languages: [en]   # sections and dates are read with English rules
+
+limits:
+  timeout_seconds: 10.0          # for all rules together; open rules become not_evaluated
+  max_evidence_per_rule: 5       # keeps the report small; evidence_total has the full number
+  max_snippet_chars: 120
+
+thresholds:
+  # Below this many words nothing is said about sections: the text is too short to judge.
+  min_words_for_structure: 60
+  # Share of common English words below which section and date rules are not trusted.
+  min_english_share: 0.03
+  # Picture of this share of the page may replace text. Same value as the parser's "mixed" page.
+  large_image_ratio: 0.25
+  # Drawn paths on a page without text or picture: more than lines and boxes would need.
+  outline_min_paths: 150
+  # Long blocks read alternately from two sides. Correct columns need 1 or 2 changes per page.
+  interleaved_min_switches: 4
+  interleaved_min_chars: 40
+  # Lines made of two texts that the file stores at least this many characters apart.
+  merged_line_min_distance: 40
+  merged_line_min_count: 3       # fewer are only a warning: a single case can be a chance hit
+  # Share (and number) of neighbouring blocks that the file stores in the opposite order.
+  stored_order_max_share: 0.2
+  stored_order_min_count: 4
+  page_edge_tolerance: 2.0       # points; glyph boxes are slightly larger than the glyphs
+  # Header/footer text beyond contact details that counts as real content.
+  header_content_min_words: 25
+  # Share of all words that makes text boxes important, if they hold no heading or contact.
+  text_box_min_share: 0.15
+  min_hidden_chars: 5            # fewer are usually spacing or a stray mark
+  tiny_font_size: 4.0            # points; same value as the parser
+  # WCAG asks for at least 3. Below 2 text is hard to see for everyone. Solid fills only.
+  low_contrast_ratio: 2.0
+  # Characters stored per character read. 1.0 is normal, 2.0 a full second layer; bold
+  # headings that are drawn twice stay well below.
+  duplicate_layer_ratio: 1.3
+  repeated_word_share: 0.1       # "Managed Managed budgets budgets"
+  repeated_block_min_chars: 60   # shorter repeats (titles, dates) are normal
+  repeated_block_min_count: 3
+  long_token_letters: 25         # longer than nearly all English words
+  long_token_min_count: 3
+  single_letter_share: 0.1       # ordinary English text has about 0.03
+  # Periods next to each other without an entry between them. One alone often only
+  # means that this engine did not link it.
+  detached_date_cluster: 2
+
+# formats: where the rule applies. needs: what it reads besides the file itself
+# (text = readable text, extraction = sections and entries, probe = file properties).
+# severity: for each outcome that the rule can give.
+rules:
+  FILE-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: []
+    severity: {fail: critical}
+    recommendation:
+      impact: The file cannot be read as the type that its name promises.
+      action: Save the CV again as PDF or DOCX and keep the matching file extension.
+  FILE-002:
+    enabled: true
+    formats: [pdf, docx]
+    needs: []
+    severity: {fail: critical}
+    recommendation:
+      impact: The file is empty or damaged, so nothing in it can be read.
+      action: Open the original document, export it again and check that the new file opens.
+  FILE-003:
+    enabled: true
+    formats: [pdf, docx]
+    needs: []
+    severity: {fail: critical}
+    recommendation:
+      impact: Software without the password cannot read any of the content.
+      action: Export a copy without a password.
+  FILE-004:
+    enabled: true
+    formats: [pdf, docx]
+    needs: []
+    severity: {fail: critical}
+    recommendation:
+      impact: The file is beyond a processing limit of this engine. Other systems have other limits.
+      action: Reduce the number of pages or the internal size of the file.
+  FILE-005:
+    enabled: true
+    formats: [pdf]
+    needs: [probe]
+    severity: {warning: medium}
+    recommendation:
+      impact: The file forbids copying its text. Software that respects this will not read it.
+      action: Export the PDF again without copy or editing restrictions.
+  FILE-006:
+    enabled: true
+    formats: [docx]
+    needs: []
+    severity: {warning: low}
+    recommendation:
+      impact: Macros, controls and linked files are not run or loaded, so what they would show is missing.
+      action: Remove the active or linked content, or put its information into normal text.
+  FILE-007:
+    enabled: true
+    formats: [pdf]
+    needs: []
+    severity: {fail: high}
+    recommendation:
+      impact: The content of at least one page is missing from the extracted text.
+      action: Export the document again and check the pages that are named in the finding.
+
+  TEXT-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: []
+    severity: {fail: critical}
+    recommendation:
+      impact: There is no machine-readable text to process.
+      action: Export a PDF with selectable text from the original document, or provide a DOCX.
+  TEXT-002:
+    enabled: true
+    formats: [pdf]
+    needs: []
+    severity: {fail: high}
+    recommendation:
+      impact: The text of these pages exists only as a picture and was not read.
+      action: Replace the scanned pages with text, for example by exporting the original document.
+  TEXT-003:
+    enabled: true
+    formats: [pdf]
+    needs: [probe]
+    severity: {warning: high}
+    recommendation:
+      impact: The page shows drawings but has no text. Letters that were turned into shapes cannot be read.
+      action: Export again with the option to keep text as text, not as outlines or curves.
+
+  OCR-001:
+    enabled: true
+    formats: [pdf]
+    needs: []
+    severity: {warning: medium}
+    recommendation:
+      impact: Text recognised from a picture can contain errors.
+      action: Provide the original document with selectable text if you have it.
+
+  LYT-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {}
+  LYT-002:
+    enabled: true
+    formats: [pdf]
+    needs: [text]
+    severity: {warning: medium}
+    recommendation:
+      impact: Part of the text is beyond the page edge. Readers of the page cannot see all of it.
+      action: Move the text inside the page margins.
+  LYT-003:
+    enabled: true
+    formats: [pdf]
+    needs: [text]
+    severity: {warning: medium}
+    recommendation:
+      impact: Words that are drawn over each other can be mixed up when the text is extracted.
+      action: Separate the overlapping text.
+
+  ORD-001:
+    enabled: true
+    formats: [pdf]
+    needs: [text]
+    severity: {warning: medium, fail: high}
+    recommendation:
+      impact: Text from neighbouring columns can end up in the wrong sequence.
+      action: Widen the space between the columns, or use a simpler arrangement for this part.
+  ORD-002:
+    enabled: true
+    formats: [pdf]
+    needs: [text]
+    severity: {warning: medium}
+    recommendation:
+      impact: Software that takes the text in the order in which the file stores it gets another sequence than a reader.
+      action: Export the PDF from a word processor, or rebuild the text in reading order in the design program.
+  ORD-003:
+    enabled: true
+    formats: [pdf]
+    needs: [text]
+    severity: {warning: medium, fail: high}
+    recommendation:
+      impact: Lines of two columns were joined, so sentences of unrelated entries are mixed.
+      action: Widen the space between the columns, or put the content into one column.
+
+  TAB-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {fail: high}
+    recommendation:
+      impact: Text of table cells is missing from the extracted text.
+      action: Put this content into normal paragraphs.
+  TAB-002:
+    enabled: true
+    formats: [docx]
+    needs: [text]
+    severity: {warning: low}
+    recommendation:
+      impact: The text was read here, but simple readers that take only top-level tables miss a table inside a table.
+      action: Use one level of tables, or normal paragraphs.
+
+  HDR-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: medium}
+    recommendation:
+      impact: The contact details were read here, but software that processes only the main body misses them.
+      action: Consider placing the e-mail address and phone number in the main body as well.
+  HDR-002:
+    enabled: true
+    formats: [docx]
+    needs: [text]
+    severity: {warning: medium}
+    recommendation:
+      impact: The text was read here, but software that processes only the main body misses it.
+      action: Move CV content from the header or footer into the main body.
+
+  GRA-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: []
+    severity: {}
+  GRA-002:
+    enabled: true
+    formats: [docx]
+    needs: [extraction]
+    severity: {warning: low}
+    recommendation:
+      impact: The text was read here, but simple readers that take only body paragraphs miss text boxes.
+      action: Move important content from text boxes into normal paragraphs.
+  GRA-003:
+    enabled: true
+    formats: [docx]
+    needs: [probe]
+    severity: {fail: medium}
+    recommendation:
+      impact: Text inside these graphics is missing from the extracted text.
+      action: Write the same information as normal text.
+  GRA-004:
+    enabled: true
+    formats: [docx]
+    needs: []
+    severity: {}
+
+  TYP-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {fail: high}
+    recommendation:
+      impact: Letters without a valid character code are lost, so the words cannot be found.
+      action: Use another font, or export again with embedded fonts and text encoding.
+  TYP-002:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {fail: medium}
+    recommendation:
+      impact: Characters were stored in the wrong encoding, so words are misspelled for software.
+      action: Type the affected characters again in the original document.
+  TYP-003:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {fail: medium}
+    recommendation:
+      impact: The word is read as separate letters and cannot be found.
+      action: Write the word normally and use the character spacing setting if you want wide letters.
+  TYP-004:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {fail: high}
+    recommendation:
+      impact: Several words are read as one, so none of them can be found.
+      action: Export the document with another program or font and check by copying the text.
+  TYP-005:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {warning: low}
+    recommendation:
+      impact: Joined letters or invisible characters inside words can make an exact word search fail.
+      action: Turn off ligatures and remove optional hyphens and zero-width characters.
+  TYP-006:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {fail: high}
+    recommendation:
+      impact: Words are broken into pieces and cannot be found.
+      action: Export the document with another program or font and check by copying the text.
+
+  HID-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text, probe]
+    severity: {warning: medium}
+    recommendation:
+      impact: Software reads text here that a person cannot see, so both see a different document.
+      action: Remove the invisible text, or make it visible if it belongs to the CV.
+  HID-002:
+    enabled: true
+    formats: [pdf]
+    needs: [text]
+    severity: {warning: medium}
+    recommendation:
+      impact: Software reads text that lies outside the visible page.
+      action: Remove the text outside the page, or move it into the page.
+  HID-003:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text, probe]
+    severity: {warning: low}
+    recommendation:
+      impact: Software reads this text, but a person can hardly see it.
+      action: Use a readable size, or remove the text.
+  HID-004:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text, probe]
+    severity: {warning: low}
+    recommendation:
+      impact: Software can read this text, but a person, a printer or text recognition may not.
+      action: Use a darker text colour.
+
+  INT-001:
+    enabled: true
+    formats: [pdf]
+    needs: [text]
+    severity: {warning: medium, fail: high}
+    recommendation:
+      impact: The file holds the text twice. Software can read doubled letters, words or keywords.
+      action: Export the PDF again without shadow effects or a second text layer.
+  INT-002:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {warning: low}
+    recommendation:
+      impact: The same passages are read more than once.
+      action: Check whether a page or section was copied by mistake.
+  INT-003:
+    enabled: true
+    formats: [docx]
+    needs: [probe]
+    severity: {fail: medium}
+    recommendation:
+      impact: Text in footnotes or endnotes is missing from the extracted text.
+      action: Move the information into the main text.
+
+  STR-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: medium}
+    recommendation:
+      impact: Without recognisable headings, software has to guess where each part begins.
+      action: Put common headings such as Experience, Education or Skills on lines of their own.
+  STR-002:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: low}
+    recommendation:
+      impact: The content below this heading was assigned to the section before it.
+      action: Consider a common heading, for example Experience, Education, Projects or Skills.
+  STR-003:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: medium}
+    recommendation:
+      impact: Headings follow each other without text, so their content was probably assigned elsewhere.
+      action: Check that each heading is directly followed by its content.
+  STR-004:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [text]
+    severity: {}
+
+  CON-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: informational, fail: medium}
+    recommendation:
+      impact: Software cannot fill in a way to contact the candidate.
+      action: Write an e-mail address or a phone number as normal text, without spaces or replacements inside.
+  CON-002:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: low}
+    recommendation:
+      impact: The address exists only as a link behind other words. Software that takes only the text misses it.
+      action: Write the address or profile link as visible text.
+
+  DAT-001:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: low}
+    recommendation:
+      impact: The period could not be read, so it cannot be linked to the entry.
+      action: Use a year with four digits, for example 2021 - 2023 or Mar 2021 - Present.
+  DAT-002:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: low}
+    recommendation:
+      impact: The day and month can be read in two ways. The year is clear.
+      action: Write the month as a word.
+  DAT-003:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {warning: low}
+    recommendation:
+      impact: The end was read as earlier than the start, so no period can be derived.
+      action: Check the order of the two dates.
+  DAT-004:
+    enabled: true
+    formats: [pdf, docx]
+    needs: [extraction]
+    severity: {fail: medium}
+    recommendation:
+      impact: Dates were read apart from the entries that they belong to.
+      action: Put each period on the line of its job title or directly below it.
+
+# Not checked by any rule. Reported in every analysis.
+unsupported_checks:
+  - Words inside pictures (OCR is off by default and was never measured here)
+  - Skill levels shown as bars, dots or stars (never guessed)
+  - Colour of text over pictures, gradients, shapes in DOCX and nested PDF forms
+  - Clipping paths and text covered by a later shape
+  - Letters lost from ligatures or wrong glyph tables that still give valid characters
+  - DOCX page breaks, overlaps and page edges (a DOCX has no pages until it is rendered)
+  - Columns whose lines the file itself stores side by side in one sequence
+  - Behaviour of any commercial applicant tracking system

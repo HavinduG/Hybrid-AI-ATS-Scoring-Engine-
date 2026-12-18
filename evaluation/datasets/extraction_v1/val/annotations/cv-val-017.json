@@ -1,0 +1,321 @@
+{
+ "doc_id": "cv-val-017",
+ "kind": "cv",
+ "split": "val",
+ "domain": "devops",
+ "level": "senior",
+ "difficult_cases": [
+  "career_gap",
+  "learning_skill",
+  "numeric_distractors"
+ ],
+ "layout": "pipe",
+ "date_style": "iso_month",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "About Me"
+  },
+  {
+   "type": "experience",
+   "heading": "Work History"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills & Tools"
+  },
+  {
+   "type": "education",
+   "heading": "Educational Background"
+  },
+  {
+   "type": "languages",
+   "heading": "LANGUAGES"
+  }
+ ],
+ "contact": {
+  "name": "Ruth Silva",
+  "emails": [
+   "ruth.silva17@example.com"
+  ],
+  "phones": [
+   "+94 77 627 7988"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:ansible",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Ansible"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "skill_id": "skill:gcp",
+   "in_taxonomy": true,
+   "status": "learning_only",
+   "asserted": false,
+   "contexts": [
+    "learning"
+   ],
+   "forms": [
+    "Google Cloud Platform"
+   ]
+  },
+  {
+   "skill_id": "skill:github_actions",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "GitHub Actions"
+   ]
+  },
+  {
+   "skill_id": "skill:grafana",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Grafana"
+   ]
+  },
+  {
+   "skill_id": "skill:jenkins",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Jenkins"
+   ]
+  },
+  {
+   "skill_id": "skill:kubernetes",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:linux",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Linux"
+   ]
+  },
+  {
+   "skill_id": "skill:nginx",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Nginx"
+   ]
+  },
+  {
+   "skill_id": "skill:terraform",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Terraform"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:kubernetes",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:github_actions",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:ansible",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:terraform",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:ansible",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:jenkins",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:linux",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Senior DevOps Engineer",
+   "employer": "Ironclad Infrastructure Ltd",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "DevOps Engineer",
+   "employer": "Skyline Hosting (Pvt) Ltd",
+   "start": {
+    "year": 2020,
+    "month": 4
+   },
+   "end": {
+    "year": 2022,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior DevOps Engineer",
+   "employer": "Stratus Cloud Services",
+   "start": {
+    "year": 2018,
+    "month": 3
+   },
+   "end": {
+    "year": 2019,
+    "month": 9
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 94,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Computer Engineering",
+   "institution": "Lakeside University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Westbrook University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 600.0,
+   "type": "count"
+  },
+  {
+   "value": 12.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Sinhala",
+   "level_text": "Intermediate"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "Professional working proficiency"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

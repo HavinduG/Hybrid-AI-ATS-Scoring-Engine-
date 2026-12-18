@@ -1,0 +1,156 @@
+{
+  "doc_id": "dev-022",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-022.docx",
+  "sha256": "6498a19cb8b4310d345367121f38882c72f75f6f7e91f1153ed1667fe9703dde",
+  "format": "docx",
+  "template": "docx_textbox_side",
+  "split": "development",
+  "producer": "python-docx",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "support02",
+  "domain": "customer_support",
+  "categories": [
+    "clean",
+    "docx",
+    "header_footer",
+    "text_box"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {},
+  "expected_segments": [
+    "Chiara O'Rourke – Curriculum Vitae",
+    "Chiara O'Rourke",
+    "Technical Support Agent",
+    "+44 20 7946 0598 | Glasgow, UK | chiara.orourke@example.net",
+    "Profile",
+    "Support lead focused on customer satisfaction, clear documentation and efficient escalation handling.",
+    "Core skills",
+    "Intercom",
+    "SQL basics",
+    "Zendesk",
+    "SLA management",
+    "Knowledge base",
+    "Jira Service Management",
+    "Escalation handling",
+    "Experience",
+    "Technical Support Agent – Helix Telecom",
+    "Glasgow, UK | Apr 2022 – Present",
+    "• Handled escalations for enterprise customers under a 99.9% SLA.",
+    "• Wrote 80 knowledge-base articles that deflected 15% of tickets.",
+    "• Led a team of 12 agents handling 3,000 tickets per week in Zendesk.",
+    "Customer Support Team Lead – Sunvale Utilities",
+    "Austin, TX | Mar 2018 – Sep 2022",
+    "• Ran QA reviews and weekly coaching sessions.",
+    "• Supported customers in English, Portuguese and Spanish.",
+    "Education",
+    "BA Communication Studies, University of Calloway (2015–2018)",
+    "Certifications",
+    "• ITIL 4 Foundation",
+    "• HDI Support Center Analyst",
+    "Languages",
+    "English (fluent), Japanese (N3)",
+    "References available on request"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Chiara O'Rourke"
+    },
+    {
+      "type": "email",
+      "value": "chiara.orourke@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0598"
+    },
+    {
+      "type": "job_title",
+      "value": "Technical Support Agent"
+    },
+    {
+      "type": "organisation",
+      "value": "Helix Telecom"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Customer Support Team Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Sunvale Utilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Mar 2018 – Sep 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BA Communication Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Calloway"
+    },
+    {
+      "type": "skill",
+      "value": "Intercom"
+    },
+    {
+      "type": "skill",
+      "value": "SQL basics"
+    },
+    {
+      "type": "skill",
+      "value": "Zendesk"
+    },
+    {
+      "type": "skill",
+      "value": "SLA management"
+    },
+    {
+      "type": "skill",
+      "value": "Knowledge base"
+    },
+    {
+      "type": "skill",
+      "value": "Jira Service Management"
+    },
+    {
+      "type": "skill",
+      "value": "Escalation handling"
+    },
+    {
+      "type": "certification",
+      "value": "ITIL 4 Foundation"
+    },
+    {
+      "type": "certification",
+      "value": "HDI Support Center Analyst"
+    }
+  ],
+  "technical_terms": [
+    "Zendesk",
+    "ITIL 4",
+    "SLA"
+  ],
+  "expected_hyperlinks": [
+    "mailto:chiara.orourke@example.net"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "text_boxes"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

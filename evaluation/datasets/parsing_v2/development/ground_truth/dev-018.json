@@ -1,0 +1,159 @@
+{
+  "doc_id": "dev-018",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-018.pdf",
+  "sha256": "6a9a5898ccb83e453df5b2042a32d291c5cd91f500b58544ed90ec2236d8d0ef",
+  "format": "pdf",
+  "template": "html_single_centered",
+  "split": "development",
+  "producer": "chromium",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "social02",
+  "domain": "social_care",
+  "categories": [
+    "clean",
+    "pdf",
+    "row_layout",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Bruno Kowalczyk",
+    "Senior Practitioner",
+    "bruno.kowalczyk@example.net  •  +1 555-0107  •  Auckland, NZ",
+    "linkedin.com/in/bruno-kowalczyk-example",
+    "SUMMARY",
+    "Registered social worker experienced in child protection, family support and multi-agency practice.",
+    "EXPERIENCE",
+    "Senior Practitioner",
+    "Feb 2023 – Present",
+    "Harbour Lane Trust, Auckland, NZ",
+    "• Held a caseload of 22 children and families under Section 17 and Section 47.",
+    "• Chaired multi-agency child-protection conferences.",
+    "• Supported 15 care leavers into stable housing and education.",
+    "Social Worker",
+    "Nov 2019 – Jan 2023",
+    "Brightpath Family Services, Cardiff, UK",
+    "• Delivered safeguarding training to 60 school staff.",
+    "• Introduced a strengths-based assessment template adopted by the team.",
+    "SKILLS",
+    "• Care planning",
+    "• Safeguarding",
+    "• Motivational interviewing",
+    "• Risk assessment",
+    "• Court reports",
+    "• Multi-agency working",
+    "• Trauma-informed practice",
+    "CERTIFICATIONS",
+    "• Social Work England Registration",
+    "• Practice Educator Stage 1",
+    "LANGUAGES",
+    "English (native), Swedish (native)",
+    "EDUCATION",
+    "BA (Hons) Social Work",
+    "University of Ellesmere, 2014 – 2017"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Bruno Kowalczyk"
+    },
+    {
+      "type": "email",
+      "value": "bruno.kowalczyk@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0107"
+    },
+    {
+      "type": "skill",
+      "value": "Care planning"
+    },
+    {
+      "type": "skill",
+      "value": "Safeguarding"
+    },
+    {
+      "type": "skill",
+      "value": "Motivational interviewing"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "Court reports"
+    },
+    {
+      "type": "skill",
+      "value": "Multi-agency working"
+    },
+    {
+      "type": "skill",
+      "value": "Trauma-informed practice"
+    },
+    {
+      "type": "certification",
+      "value": "Social Work England Registration"
+    },
+    {
+      "type": "certification",
+      "value": "Practice Educator Stage 1"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Practitioner"
+    },
+    {
+      "type": "organisation",
+      "value": "Harbour Lane Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Social Worker"
+    },
+    {
+      "type": "organisation",
+      "value": "Brightpath Family Services"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2019 – Jan 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Social Work"
+    },
+    {
+      "type": "institution",
+      "value": "University of Ellesmere"
+    }
+  ],
+  "technical_terms": [
+    "Section 47"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/bruno-kowalczyk-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

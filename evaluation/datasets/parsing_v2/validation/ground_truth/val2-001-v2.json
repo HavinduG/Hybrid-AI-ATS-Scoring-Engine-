@@ -1,0 +1,181 @@
+{
+  "doc_id": "val2-001-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-001-v2.pdf",
+  "sha256": "98611b8ce553cb90b2cd302cdc4073ec685df711cff8cc4580be04e27fa62b1c",
+  "format": "pdf",
+  "template": "rl_split_sidebar_right",
+  "split": "validation",
+  "producer": "reportlab",
+  "drawing_order": "right_first",
+  "variant_of": "val2-001",
+  "candidate_id": "arch03",
+  "domain": "architecture",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Greta Nakamura",
+    "Project Architect",
+    "greta.nakamura@example.com",
+    "+44 20 7946 0398",
+    "Rotterdam, NL",
+    "linkedin.com/in/greta-nakamura-example",
+    "greta-nakamura.example.com",
+    "SUMMARY",
+    "Architect delivering residential and heritage projects from concept to completion with a focus on low-carbon design.",
+    "EXPERIENCE",
+    "Project Architect",
+    "Jan 2023 – Present",
+    "Northlight Design Collective",
+    "Rotterdam, NL",
+    "• Secured planning consent for a Grade II listed building conversion.",
+    "• Led RIBA Stages 2–5 for a 48-unit Passivhaus residential scheme.",
+    "• Ran design workshops with clients and community groups.",
+    "Architect",
+    "Feb 2020 – Aug 2023",
+    "Marlow Partnership",
+    "Vancouver, BC",
+    "• Produced construction drawings in Revit and coordinated BIM models with engineers.",
+    "• Specified CLT structures and low-carbon façades.",
+    "SKILLS",
+    "BIM coordination, Rhino, SketchUp, Passivhaus, AutoCAD, Adobe InDesign, Planning applications",
+    "CERTIFICATIONS",
+    "• ARB Registered Architect",
+    "• Certified Passivhaus Designer",
+    "• RIBA Chartered Member",
+    "LANGUAGES",
+    "Arabic (conversational), Swedish (native)",
+    "EDUCATION",
+    "MArch Architecture (RIBA Part II)",
+    "Ravensworth School of Architecture, 2015 – 2018",
+    "BA Architecture (RIBA Part I)",
+    "University of Pellham, 2012 – 2015"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Greta Nakamura"
+    },
+    {
+      "type": "email",
+      "value": "greta.nakamura@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0398"
+    },
+    {
+      "type": "job_title",
+      "value": "Project Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Northlight Design Collective"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Architect"
+    },
+    {
+      "type": "organisation",
+      "value": "Marlow Partnership"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2020 – Aug 2023"
+    },
+    {
+      "type": "skill",
+      "value": "BIM coordination"
+    },
+    {
+      "type": "skill",
+      "value": "Rhino"
+    },
+    {
+      "type": "skill",
+      "value": "SketchUp"
+    },
+    {
+      "type": "skill",
+      "value": "Passivhaus"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "Planning applications"
+    },
+    {
+      "type": "certification",
+      "value": "ARB Registered Architect"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Passivhaus Designer"
+    },
+    {
+      "type": "certification",
+      "value": "RIBA Chartered Member"
+    },
+    {
+      "type": "degree",
+      "value": "MArch Architecture (RIBA Part II)"
+    },
+    {
+      "type": "institution",
+      "value": "Ravensworth School of Architecture"
+    },
+    {
+      "type": "degree",
+      "value": "BA Architecture (RIBA Part I)"
+    },
+    {
+      "type": "institution",
+      "value": "University of Pellham"
+    }
+  ],
+  "technical_terms": [
+    "Revit",
+    "BIM",
+    "Passivhaus",
+    "RIBA Stages 2–5"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/greta-nakamura-example",
+    "https://greta-nakamura.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

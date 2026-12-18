@@ -1,0 +1,358 @@
+{
+ "doc_id": "cv-test-009",
+ "kind": "cv",
+ "split": "test",
+ "domain": "education",
+ "level": "lead",
+ "difficult_cases": [
+  "career_gap",
+  "out_of_taxonomy_skill",
+  "volunteer"
+ ],
+ "layout": "at_paren",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "Relevant Experience"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "education",
+   "heading": "Education & Training"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Proficiency"
+  },
+  {
+   "type": "volunteering",
+   "heading": "Community Involvement"
+  }
+ ],
+ "contact": {
+  "name": "Sahan Lindqvist",
+  "emails": [
+   "sahan.lindqvist9@example.com"
+  ],
+  "phones": [
+   "+94 71 471 6244"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:blackboard",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Blackboard"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:classroom_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "classroom management"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:curriculum_development",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "curriculum development"
+   ]
+  },
+  {
+   "skill_id": "skill:elearning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "e-learning"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:lesson_planning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "lesson planning"
+   ]
+  },
+  {
+   "skill_id": "skill:moodle",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Moodle"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "MS Office"
+   ]
+  },
+  {
+   "skill_id": "skill:powerpoint",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PowerPoint"
+   ]
+  },
+  {
+   "skill_id": "skill:special_education",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "special education"
+   ]
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "student assessment"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:moodle",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:lesson_planning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:lesson_planning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:classroom_management",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:special_education",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:moodle",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:special_education",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Lead Teacher",
+   "employer": "Maple Grove Academy",
+   "start": {
+    "year": 2023,
+    "month": 3
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Teacher",
+   "employer": "Sunrise College",
+   "start": {
+    "year": 2021,
+    "month": 6
+   },
+   "end": {
+    "year": 2022,
+    "month": 8
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Junior Teacher",
+   "employer": "Hillcrest International School",
+   "start": {
+    "year": 2018,
+    "month": 9
+   },
+   "end": {
+    "year": 2020,
+    "month": 11
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Volunteer Tutor",
+   "employer": "Community Learning Trust",
+   "start": {
+    "year": 2016,
+    "month": 3
+   },
+   "end": {
+    "year": 2017,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "volunteer"
+  }
+ ],
+ "total_months": 82,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Early Childhood Education",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Royal Hill University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Teaching Knowledge Test (TKT)",
+   "issuer": "Cambridge English",
+   "status": "completed"
+  },
+  {
+   "name": "Postgraduate Certificate in Education",
+   "issuer": "Open Learning Institute",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 250.0,
+   "type": "count"
+  },
+  {
+   "value": 5.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Hindi",
+   "level_text": "Professional working proficiency"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "Fluent"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

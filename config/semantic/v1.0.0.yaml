@@ -1,0 +1,36 @@
+# Semantic evidence retrieval. Immutable once released: to change a value, add a new version and
+# set ATS_SEMANTIC_CONFIG_VERSION. Development choices, not calibrated and not optimal in general.
+# The on/off switches are environment settings: ATS_SEMANTIC_MATCHING_ENABLED and
+# ATS_SEMANTIC_HYBRID_ENABLED. The model folder is ATS_MODEL_CACHE_DIR.
+config_version: 1.0.0
+calibrated: false
+default_mode: deterministic       # used when a request names no mode
+
+model:
+  name: all-MiniLM-L6-v2          # registry file in config/models
+  revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  device: cpu
+  cpu_threads: 4
+  batch_size: 16
+  max_tokens: 256                 # including the special tokens; longer text is split, never cut
+
+segmentation:
+  overlap_tokens: 32              # only between the pieces of a sentence or record that is too long
+
+retrieval:
+  top_k: 10                       # per requirement, at most 20
+  lexical: false                  # character TF-IDF as a second retriever
+  reranking: false                # evaluated and not adopted (step 8)
+  nli: false                      # evaluated and not adopted (step 8.1)
+
+# Semantic candidates are advisory. No similarity threshold exists.
+advisory_policy: never_change_status
+on_unavailable: deterministic_report   # or: error (HTTP 503)
+
+limits:
+  max_requirements: 200
+  max_evidence_units: 500
+  max_encoded_chars: 200000       # CV passages and requirements together
+  timeout_seconds: 30             # checked between batches; one batch can run over it
+  concurrent_requests: 2          # in the semantic step; the model itself serves one at a time
+  wait_seconds: 60                # for a free place, or for another request that loads the model

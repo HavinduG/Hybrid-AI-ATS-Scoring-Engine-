@@ -1,0 +1,260 @@
+{
+ "doc_id": "cv-dev-024",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "education",
+ "level": "entry",
+ "difficult_cases": [
+  "career_gap",
+  "out_of_taxonomy_skill"
+ ],
+ "layout": "grouped",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "PROFILE"
+  },
+  {
+   "type": "skills",
+   "heading": "Key Skills"
+  },
+  {
+   "type": "experience",
+   "heading": "Professional Experience"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Licenses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Malik Perera",
+  "emails": [
+   "malik.perera24@example.com"
+  ],
+  "phones": [
+   "+94 70 747 6693"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:blackboard",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Blackboard"
+   ]
+  },
+  {
+   "skill_id": "skill:classroom_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "classroom management"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:curriculum_development",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "curriculum development"
+   ]
+  },
+  {
+   "skill_id": "skill:elearning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "e-learning"
+   ]
+  },
+  {
+   "skill_id": "skill:lesson_planning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "lesson planning"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Office"
+   ]
+  },
+  {
+   "skill_id": "skill:powerpoint",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PowerPoint"
+   ]
+  },
+  {
+   "skill_id": "skill:special_education",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "special education"
+   ]
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "student assessment"
+   ]
+  },
+  {
+   "skill_id": "skill:teamwork",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "teamwork"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:elearning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:elearning",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Lecturer",
+   "employer": "Maple Grove Academy",
+   "start": {
+    "year": 2023,
+    "month": 4
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  }
+ ],
+ "total_months": 39,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Early Childhood Education",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Teaching Knowledge Test (TKT)",
+   "issuer": "Cambridge English",
+   "status": "completed"
+  },
+  {
+   "name": "Postgraduate Certificate in Education",
+   "issuer": "Open Learning Institute",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to e-learning",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 250.0,
+   "type": "count"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "Professional working proficiency"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

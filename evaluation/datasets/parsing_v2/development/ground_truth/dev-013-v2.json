@@ -1,0 +1,169 @@
+{
+  "doc_id": "dev-013-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-013-v2.pdf",
+  "sha256": "3cbef291a2b47397f573459ff912efd0376864be037cbdd2d1bf790c57ceedb6",
+  "format": "pdf",
+  "template": "rl_multipage_running",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "random",
+  "variant_of": "dev-013",
+  "candidate_id": "pharm02",
+  "domain": "pharmacy",
+  "categories": [
+    "clean",
+    "header_footer",
+    "multi_page",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Valentina Okonkwo – Curriculum Vitae",
+    "Valentina Okonkwo",
+    "Community Pharmacist",
+    "valentina.okonkwo@example.net  •  +44 20 7946 0428  •  Leeds, UK",
+    "linkedin.com/in/valentina-okonkwo-example",
+    "SUMMARY",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "EXPERIENCE",
+    "Community Pharmacist",
+    "Dec 2023 – Present",
+    "Larkspur Community Pharmacy",
+    "Leeds, UK",
+    "• Reduced stock wastage by 18% through expiry-date tracking.",
+    "• Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "• Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Pharmacy Technician Lead",
+    "Apr 2021 – Aug 2023",
+    "St. Aldric Hospital Trust",
+    "Cork, IE",
+    "• Introduced a medicines-reconciliation checklist adopted across 4 wards.",
+    "• Trained 6 pre-registration pharmacists in clinical screening.",
+    "Page 1 of 2",
+    "Valentina Okonkwo – Curriculum Vitae",
+    "EDUCATION",
+    "MPharm Pharmacy",
+    "2018 – 2021",
+    "University of Westmoor",
+    "SKILLS",
+    "Antimicrobial stewardship, EPMA systems, Anticoagulation, Aseptic technique, Patient counselling, Pharmacovigilance, CQC compliance",
+    "CERTIFICATIONS",
+    "• GPhC Registered Pharmacist",
+    "• Independent Prescriber (IP)",
+    "LANGUAGES",
+    "Polish (native), Arabic (conversational)",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Valentina Okonkwo"
+    },
+    {
+      "type": "email",
+      "value": "valentina.okonkwo@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0428"
+    },
+    {
+      "type": "job_title",
+      "value": "Community Pharmacist"
+    },
+    {
+      "type": "organisation",
+      "value": "Larkspur Community Pharmacy"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Pharmacy Technician Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "St. Aldric Hospital Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2021 – Aug 2023"
+    },
+    {
+      "type": "degree",
+      "value": "MPharm Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "University of Westmoor"
+    },
+    {
+      "type": "skill",
+      "value": "Antimicrobial stewardship"
+    },
+    {
+      "type": "skill",
+      "value": "EPMA systems"
+    },
+    {
+      "type": "skill",
+      "value": "Anticoagulation"
+    },
+    {
+      "type": "skill",
+      "value": "Aseptic technique"
+    },
+    {
+      "type": "skill",
+      "value": "Patient counselling"
+    },
+    {
+      "type": "skill",
+      "value": "Pharmacovigilance"
+    },
+    {
+      "type": "skill",
+      "value": "CQC compliance"
+    },
+    {
+      "type": "certification",
+      "value": "GPhC Registered Pharmacist"
+    },
+    {
+      "type": "certification",
+      "value": "Independent Prescriber (IP)"
+    }
+  ],
+  "technical_terms": [
+    "DOACs",
+    "EPMA",
+    "CQC",
+    "GPhC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/valentina-okonkwo-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

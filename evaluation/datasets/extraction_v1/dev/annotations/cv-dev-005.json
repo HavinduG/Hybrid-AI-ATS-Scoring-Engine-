@@ -1,0 +1,252 @@
+{
+ "doc_id": "cv-dev-005",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "banking",
+ "level": "entry",
+ "difficult_cases": [
+  "internship",
+  "keyword_stuffing",
+  "numeric_dates"
+ ],
+ "layout": "pipe",
+ "date_style": "numeric_slash",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "Professional Experience"
+  },
+  {
+   "type": "internships",
+   "heading": "Internships"
+  },
+  {
+   "type": "skills",
+   "heading": "Technical Skills"
+  },
+  {
+   "type": "education",
+   "heading": "EDUCATION"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Mei Perera",
+  "emails": [
+   "mei.perera5@example.com"
+  ],
+  "phones": [
+   "+94 78 666 2722"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:aml",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "anti-money laundering"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "customer service"
+   ]
+  },
+  {
+   "skill_id": "skill:financial_analysis",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "financial analysis"
+   ]
+  },
+  {
+   "skill_id": "skill:kyc",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "KYC"
+   ]
+  },
+  {
+   "skill_id": "skill:loan_processing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "loan processing"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Office"
+   ]
+  },
+  {
+   "skill_id": "skill:problem_solving",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "problem solving"
+   ]
+  },
+  {
+   "skill_id": "skill:risk_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "risk management"
+   ]
+  },
+  {
+   "skill_id": "skill:treasury",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "treasury operations"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:treasury",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:loan_processing",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Relationship Officer",
+   "employer": "Harbourgate Bank PLC",
+   "start": {
+    "year": 2024,
+    "month": 3
+   },
+   "end": {
+    "year": 2026,
+    "month": 3
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Relationship Officer Intern",
+   "employer": "Lotus Finance PLC",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2023,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 31,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Economics",
+   "institution": "Southern Institute of Management",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Royal Hill University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 120000.0,
+   "type": "currency"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "Fluent"
+  },
+  {
+   "language": "German",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

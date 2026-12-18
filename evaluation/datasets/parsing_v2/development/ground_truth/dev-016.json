@@ -1,0 +1,162 @@
+{
+  "doc_id": "dev-016",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-016.pdf",
+  "sha256": "c0bc0cce4f9fea716504e176c731bc6d3f47609c15edf916994a495d24104785",
+  "format": "pdf",
+  "template": "html_sidebar_right_rows",
+  "split": "development",
+  "producer": "chromium",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "chef02",
+  "domain": "hospitality",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Jonas Abernathy",
+    "Head Chef",
+    "jonas.abernathy@example.net  •  +44 20 7946 0453  •  Edinburgh, UK",
+    "linkedin.com/in/jonas-abernathy-example",
+    "SUMMARY",
+    "Classically trained chef focused on seasonal menus, kitchen efficiency and food safety.",
+    "EXPERIENCE",
+    "Head Chef",
+    "Apr 2022 – Present",
+    "The Copper Kettle Bistro, Edinburgh, UK",
+    "• Ran a 14-cover chef's table and a 120-cover dining room on weekends.",
+    "• Introduced sous-vide and fermentation programmes for the brunch menu.",
+    "• Achieved a 5-star food hygiene rating in two consecutive inspections.",
+    "Chef de Partie",
+    "Oct 2018 – Jul 2022",
+    "Osteria del Ponte, Melbourne, VIC",
+    "• Cut food costs from 34% to 28% through menu engineering and supplier reviews.",
+    "• Trained 8 commis chefs in knife skills, HACCP and allergen control.",
+    "SKILLS",
+    "• Menu costing",
+    "• Butchery",
+    "• HACCP",
+    "• Allergen management",
+    "• Sous-vide",
+    "• Pastry",
+    "• Stock control",
+    "CERTIFICATIONS",
+    "• Level 3 Food Safety",
+    "• Allergen Awareness Certificate",
+    "LANGUAGES",
+    "French (C1), Japanese (N3)",
+    "EDUCATION",
+    "Diplôme de Cuisine",
+    "École Hôtelière de Valcourt, 2014 – 2017"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Jonas Abernathy"
+    },
+    {
+      "type": "email",
+      "value": "jonas.abernathy@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0453"
+    },
+    {
+      "type": "skill",
+      "value": "Menu costing"
+    },
+    {
+      "type": "skill",
+      "value": "Butchery"
+    },
+    {
+      "type": "skill",
+      "value": "HACCP"
+    },
+    {
+      "type": "skill",
+      "value": "Allergen management"
+    },
+    {
+      "type": "skill",
+      "value": "Sous-vide"
+    },
+    {
+      "type": "skill",
+      "value": "Pastry"
+    },
+    {
+      "type": "skill",
+      "value": "Stock control"
+    },
+    {
+      "type": "certification",
+      "value": "Level 3 Food Safety"
+    },
+    {
+      "type": "certification",
+      "value": "Allergen Awareness Certificate"
+    },
+    {
+      "type": "job_title",
+      "value": "Head Chef"
+    },
+    {
+      "type": "organisation",
+      "value": "The Copper Kettle Bistro"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Chef de Partie"
+    },
+    {
+      "type": "organisation",
+      "value": "Osteria del Ponte"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2018 – Jul 2022"
+    },
+    {
+      "type": "degree",
+      "value": "Diplôme de Cuisine"
+    },
+    {
+      "type": "institution",
+      "value": "École Hôtelière de Valcourt"
+    }
+  ],
+  "technical_terms": [
+    "HACCP",
+    "sous-vide"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/jonas-abernathy-example"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

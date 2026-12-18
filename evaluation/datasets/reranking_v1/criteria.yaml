@@ -1,0 +1,29 @@
+# Written before the Cross-Encoder was downloaded or run on anything. Never edit after a run.
+# Baseline: MiniLM ranking of the whole CV. Candidate: MiniLM top k, reordered by the Cross-Encoder.
+decision_sets: [retrieval_v1, stress_100]  # each requirement occurs once; mean of the two sets
+top_k: [5, 10, 20]
+quality_metrics:  # supporting evidence, macro average over eligible requirements
+  - {relevant: supports, metric: mrr}
+  - {relevant: supports, metric: "ndcg@5"}
+  - {relevant: supports, metric: "recall@3"}
+  - {relevant: supports, metric: "recall@5"}
+# A top k is meaningfully better only if all of these hold:
+min_gain: 0.05            # gain needed ...
+min_metrics_with_gain: 2  # ... in at least this many of the four metrics
+max_loss: 0.02            # no metric falls by more than this
+interval_metric: "ndcg@5" # 95% interval of the gain, resampling whole CVs (8 groups), excludes 0
+max_denial_recall_loss: 0.05         # recall@5 of contradictory evidence
+max_extra_hard_negative_failures: 0  # requirements where misleading evidence outranks all support
+# and it is affordable only if:
+max_medium_request_ms: 2000  # warm, 50 passages, 25 requirements, retrieval and reranking (as step 7)
+max_peak_memory_mb: 2000     # MiniLM and Cross-Encoder loaded together
+# Of the top k that pass, take the smallest whose ndcg@5 is within 0.02 of the best one.
+# If none passes: MiniLM without reranking. Provisional until a human-reviewed set exists.
+ndcg_slack: 0.02
+bootstrap: {seed: 7, samples: 10000}
+logit_tie_tolerance: 0.1  # contrast pairs closer than this count as a tie
+# Conditional reranking. Experimental values, not production rules.
+conditional_top_k: 10
+resolved_statuses: [confirmed, contradiction, not_applicable]  # deterministic engine, unchanged
+# "ambiguous": the similarity gap between the first two passages is below the median gap of
+# retrieval_v1. The median uses no labels, and is then applied unchanged to stress_100.

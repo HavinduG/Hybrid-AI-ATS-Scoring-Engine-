@@ -1,0 +1,46 @@
+{
+ "cold_process_import_ms": 1407.68,
+ "taxonomy_load_and_index_ms": 12.85,
+ "taxonomy_index_only_ms": 4.23,
+ "matching_config_load_ms": 20.52,
+ "service_memory_mb": 1.17,
+ "first_request_text_ms": 53.99,
+ "matching_only_ms": {
+  "p50": 1.83,
+  "p95": 2.93,
+  "max": 3.23
+ },
+ "components_ms": {
+  "certification-matcher": {
+   "p50": 0.082,
+   "p95": 0.145,
+   "max": 0.236
+  },
+  "education-matcher": {
+   "p50": 0.153,
+   "p95": 0.254,
+   "max": 0.319
+  },
+  "experience-matcher": {
+   "p50": 0.657,
+   "p95": 1.137,
+   "max": 1.337
+  },
+  "language-matcher": {
+   "p50": 0.051,
+   "p95": 0.083,
+   "max": 0.137
+  },
+  "skill-matcher": {
+   "p50": 0.353,
+   "p95": 0.621,
+   "max": 0.826
+  }
+ },
+ "warm_text_pipeline_ms": {
+  "p50": 8.55,
+  "p95": 11.56,
+  "max": 13.21
+ },
+ "synthetic_scale_index_ms_14k_records": 433.63
+}

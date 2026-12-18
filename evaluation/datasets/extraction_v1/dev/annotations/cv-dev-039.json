@@ -1,0 +1,310 @@
+{
+ "doc_id": "cv-dev-039",
+ "kind": "cv",
+ "split": "dev",
+ "domain": "education",
+ "level": "junior",
+ "difficult_cases": [
+  "career_gap",
+  "internship",
+  "out_of_taxonomy_skill",
+  "overlapping_jobs"
+ ],
+ "layout": "two_line",
+ "date_style": "month_full",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "Work Experience"
+  },
+  {
+   "type": "internships",
+   "heading": "Internships"
+  },
+  {
+   "type": "skills",
+   "heading": "Key Skills"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Licenses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages"
+  }
+ ],
+ "contact": {
+  "name": "Tharushi Bandara",
+  "emails": [
+   "tharushi.bandara39@example.com"
+  ],
+  "phones": [
+   "+94 70 630 5117"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:blackboard",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Blackboard"
+   ]
+  },
+  {
+   "skill_id": "skill:classroom_management",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "classroom management"
+   ]
+  },
+  {
+   "skill_id": "skill:elearning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "e-learning"
+   ]
+  },
+  {
+   "skill_id": "skill:lesson_planning",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "lesson planning"
+   ]
+  },
+  {
+   "skill_id": "skill:moodle",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "Moodle"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MS Office"
+   ]
+  },
+  {
+   "skill_id": "skill:powerpoint",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "MS PowerPoint",
+    "PowerPoint"
+   ]
+  },
+  {
+   "skill_id": "skill:special_education",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "special education"
+   ]
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "student assessment"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:special_education",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:elearning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:elearning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:special_education",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:classroom_management",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:powerpoint",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:powerpoint",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:classroom_management",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:moodle",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:student_assessment",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:moodle",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior English Teacher",
+   "employer": "Hillcrest International School",
+   "start": {
+    "year": 2024,
+    "month": 5
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "English Teacher",
+   "employer": "Maple Grove Academy",
+   "start": {
+    "year": 2021,
+    "month": 7
+   },
+   "end": {
+    "year": 2024,
+    "month": 3
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Part-time English Teacher",
+   "employer": "Sunrise College",
+   "start": {
+    "year": 2021,
+    "month": 7
+   },
+   "end": {
+    "year": 2022,
+    "month": 7
+   },
+   "is_current": false,
+   "employment_type": "part_time"
+  },
+  {
+   "title": "English Teacher Intern",
+   "employer": "Maple Grove Academy",
+   "start": {
+    "year": 2020,
+    "month": 1
+   },
+   "end": {
+    "year": 2020,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 65,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "English Language",
+   "institution": "Lakeside University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Teaching Knowledge Test (TKT)",
+   "issuer": "Cambridge English",
+   "status": "completed"
+  },
+  {
+   "name": "Postgraduate Certificate in Education",
+   "issuer": "Open Learning Institute",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 25.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Hindi",
+   "level_text": "Professional working proficiency"
+  },
+  {
+   "language": "German",
+   "level_text": "Basic"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

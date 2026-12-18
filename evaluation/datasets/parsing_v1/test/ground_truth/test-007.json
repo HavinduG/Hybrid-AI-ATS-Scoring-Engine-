@@ -1,0 +1,176 @@
+{
+  "doc_id": "test-007",
+  "file": "docs/test-007.pdf",
+  "sha256": "634ed3c4e46172c503d932af74e86a69a32e41173183dcf3cd78b78c63dc6118",
+  "format": "pdf",
+  "template": "pdf_multipage_numbers",
+  "split": "test",
+  "domain": "software_engineering",
+  "categories": [
+    "clean",
+    "header_footer",
+    "multi_page",
+    "pdf",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Jordan Ellison",
+    "Senior Software Engineer",
+    "jordan.ellison@example.com / +1 555-0142",
+    "About me",
+    "Backend engineer with 8 years of experience building distributed services in C#, .NET and Node.js, with a focus on reliability and CI/CD automation.",
+    "Career history",
+    "Senior Software Engineer",
+    "Northwind Cloud Systems (Mar 2020 – Present)",
+    "• Led migration of 14 ASP.NET services to .NET 8 and Kubernetes, cutting deployment time by 60%.",
+    "• Designed a REST API gateway handling 4,000 requests per second with PostgreSQL and Redis.",
+    "• Introduced CI/CD pipelines with GitHub Actions and automated contract tests.",
+    "Software Engineer",
+    "Brightline Logistics (Jun 2016 – Feb 2020)",
+    "• Built Node.js and React.js tooling for warehouse routing.",
+    "• Maintained C++ telemetry agents communicating over TCP/IP.",
+    "1",
+    "Education",
+    "BSc Computer Science, University of Westbrook, 2012–2016",
+    "2",
+    "Skills",
+    "• C#",
+    "• .NET",
+    "• ASP.NET",
+    "• C++",
+    "• Node.js",
+    "• React.js",
+    "• Next.js",
+    "• PostgreSQL",
+    "• AWS",
+    "• Kubernetes",
+    "• CI/CD",
+    "• TCP/IP",
+    "Certifications and languages",
+    "AWS Certified Solutions Architect - Associate",
+    "English (native)",
+    "Spanish (B2)",
+    "3"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Jordan Ellison"
+    },
+    {
+      "type": "email",
+      "value": "jordan.ellison@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0142"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Software Engineer"
+    },
+    {
+      "type": "organisation",
+      "value": "Northwind Cloud Systems"
+    },
+    {
+      "type": "date_range",
+      "value": "Mar 2020 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Software Engineer"
+    },
+    {
+      "type": "organisation",
+      "value": "Brightline Logistics"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2016 – Feb 2020"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Computer Science"
+    },
+    {
+      "type": "institution",
+      "value": "University of Westbrook"
+    },
+    {
+      "type": "skill",
+      "value": "C#"
+    },
+    {
+      "type": "skill",
+      "value": ".NET"
+    },
+    {
+      "type": "skill",
+      "value": "ASP.NET"
+    },
+    {
+      "type": "skill",
+      "value": "C++"
+    },
+    {
+      "type": "skill",
+      "value": "Node.js"
+    },
+    {
+      "type": "skill",
+      "value": "React.js"
+    },
+    {
+      "type": "skill",
+      "value": "Next.js"
+    },
+    {
+      "type": "skill",
+      "value": "PostgreSQL"
+    },
+    {
+      "type": "skill",
+      "value": "AWS"
+    },
+    {
+      "type": "skill",
+      "value": "Kubernetes"
+    },
+    {
+      "type": "skill",
+      "value": "CI/CD"
+    },
+    {
+      "type": "skill",
+      "value": "TCP/IP"
+    },
+    {
+      "type": "certification",
+      "value": "AWS Certified Solutions Architect - Associate"
+    }
+  ],
+  "technical_terms": [
+    "C#",
+    ".NET",
+    "ASP.NET",
+    "C++",
+    "Node.js",
+    "React.js",
+    "Next.js",
+    "CI/CD",
+    "TCP/IP",
+    "REST API",
+    "PostgreSQL",
+    "AWS"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "header_footer_text"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

@@ -1,0 +1,172 @@
+{
+  "doc_id": "val2-003",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-003.pdf",
+  "sha256": "39b340e2f28cbf81f511b1c930d0f4b3c8bd610b5d69fae64488e64676450b14",
+  "format": "pdf",
+  "template": "rl_centered_three_band",
+  "split": "validation",
+  "producer": "reportlab",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "sales03",
+  "domain": "sales",
+  "categories": [
+    "clean",
+    "mixed_row_column",
+    "multi_column",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Priya Pemberton",
+    "Business Development Representative",
+    "priya.pemberton@example.com  •  +1 555-0199  •  Phoenix, AZ",
+    "linkedin.com/in/priya-pemberton-example",
+    "priya-pemberton.example.com",
+    "Profile",
+    "Quota-carrying sales professional with a record of building enterprise pipelines and closing multi-year deals.",
+    "Skills",
+    "Salesforce, Pipeline forecasting, Cold outreach, MEDDIC, Negotiation, Account planning, Contract management",
+    "Certifications",
+    "• Certified Inside Sales Professional",
+    "• Salesforce Administrator",
+    "• Sandler Foundations",
+    "Languages",
+    "Swedish (native), Spanish (B2)",
+    "Experience",
+    "Business Development Representative, Pellucid Packaging Group",
+    "Phoenix, AZ | Jan 2023 – Present",
+    "• Ran quarterly business reviews with C-level stakeholders.",
+    "• Closed $2.4M in new annual recurring revenue, 128% of quota.",
+    "• Mentored 4 junior representatives on discovery and objection handling.",
+    "Account Executive, Brightway Logistics",
+    "Birmingham, UK | Jul 2019 – Nov 2023",
+    "• Grew regional revenue 35% year over year across 3 territories.",
+    "• Built a pipeline of 60 enterprise accounts using Salesforce and LinkedIn Sales Navigator.",
+    "Education",
+    "BA Business Studies",
+    "2015 – 2018",
+    "University of Harrowgate",
+    "BSc Marketing",
+    "2012 – 2015",
+    "Lakeshore State University"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Priya Pemberton"
+    },
+    {
+      "type": "email",
+      "value": "priya.pemberton@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0199"
+    },
+    {
+      "type": "skill",
+      "value": "Salesforce"
+    },
+    {
+      "type": "skill",
+      "value": "Pipeline forecasting"
+    },
+    {
+      "type": "skill",
+      "value": "Cold outreach"
+    },
+    {
+      "type": "skill",
+      "value": "MEDDIC"
+    },
+    {
+      "type": "skill",
+      "value": "Negotiation"
+    },
+    {
+      "type": "skill",
+      "value": "Account planning"
+    },
+    {
+      "type": "skill",
+      "value": "Contract management"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Inside Sales Professional"
+    },
+    {
+      "type": "certification",
+      "value": "Salesforce Administrator"
+    },
+    {
+      "type": "certification",
+      "value": "Sandler Foundations"
+    },
+    {
+      "type": "job_title",
+      "value": "Business Development Representative"
+    },
+    {
+      "type": "organisation",
+      "value": "Pellucid Packaging Group"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Account Executive"
+    },
+    {
+      "type": "organisation",
+      "value": "Brightway Logistics"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2019 – Nov 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA Business Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Harrowgate"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Marketing"
+    },
+    {
+      "type": "institution",
+      "value": "Lakeshore State University"
+    }
+  ],
+  "technical_terms": [
+    "MEDDIC",
+    "Salesforce"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/priya-pemberton-example",
+    "https://priya-pemberton.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

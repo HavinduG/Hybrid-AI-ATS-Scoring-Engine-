@@ -1,0 +1,180 @@
+{
+  "doc_id": "val2-009-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-009-v1.pdf",
+  "sha256": "5bd03e80f3cce637f3b7decf24086134fabdf1e54176c86d8155a445c84ed1ea",
+  "format": "pdf",
+  "template": "html_two_equal_datecol",
+  "split": "validation",
+  "producer": "chromium",
+  "drawing_order": "dom_shuffled",
+  "variant_of": "val2-009",
+  "candidate_id": "design03",
+  "domain": "graphic_design",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 0.9753,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Ana O'Rourke",
+    "Senior Brand Designer",
+    "ana.orourke@example.com  •  +44 20 7946 0635  •  Brooklyn, NY",
+    "linkedin.com/in/ana-orourke-example",
+    "ana-orourke.example.com",
+    "SUMMARY",
+    "Brand designer creating identities, packaging and campaigns across print and digital.",
+    "EXPERIENCE",
+    "Dec 2021 – Present",
+    "Senior Brand Designer",
+    "Pinecrest Agency, Brooklyn, NY",
+    "• Created brand identities for 30+ clients, from logo to guidelines.",
+    "• Animated motion graphics in After Effects for product launches.",
+    "• Built a Figma design system with 120 components.",
+    "May 2018 – Aug 2021",
+    "Art Director",
+    "Moniker Creative, Berlin, DE",
+    "• Art-directed photo shoots and campaign layouts for print and social.",
+    "• Designed packaging that lifted shelf sales by 22%.",
+    "SKILLS",
+    "• Typography",
+    "• Figma",
+    "• Photoshop",
+    "• Adobe Illustrator",
+    "• InDesign",
+    "• Print production",
+    "• After Effects",
+    "CERTIFICATIONS",
+    "• Adobe Certified Professional",
+    "• D&AD New Blood Pencil",
+    "• Google UX Design Certificate",
+    "LANGUAGES",
+    "Turkish (native), Italian (B2)",
+    "EDUCATION",
+    "BA (Hons) Graphic Communication",
+    "Northvale School of Art, 2015 – 2018",
+    "Foundation Diploma in Art & Design",
+    "Easterly College, 2012 – 2015"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Ana O'Rourke"
+    },
+    {
+      "type": "email",
+      "value": "ana.orourke@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0635"
+    },
+    {
+      "type": "skill",
+      "value": "Typography"
+    },
+    {
+      "type": "skill",
+      "value": "Figma"
+    },
+    {
+      "type": "skill",
+      "value": "Photoshop"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe Illustrator"
+    },
+    {
+      "type": "skill",
+      "value": "InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "Print production"
+    },
+    {
+      "type": "skill",
+      "value": "After Effects"
+    },
+    {
+      "type": "certification",
+      "value": "Adobe Certified Professional"
+    },
+    {
+      "type": "certification",
+      "value": "D&AD New Blood Pencil"
+    },
+    {
+      "type": "certification",
+      "value": "Google UX Design Certificate"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Brand Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Pinecrest Agency"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Art Director"
+    },
+    {
+      "type": "organisation",
+      "value": "Moniker Creative"
+    },
+    {
+      "type": "date_range",
+      "value": "May 2018 – Aug 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Graphic Communication"
+    },
+    {
+      "type": "institution",
+      "value": "Northvale School of Art"
+    },
+    {
+      "type": "degree",
+      "value": "Foundation Diploma in Art & Design"
+    },
+    {
+      "type": "institution",
+      "value": "Easterly College"
+    }
+  ],
+  "technical_terms": [
+    "Figma",
+    "After Effects"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/ana-orourke-example",
+    "https://ana-orourke.example.com"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

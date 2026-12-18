@@ -1,0 +1,169 @@
+{
+  "doc_id": "ocr-007",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/ocr-007.pdf",
+  "sha256": "80f1add27db2cd117dbbafe1822b4f6fa0a3896d0fcd14c155ca9c070bed7625",
+  "format": "pdf",
+  "template": "ocr_mixed",
+  "split": "ocr",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "elec06",
+  "domain": "skilled_trades",
+  "categories": [
+    "mixed_scanned",
+    "multi_page",
+    "ocr_mixed",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Søren Nakamura – Curriculum Vitae",
+    "Søren Nakamura",
+    "Electrical Site Supervisor",
+    "sren.nakamura@example.com  •  +1 555-0116  •  Denver, CO",
+    "linkedin.com/in/sren-nakamura-example",
+    "SUMMARY",
+    "Qualified electrician with 9 years in commercial and residential installation, testing and maintenance.",
+    "EXPERIENCE",
+    "Electrical Site Supervisor",
+    "Feb 2021 – Present",
+    "Corran & Webb Contractors",
+    "Denver, CO",
+    "• Cut call-out response time by 30% with a planned-maintenance schedule.",
+    "• Supervised a crew of 5 on a 12-storey residential fit-out.",
+    "• Completed EICR inspections on 250+ domestic properties.",
+    "Senior Electrical Technician",
+    "Oct 2017 – Oct 2021",
+    "Northgate Facilities",
+    "Calgary, AB",
+    "• Installed and tested 400 A three-phase distribution boards for commercial sites.",
+    "• Commissioned EV charging points (7 kW and 22 kW) to IET Wiring Regulations.",
+    "Page 1 of 2",
+    "Søren Nakamura – Curriculum Vitae",
+    "EDUCATION",
+    "Level 3 Diploma in Electrical Installation",
+    "2013 – 2016",
+    "Kingsmere Technical College",
+    "SKILLS",
+    "Three-phase systems, PLC basics, Fire alarm systems, Risk assessment, AutoCAD Electrical, EICR testing, EV charging",
+    "CERTIFICATIONS",
+    "• 18th Edition BS 7671",
+    "• ECS Gold Card",
+    "LANGUAGES",
+    "Arabic (conversational), Turkish (native)",
+    "Page 2 of 2"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Søren Nakamura"
+    },
+    {
+      "type": "email",
+      "value": "sren.nakamura@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0116"
+    },
+    {
+      "type": "job_title",
+      "value": "Electrical Site Supervisor"
+    },
+    {
+      "type": "organisation",
+      "value": "Corran & Webb Contractors"
+    },
+    {
+      "type": "date_range",
+      "value": "Feb 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Electrical Technician"
+    },
+    {
+      "type": "organisation",
+      "value": "Northgate Facilities"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2017 – Oct 2021"
+    },
+    {
+      "type": "degree",
+      "value": "Level 3 Diploma in Electrical Installation"
+    },
+    {
+      "type": "institution",
+      "value": "Kingsmere Technical College"
+    },
+    {
+      "type": "skill",
+      "value": "Three-phase systems"
+    },
+    {
+      "type": "skill",
+      "value": "PLC basics"
+    },
+    {
+      "type": "skill",
+      "value": "Fire alarm systems"
+    },
+    {
+      "type": "skill",
+      "value": "Risk assessment"
+    },
+    {
+      "type": "skill",
+      "value": "AutoCAD Electrical"
+    },
+    {
+      "type": "skill",
+      "value": "EICR testing"
+    },
+    {
+      "type": "skill",
+      "value": "EV charging"
+    },
+    {
+      "type": "certification",
+      "value": "18th Edition BS 7671"
+    },
+    {
+      "type": "certification",
+      "value": "ECS Gold Card"
+    }
+  ],
+  "technical_terms": [
+    "BS 7671",
+    "EICR",
+    "PLC",
+    "IET"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/sren-nakamura-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "images",
+    "mixed_content",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "text",
+    "2": "scanned"
+  },
+  "ocr_required_pages": [
+    2
+  ],
+  "expected_status_without_ocr": "partial"
+}

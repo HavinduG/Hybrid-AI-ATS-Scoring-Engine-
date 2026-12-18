@@ -1,0 +1,125 @@
+{
+  "doc_id": "test-016",
+  "file": "docs/test-016.docx",
+  "sha256": "cbb68ab65e43027050583e513c8ec1bb88adf44704b41eef1f9c824735a99034",
+  "format": "docx",
+  "template": "docx_two_column_section",
+  "split": "test",
+  "domain": "legal",
+  "categories": [
+    "clean",
+    "docx",
+    "hyperlinks",
+    "multi_column",
+    "unicode"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Grace Adeyemi-Hart",
+    "Senior Paralegal · London, UK · grace.adeyemi@example.com · +44 20 7946 0952",
+    "Senior paralegal in commercial litigation with e-disclosure expertise (Relativity) and experience supporting High Court proceedings.",
+    "Summary",
+    "Senior paralegal in commercial litigation with e-disclosure expertise (Relativity) and experience supporting High Court proceedings.",
+    "Experience",
+    "Senior Paralegal – Ashby Rowe LLP",
+    "London | Mar 2020 – Present",
+    "• Manage e-disclosure for cases with up to 1.4 million documents in Relativity.",
+    "• Prepare trial bundles and witness statements for High Court hearings.",
+    "• Supervise 3 junior paralegals and a document-review team.",
+    "Paralegal – Fenwick Lane Solicitors",
+    "Reading | Oct 2017 – Feb 2020",
+    "• Supported property litigation and lease renewals under the Landlord and Tenant Act 1954.",
+    "Education",
+    "LLB Law, University of Kingsmere (2014–2017)",
+    "Skills",
+    "Commercial litigation, E-disclosure, Relativity, Trial bundles, Legal research (Westlaw)",
+    "Certifications",
+    "1. CILEx Level 3 Diploma",
+    "Languages",
+    "English (native), Yoruba (conversational)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Grace Adeyemi-Hart"
+    },
+    {
+      "type": "email",
+      "value": "grace.adeyemi@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0952"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Paralegal"
+    },
+    {
+      "type": "organisation",
+      "value": "Ashby Rowe LLP"
+    },
+    {
+      "type": "date_range",
+      "value": "Mar 2020 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Paralegal"
+    },
+    {
+      "type": "organisation",
+      "value": "Fenwick Lane Solicitors"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2017 – Feb 2020"
+    },
+    {
+      "type": "degree",
+      "value": "LLB Law"
+    },
+    {
+      "type": "institution",
+      "value": "University of Kingsmere"
+    },
+    {
+      "type": "skill",
+      "value": "Commercial litigation"
+    },
+    {
+      "type": "skill",
+      "value": "E-disclosure"
+    },
+    {
+      "type": "skill",
+      "value": "Relativity"
+    },
+    {
+      "type": "skill",
+      "value": "Trial bundles"
+    },
+    {
+      "type": "skill",
+      "value": "Legal research (Westlaw)"
+    },
+    {
+      "type": "certification",
+      "value": "CILEx Level 3 Diploma"
+    }
+  ],
+  "technical_terms": [
+    "Relativity",
+    "Westlaw",
+    "CILEx",
+    "LLB"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "multi_column"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

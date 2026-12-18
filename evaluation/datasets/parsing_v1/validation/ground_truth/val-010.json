@@ -1,0 +1,111 @@
+{
+  "doc_id": "val-010",
+  "file": "docs/val-010.pdf",
+  "sha256": "e076e941d2838da80b6d81877dc87e76ac4edc8286befcd3b7e1291f6076df49",
+  "format": "pdf",
+  "template": "pdf_scanned",
+  "split": "validation",
+  "domain": "legal",
+  "categories": [
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Grace Adeyemi-Hart",
+    "Senior Paralegal",
+    "grace.adeyemi@example.com | +44 20 7946 0952",
+    "SUMMARY",
+    "Senior paralegal in commercial litigation with e-disclosure expertise (Relativity) and experience supporting High Court proceedings.",
+    "EXPERIENCE",
+    "Senior Paralegal, Ashby Rowe LLP",
+    "Mar 2020 – Present",
+    "- Manage e-disclosure for cases with up to 1.4 million documents in Relativity.",
+    "- Prepare trial bundles and witness statements for High Court hearings.",
+    "Paralegal, Fenwick Lane Solicitors",
+    "Oct 2017 – Feb 2020",
+    "- Supported property litigation and lease renewals under the Landlord and Tenant Act 1954.",
+    "EDUCATION",
+    "LLB Law, University of Kingsmere",
+    "SKILLS",
+    "Commercial litigation, E-disclosure, Relativity, Trial bundles, Legal research (Westlaw)",
+    "LANGUAGES",
+    "English (native), Yoruba (conversational)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Grace Adeyemi-Hart"
+    },
+    {
+      "type": "email",
+      "value": "grace.adeyemi@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0952"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Paralegal"
+    },
+    {
+      "type": "organisation",
+      "value": "Ashby Rowe LLP"
+    },
+    {
+      "type": "job_title",
+      "value": "Paralegal"
+    },
+    {
+      "type": "organisation",
+      "value": "Fenwick Lane Solicitors"
+    },
+    {
+      "type": "degree",
+      "value": "LLB Law"
+    },
+    {
+      "type": "institution",
+      "value": "University of Kingsmere"
+    },
+    {
+      "type": "skill",
+      "value": "Commercial litigation"
+    },
+    {
+      "type": "skill",
+      "value": "E-disclosure"
+    },
+    {
+      "type": "skill",
+      "value": "Relativity"
+    },
+    {
+      "type": "skill",
+      "value": "Trial bundles"
+    },
+    {
+      "type": "skill",
+      "value": "Legal research (Westlaw)"
+    }
+  ],
+  "technical_terms": [
+    "Relativity",
+    "Westlaw",
+    "LLB"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

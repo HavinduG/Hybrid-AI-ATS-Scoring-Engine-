@@ -1,0 +1,152 @@
+{
+  "doc_id": "val2-013",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/val2-013.docx",
+  "sha256": "ef464774a1ffda51d0e96edba706660a4aa99ea53230e134b1a7f02784a488c7",
+  "format": "docx",
+  "template": "docx_table_rows",
+  "split": "validation",
+  "producer": "python-docx",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "pharm04",
+  "domain": "pharmacy",
+  "categories": [
+    "clean",
+    "docx",
+    "header_footer",
+    "table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {},
+  "expected_segments": [
+    "Jonas Jaramillo – Curriculum Vitae",
+    "Jonas Jaramillo",
+    "Pharmacy Technician Lead",
+    "jonas.jaramillo@example.org | +1 555-0194 | Cork, IE | linkedin.com/in/jonas-jaramillo-example",
+    "Profile",
+    "Registered pharmacist with a focus on safe prescribing, anticoagulation and medicines optimisation in hospital and community settings.",
+    "Experience",
+    "Jun 2024 – Present",
+    "Pharmacy Technician Lead",
+    "St. Aldric Hospital Trust, Cork, IE",
+    "• Managed controlled-drug audits in line with CQC requirements.",
+    "• Reduced stock wastage by 18% through expiry-date tracking.",
+    "• Verified 300+ prescriptions per day with a dispensing error rate below 0.05%.",
+    "Jan 2021 – Jul 2024",
+    "Clinical Pharmacist",
+    "Larkspur Community Pharmacy, Bristol, UK",
+    "• Led anticoagulation clinics for 120 patients on warfarin and DOACs.",
+    "• Introduced a medicines-reconciliation checklist adopted across 4 wards.",
+    "Education",
+    "MPharm Pharmacy, University of Westmoor (2017–2020)",
+    "Skills",
+    "Pharmacovigilance, CQC compliance, Aseptic technique, Anticoagulation, Patient counselling, Antimicrobial stewardship, Medicines reconciliation",
+    "Certifications",
+    "• GPhC Registered Pharmacist",
+    "• Independent Prescriber (IP)",
+    "Languages",
+    "Arabic (conversational), German (B1)",
+    "References available on request"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Jonas Jaramillo"
+    },
+    {
+      "type": "email",
+      "value": "jonas.jaramillo@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0194"
+    },
+    {
+      "type": "job_title",
+      "value": "Pharmacy Technician Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "St. Aldric Hospital Trust"
+    },
+    {
+      "type": "date_range",
+      "value": "Jun 2024 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Clinical Pharmacist"
+    },
+    {
+      "type": "organisation",
+      "value": "Larkspur Community Pharmacy"
+    },
+    {
+      "type": "date_range",
+      "value": "Jan 2021 – Jul 2024"
+    },
+    {
+      "type": "degree",
+      "value": "MPharm Pharmacy"
+    },
+    {
+      "type": "institution",
+      "value": "University of Westmoor"
+    },
+    {
+      "type": "skill",
+      "value": "Pharmacovigilance"
+    },
+    {
+      "type": "skill",
+      "value": "CQC compliance"
+    },
+    {
+      "type": "skill",
+      "value": "Aseptic technique"
+    },
+    {
+      "type": "skill",
+      "value": "Anticoagulation"
+    },
+    {
+      "type": "skill",
+      "value": "Patient counselling"
+    },
+    {
+      "type": "skill",
+      "value": "Antimicrobial stewardship"
+    },
+    {
+      "type": "skill",
+      "value": "Medicines reconciliation"
+    },
+    {
+      "type": "certification",
+      "value": "GPhC Registered Pharmacist"
+    },
+    {
+      "type": "certification",
+      "value": "Independent Prescriber (IP)"
+    }
+  ],
+  "technical_terms": [
+    "DOACs",
+    "CQC",
+    "GPhC"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/jonas-jaramillo-example"
+  ],
+  "expected_layout_labels": [
+    "header_footer_text",
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

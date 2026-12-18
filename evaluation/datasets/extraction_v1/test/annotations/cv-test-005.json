@@ -1,0 +1,266 @@
+{
+ "doc_id": "cv-test-005",
+ "kind": "cv",
+ "split": "test",
+ "domain": "banking",
+ "level": "entry",
+ "difficult_cases": [
+  "career_gap",
+  "date_first_layout",
+  "internship",
+  "keyword_stuffing"
+ ],
+ "layout": "date_first",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "OBJECTIVE"
+  },
+  {
+   "type": "experience",
+   "heading": "WORK EXPERIENCE"
+  },
+  {
+   "type": "internships",
+   "heading": "Industrial Training"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Background"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages Spoken"
+  }
+ ],
+ "contact": {
+  "name": "Jonah Okafor",
+  "emails": [
+   "jonah.okafor5@example.com"
+  ],
+  "phones": [
+   "+94 70 703 9406"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:aml",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "AML"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:communication",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "communication"
+   ]
+  },
+  {
+   "skill_id": "skill:credit_analysis",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "credit analysis"
+   ]
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "customer service"
+   ]
+  },
+  {
+   "skill_id": "skill:excel",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "MS Excel"
+   ]
+  },
+  {
+   "skill_id": "skill:financial_analysis",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "financial analysis"
+   ]
+  },
+  {
+   "skill_id": "skill:kyc",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "KYC"
+   ]
+  },
+  {
+   "skill_id": "skill:loan_processing",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "loan processing"
+   ]
+  },
+  {
+   "skill_id": "skill:retail_banking",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "retail banking"
+   ]
+  },
+  {
+   "skill_id": "skill:risk_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "risk management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:loan_processing",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 0
+  }
+ ],
+ "employment": [
+  {
+   "title": "Trainee Relationship Officer",
+   "employer": "Lotus Finance PLC",
+   "start": {
+    "year": 2024,
+    "month": 12
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Relationship Officer Intern",
+   "employer": "Seaview Savings Bank",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2023,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 25,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Finance",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Westbrook University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 40.0,
+   "type": "count"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "Fluent"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "Native"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

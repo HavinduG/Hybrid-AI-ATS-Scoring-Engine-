@@ -1,0 +1,182 @@
+{
+  "doc_id": "dev-010-v2",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-010-v2.pdf",
+  "sha256": "b05dbbeccb820ab2500ae06f27379e00cc1917767b94df8043f850750819187b",
+  "format": "pdf",
+  "template": "rl_grid_and_ruled",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "rows_across",
+  "variant_of": "dev-010",
+  "candidate_id": "design01",
+  "domain": "graphic_design",
+  "categories": [
+    "clean",
+    "out_of_order",
+    "pdf",
+    "single_column",
+    "table",
+    "unruled_table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Farid Yilmaz",
+    "Senior Brand Designer",
+    "farid.yilmaz@example.org  •  +44 20 7946 0085  •  Barcelona, ES",
+    "linkedin.com/in/farid-yilmaz-example",
+    "farid-yilmaz.example.org",
+    "SUMMARY",
+    "Brand designer creating identities, packaging and campaigns across print and digital.",
+    "EXPERIENCE",
+    "Senior Brand Designer, Pinecrest Agency",
+    "Barcelona, ES | Aug 2023 – Present",
+    "• Prepared print-ready files in CMYK with bleed and Pantone spot colours.",
+    "• Art-directed photo shoots and campaign layouts for print and social.",
+    "• Created brand identities for 30+ clients, from logo to guidelines.",
+    "Graphic Designer, Lantern Publishing",
+    "Bristol, UK | Dec 2019 – Jan 2023",
+    "• Designed packaging that lifted shelf sales by 22%.",
+    "• Built a Figma design system with 120 components.",
+    "EDUCATION",
+    "BA (Hons) Graphic Communication",
+    "2014 – 2017",
+    "Northvale School of Art",
+    "Foundation Diploma in Art & Design",
+    "2011 – 2014",
+    "Easterly College",
+    "SKILLS",
+    "Typography",
+    "InDesign",
+    "Adobe Illustrator",
+    "Print production",
+    "Figma",
+    "After Effects",
+    "Photoshop",
+    "CERTIFICATIONS",
+    "• Adobe Certified Professional",
+    "• D&AD New Blood Pencil",
+    "• Google UX Design Certificate",
+    "LANGUAGES",
+    "German (B1), Polish (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Farid Yilmaz"
+    },
+    {
+      "type": "email",
+      "value": "farid.yilmaz@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0085"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Brand Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Pinecrest Agency"
+    },
+    {
+      "type": "date_range",
+      "value": "Aug 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Graphic Designer"
+    },
+    {
+      "type": "organisation",
+      "value": "Lantern Publishing"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2019 – Jan 2023"
+    },
+    {
+      "type": "degree",
+      "value": "BA (Hons) Graphic Communication"
+    },
+    {
+      "type": "institution",
+      "value": "Northvale School of Art"
+    },
+    {
+      "type": "degree",
+      "value": "Foundation Diploma in Art & Design"
+    },
+    {
+      "type": "institution",
+      "value": "Easterly College"
+    },
+    {
+      "type": "skill",
+      "value": "Typography"
+    },
+    {
+      "type": "skill",
+      "value": "InDesign"
+    },
+    {
+      "type": "skill",
+      "value": "Adobe Illustrator"
+    },
+    {
+      "type": "skill",
+      "value": "Print production"
+    },
+    {
+      "type": "skill",
+      "value": "Figma"
+    },
+    {
+      "type": "skill",
+      "value": "After Effects"
+    },
+    {
+      "type": "skill",
+      "value": "Photoshop"
+    },
+    {
+      "type": "certification",
+      "value": "Adobe Certified Professional"
+    },
+    {
+      "type": "certification",
+      "value": "D&AD New Blood Pencil"
+    },
+    {
+      "type": "certification",
+      "value": "Google UX Design Certificate"
+    }
+  ],
+  "technical_terms": [
+    "Figma",
+    "CMYK",
+    "Pantone",
+    "After Effects"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/farid-yilmaz-example",
+    "https://farid-yilmaz.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

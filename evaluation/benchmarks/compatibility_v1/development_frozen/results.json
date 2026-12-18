@@ -1,0 +1,1005 @@
+{
+ "split": "development",
+ "summary": {
+  "documents": 23,
+  "documents_without_a_problem": 8,
+  "clean_documents_with_a_finding": [],
+  "all": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 15,
+   "fp": 0,
+   "fn": 0
+  },
+  "concrete": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 8,
+   "fp": 0,
+   "fn": 0
+  },
+  "critical": {
+   "labelled": 2,
+   "found": 2,
+   "missed": []
+  },
+  "per_problem": {
+   "columns_mixed": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "contact_unreadable": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "content_in_header": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "date_format": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "detached_dates": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "duplicate_text": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "hidden_text": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "nested_tables": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "no_readable_text": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "scanned_page": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "stored_order": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "text_in_graphics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "wrong_encoding": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "side_effects": 0,
+  "evidence": {
+   "pieces": 28,
+   "errors": 0
+  },
+  "repeatable": "23/23",
+  "equivalent_pairs": "0/0",
+  "features_correct": {
+   "pages": "23/23",
+   "columns": "23/23",
+   "tables": "23/23",
+   "nested": "23/23",
+   "header": "23/23",
+   "footer": "23/23",
+   "text_boxes": "23/23",
+   "images": "23/23"
+  },
+  "sections_recognised": "118/118",
+  "reading_order": {
+   "documents": 21,
+   "mean_pair_accuracy": 0.9921,
+   "below_95_percent": [
+    "sales-date-block"
+   ]
+  },
+  "applicability_errors": [],
+  "outcomes_unknown": 63,
+  "outcomes_not_evaluated": 24,
+  "rules_performed": "770/1104"
+ },
+ "documents": [
+  {
+   "doc_id": "pharm-plain",
+   "format": "pdf",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-scan-all",
+   "format": "pdf",
+   "status": "incomplete",
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "correct": [
+    "no_readable_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [
+    "no_readable_text"
+   ],
+   "severity": {
+    "scanned_pages": "critical"
+   },
+   "order_accuracy": null,
+   "text_recall": 0.0,
+   "sections_missing": [
+    "certifications",
+    "education",
+    "experience",
+    "languages",
+    "skills",
+    "summary"
+   ],
+   "features_wrong": {},
+   "evidence": 2,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [
+    "CON-001",
+    "CON-002",
+    "DAT-001",
+    "DAT-002",
+    "DAT-003",
+    "DAT-004",
+    "GRA-001",
+    "HDR-001",
+    "HID-001",
+    "HID-002",
+    "HID-003",
+    "HID-004",
+    "INT-001",
+    "INT-002",
+    "LYT-001",
+    "LYT-002",
+    "LYT-003",
+    "ORD-001",
+    "ORD-002",
+    "ORD-003",
+    "STR-001",
+    "STR-002",
+    "STR-003",
+    "STR-004",
+    "TAB-001",
+    "TYP-001",
+    "TYP-002",
+    "TYP-003",
+    "TYP-004",
+    "TYP-005",
+    "TYP-006"
+   ],
+   "not_evaluated": 1,
+   "performed": 9,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-scan-second-page",
+   "format": "pdf",
+   "status": "incomplete",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "correct": [
+    "scanned_page"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "scanned_pages": "high"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 0.5385,
+   "sections_missing": [
+    "education",
+    "skills"
+   ],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [
+    "GRA-001"
+   ],
+   "not_evaluated": 1,
+   "performed": 37,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-scan-with-text-layer",
+   "format": "pdf",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 1,
+   "performed": 37,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "pharm-outlines",
+   "format": "pdf",
+   "status": "incomplete",
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "correct": [
+    "no_readable_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [
+    "no_readable_text"
+   ],
+   "severity": {
+    "text_as_outlines": "critical"
+   },
+   "order_accuracy": null,
+   "text_recall": 0.0,
+   "sections_missing": [
+    "certifications",
+    "education",
+    "experience",
+    "languages",
+    "skills",
+    "summary"
+   ],
+   "features_wrong": {},
+   "evidence": 2,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [
+    "CON-001",
+    "CON-002",
+    "DAT-001",
+    "DAT-002",
+    "DAT-003",
+    "DAT-004",
+    "HDR-001",
+    "HID-001",
+    "HID-002",
+    "HID-003",
+    "HID-004",
+    "INT-001",
+    "INT-002",
+    "LYT-001",
+    "LYT-002",
+    "LYT-003",
+    "ORD-001",
+    "ORD-002",
+    "ORD-003",
+    "STR-001",
+    "STR-002",
+    "STR-003",
+    "STR-004",
+    "TAB-001",
+    "TYP-001",
+    "TYP-002",
+    "TYP-003",
+    "TYP-004",
+    "TYP-005",
+    "TYP-006"
+   ],
+   "not_evaluated": 0,
+   "performed": 10,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "elec-sidebar",
+   "format": "pdf",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "elec-narrow-gutter",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "columns_mixed": "fail"
+   },
+   "correct": [
+    "columns_mixed"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "columns_mixed"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "column_order": "high"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 2,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "elec-random-drawing-order",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "stored_order": "warning"
+   },
+   "correct": [
+    "stored_order"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "stored_order": "medium"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 5,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "elec-white-text",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "hidden_text": "warning"
+   },
+   "correct": [
+    "hidden_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "hidden_text": "medium"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "elec-banner-photo",
+   "format": "pdf",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "chef-word-plain",
+   "format": "docx",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 3,
+   "performed": 31,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "chef-contact-in-header",
+   "format": "docx",
+   "status": "complete",
+   "found": {
+    "content_in_header": "warning"
+   },
+   "correct": [
+    "content_in_header"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "content_in_header": "medium"
+   },
+   "order_accuracy": 0.9666666666666667,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 2,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 3,
+   "performed": 32,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "chef-nested-table",
+   "format": "docx",
+   "status": "complete",
+   "found": {
+    "nested_tables": "warning"
+   },
+   "correct": [
+    "nested_tables"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "nested_tables": "low"
+   },
+   "order_accuracy": 0.9666666666666667,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 3,
+   "performed": 33,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "chef-skills-table",
+   "format": "docx",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 0.9666666666666667,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 3,
+   "performed": 33,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "chef-smart-art",
+   "format": "docx",
+   "status": "complete",
+   "found": {
+    "text_in_graphics": "fail"
+   },
+   "correct": [
+    "text_in_graphics"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "text_in_graphics"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "text_in_graphics": "medium"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 3,
+   "performed": 31,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "chef-hidden-runs",
+   "format": "docx",
+   "status": "complete",
+   "found": {
+    "hidden_text": "warning"
+   },
+   "correct": [
+    "hidden_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "hidden_text": "medium"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 3,
+   "performed": 31,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "chef-box-remark",
+   "format": "docx",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 3,
+   "performed": 32,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "sales-dates-right",
+   "format": "pdf",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {},
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "sales-wrong-encoding",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "wrong_encoding": "fail"
+   },
+   "correct": [
+    "wrong_encoding"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "wrong_encoding"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "wrong_encoding": "medium"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 0.9677,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 5,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "sales-short-years",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "date_format": "warning"
+   },
+   "correct": [
+    "date_format"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "date_format": "low"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "sales-e-mail-spelled",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "contact_unreadable": "fail"
+   },
+   "correct": [
+    "contact_unreadable"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "contact_unreadable"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "contact_details": "medium"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 37,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "sales-double-layer",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "duplicate_text": "warning"
+   },
+   "correct": [
+    "duplicate_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "duplicate_text": "medium"
+   },
+   "order_accuracy": 1.0,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [
+    "ORD-002"
+   ],
+   "not_evaluated": 0,
+   "performed": 37,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "sales-date-block",
+   "format": "pdf",
+   "status": "complete",
+   "found": {
+    "detached_dates": "fail"
+   },
+   "correct": [
+    "detached_dates"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "detached_dates"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "severity": {
+    "detached_dates": "medium"
+   },
+   "order_accuracy": 0.9333333333333333,
+   "text_recall": 1.0,
+   "sections_missing": [],
+   "features_wrong": {},
+   "evidence": 2,
+   "evidence_errors": [],
+   "applicability_errors": [],
+   "unknown": [],
+   "not_evaluated": 0,
+   "performed": 38,
+   "rules": 48,
+   "identical_when_repeated": true,
+   "same_as": null
+  }
+ ],
+ "python": "3.13.1"
+}

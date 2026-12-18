@@ -1,0 +1,290 @@
+{
+ "doc_id": "cv-val-015",
+ "kind": "cv",
+ "split": "val",
+ "domain": "software",
+ "level": "junior",
+ "difficult_cases": [
+  "career_gap",
+  "internship",
+  "out_of_taxonomy_skill",
+  "third_party_skill"
+ ],
+ "layout": "pipe",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "Work History"
+  },
+  {
+   "type": "internships",
+   "heading": "Internship Experience"
+  },
+  {
+   "type": "skills",
+   "heading": "SKILLS"
+  },
+  {
+   "type": "education",
+   "heading": "Educational Background"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certificates"
+  },
+  {
+   "type": "languages",
+   "heading": "Language Skills"
+  }
+ ],
+ "contact": {
+  "name": "Mei Moreau",
+  "emails": [
+   "mei.moreau15@example.com"
+  ],
+  "phones": [
+   "+94 73 857 2385"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:quarkus",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Quarkus"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "AWS",
+    "Amazon Web Services",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:django",
+   "in_taxonomy": true,
+   "status": "third_party_only",
+   "asserted": false,
+   "contexts": [
+    "third_party"
+   ],
+   "forms": [
+    "Django"
+   ]
+  },
+  {
+   "skill_id": "skill:docker",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Docker"
+   ]
+  },
+  {
+   "skill_id": "skill:git",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Git"
+   ]
+  },
+  {
+   "skill_id": "skill:graphql",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "GraphQL"
+   ]
+  },
+  {
+   "skill_id": "skill:java",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list"
+   ],
+   "forms": [
+    "Java",
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:javascript",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "JS"
+   ]
+  },
+  {
+   "skill_id": "skill:python",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Python"
+   ]
+  },
+  {
+   "skill_id": "skill:spring_boot",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Spring Boot"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:docker",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:python",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:aws",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:graphql",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Software Engineer",
+   "employer": "Northstar Digital",
+   "start": {
+    "year": 2025,
+    "month": 2
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Software Engineer",
+   "employer": "Brightpath Technologies Ltd",
+   "start": {
+    "year": 2024,
+    "month": 1
+   },
+   "end": {
+    "year": 2024,
+    "month": 12
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Software Engineer Intern",
+   "employer": "Kandy Code Labs",
+   "start": {
+    "year": 2023,
+    "month": 1
+   },
+   "end": {
+    "year": 2023,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 35,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Information Technology",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "AWS Certified Developer – Associate",
+   "issuer": "Amazon Web Services",
+   "status": "completed"
+  },
+  {
+   "name": "Oracle Certified Professional, Java SE 11 Developer",
+   "issuer": "Oracle",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 2500000.0,
+   "type": "currency"
+  }
+ ],
+ "languages": [
+  {
+   "language": "Sinhala",
+   "level_text": "Intermediate"
+  },
+  {
+   "language": "German",
+   "level_text": "C1"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

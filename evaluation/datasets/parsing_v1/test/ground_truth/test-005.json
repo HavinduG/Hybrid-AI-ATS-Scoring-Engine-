@@ -1,0 +1,127 @@
+{
+  "doc_id": "test-005",
+  "file": "docs/test-005.pdf",
+  "sha256": "a27c8516e785a55e8896f6b226b75335db96f1855b7d8d19f4768cc52729da88",
+  "format": "pdf",
+  "template": "pdf_three_column",
+  "split": "test",
+  "domain": "logistics",
+  "categories": [
+    "clean",
+    "complex_order",
+    "multi_column",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Chen Wei-Lin",
+    "Logistics Coordinator | chen.weilin@example.net | +1 555-0131",
+    "Summary",
+    "Logistics coordinator managing ocean and air freight for consumer electronics, skilled in SAP EWM, Incoterms 2020 and customs compliance.",
+    "Core skills",
+    "• SAP EWM",
+    "• Incoterms 2020",
+    "• Customs compliance (ISF)",
+    "• Freight forwarding",
+    "• Lean / 5S",
+    "Certifications",
+    "• APICS CLTD",
+    "Languages",
+    "• English (fluent)",
+    "• Mandarin (native)",
+    "Experience",
+    "Logistics Coordinator | Cascadia Freight Partners | Apr 2021 – Present",
+    "• Coordinate 120 inbound containers per month from Asia under Incoterms 2020.",
+    "• Configured SAP EWM wave picking, improving dock-to-stock time by 22%.",
+    "• Prepared ISF and customs entries with zero penalties in 2023.",
+    "Warehouse Supervisor | Puget Distribution Co. | May 2018 – Mar 2021",
+    "• Led a team of 15 across two shifts with 99.6% inventory accuracy.",
+    "Education",
+    "BA Supply Chain Management – Evergreen Coast University, 2018"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Chen Wei-Lin"
+    },
+    {
+      "type": "email",
+      "value": "chen.weilin@example.net"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0131"
+    },
+    {
+      "type": "skill",
+      "value": "SAP EWM"
+    },
+    {
+      "type": "skill",
+      "value": "Incoterms 2020"
+    },
+    {
+      "type": "skill",
+      "value": "Customs compliance (ISF)"
+    },
+    {
+      "type": "skill",
+      "value": "Freight forwarding"
+    },
+    {
+      "type": "skill",
+      "value": "Lean / 5S"
+    },
+    {
+      "type": "certification",
+      "value": "APICS CLTD"
+    },
+    {
+      "type": "job_title",
+      "value": "Logistics Coordinator"
+    },
+    {
+      "type": "organisation",
+      "value": "Cascadia Freight Partners"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Warehouse Supervisor"
+    },
+    {
+      "type": "organisation",
+      "value": "Puget Distribution Co."
+    },
+    {
+      "type": "date_range",
+      "value": "May 2018 – Mar 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BA Supply Chain Management"
+    },
+    {
+      "type": "institution",
+      "value": "Evergreen Coast University"
+    }
+  ],
+  "technical_terms": [
+    "SAP EWM",
+    "Incoterms 2020",
+    "ISF",
+    "APICS CLTD",
+    "5S"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "multi_column"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

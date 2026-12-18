@@ -1,0 +1,1071 @@
+{
+ "split": "heldout",
+ "summary": {
+  "documents": 29,
+  "all": {
+   "precision": 0.8571,
+   "recall": 0.8571,
+   "f1": 0.8571,
+   "tp": 12,
+   "fp": 2,
+   "fn": 2
+  },
+  "concrete": {
+   "precision": 1.0,
+   "recall": 0.8,
+   "f1": 0.8889,
+   "tp": 8,
+   "fp": 0,
+   "fn": 2
+  },
+  "concrete_supported": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 7,
+   "fp": 0,
+   "fn": 0
+  },
+  "false_failures": [],
+  "false_warnings": [
+   "design-slanted-stamp: columns_mixed",
+   "design-slanted-stamp: low_contrast"
+  ],
+  "missed_supported": [],
+  "missed_unsupported": [
+   "fin-stored-line-by-line: columns_mixed",
+   "fin-lost-letters: lost_characters"
+  ],
+  "side_effects": [
+   "design-two-layers: detached_dates"
+  ],
+  "answers": "60/62",
+  "answers_wrong": [
+   "fin-skills-as-picture: GRA-001 pass",
+   "fin-skills-as-picture: pages ['text']"
+  ],
+  "eligibility": "29/29",
+  "eligible_unjustified": [],
+  "eligible_missing": [
+   "fin-stored-line-by-line: column_order",
+   "fin-lost-letters: unmapped_text"
+  ],
+  "evidence": {
+   "pieces": 30,
+   "errors": 0
+  },
+  "repeatable": "29/29",
+  "equivalent_pairs": "2/2"
+ },
+ "documents": [
+  {
+   "doc_id": "arch-plain",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 5,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "arch-chart-in-text",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 4,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "arch-pie-page",
+   "status": "incomplete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 5,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "picture"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "arch-line-chart-page",
+   "status": "incomplete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 4,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "picture"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "arch-drawing-page",
+   "status": "incomplete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 4,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "drawing"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "arch-landscape-page",
+   "status": "incomplete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 3,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "picture"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "arch-portrait-page",
+   "status": "incomplete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 3,
+   "answers_wrong": [],
+   "page_kinds": [
+    "picture",
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "support-scan-tilted",
+   "status": "incomplete",
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "correct": [
+    "no_readable_text"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 4,
+   "answers_wrong": [],
+   "page_kinds": [
+    "scan",
+    "scan"
+   ],
+   "eligible": [
+    "scanned_pages"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 3,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "support-scan-with-photo",
+   "status": "incomplete",
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "correct": [
+    "no_readable_text"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 2,
+   "answers_wrong": [],
+   "page_kinds": [
+    "scan"
+   ],
+   "eligible": [
+    "scanned_pages"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 2,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "support-scan-text-layer",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 4,
+   "answers_wrong": [],
+   "page_kinds": [
+    "scan_with_text_layer"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "support-text-then-scan",
+   "status": "incomplete",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "correct": [
+    "scanned_page"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "scan"
+   ],
+   "eligible": [
+    "scanned_pages"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "support-text-chart-scan",
+   "status": "incomplete",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "correct": [
+    "scanned_page"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "picture",
+    "scan"
+   ],
+   "eligible": [
+    "scanned_pages"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "support-scan-few-lines",
+   "status": "incomplete",
+   "found": {
+    "scanned_page": "fail"
+   },
+   "correct": [
+    "scanned_page"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [
+    "scanned_page"
+   ],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "scan"
+   ],
+   "eligible": [
+    "scanned_pages"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-plain",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 3,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-paragraph-over-text",
+   "status": "complete",
+   "found": {
+    "overlap": "warning"
+   },
+   "correct": [
+    "overlap"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "overlapping_text"
+   ],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-half-covered-line",
+   "status": "complete",
+   "found": {
+    "overlap": "warning"
+   },
+   "correct": [
+    "overlap"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "overlapping_text"
+   ],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-large-over-small",
+   "status": "complete",
+   "found": {
+    "overlap": "warning"
+   },
+   "correct": [
+    "overlap"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "overlapping_text"
+   ],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 1,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-fine-typography",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-slanted-stamp",
+   "status": "complete",
+   "found": {
+    "columns_mixed": "warning",
+    "low_contrast": "warning"
+   },
+   "correct": [],
+   "false": [
+    "columns_mixed",
+    "low_contrast"
+   ],
+   "false_warnings": [
+    "columns_mixed",
+    "low_contrast"
+   ],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "column_order"
+   ],
+   "excluded": [
+    "low_contrast"
+   ],
+   "consequence_links": {},
+   "evidence": 3,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-two-layers",
+   "status": "complete",
+   "found": {
+    "duplicate_text": "fail",
+    "detached_dates": "fail"
+   },
+   "correct": [
+    "duplicate_text"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [
+    "detached_dates"
+   ],
+   "concrete_correct": [
+    "duplicate_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [
+    "duplicate_text"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "detached_dates"
+   ],
+   "excluded": [],
+   "consequence_links": {
+    "detached_dates": [
+     "duplicate_text"
+    ]
+   },
+   "evidence": 7,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "design-scan-and-mixed-columns",
+   "status": "incomplete",
+   "found": {
+    "scanned_page": "fail",
+    "columns_mixed": "fail"
+   },
+   "correct": [
+    "columns_mixed",
+    "scanned_page"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "columns_mixed",
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text",
+    "scan"
+   ],
+   "eligible": [
+    "column_order",
+    "scanned_pages"
+   ],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 4,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "fin-plain",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 3,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "fin-other-candidate",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": "fin-plain",
+   "differs_from_same_as": false
+  },
+  {
+   "doc_id": "fin-other-employer",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": "fin-plain",
+   "differs_from_same_as": false
+  },
+  {
+   "doc_id": "fin-soft-hyphens",
+   "status": "complete",
+   "found": {
+    "special_characters": "warning"
+   },
+   "correct": [
+    "special_characters"
+   ],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 3,
+   "answers_wrong": [],
+   "page_kinds": [],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [
+    "special_characters"
+   ],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 5,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "fin-stored-line-by-line",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [
+    "columns_mixed"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [
+    "columns_mixed"
+   ],
+   "false_failures": [],
+   "unsupported": [
+    "columns_mixed"
+   ],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [
+    "column_order"
+   ],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "fin-lost-letters",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [
+    "lost_characters"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [
+    "lost_characters"
+   ],
+   "false_failures": [],
+   "unsupported": [
+    "lost_characters"
+   ],
+   "answers": 1,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [
+    "unmapped_text"
+   ],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "fin-text-on-gradient",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 3,
+   "answers_wrong": [],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  },
+  {
+   "doc_id": "fin-skills-as-picture",
+   "status": "complete",
+   "found": {},
+   "correct": [],
+   "false": [],
+   "false_warnings": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "unsupported": [],
+   "answers": 4,
+   "answers_wrong": [
+    "GRA-001 pass",
+    "pages ['text']"
+   ],
+   "page_kinds": [
+    "text"
+   ],
+   "eligible": [],
+   "eligible_unjustified": [],
+   "eligible_missing": [],
+   "eligible_twice": false,
+   "needs_policy": [],
+   "excluded": [],
+   "consequence_links": {},
+   "evidence": 0,
+   "evidence_errors": [],
+   "identical_when_repeated": true,
+   "same_as": null
+  }
+ ],
+ "python": "3.13.1"
+}

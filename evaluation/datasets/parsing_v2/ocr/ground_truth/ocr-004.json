@@ -1,0 +1,158 @@
+{
+  "doc_id": "ocr-004",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/ocr-004.pdf",
+  "sha256": "f96da624f3bd3ca3f72208ce8035af76500b2dd6851f7454fdca1a43660d82f5",
+  "format": "pdf",
+  "template": "ocr_noisy",
+  "split": "ocr",
+  "producer": "raster",
+  "drawing_order": "logical",
+  "variant_of": null,
+  "candidate_id": "research06",
+  "domain": "research_science",
+  "categories": [
+    "ocr_noise",
+    "pdf",
+    "scanned"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "page_count_matches": true
+  },
+  "expected_segments": [
+    "Samir Castellano",
+    "Postdoctoral Researcher",
+    "samir.castellano@example.com  •  +1 555-0192  •  Cambridge, UK",
+    "linkedin.com/in/samir-castellano-example",
+    "SUMMARY",
+    "Molecular biologist combining wet-lab genetics with computational analysis of sequencing data.",
+    "EXPERIENCE",
+    "Postdoctoral Researcher",
+    "Oct 2023 – Present",
+    "Institute for Molecular Ecology",
+    "Cambridge, UK",
+    "• Presented at 5 international conferences.",
+    "• Validated qPCR assays to ISO 15189 standards.",
+    "• Analysed RNA-seq data in R (DESeq2) and Python (scikit-learn).",
+    "Laboratory Manager",
+    "Nov 2020 – Dec 2023",
+    "Vireo Genomics",
+    "Heidelberg, DE",
+    "• Published 7 peer-reviewed papers, including 2 as first author.",
+    "• Managed a £450k grant and a lab of 6 researchers.",
+    "EDUCATION",
+    "PhD Molecular Biology",
+    "2017 – 2020",
+    "University of Fenwick",
+    "SKILLS",
+    "Python, Flow cytometry, Grant writing, Western blotting, CRISPR-Cas9, Cell culture, R",
+    "CERTIFICATIONS",
+    "• Home Office PIL (Category A–D)",
+    "• GCP Certification",
+    "LANGUAGES",
+    "English (native), German (B1)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Samir Castellano"
+    },
+    {
+      "type": "email",
+      "value": "samir.castellano@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+1 555-0192"
+    },
+    {
+      "type": "job_title",
+      "value": "Postdoctoral Researcher"
+    },
+    {
+      "type": "organisation",
+      "value": "Institute for Molecular Ecology"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Laboratory Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Vireo Genomics"
+    },
+    {
+      "type": "date_range",
+      "value": "Nov 2020 – Dec 2023"
+    },
+    {
+      "type": "degree",
+      "value": "PhD Molecular Biology"
+    },
+    {
+      "type": "institution",
+      "value": "University of Fenwick"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "Flow cytometry"
+    },
+    {
+      "type": "skill",
+      "value": "Grant writing"
+    },
+    {
+      "type": "skill",
+      "value": "Western blotting"
+    },
+    {
+      "type": "skill",
+      "value": "CRISPR-Cas9"
+    },
+    {
+      "type": "skill",
+      "value": "Cell culture"
+    },
+    {
+      "type": "skill",
+      "value": "R"
+    },
+    {
+      "type": "certification",
+      "value": "Home Office PIL (Category A–D)"
+    },
+    {
+      "type": "certification",
+      "value": "GCP Certification"
+    }
+  ],
+  "technical_terms": [
+    "CRISPR-Cas9",
+    "RNA-seq",
+    "qPCR",
+    "ISO 15189"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "images",
+    "scanned_pages"
+  ],
+  "expected_page_classes": {
+    "1": "scanned"
+  },
+  "ocr_required_pages": [
+    1
+  ],
+  "expected_status_without_ocr": "insufficient_extraction"
+}

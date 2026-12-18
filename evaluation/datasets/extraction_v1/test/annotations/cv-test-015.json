@@ -1,0 +1,290 @@
+{
+ "doc_id": "cv-test-015",
+ "kind": "cv",
+ "split": "test",
+ "domain": "software",
+ "level": "junior",
+ "difficult_cases": [
+  "career_gap",
+  "internship",
+  "out_of_taxonomy_skill",
+  "third_party_skill"
+ ],
+ "layout": "grouped",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "experience",
+   "heading": "Relevant Experience"
+  },
+  {
+   "type": "internships",
+   "heading": "Industrial Training"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills Summary"
+  },
+  {
+   "type": "education",
+   "heading": "Education & Training"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  },
+  {
+   "type": "languages",
+   "heading": "Languages Spoken"
+  }
+ ],
+ "contact": {
+  "name": "Omar Tanaka",
+  "emails": [
+   "omar.tanaka15@example.com"
+  ],
+  "phones": [
+   "+94 75 847 7009"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:quarkus",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Quarkus"
+   ]
+  },
+  {
+   "skill_id": "skill:aws",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:ci_cd",
+   "in_taxonomy": true,
+   "status": "third_party_only",
+   "asserted": false,
+   "contexts": [
+    "third_party"
+   ],
+   "forms": [
+    "CI/CD"
+   ]
+  },
+  {
+   "skill_id": "skill:java",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:nodejs",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "NodeJS"
+   ]
+  },
+  {
+   "skill_id": "skill:postgresql",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "skill_id": "skill:python",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Python 3"
+   ]
+  },
+  {
+   "skill_id": "skill:redis",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Redis"
+   ]
+  },
+  {
+   "skill_id": "skill:rest_api",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "REST APIs",
+    "RESTful APIs"
+   ]
+  },
+  {
+   "skill_id": "skill:typescript",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "TypeScript"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:python",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:typescript",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:python",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:redis",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:rest_api",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Full Stack Developer",
+   "employer": "Brightpath Technologies Ltd",
+   "start": {
+    "year": 2025,
+    "month": 3
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Full Stack Developer",
+   "employer": "Bluewave Software (Pvt) Ltd",
+   "start": {
+    "year": 2022,
+    "month": 5
+   },
+   "end": {
+    "year": 2025,
+    "month": 2
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Full Stack Developer Intern",
+   "employer": "Kandy Code Labs",
+   "start": {
+    "year": 2021,
+    "month": 1
+   },
+   "end": {
+    "year": 2021,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": 56,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Information Technology",
+   "institution": "Colombo Institute of Technology",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "master",
+   "field": null,
+   "institution": "Southern Institute of Management",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "AWS Certified Developer – Associate",
+   "issuer": "Amazon Web Services",
+   "status": "completed"
+  },
+  {
+   "name": "Oracle Certified Professional, Java SE 11 Developer",
+   "issuer": "Oracle",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 18.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [
+  {
+   "language": "German",
+   "level_text": "C1"
+  },
+  {
+   "language": "English",
+   "level_text": "Intermediate"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

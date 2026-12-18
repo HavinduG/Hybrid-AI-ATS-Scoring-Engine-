@@ -1,0 +1,139 @@
+{
+  "doc_id": "test-001",
+  "file": "docs/test-001.pdf",
+  "sha256": "32e3e5113633a9f6233e71e3a2c4561b1e0fd47b5ca7811d8582fab504ceb15e",
+  "format": "pdf",
+  "template": "pdf_modern_rows",
+  "split": "test",
+  "domain": "education",
+  "categories": [
+    "clean",
+    "complex_order",
+    "pdf",
+    "single_column"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "AMARA NWOSU",
+    "Secondary Science Teacher",
+    "amara.nwosu@example.com • +44 20 7946 0611 • Leicester, UK",
+    "Summary",
+    "Qualified physics and chemistry teacher (QTS) with 5 years teaching GCSE and A-level, leading STEM outreach and data-informed intervention.",
+    "Professional Experience",
+    "Teacher of Science",
+    "Sep 2020 – Present",
+    "Riverside Academy",
+    "Leicester",
+    "• Teach physics and chemistry to 180 students across Key Stages 3-5.",
+    "• Raised the A-level physics pass rate at grades A*-B from 48% to 66%.",
+    "• Coordinate the STEM club and an annual robotics competition.",
+    "Trainee Teacher",
+    "Sep 2019 – Jul 2020",
+    "Charnwood High School",
+    "Loughborough",
+    "• Completed PGCE placements in two comprehensive schools.",
+    "Education",
+    "PGCE Secondary Science",
+    "2019 – 2020",
+    "University of East Mercia",
+    "BSc Physics",
+    "2016 – 2019",
+    "University of East Mercia",
+    "Skills",
+    "Curriculum planning; GCSE and A-level physics; Assessment for learning; Safeguarding; Google Classroom",
+    "Certifications",
+    "Qualified Teacher Status (QTS)",
+    "DBS check (enhanced)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "AMARA NWOSU"
+    },
+    {
+      "type": "email",
+      "value": "amara.nwosu@example.com"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0611"
+    },
+    {
+      "type": "job_title",
+      "value": "Teacher of Science"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2020 – Present"
+    },
+    {
+      "type": "organisation",
+      "value": "Riverside Academy"
+    },
+    {
+      "type": "job_title",
+      "value": "Trainee Teacher"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2019 – Jul 2020"
+    },
+    {
+      "type": "organisation",
+      "value": "Charnwood High School"
+    },
+    {
+      "type": "degree",
+      "value": "PGCE Secondary Science"
+    },
+    {
+      "type": "institution",
+      "value": "University of East Mercia"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Physics"
+    },
+    {
+      "type": "skill",
+      "value": "Curriculum planning"
+    },
+    {
+      "type": "skill",
+      "value": "GCSE and A-level physics"
+    },
+    {
+      "type": "skill",
+      "value": "Assessment for learning"
+    },
+    {
+      "type": "skill",
+      "value": "Safeguarding"
+    },
+    {
+      "type": "skill",
+      "value": "Google Classroom"
+    },
+    {
+      "type": "certification",
+      "value": "Qualified Teacher Status (QTS)"
+    },
+    {
+      "type": "certification",
+      "value": "DBS check (enhanced)"
+    }
+  ],
+  "technical_terms": [
+    "QTS",
+    "PGCE",
+    "GCSE",
+    "A-level",
+    "A*-B"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

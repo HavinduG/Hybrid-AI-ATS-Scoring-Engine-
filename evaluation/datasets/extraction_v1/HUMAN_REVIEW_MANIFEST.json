@@ -1,0 +1,2671 @@
+{
+ "dataset": "extraction_v1",
+ "purpose": "Queue for optional human review of the synthetic annotations. Nothing here has been reviewed by a person.",
+ "created_at": "2026-12-15T07:30:03+00:00",
+ "summary": {
+  "documents": 160,
+  "reviewed": 0,
+  "not_reviewed": 160
+ },
+ "instructions": [
+  "Open the text/PDF/DOCX file and its annotation JSON side by side.",
+  "Check every annotated field against the document only (never against engine output).",
+  "Set review_status to 'reviewed_ok' or 'reviewed_corrected', fill reviewer and reviewed_at, describe corrections in notes.",
+  "A corrected test annotation changes the held-out set: record it as a new dataset version, do not overwrite extraction_v1 results."
+ ],
+ "documents": [
+  {
+   "doc_id": "cv-dev-000",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "ongoing_degree",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "4c9bf75690132ad53c50bf18987b51c8c4c8b6d7b42a21b69af3e2fabc9033fa",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-001",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "internship",
+    "learning_skill",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "e9f97f15ac7572b9ffc1179d86d1445615f20a8022a1c33e6c4ca7d6584e74c2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-002",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "numeric_distractors",
+    "volunteer"
+   ],
+   "annotation_sha256": "90b192e39cab4684d2d68feb80488a73cab90ce92d20003fa132048e4fc3e52e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-003",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "career_gap",
+    "numeric_dates",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs",
+    "third_party_skill"
+   ],
+   "annotation_sha256": "5e31fba9655f9a0915678e17d1b3964587effd0f209851112f160b262737f90e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-004",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "career_gap",
+    "multi_role_same_employer",
+    "numeric_dates",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "b4068aeb3955e7f62e2be1608e860f389d1f3ce362e499042df5abe287079d75",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-005",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship",
+    "keyword_stuffing",
+    "numeric_dates"
+   ],
+   "annotation_sha256": "7d5ae8875176749d604c1ae099665d394c316fc49aa59ba1a4e4070122876463",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-006",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "6ede17f700037bbb08fad1f022e726f068b4fbe31b789f628e7b4fcf6f0c0bd3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-007",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "career_gap",
+    "headless",
+    "numeric_distractors",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "5b826ce6ea0d6668fb102c5378b42fad5936fa0a8158ee95eae85e889ea686a3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-008",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "1c4b8e7efbd083cab7c2f105b89340b0a0eb889f052e215f066e5abfb623e748",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-009",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "career_gap",
+    "numeric_dates",
+    "out_of_taxonomy_skill",
+    "volunteer"
+   ],
+   "annotation_sha256": "1f6d40ef495c68622a63b09d4eb59409cd92d3d4aa30993229fac514f08ff59d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-010",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "8fa29864682d49c2b1ca1001aa854b9b627c0c80a8d29ec1dd0220419b80c2a4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-011",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [
+    "career_gap",
+    "internship"
+   ],
+   "annotation_sha256": "3069488035f3c6cb4f81efabe1dd71a85a6b720d4cde20f4a0d41a6e1c10b049",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-012",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "numeric_distractors",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "2c3a3a099e594836703d61ba8a77955ae61961c372b8d794d62668b00348071e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-013",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "career_gap",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "0a5038829f355a850b79b87e0675ba8777cc40842ad13c2b6300f4d7b47f2168",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-014",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "negated_skill",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "c744a1fe2913282c18287fbe01993e56768efb04721d1e0c40b58f96ef0ffad0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-015",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "career_gap",
+    "internship",
+    "out_of_taxonomy_skill",
+    "third_party_skill"
+   ],
+   "annotation_sha256": "4f3c529a31b9dc2c6709393916c79737c0a1e36db6aaacde1d0aef721e245fde",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-016",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "keyword_stuffing",
+    "multi_role_same_employer",
+    "numeric_dates",
+    "sri_lankan_qualification",
+    "volunteer"
+   ],
+   "annotation_sha256": "9cc050cdf907d4d0b4c97e44a14f9bafa56e3a80a19d776f3dd90034ddb11cb8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-017",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "career_gap",
+    "learning_skill",
+    "numeric_distractors"
+   ],
+   "annotation_sha256": "676d9694695a24fcfa23fe5944d5dcdc8107fddd3367dd9dba6cf20856e37388",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-018",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "numeric_dates",
+    "ongoing_degree",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "47d74756ace34e7a7f192f0595fdeea7473711b0488cfea093f3732be72ace61",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-019",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "internship",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "f8d978b571e4ee2142f85aaf4c36013e74c8614ec431dfcdaf0bec1e417a4304",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-020",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "headless",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "e64c7b35a0c764de54577e3eba0942a92921ddaf48d8ffe967f86c274e7fb25f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-021",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "learning_skill",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "f92e7bc777ebb0a4774ad042c51cd6dbe9626435ac5c290e1069340142afd33e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-022",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "numeric_distractors",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "1e27b9e4e5476820c3b189726dfd4eb10cca450520632e039374caa581b7f51a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-023",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "career_gap",
+    "volunteer"
+   ],
+   "annotation_sha256": "98532aa24c866331f5b80f0bf5c1a9e8bef4183645a6bc52923b3e0dd8cb2ea5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-024",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "career_gap",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "8b137c0e36923c1408e744a25ccd168721403ae5c056dafcfa10167df787d004",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-025",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "career_gap",
+    "internship",
+    "numeric_dates",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "83557d19a9ba95c1a3f5e48c815a3a34f0a770cc03f77d4bfdd1fbd0f9699107",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-026",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [
+    "career_gap",
+    "numeric_dates"
+   ],
+   "annotation_sha256": "02e845949302fb87b041f7c8e96da884776e5af88b9d17b3caedf34267c32698",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-027",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "keyword_stuffing",
+    "numeric_distractors",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "6b21a48d91a00856b5aab09909d5a79b76d346344a92bcc4d7aa4d01d62b481a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-028",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "72430dcbc8151c1b1992c9cb0549f691481181e668217867620d2f3b921423f9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-029",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship",
+    "learning_skill",
+    "numeric_dates"
+   ],
+   "annotation_sha256": "2ad2c4d44d237587cc03faebc561ec1126ccf52c00a59e226d123342e206e3e0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-030",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "negated_skill",
+    "ongoing_degree",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs",
+    "volunteer"
+   ],
+   "annotation_sha256": "8d5d9cffcf08957bd94d129a71de7ab514398721149f813ef554e2db9563ca6d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-031",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "career_gap",
+    "sri_lankan_qualification",
+    "third_party_skill"
+   ],
+   "annotation_sha256": "369f375fee68d7304c008215e10eb27cb5135087f91ca27198e92a82703292c9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-032",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "career_gap",
+    "numeric_distractors",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "91029c5447070129ab6c4496e634a89916cea74246a14cb1acc15f1cb2edac8f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-033",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "headless",
+    "internship",
+    "numeric_dates",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "88a6074739a9dd92cb70c6b9b946ff1703ab778132efd3d183c72c07fc2717b5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-034",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "negated_skill",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "14335d85cfdf89a7b90e376e061cf2f64a54088e88d3371881e78c293ebb77af",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-035",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [],
+   "annotation_sha256": "435b5bec6304369c5867fe426d184427f4cbffb6fad344ed0134c13599d78e97",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-036",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "career_gap",
+    "numeric_dates",
+    "ongoing_degree",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "f65d85efd0cfc763b8b2fdfb26a2810dc13eb124bbd1dfa35e5b4080af2b5a17",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-037",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "numeric_dates",
+    "numeric_distractors",
+    "sri_lankan_qualification",
+    "volunteer"
+   ],
+   "annotation_sha256": "7a8df6f7158342a012f08ef34690a42ae1bac96ea210d1e7828feb1b7dc528cc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-038",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "career_gap",
+    "keyword_stuffing"
+   ],
+   "annotation_sha256": "ec3d50dd270a92acd5114d3ad6cafc2961588699b9a04173e23924a6dd61be24",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-dev-039",
+   "split": "dev",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "career_gap",
+    "internship",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "da0a09786b73823245c49777be79aea922c16eebc552e6d8669cad7c4040e4de",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-000",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "01f2de636c2c63ed47eae447d4dcfae8d7cacc012ff2dc1a1ba18cfbae74e86e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-001",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "2c778f850a6ada1348fd1dcb0fb64da1608fae5595ea1b7349b11388c23bf3d5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-002",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "61ab642bf22ce8393be55c98fbffd08b22666840cb2361a3ceb2bb972f541efe",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-003",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "marketing",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "10da5a4ac8e5b3c42b6844f3d70df1fa64dbcd0e4c4afaff802d84d13f9f3993",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-004",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "145a980016872887720927bfe5274a0e818bc197ff624236cf28a98e0aa3f759",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-005",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "banking",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "f810580e471612f653e26f643706c0d6759382161938be58d61e86c311fed27b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-006",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "e93d7f5c70da44ede4c2f68c5f194da9673a22659fbbdc78d573acf7003b3c54",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-007",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "accounting",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "e5a972c48857cd4e669778e62ea712d87557988ec162977b7236c37537512e6d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-008",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "administration",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "e771aabc6bea29a2bb1699e4f0b7a5023a0175036ff573997337103a740f7ae6",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-009",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "security",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "349d610a4ec1757d5b712261089d73edee00b5e9b13cc9c209f5e27e4779548a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-010",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "logistics",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "451cfa1472513d2a5e30ea603980d2a173fc0c0f3a94b69a6e7f20fe4ff26a33",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-011",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "devops",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "7f9325c8a3dcb688535cb8efe2af16306bf745a0d8c1ba92270c83e487605d9a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-012",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "education",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "1a7206aa08dfee5da041f94e525db23bfe7dbc5110a5560102a463d3cf92c4ea",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-013",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "data",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "98c22c50bcd2a492bede3d716bce3668d0392f6aca827e7fcc077a97730f6d70",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-014",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "4e0a7aa59076e35d5a69935561ed06f2fc7faba7756432094a4e7bd82e4dda16",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-015",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "fb151e14bb01559cf1377a616b9dc2e560928c1d4becce43e31ce6643a9f252b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-016",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "849e6bf6f78b99783ebf5e611f9f2dfe916b1bb36ddeef3738ba8a9420db17e3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-017",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "65afb257274b62259ff814870404d528a5aa25d6e3ab6bf3164b566e07b4184b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-018",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "marketing",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "170b76477b47d6014ab20574ecd511b6d22c3292973e972b6384bf4f87557206",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-019",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "305a062a57b3eec487c4fbb3180088d97aa26c053dc3c7d7c76fddc108c79915",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-020",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "banking",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "40818038ede28ee82841d3c5fa9aa072068d4da4212d5ccb3a1211c2c9a487e8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-021",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "205ee43a4c0f576d56a7ea1b248923a3730569a2821f3167d07ef5bc4787c060",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-022",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "accounting",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "b30f98dcfbdf00abcbdcc727a11ca8e24a50ec4598b717f4f998752ea5d3729b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-dev-023",
+   "split": "dev",
+   "kind": "jd",
+   "domain": "administration",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "810e6e7671a98f57ce46c21dc35ebee79efb50b89dc5e048d8e61e7020404a33",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-000",
+   "split": "val",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "ongoing_degree",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "d589aeeaf5e2919a5272e86fc5095150975e30a39c702e0dd6cd6cbe9060e3e8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-001",
+   "split": "val",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "internship",
+    "learning_skill",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "cbe541f68c424f77fb332409eae96a1b395c5ca48c58fbbe8fd539fc97854bd7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-002",
+   "split": "val",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "negated_skill",
+    "numeric_distractors",
+    "volunteer"
+   ],
+   "annotation_sha256": "2fb174c4afe1df8266a019136c245cbfa0472f285781b11be590b6a6b0a51abc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-003",
+   "split": "val",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "66de90975995c0d750774078ccd41356357a1c615c2ab783b8d4ddff39026ea0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-004",
+   "split": "val",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "career_gap",
+    "multi_role_same_employer",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "f1da708518e250d93a3efafffa26f56c61dd67a28d58e21e7f732f4267b0b592",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-005",
+   "split": "val",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "internship",
+    "keyword_stuffing"
+   ],
+   "annotation_sha256": "13fcca189a9100b954025319cd81339626d1554e083551fc8945ba055f7a59af",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-006",
+   "split": "val",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "c37d7942d7a268ac20c2e79058a2c8f758a01a445bee1df32c87269e1b670092",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-007",
+   "split": "val",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "headless",
+    "numeric_distractors",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "1b1f8e587056921dc3dd63e18256c9c0096717afd54a19b631701e743fab215c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-008",
+   "split": "val",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "a961aac2e6532b9294b8cc1e0ad73ef3e6d3bef90a8a3c903d8c72ad0ab3fc43",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-009",
+   "split": "val",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "out_of_taxonomy_skill",
+    "volunteer"
+   ],
+   "annotation_sha256": "3e59b06236d453fbc3b584cb2ec35a26b5cffee6e3a76051665250a157f3f1e9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-010",
+   "split": "val",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "negated_skill",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "d77ad0de0e1ca40429cd9b12711a78cea62f25c4a63627c364d5ff5c59206a0d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-011",
+   "split": "val",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [
+    "career_gap",
+    "internship"
+   ],
+   "annotation_sha256": "0d4b50327a82d9271aac7d8214a6de23c97e6960399becbd3691721db6b213cf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-012",
+   "split": "val",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "career_gap",
+    "numeric_distractors",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "9b6246dd1486c2f4ca8a8f4b98858c0cc1168e23e5ef2e7b28535362b693defd",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-013",
+   "split": "val",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "career_gap",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "0ff6bee100aa46d1ab69f7a0c4fec37df9d1670677886eb022711626b33ed973",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-014",
+   "split": "val",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "negated_skill",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "1f4ed8c9f0c6352e5595f701285b8bf23041d2b380c41cea16a2357286625091",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-015",
+   "split": "val",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "career_gap",
+    "internship",
+    "out_of_taxonomy_skill",
+    "third_party_skill"
+   ],
+   "annotation_sha256": "b7b15173ac0956c81fcf7e67bcbdb605254f0ea71535d8bb11b30033a961981c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-016",
+   "split": "val",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "keyword_stuffing",
+    "multi_role_same_employer",
+    "sri_lankan_qualification",
+    "volunteer"
+   ],
+   "annotation_sha256": "1192a0d87e901e6b9ba2a0286c9b6b56b83aa8d6df79afd7f9a76dccc71c7df6",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-017",
+   "split": "val",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "career_gap",
+    "learning_skill",
+    "numeric_distractors"
+   ],
+   "annotation_sha256": "73320ceb8f95b16d87f810aaf0a671c75dff1f5035b171805928a2a0f43deb13",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-018",
+   "split": "val",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "ongoing_degree",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "1069e03fb6ced988dac7bf848aa7e3d2c0b80d92c5705bcb905b31bde113deb3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-019",
+   "split": "val",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "internship",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "972182fe35c1331e1f72dcea07b1e694b453742036e43b7c7c2c32398d5223c3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-020",
+   "split": "val",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "headless",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "c69e1a264c265abc69d6710d2fe6dbd83e21d6b0c3d79dac32b9278c5a84110a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-021",
+   "split": "val",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "learning_skill",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "c5a7e0ad8febdc93666713ae9b7a12088ba73894c79dc9ca6da9e05c53570b70",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-022",
+   "split": "val",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "career_gap",
+    "multi_role_same_employer",
+    "numeric_distractors",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "534507582a2586168bbe5b35b5489de6fac90f3921364f4a39707074aa66ed85",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-023",
+   "split": "val",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "volunteer"
+   ],
+   "annotation_sha256": "adb144085922d45b342397a0a38855214251737ee2f0419a3cd8b34eec5fda7f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-024",
+   "split": "val",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "90dbc1120f4dccbe6b25915cd664fc3530fb882db91e2dbbba23eba18df95226",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-025",
+   "split": "val",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "internship",
+    "learning_skill",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "6d704069eed6163c6e24f153c0a115b9ebb27347cec339bea0fdfd2b2807e6b7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-026",
+   "split": "val",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [],
+   "annotation_sha256": "f7acd068055a8d148a4ee97ae84058d8ba3d41fe4c5e52cecfccce166d9dec51",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-027",
+   "split": "val",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "career_gap",
+    "keyword_stuffing",
+    "numeric_distractors",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "a102ab9f24dde6200e0612e40aade77c5c80e663b4a89bbbdc291a5bd62c0bce",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-028",
+   "split": "val",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "6ffa460d303025effb36c9c6534412ee3d0fdd659c09963da3b8997daf1af91a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-val-029",
+   "split": "val",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "internship"
+   ],
+   "annotation_sha256": "f6d9bfbcf33437cfe4dfd50536d02bfdb8419e90ee74e0b1eb64268a5db4ad50",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-000",
+   "split": "val",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "4d688231566aebdb95215472a9edb110d5fae7d01ba729b98cd0e1dc7868f292",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-001",
+   "split": "val",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "332890e963b05a49286ca02b1241a51abb961d1f9296e9040baa8c54951b3526",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-002",
+   "split": "val",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "264c1356bf9d0b3b4d7e7602fe0a0d239b6f4c60a6b8fd4325403438f48718e9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-003",
+   "split": "val",
+   "kind": "jd",
+   "domain": "marketing",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "2a5d1b78279f3d35191fbac917ba78cfdac926cd17af9db2ddbed9eb173ccee3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-004",
+   "split": "val",
+   "kind": "jd",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "ffa1eb4dfb85203207d2cd84e86b97c776cc994219dd63f568dca8b00c304078",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-005",
+   "split": "val",
+   "kind": "jd",
+   "domain": "banking",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "50d01b314574da5fff6176fb6dee1bb2225df4d634dc1e59b218c9551f0849bb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-006",
+   "split": "val",
+   "kind": "jd",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "eb2173508236dc75f041b1487ecc22021fdf3ef4dab82d49243c731b44e899d7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-007",
+   "split": "val",
+   "kind": "jd",
+   "domain": "accounting",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "a379b2d3a61039a3456c533edbc0e4461a599ed75d5f168687189101aaa6d541",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-008",
+   "split": "val",
+   "kind": "jd",
+   "domain": "administration",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "17aa90486569371c9880d4735d722e0f63702139fd28da5ba2cd4eeed6cd712e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-009",
+   "split": "val",
+   "kind": "jd",
+   "domain": "security",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "58568accee12a2c2fcb0f32e591288cbbd0508abcf05841a252d4463b7cd0947",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-010",
+   "split": "val",
+   "kind": "jd",
+   "domain": "logistics",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "f786e099319d4efaa3eb2d04e9e05c9db205fbf28ec6561bccd2df74dfab583d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-011",
+   "split": "val",
+   "kind": "jd",
+   "domain": "devops",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "a22a157b4fc9dd56324bbc3b4c247e320375a1a5fedf946e21405d41ffd0c7ca",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-012",
+   "split": "val",
+   "kind": "jd",
+   "domain": "education",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "e5ad606e0d732b78dce6ac430153a17a726e2fb0dc42e2dfa477d2236eb15c2a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-013",
+   "split": "val",
+   "kind": "jd",
+   "domain": "data",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "6a85daa189f1076d2c42a6950b5120e663e7032af3ea81d5a280be60bf782b85",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-014",
+   "split": "val",
+   "kind": "jd",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "20d25d820304beb4afd75d70c0cd0b0948b5a1ffeb67c42f878ddbe94b5221c6",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-015",
+   "split": "val",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "b6201b5ffdf9146f11f2c0618bea85511e8700e0cec5d00b9bc961463159cc55",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-016",
+   "split": "val",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "566c402300a455ac1ea8f2f7845836c2d8f630c4976d3287a564b9ff8a1451a1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-val-017",
+   "split": "val",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "2424496e22adeaa40e65af96531d05262819dd89f610bed1daae3c1b14a0ddfe",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-000",
+   "split": "test",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "ongoing_degree",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "3c50bf226bbc93c41835bf1612ae6d4b4fd6b5379ef81ed298c7b273dc5c1a30",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-001",
+   "split": "test",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "internship",
+    "learning_skill",
+    "sri_lankan_qualification",
+    "year_only_dates"
+   ],
+   "annotation_sha256": "e02516ec2f6792fd7f92024abff7cc1585db602fa8c8c27fb83a0386ffe85309",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-002",
+   "split": "test",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "numeric_distractors",
+    "volunteer"
+   ],
+   "annotation_sha256": "573a959b1ae8df101c1134727b6a89e1bf3db582897921c6c70393f52ec86fab",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-003",
+   "split": "test",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "career_gap",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "64f77f27e2cda239004836085c25c429dc1dd6b9c59b90267ba10c2675c53af1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-004",
+   "split": "test",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "numeric_dates",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "1ed567f4bd985cf22d789b948c87d94025d396ef79594e16e470e6db1c9e0c3e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-005",
+   "split": "test",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "career_gap",
+    "date_first_layout",
+    "internship",
+    "keyword_stuffing"
+   ],
+   "annotation_sha256": "23059b1bf49926382d1ec346b78b6d5c0ebb1a4936c96db5cc7d79af2da094da",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-006",
+   "split": "test",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "numeric_dates",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "0c2dee2aa46942a1b2350c7f0b9d542ec82a0bf43cb0d705312ab982adfce581",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-007",
+   "split": "test",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "headless",
+    "numeric_distractors",
+    "sri_lankan_qualification",
+    "third_party_skill"
+   ],
+   "annotation_sha256": "b3426322e2b1ca455e33d325a2cab4a373427fc26d90433305b80b6177d63cef",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-008",
+   "split": "test",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "date_first_layout",
+    "numeric_dates",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "2332db7044d599c3af41adab0bdf3434591a60283ecb5bfd06a56c1d7f33f346",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-009",
+   "split": "test",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "career_gap",
+    "out_of_taxonomy_skill",
+    "volunteer"
+   ],
+   "annotation_sha256": "4d57423e7392f8ba1b445a039c54da9dca824574cb0843c3af79c4973df435ee",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-010",
+   "split": "test",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "career_gap",
+    "date_first_layout",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "033910911bb0a845b8d37c8cfdc19ff892ed0821d74fc43522ae5d653752cb89",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-011",
+   "split": "test",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [
+    "internship"
+   ],
+   "annotation_sha256": "015c9ef42b7f11e24553d35242d308f2e70e712e40e883b91dc20329bad59647",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-012",
+   "split": "test",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "numeric_distractors",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs",
+    "year_only_dates"
+   ],
+   "annotation_sha256": "a8f037a139ef03b49742ef1aaa04153a184e9fbee7663ee8d8db638559ce650d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-013",
+   "split": "test",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "career_gap",
+    "sri_lankan_qualification",
+    "year_only_dates"
+   ],
+   "annotation_sha256": "82825457c6675c489709326c27f27a93b21d55e53d842d5f516de891cd11f665",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-014",
+   "split": "test",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "career_gap",
+    "negated_skill",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "42a27b5c09639f6de41c22122c586f306ba80b001e2b8f8c354f4f62d2e2782a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-015",
+   "split": "test",
+   "kind": "cv",
+   "domain": "software",
+   "difficult_cases": [
+    "career_gap",
+    "internship",
+    "out_of_taxonomy_skill",
+    "third_party_skill"
+   ],
+   "annotation_sha256": "349018b248d71110a090f0e1e10b8e18a42aa4fa15d74211df4978baafe825ad",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-016",
+   "split": "test",
+   "kind": "cv",
+   "domain": "data",
+   "difficult_cases": [
+    "keyword_stuffing",
+    "multi_role_same_employer",
+    "sri_lankan_qualification",
+    "volunteer"
+   ],
+   "annotation_sha256": "8db756531b6a822e414633a2be4ec8695963949ae1716faa31a4849ecaa83c70",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-017",
+   "split": "test",
+   "kind": "cv",
+   "domain": "devops",
+   "difficult_cases": [
+    "learning_skill",
+    "numeric_distractors"
+   ],
+   "annotation_sha256": "b04a896e0b0443e57bdd6d14d386596b358c80294d167fc24a5e00fde84c8b13",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-018",
+   "split": "test",
+   "kind": "cv",
+   "domain": "security",
+   "difficult_cases": [
+    "career_gap",
+    "ongoing_degree",
+    "out_of_taxonomy_skill",
+    "year_only_dates"
+   ],
+   "annotation_sha256": "6c31e1afa7e6b11dd1943184cbb7dd33f5d7043eaee169ef6cdd7c6c72dde393",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-019",
+   "split": "test",
+   "kind": "cv",
+   "domain": "accounting",
+   "difficult_cases": [
+    "internship",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "1d042d899f3d30a058ff9d89b2cbc188694bca34f7f5cd25722ea05a62d4c843",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-020",
+   "split": "test",
+   "kind": "cv",
+   "domain": "banking",
+   "difficult_cases": [
+    "headless",
+    "ongoing_degree"
+   ],
+   "annotation_sha256": "780e2736342c3c5577e4923a7c947d8982961b56f444b2d4147690a1aa6d033a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-021",
+   "split": "test",
+   "kind": "cv",
+   "domain": "marketing",
+   "difficult_cases": [
+    "career_gap",
+    "learning_skill",
+    "out_of_taxonomy_skill",
+    "overlapping_jobs"
+   ],
+   "annotation_sha256": "eba75a92e1af75f2530e857e27ea26d11ce862309259316c1e9e5e2bc3fc3614",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-022",
+   "split": "test",
+   "kind": "cv",
+   "domain": "hr",
+   "difficult_cases": [
+    "multi_role_same_employer",
+    "numeric_distractors",
+    "ongoing_degree",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "2366d96c66f0bceab89a79f4290b5137895d682e7c19187cadf8df67dd44e327",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-023",
+   "split": "test",
+   "kind": "cv",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "volunteer"
+   ],
+   "annotation_sha256": "f7ef4d3e1cc2226a5b01c4d7e98ceb2bf60840ee6472d41a81fca0c52b57bbe3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-024",
+   "split": "test",
+   "kind": "cv",
+   "domain": "education",
+   "difficult_cases": [
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "36ed73670ee8c527e33f1ae5b3d6e6792b9b97d1207d12bb84d6770ced0a561b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-025",
+   "split": "test",
+   "kind": "cv",
+   "domain": "logistics",
+   "difficult_cases": [
+    "internship",
+    "numeric_dates",
+    "sri_lankan_qualification"
+   ],
+   "annotation_sha256": "6ca01208b74ab5164fe8b17920de0524f97cc382b576c799f480daf267b657d2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-026",
+   "split": "test",
+   "kind": "cv",
+   "domain": "administration",
+   "difficult_cases": [
+    "date_first_layout"
+   ],
+   "annotation_sha256": "bbc039eaa5466d5dfffa13e892307cb1c8792b71c63278b0f74616d2a8fc5812",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-027",
+   "split": "test",
+   "kind": "cv",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "date_first_layout",
+    "keyword_stuffing",
+    "numeric_dates",
+    "numeric_distractors",
+    "out_of_taxonomy_skill"
+   ],
+   "annotation_sha256": "6c8d232c437a4b7fe3ba1194d86021f2e27828a1d1a3d39fbe2cd2477ac44ace",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-028",
+   "split": "test",
+   "kind": "cv",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "career_gap",
+    "multi_role_same_employer",
+    "ongoing_degree",
+    "sri_lankan_qualification",
+    "year_only_dates"
+   ],
+   "annotation_sha256": "fe9b7803405aef36edba65d92645ff208e0e276016f9a4c7baf5850638199ada",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "cv-test-029",
+   "split": "test",
+   "kind": "cv",
+   "domain": "engineering",
+   "difficult_cases": [
+    "date_first_layout",
+    "internship",
+    "learning_skill"
+   ],
+   "annotation_sha256": "bb3c56451fd7ba9f4da0564d9bab3419bb63c0775bddf4fb0ca2fc8a18035bb2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-000",
+   "split": "test",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "9586d9b9bb026ff77efcd5fb4dc28016621e0d8e15ca3cd48869dd899ab176a4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-001",
+   "split": "test",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "c536fbefaa5ee1ea3365a1ceb62a05b227df381615132a438eedf60f851e6f91",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-002",
+   "split": "test",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "7e9c89a5456f8958c8954d0f9c58f13229007813ff8671c76983f274285bc755",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-003",
+   "split": "test",
+   "kind": "jd",
+   "domain": "marketing",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "ceeb031115f3f055f86969104709fae1adbf7bd1f27bda5aa51e63313c23e75c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-004",
+   "split": "test",
+   "kind": "jd",
+   "domain": "hospitality",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "9639a1a80f74662ac2bf7a1f5215ea89bbc2face5267d204d441ae3e0ee5529a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-005",
+   "split": "test",
+   "kind": "jd",
+   "domain": "banking",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "550140eeb8b7d469d6aa8c8cdddb2e85dabf87a4c5dc9532739a8ae35c5d6f6e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-006",
+   "split": "test",
+   "kind": "jd",
+   "domain": "customer_service",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "bbf4e423db8779ce9b27fc6be7e4bd1aa4481906134b3f99c6fe969e9bdef93b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-007",
+   "split": "test",
+   "kind": "jd",
+   "domain": "accounting",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "b1883f3cfda0f9d9720ffc6483cd4de9ed6600f0de6e78ccd1cde938136b120b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-008",
+   "split": "test",
+   "kind": "jd",
+   "domain": "administration",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "5c4775f53eb2fde1328dff68e7576a794dc0bc69cd62181325dbc7847037cfec",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-009",
+   "split": "test",
+   "kind": "jd",
+   "domain": "security",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "9af0ad560cdd3323e2591316812bc0f399e8388727d285e150de3e42557e8cde",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-010",
+   "split": "test",
+   "kind": "jd",
+   "domain": "logistics",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "133515ba442841233c7d39e3dc4ed2a9da370cb1e328a9082a84726893926026",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-011",
+   "split": "test",
+   "kind": "jd",
+   "domain": "devops",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "d0f269e814efe10045fec4bec9e0048c02d4a9399720ba5c7e5af3385e8881cc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-012",
+   "split": "test",
+   "kind": "jd",
+   "domain": "education",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "0b9e80eb69565e14076b8e60452079b19fecad10e7dcf8c0888c0c47aff69db0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-013",
+   "split": "test",
+   "kind": "jd",
+   "domain": "data",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "requirements_without_heading",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "6d978f25c5607cf3c9c17943f34bc90de673ab22fb2d636f421fa3ee3e0a7b4b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-014",
+   "split": "test",
+   "kind": "jd",
+   "domain": "healthcare",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "72cca1d1db90b0306210014650af4e8fa2ced7a7a0271e1ade97ce3685354fcb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-015",
+   "split": "test",
+   "kind": "jd",
+   "domain": "software",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "out_of_taxonomy_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "8694a65e933137074b7d6992e1d4a244fd8a8ae40702de1b2f3eef0c1b789ac9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-016",
+   "split": "test",
+   "kind": "jd",
+   "domain": "hr",
+   "difficult_cases": [
+    "embedded_instruction",
+    "min_count_group",
+    "mixed_priority_line",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "71ac30873898ebd88d721a1ee8a4b2dcbee378fecd1ac2c584ea12879d847155",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "doc_id": "jd-test-017",
+   "split": "test",
+   "kind": "jd",
+   "domain": "engineering",
+   "difficult_cases": [
+    "alternative_qualification",
+    "embedded_instruction",
+    "mixed_priority_line",
+    "negated_requirement",
+    "skill_in_company_text"
+   ],
+   "annotation_sha256": "e22f24d39dd1fa4b4e379077cca3b9c918642e1f239ec0f97089a054eed1cc3e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  }
+ ]
+}

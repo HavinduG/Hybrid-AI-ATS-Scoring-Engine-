@@ -1,0 +1,185 @@
+{
+  "doc_id": "dev-004-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-004-v1.pdf",
+  "sha256": "90a8a88c61465658647abeaecf0ca87b0c97d0c186b08af2e9231b02fe17ae08",
+  "format": "pdf",
+  "template": "rl_split_sidebar_left_datecol",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "right_first",
+  "variant_of": "dev-004",
+  "candidate_id": "sales01",
+  "domain": "sales",
+  "categories": [
+    "clean",
+    "multi_column",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "sidebar"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Tamsin Ashworth-Hale",
+    "Regional Sales Manager",
+    "tamsin.ashworth-hale@example.org",
+    "+44 20 7946 0033",
+    "Birmingham, UK",
+    "linkedin.com/in/tamsin-ashworth-hale-example",
+    "tamsin-ashworth-hale.example.org",
+    "SKILLS",
+    "• Salesforce",
+    "• Cold outreach",
+    "• HubSpot CRM",
+    "• Negotiation",
+    "• Contract management",
+    "• MEDDIC",
+    "• Account planning",
+    "CERTIFICATIONS",
+    "• Certified Inside Sales Professional",
+    "• Salesforce Administrator",
+    "• Sandler Foundations",
+    "LANGUAGES",
+    "German (B1), French (C1)",
+    "EDUCATION",
+    "BA Business Studies",
+    "University of Harrowgate, 2015 – 2018",
+    "BSc Marketing",
+    "Lakeshore State University, 2012 – 2015",
+    "SUMMARY",
+    "Quota-carrying sales professional with a record of building enterprise pipelines and closing multi-year deals.",
+    "EXPERIENCE",
+    "Sep 2023 – Present",
+    "Regional Sales Manager",
+    "Corvane Software, Birmingham, UK",
+    "• Mentored 4 junior representatives on discovery and objection handling.",
+    "• Built a pipeline of 60 enterprise accounts using Salesforce and LinkedIn Sales Navigator.",
+    "• Ran quarterly business reviews with C-level stakeholders.",
+    "Jul 2019 – Mar 2023",
+    "Account Executive",
+    "Pellucid Packaging Group, Chicago, IL",
+    "• Negotiated a 3-year framework agreement worth €1.1M.",
+    "• Closed $2.4M in new annual recurring revenue, 128% of quota."
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Tamsin Ashworth-Hale"
+    },
+    {
+      "type": "email",
+      "value": "tamsin.ashworth-hale@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0033"
+    },
+    {
+      "type": "skill",
+      "value": "Salesforce"
+    },
+    {
+      "type": "skill",
+      "value": "Cold outreach"
+    },
+    {
+      "type": "skill",
+      "value": "HubSpot CRM"
+    },
+    {
+      "type": "skill",
+      "value": "Negotiation"
+    },
+    {
+      "type": "skill",
+      "value": "Contract management"
+    },
+    {
+      "type": "skill",
+      "value": "MEDDIC"
+    },
+    {
+      "type": "skill",
+      "value": "Account planning"
+    },
+    {
+      "type": "certification",
+      "value": "Certified Inside Sales Professional"
+    },
+    {
+      "type": "certification",
+      "value": "Salesforce Administrator"
+    },
+    {
+      "type": "certification",
+      "value": "Sandler Foundations"
+    },
+    {
+      "type": "degree",
+      "value": "BA Business Studies"
+    },
+    {
+      "type": "institution",
+      "value": "University of Harrowgate"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Marketing"
+    },
+    {
+      "type": "institution",
+      "value": "Lakeshore State University"
+    },
+    {
+      "type": "job_title",
+      "value": "Regional Sales Manager"
+    },
+    {
+      "type": "organisation",
+      "value": "Corvane Software"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2023 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Account Executive"
+    },
+    {
+      "type": "organisation",
+      "value": "Pellucid Packaging Group"
+    },
+    {
+      "type": "date_range",
+      "value": "Jul 2019 – Mar 2023"
+    }
+  ],
+  "technical_terms": [
+    "MEDDIC",
+    "Salesforce",
+    "€1.1M"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/tamsin-ashworth-hale-example",
+    "https://tamsin-ashworth-hale.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "images",
+    "multi_column"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

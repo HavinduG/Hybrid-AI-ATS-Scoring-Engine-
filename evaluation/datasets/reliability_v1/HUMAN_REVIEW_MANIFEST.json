@@ -1,0 +1,2717 @@
+{
+ "dataset": "reliability_v1",
+ "purpose": "Queue for human review of the synthetic labels. Nothing here has been reviewed by a person, and no case was written by a person.",
+ "created_at": "2026-12-16",
+ "summary": {
+  "cases": 270,
+  "reviewed": 0,
+  "not_reviewed": 270
+ },
+ "instructions": [
+  "case_id is split-part-position in the YAML file. Decide each label from the text and README.md only, never from engine output.",
+  "Set review_status to 'reviewed_ok' or 'reviewed_corrected', fill reviewer and reviewed_at, describe corrections in notes.",
+  "A corrected label is a new dataset version. Do not overwrite the first held-out result."
+ ],
+ "cases": [
+  {
+   "case_id": "dev-cv-000",
+   "split": "dev",
+   "group": "no-noun-prep",
+   "case_sha256": "e13ce66a6cf0ae9e60c78e250cc91b6b5726aeb9ab950cb52f4e8eddd484a1aa",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-001",
+   "split": "dev",
+   "group": "no-noun-prep",
+   "case_sha256": "ad2ad136e50db327108f3862a202ba4449ffe4c18caf27e38225cf96c470aba5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-002",
+   "split": "dev",
+   "group": "never-verb",
+   "case_sha256": "033c2e698540897562eb308912921ec8d9dae8a248921389239bb3d434bc0ee2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-003",
+   "split": "dev",
+   "group": "never-verb",
+   "case_sha256": "e156e541f1d43b629e4a3979db8d02c807f2af45080e905cf74d5b2ceb57c2fc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-004",
+   "split": "dev",
+   "group": "never-verb-object-prep",
+   "case_sha256": "6d1b527eb2cbeb2b57491486d544bc4016529bab3ab0b505654bb18dd03deca3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-005",
+   "split": "dev",
+   "group": "never-verb-object-prep",
+   "case_sha256": "f3b9fee3c6d4c87faa897a25804e862109755c79592d99802f18b74f5ebce88e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-006",
+   "split": "dev",
+   "group": "modal-negation",
+   "case_sha256": "9046cbad6d89df001bf5d3d904b349c435c47aad60ac6d002cdd9ae86d96a9c8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-007",
+   "split": "dev",
+   "group": "modal-negation",
+   "case_sha256": "0a6bfd7789be5f1a86493ea1549f045401478564f85c4a0836e5758f00132b9e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-008",
+   "split": "dev",
+   "group": "activity-negation",
+   "case_sha256": "ea305833aafbad76cdf1d2e94b62b338c24cf6d327b2e656faf479e3903b3d81",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-009",
+   "split": "dev",
+   "group": "line-wrap",
+   "case_sha256": "679e09703b64f86be4d7992be65399e72a9d5be4bb817ab0bc647746d2db3f6a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-010",
+   "split": "dev",
+   "group": "label-none",
+   "case_sha256": "8f8c09010d0c2224911bd959325d2fae7cee6982d328ed18e0678fea5ad9c7b7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-011",
+   "split": "dev",
+   "group": "negative-adjective",
+   "case_sha256": "d1a61854601ceef61624cb937f13e9afe0a0adbbc6a66dd3796be696cfbaf91e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-012",
+   "split": "dev",
+   "group": "negative-adjective",
+   "case_sha256": "cbf37a7a89fa4cf9a7ffabfd11efdc20b31eb525726faf4271790add6ff6bb03",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-013",
+   "split": "dev",
+   "group": "lack",
+   "case_sha256": "932ebf99d069e0bf5a48afb4eeb9256e9ddccdd3f9362e97fb6f5368a4d5a733",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-014",
+   "split": "dev",
+   "group": "unable",
+   "case_sha256": "5acb41ca77397614045fa478c799bb2354cb38d3165fab2b87d1e78794e091df",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-015",
+   "split": "dev",
+   "group": "topic-first",
+   "case_sha256": "417c9892ad4077f3e45da3b64bb56989c62187080d2f020747f2fae4b87562ea",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-016",
+   "split": "dev",
+   "group": "not-include",
+   "case_sha256": "8c7fca7dfb728e2d4ad3ab36a81264bb3456546f127123b18fb4bc4e96232bb9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-017",
+   "split": "dev",
+   "group": "neither-nor",
+   "case_sha256": "e34c8aabb15b289875ca10fa2b5f195018454855730a6337788842b68892dfb0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-018",
+   "split": "dev",
+   "group": "later-clause",
+   "case_sha256": "87431c7e696faef763be460eb06e4d0c3b4e406a3375f142211ca885b6c87cd7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-019",
+   "split": "dev",
+   "group": "but-no",
+   "case_sha256": "485527a8feb53ab47d1cd4602c3d397ec809bf2edccc7e96a63bdcf70a1232a0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-020",
+   "split": "dev",
+   "group": "but-not",
+   "case_sha256": "0ed3df34fe66f1c9ccb3c6e5eab368e430f61b10c978ca63ac3c2d6f2b258f9f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-021",
+   "split": "dev",
+   "group": "or-list",
+   "case_sha256": "b569dd33fa0661b196781a96321fea7243c14b870490065c91e3ff7d5c2b4a78",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-022",
+   "split": "dev",
+   "group": "but-no",
+   "case_sha256": "e25f48ff1906c4361f7b2541961dc6987a3a24bd23389fa49ca1faef433fe00c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-023",
+   "split": "dev",
+   "group": "without-using",
+   "case_sha256": "d1c1bac57dc5587e4a55ed5457f4b0d4c8b5a182c33174e60d993fee6246a5f9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-024",
+   "split": "dev",
+   "group": "but-never",
+   "case_sha256": "1830b39a1ce8e78282561e8a36c2ac91fd91b0eadb06d0faca79811cb5c2ec02",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-025",
+   "split": "dev",
+   "group": "denial-then-positive",
+   "case_sha256": "1db857c2a4078200d2b5946f6a551e3707bef440356e6c83d4c50b333d9dbc89",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-026",
+   "split": "dev",
+   "group": "denial-then-positive",
+   "case_sha256": "609786ce9199ba49efa121113ce90cbf25df6b43eb226ca727d8ced9167951a9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-027",
+   "split": "dev",
+   "group": "scoped-before",
+   "case_sha256": "58b8c6ab412fc8a5080fcbf3b156d05333d48c0355b67c6c091b4279f3f24a82",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-028",
+   "split": "dev",
+   "group": "scoped-before",
+   "case_sha256": "cd766e2c845f677da034c5231b66939b4fadd06979a485cdb590cd65b4a70a96",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-029",
+   "split": "dev",
+   "group": "scoped-before",
+   "case_sha256": "274339a35bb032bb7a1323d867531cbb49de991e72dab9e8cfcab46c247e1608",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-030",
+   "split": "dev",
+   "group": "weak-but-no-production",
+   "case_sha256": "860101148fe8cc65ae970f8f6bb614b2cd970ec3aaf2b651322763a7bf630c21",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-031",
+   "split": "dev",
+   "group": "learning-not-commercial",
+   "case_sha256": "c647ed4f4a3bce2d6302a96483cc2c9ca28ad695e54bb10f48487b8b821954dc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-032",
+   "split": "dev",
+   "group": "not-only",
+   "case_sha256": "3582a083290fd22c3b49c8f2e39d39d8027b78401d3c7c66ec8f97efa722ac4b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-033",
+   "split": "dev",
+   "group": "not-limited",
+   "case_sha256": "da1b8c44f6550930fdfc5358455db1eaf3e956ed555a5dcb1727f84b314fa72a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-034",
+   "split": "dev",
+   "group": "without-noun-then-skill",
+   "case_sha256": "ad8c2fd62f5f6099f0bf6170b8596245dc549a00463ec68b76caceca5d6beb74",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-035",
+   "split": "dev",
+   "group": "never-adverse",
+   "case_sha256": "72f3e2f3f0f2c4e09ee280f8a22196ad175a8da3a2b79347978ebcf262c09b90",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-036",
+   "split": "dev",
+   "group": "never-adverse",
+   "case_sha256": "f70251ca4d851707eeca70c09fc22f339da8eb4a8aff35bd14506bc9cd34bd73",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-037",
+   "split": "dev",
+   "group": "no-issues",
+   "case_sha256": "eeaa22b2f52be4a49c429d5998d6a74e22a6a6b5ca4d92680acbd458b593cfce",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-038",
+   "split": "dev",
+   "group": "double-negation",
+   "case_sha256": "c0929d92d80f736ffdc05163fa804cdec559556529f1a13bc8aeb349a696613f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-039",
+   "split": "dev",
+   "group": "head-noun",
+   "case_sha256": "a19f5404d475a66d21357452ea03c10b40aab3173d9140620eba2f4fcf0bbe2f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-040",
+   "split": "dev",
+   "group": "no-longer",
+   "case_sha256": "f86fb43c834787dee2a157c846c30c658edfe57bdbe9395aede47e9f454cb756",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-041",
+   "split": "dev",
+   "group": "previously",
+   "case_sha256": "6a864ae5eea86c491a8887acea1c326429c9c27899a04d970f15740f4c455f32",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-042",
+   "split": "dev",
+   "group": "not-since",
+   "case_sha256": "b0bfe910dff306caac86574ffff8e40ec4f45837bddb0901052d8c2fc2f4c82a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-043",
+   "split": "dev",
+   "group": "learning-now",
+   "case_sha256": "f5d722507d95365e752fb74675b90f200f32d3443b68b0355131155925fe7437",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-044",
+   "split": "dev",
+   "group": "enrolled",
+   "case_sha256": "d76747b8a6c1183486b7e6e8664499d6706217782a4828a59c2ee85e1cd23d4f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-045",
+   "split": "dev",
+   "group": "planning",
+   "case_sha256": "7b649a713795ec3ebbc51b33d161c74a4eba9ac8be6a1a00ae34c29636be602f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-046",
+   "split": "dev",
+   "group": "studied",
+   "case_sha256": "e27841e7ea5bec3941cc6a78fdb27f62e51cc481bf85b97ce867c940dce848f6",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-047",
+   "split": "dev",
+   "group": "personal-project",
+   "case_sha256": "f817bb719797f46954b509e07cc07c1010d3fb1d715a5de54b9db4b1b0cd5ca6",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-048",
+   "split": "dev",
+   "group": "alongside",
+   "case_sha256": "4ca1c6c66c94a0930e425d4760372d1f7b6ddee1ed4e744d0f76975d78664407",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-049",
+   "split": "dev",
+   "group": "team-responsible",
+   "case_sha256": "562b174b0dd28f932196be2abbfba2a901e99e84c0900078d228bb8887461742",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-050",
+   "split": "dev",
+   "group": "company-uses",
+   "case_sha256": "586df8649b817bdccd11e61b1c75a17c9174dd14000c6d1a9fefccac0e06ff4d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-051",
+   "split": "dev",
+   "group": "collaborated-with-team",
+   "case_sha256": "de6fac14410da6c381c3a66aacf519baeda129854edf4087f3417dd1cf2ce7cc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-052",
+   "split": "dev",
+   "group": "another-team",
+   "case_sha256": "7e16d05c11f756b635646cf01dc03b809a7717ff9be6f02f4602a334f5fdaa77",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-053",
+   "split": "dev",
+   "group": "team-did-i-did-not",
+   "case_sha256": "303daa4d424aff6992aaaacc14e6f54f280f628ef5b28aa2c20083ab25091223",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-054",
+   "split": "dev",
+   "group": "listed-vs-scoped",
+   "case_sha256": "86b6ad79d64bc2edbf6b68a81d19e82d92373ac90cf90ffc19bdfe60d9366a61",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-055",
+   "split": "dev",
+   "group": "learning-no-cert",
+   "case_sha256": "754d2bd7299e0a9b499aaa7bc42c33fead8e1a5c4b3e781fefb9963abf000c72",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-056",
+   "split": "dev",
+   "group": "listed-vs-denied",
+   "case_sha256": "9c8aafc55cb1868d5bc85cbf541ead207a3a43d233ca3d123110650fde86b09e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-057",
+   "split": "dev",
+   "group": "plain",
+   "case_sha256": "ac7b99a2335ef157ee717b667cf3b425ac83d33daa05a1649938b735112bbcb9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-058",
+   "split": "dev",
+   "group": "plain",
+   "case_sha256": "067183ceac20c08ec545aa72ae945a5d3acac98369e72c17456da783fee2cefc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-cv-059",
+   "split": "dev",
+   "group": "plain",
+   "case_sha256": "3539c5ebb2533475ed865096c14c983fe4590d0aff3002b22ab4edda5b55e109",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-000",
+   "split": "dev",
+   "group": "not-mandatory",
+   "case_sha256": "717e3a3962eafb5f15af48aa0457e7b67b1d0f8598863d07bf559e38316c5524",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-001",
+   "split": "dev",
+   "group": "do-not-need",
+   "case_sha256": "ced93b7c2977a4b8edf5c2465f6f0b5f0fc6ee640cf3ec682c1261acaaf95a75",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-002",
+   "split": "dev",
+   "group": "experience-not-required",
+   "case_sha256": "e5b9d58f33b98c2438003b82910e215d359d284595aee69ec5adfad62f52ec3f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-003",
+   "split": "dev",
+   "group": "degree-not-necessary",
+   "case_sha256": "48cb4bda14cee3738d710e0ee1ffd69c227df81f371c24faf560d0d05be7132d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-004",
+   "split": "dev",
+   "group": "is-optional",
+   "case_sha256": "f15a7b6051848488188f604bc50b429f56b847f3dedfc33c9ef7706d48b87b6c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-005",
+   "split": "dev",
+   "group": "no-x-required",
+   "case_sha256": "f9d06d28506b105b32d66ad615ff70164671cc6fde73a296b0d6b802b30d605c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-006",
+   "split": "dev",
+   "group": "beneficial-not-essential",
+   "case_sha256": "be4b7150e0bf695184391a703a504169c72fa2b1ac10af2a2525456c9a6caf43",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-007",
+   "split": "dev",
+   "group": "must-have",
+   "case_sha256": "73f183cb3214a60fda2af1773c852ab52362b8572b13784dc8ec8505ae465206",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-008",
+   "split": "dev",
+   "group": "must-have",
+   "case_sha256": "afdff5274d27cc01fc52eb9b9f4c6d67bf9e5a275211fcdd606b9e28fda6dc2d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-009",
+   "split": "dev",
+   "group": "preferred",
+   "case_sha256": "1fc002b9eb54193d2b28a32f769aa83adfa19b3541f2e2fb302d62d3dece5d1f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-010",
+   "split": "dev",
+   "group": "mixed-comma",
+   "case_sha256": "72a968e02ea5d238f9c74394db53cff23c687041119d9718e1404fa8f9759e8b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-011",
+   "split": "dev",
+   "group": "mixed-comma",
+   "case_sha256": "fffa38ebbf9a3c77c3da7d9a3c30a98896830f7950ba6f0ec790d3118904569b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-jd-012",
+   "split": "dev",
+   "group": "not-afraid",
+   "case_sha256": "4724c1babf4469592fd9b579df37ebbb5fa9a6f06a79df9ad8ce512fcf4fb99b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-000",
+   "split": "dev",
+   "group": "at-least",
+   "case_sha256": "d0d2354a398f69e13b93df826d501b3d466e3fce0613b96f62418b75893664b7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-001",
+   "split": "dev",
+   "group": "at-least-up-to",
+   "case_sha256": "d737c702f298541866fc4ec2864e6647ffbcd86b2dde1db7694ff1eb8b6e81fb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-002",
+   "split": "dev",
+   "group": "between",
+   "case_sha256": "16a5cbbd3e6a6feaed3349bd015b781bc1a420c863f7df5f579acae875d57870",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-003",
+   "split": "dev",
+   "group": "dash",
+   "case_sha256": "f78bd42e770939c06bc5620183c15d482aee71f4d2506f098ea348545de13d1d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-004",
+   "split": "dev",
+   "group": "plus",
+   "case_sha256": "9b5b0af0a99340a1c7899416ab9a634488ab8ac86f30f9e0de7cf37d9c0e5062",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-005",
+   "split": "dev",
+   "group": "no-more-than",
+   "case_sha256": "df5030a48d85cff80275fbf9698d192e4c21b67cfa8b89665d7d06042c5f4366",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-006",
+   "split": "dev",
+   "group": "up-to",
+   "case_sha256": "f79853aec69d47e365d70df621f97fa1b22b91cd5d96e44f9a30f518d370c87a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-007",
+   "split": "dev",
+   "group": "less-than",
+   "case_sha256": "478127265eed849159808421c346a8713ff0bd7d097ab3c9487b4f7f3eba9567",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-years-008",
+   "split": "dev",
+   "group": "months",
+   "case_sha256": "2e30854acf19d415107d30dd0221b273059081419cb5e8900c1fd940569f88a3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-000",
+   "split": "dev",
+   "group": "three-months",
+   "case_sha256": "d5bac95f91bd4cde37b755178f0302ca54111c42dfb3c1e52298cc701561b448",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-001",
+   "split": "dev",
+   "group": "enough-years",
+   "case_sha256": "07ce05f3c654206ed87fd9ccf87fbb376c463918fd21e002e1ce9c8b405575a0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-002",
+   "split": "dev",
+   "group": "two-of-three",
+   "case_sha256": "011f9d3702d125a0207e4b6b5080f2dfd0c334744f6411e5ea3cd1e48fe99a0e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-003",
+   "split": "dev",
+   "group": "top-of-range",
+   "case_sha256": "9fbb300facf245a4883c0ad592404ee9daf74e5b259eead6182c378c1d0a3b0e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-004",
+   "split": "dev",
+   "group": "max-only-zero",
+   "case_sha256": "73d514f91f8dc74bea4a56cc2497d1af6265c5fc2dfe89e6d9937a8ca5b8cb8f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-005",
+   "split": "dev",
+   "group": "max-only-exceeded",
+   "case_sha256": "9bc02831ffd85830c1d5e00553ebafca2677588bcc6657f0145317e8986cca40",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-006",
+   "split": "dev",
+   "group": "undated",
+   "case_sha256": "378b33a9780e33c2a2688d45ed8af783a5925ff556e7f730c8c34a1a315beeda",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-007",
+   "split": "dev",
+   "group": "overlap",
+   "case_sha256": "13558c604929388fba7b2379c3f150e0da35d03a344161a989ee5e9475169116",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-008",
+   "split": "dev",
+   "group": "skill-duration-unknown",
+   "case_sha256": "b5f8938081b3c7339478c94616929cd43274a90bdcb0807233df5c50cded16d8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-009",
+   "split": "dev",
+   "group": "professional-required",
+   "case_sha256": "e44e29ce4a0327190350e0391d13e3c8193c9b9bbb96044166b9ecff1aeb379b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "dev-match-010",
+   "split": "dev",
+   "group": "language-denied",
+   "case_sha256": "23b0e276bd6673bdb1cfa164cec2359133895743a52a1f684b9ca7dae8f09409",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-000",
+   "split": "val",
+   "group": "zero-noun",
+   "case_sha256": "a7b712a56ecacbf4c66b900c0adbe7d68e7290509ac7d6a6a921b7d6f05172a3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-001",
+   "split": "val",
+   "group": "never-on-platform",
+   "case_sha256": "3e372cab9994a16b4555eb77ef3a77ae006de4cf4216ae811ac2a138fd7352b2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-002",
+   "split": "val",
+   "group": "did-not-verb",
+   "case_sha256": "daa6f70c69ad1a9032a1db115b2322bf86f45752d58c18db66eed66b58aea869",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-003",
+   "split": "val",
+   "group": "have-not-yet-verb",
+   "case_sha256": "4656ff60302aa5aea025726b2c544f18247d561f25ec6f1b071ad59ba02a32a4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-004",
+   "split": "val",
+   "group": "couldnt",
+   "case_sha256": "82acabd64ee273ade82c9c8b71acbe997aebd5475ef02883c7b7e5e0a469f410",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-005",
+   "split": "val",
+   "group": "not-a-x-person",
+   "case_sha256": "3d88afcea15034377224c05abed011e73d2aa09493c26c583980bd7362d90caa",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-006",
+   "split": "val",
+   "group": "lead-in-list",
+   "case_sha256": "8945e5aa6b525771f79b091aeea6944a8628820033abcb4f6889aee520339d69",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-007",
+   "split": "val",
+   "group": "skill-fronted",
+   "case_sha256": "e715ccf43eca433fe13597093d886fb960a3717a1f66b1fbb2d857002d7959d0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-008",
+   "split": "val",
+   "group": "inexperienced",
+   "case_sha256": "5bb78da77797821f85141b6cb4847810583784ba61096a7cefbc00102fcd473d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-009",
+   "split": "val",
+   "group": "lack-of-x-exp",
+   "case_sha256": "40d78613b5478623f5456d1e6548be82d4099ba00cae31d42c8b6bcfd671d66f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-010",
+   "split": "val",
+   "group": "outside-experience",
+   "case_sha256": "08bfe192bfefad5eb7bfdeb014ca57f9b830b251939b9e4da08d6904907d315e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-011",
+   "split": "val",
+   "group": "excluding",
+   "case_sha256": "450451648790712da24f2fdf54512e892f662ea3af2babb13021f44a40b1958e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-012",
+   "split": "val",
+   "group": "not-me",
+   "case_sha256": "d4dc06d99cb7587e0a71175d30ebbc560b6ae57809f8963874c9cc0f49afc544",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-013",
+   "split": "val",
+   "group": "yet-to-long",
+   "case_sha256": "8a82bac0c0bf7ccd2702627ef83f020457d59772ac927aea0deb087b3bccd7cb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-014",
+   "split": "val",
+   "group": "list-then-nor",
+   "case_sha256": "dacea7041cb48b8e9f57304c6a876c124a5d607e968dc3a5463816cae6de6b78",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-015",
+   "split": "val",
+   "group": "although",
+   "case_sha256": "50bd404bb2fc66ec770a29f43ca41511c4c25ab976334f9626fa70d5f1c66a72",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-016",
+   "split": "val",
+   "group": "positive-semicolon-neg",
+   "case_sha256": "037c66fd2dd60796bcedabc2fb1ba6e58f12eea35316eecf0fd9d6afd01b7a49",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-017",
+   "split": "val",
+   "group": "rather-than",
+   "case_sha256": "f0ad353df627f8f37b4071a4af1537253b1502029feb496a968d024d92bc4210",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-018",
+   "split": "val",
+   "group": "list-with-tail",
+   "case_sha256": "b12dc1fab4b86021f5872162297d72ee17a16187469d339f0eba9658ed37b5fd",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-019",
+   "split": "val",
+   "group": "verb-then-and-verb",
+   "case_sha256": "acdf0f89b1fd139ef4d0f518b8437a787004875deeefa4ccb44b836f3c4ac3ee",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-020",
+   "split": "val",
+   "group": "scoped-after",
+   "case_sha256": "bd0472d50d40399fbc3ee2d879c6f4c4d669555058330a21c368252fae5e09d1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-021",
+   "split": "val",
+   "group": "scoped-after",
+   "case_sha256": "d97911342a1dadaf11b145143c2f32b91f01639649e86f915a15dd505617fa48",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-022",
+   "split": "val",
+   "group": "home-not-work",
+   "case_sha256": "f25b1f2a0823ba69cc3e62ac5ae668cdae912bfcc6ca8f51f259ff2707e69639",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-023",
+   "split": "val",
+   "group": "not-just",
+   "case_sha256": "d57f1390dfa21ba09d801b88bc7828dc46b087f0f5585adce4980fe1fb8c0888",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-024",
+   "split": "val",
+   "group": "without-downtime",
+   "case_sha256": "fd65a811fd06ebb1831a5a4392c2780b7cbc83e3757c6343d6b33a6f1c23ba47",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-025",
+   "split": "val",
+   "group": "no-errors",
+   "case_sha256": "4c7763d4c08a0b7e3e6dfa3ffb609f16617625bda481872a8f45fca3f9706c19",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-026",
+   "split": "val",
+   "group": "never-broke",
+   "case_sha256": "632ebb686b938a96d4c584a040bdea7b48d73f69affe60c0a92afe561553b717",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-027",
+   "split": "val",
+   "group": "no-problem",
+   "case_sha256": "71c143e667bc5cda37016d9072c84394af54b76bb762c756b7417a6f9ec7f165",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-028",
+   "split": "val",
+   "group": "could-not-have-without",
+   "case_sha256": "74866f331b768f213fb22415bfb7f2f3239f429fdc56a001e24cf6d3466f5287",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-029",
+   "split": "val",
+   "group": "until-year",
+   "case_sha256": "32896ae5839eddcf220b0201f0fce821ad7a0e93d9b46eef8ad1284ab6036c88",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-030",
+   "split": "val",
+   "group": "formerly",
+   "case_sha256": "22624ca6d5dfb8facebd2bc44d35fa02fa59442900d74c0d40954f16c331512c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-031",
+   "split": "val",
+   "group": "not-recently",
+   "case_sha256": "a570cd974e4f9090df6c728f62b53cd5e3e4fbca8c58b3c41a2303f686a9a86a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-032",
+   "split": "val",
+   "group": "hoping",
+   "case_sha256": "ff4ecc06aea0113f9712213d1269779deab6a629d09e210a9d93e3048ef63917",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-033",
+   "split": "val",
+   "group": "taking-class",
+   "case_sha256": "8570c0e0f69ba46dc4dd22f43450988e3649495ea616a21563c2af1d69e59dd7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-034",
+   "split": "val",
+   "group": "basic",
+   "case_sha256": "4323a912ae3629bb663f3a628bd1802d6c3645716717b8ab8ab388f9e8cf3b5e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-035",
+   "split": "val",
+   "group": "rarely",
+   "case_sha256": "921d3b0267d77ee9dba0a8c47bd86d5d165423d167da9d1bdc90f10f89e387e9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-036",
+   "split": "val",
+   "group": "client-ran",
+   "case_sha256": "8d406b05db669097e3ce381787fbcc847dce8579534fadccc9fd74b26ca60c42",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-037",
+   "split": "val",
+   "group": "hired",
+   "case_sha256": "de8b0bdbecd11187d2a30098f06f20dac5ea99e63e0b30c3fd6e4ffbc943ea97",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-038",
+   "split": "val",
+   "group": "colleague",
+   "case_sha256": "6a6620476a0ed80a36e8e8327cdabe0389a178cbafaa1b4f11c3fbb1662ebd98",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-039",
+   "split": "val",
+   "group": "previous-now",
+   "case_sha256": "0ab41f908639ffefc8ccca3d9f7dd16ccc315bf5f2d4a3201656b589062cf974",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-040",
+   "split": "val",
+   "group": "years-but-no",
+   "case_sha256": "b2b54d0ec947c9de25b47eaf9f73ce82b8d374a96dce7e4b57947585f200fdbd",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-041",
+   "split": "val",
+   "group": "plain-bullets",
+   "case_sha256": "8f27569e86c693c9b1173299a836eefcbc74eae7812652110c1b31145fb11bc4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-cv-042",
+   "split": "val",
+   "group": "plain-list",
+   "case_sha256": "f4ee16242c52d7fb0c9e4e70764f636db36ff0874d6d75a8f306e7772d6f1b54",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-000",
+   "split": "val",
+   "group": "no-need-for",
+   "case_sha256": "d514018a03bd802f607e490c563781e02d42ce98bd17d26f09fd02278ea1c58a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-001",
+   "split": "val",
+   "group": "not-a-requirement",
+   "case_sha256": "167deffdad00bc0d3e358c1e90202cf24549e16e944225854750a0785cacfe63",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-002",
+   "split": "val",
+   "group": "nice-to-have",
+   "case_sha256": "5d9376041cced167c7ab2bd194206d603349a9ad085f7652e6645fc58dbad4ef",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-003",
+   "split": "val",
+   "group": "we-dont-expect",
+   "case_sha256": "965c0f83af493de4553d4652e89e059da80b15c2681de25898a00fa745019a14",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-004",
+   "split": "val",
+   "group": "essential-comma-desirable",
+   "case_sha256": "6f09ecdec4131eb02e94454a63190ea15d87cbc6ccc2c58cebc8539845579cc3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-005",
+   "split": "val",
+   "group": "essential-comma-desirable",
+   "case_sha256": "ba006d46c94573934e022b24db53c699530ac1137d861b55584711f30d1f2ed7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-006",
+   "split": "val",
+   "group": "plain-under-heading",
+   "case_sha256": "973d1b6325fdcf7c9e1ac48b35f7d26f5dbaaaa30d53ed84872e58ccf06ee00a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-007",
+   "split": "val",
+   "group": "not-optional",
+   "case_sha256": "21b2feff8816c55ee122dbfc448e4603536788d5a8ce60cac7f8bef93ee6aff5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-jd-008",
+   "split": "val",
+   "group": "without-strong",
+   "case_sha256": "9a3d47536fa753dd77224b7b3bae1bbb6637fc6c4bd7e6c56e1194b93da7630d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-000",
+   "split": "val",
+   "group": "from-to",
+   "case_sha256": "d80506a06fe9233f704e855ba3468d6d6e6785da17318e7d7b1f727a3f2af9be",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-001",
+   "split": "val",
+   "group": "min-max-comma",
+   "case_sha256": "0b2a39e171c600faec6c5911469edf823067f1ba65d08e7a9e4b9144b7a7b137",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-002",
+   "split": "val",
+   "group": "months-range",
+   "case_sha256": "04cdd42f298404dd37454b416e7b9c1df6adbc696b95d3f9f42ec78bf4b791e9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-003",
+   "split": "val",
+   "group": "or-more",
+   "case_sha256": "a21d84d6d0637cbf669fac7379b08341cf4dd1058f4c6c6759e97bd484e9db46",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-004",
+   "split": "val",
+   "group": "under",
+   "case_sha256": "fd93009c10e18e7275e5f0efd480ca5370d15d56a0ab9bada1b13c02395c5a57",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-005",
+   "split": "val",
+   "group": "words-range",
+   "case_sha256": "8aabcb45f638841e2c559bcf4c70a98d0e6e285f729183742568c2d6ad004eab",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-006",
+   "split": "val",
+   "group": "more-than",
+   "case_sha256": "e88684f48907cb2d0df274f65fc16a50ff523fb656883e7cfd0a851f4140650c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-years-007",
+   "split": "val",
+   "group": "none",
+   "case_sha256": "730ef090b8b9c54589979822f4b5f55d080e706a87b25317d4b7244bbd200545",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-match-000",
+   "split": "val",
+   "group": "max-in-range",
+   "case_sha256": "5cdf2f6cfbc321d36d59d8551e2b9c57c16f7deff6628f32a18eb22178e35947",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-match-001",
+   "split": "val",
+   "group": "skill-months-word",
+   "case_sha256": "6db111c284bf9d707fb80d3fb3e3f18dc73d739c983ff1b3dc37551947246317",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-match-002",
+   "split": "val",
+   "group": "year-only",
+   "case_sha256": "99f3e01e7535335a8a162225e38ee9b205e9b9a929653a8e59d477aafd52bafb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-match-003",
+   "split": "val",
+   "group": "degree-ongoing",
+   "case_sha256": "ec28dd38d046354c33abac5454daac536d47df315bcaa716bd4cba3efb9a8c21",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "val-match-004",
+   "split": "val",
+   "group": "duty-denied",
+   "case_sha256": "c74da9624cc4e8c834d0618549e714b7cd581b8e5e61688c8b6c0fffd4ddae12",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-000",
+   "split": "test",
+   "group": "t-nor-do-i",
+   "case_sha256": "411cefc86be060d860d7dceb737d99a892bf55384982cb7e323d0c4e67af8a9e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-001",
+   "split": "test",
+   "group": "t-gap-year",
+   "case_sha256": "80cdfe8a89fe8ab0eedf2b0385a9882f772d78d5e63305d547dcd4460076aa27",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-002",
+   "split": "test",
+   "group": "t-did-not-get",
+   "case_sha256": "ad09c6a698e16c97be228cb26dbbfc6492678aa8716a4ef72901a75998753b38",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-003",
+   "split": "test",
+   "group": "t-not-had-cause",
+   "case_sha256": "7709717edd651b568d1c1adf5e1d3d13d3dfefd6986712d2f2c9750daf399949",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-004",
+   "split": "test",
+   "group": "t-wont-claim",
+   "case_sha256": "be2a850545ae7b9e6d5aed3bcfa02766d115cc7455090a8d5ac00987bae12ac4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-005",
+   "split": "test",
+   "group": "t-unused-bracket",
+   "case_sha256": "bb00561d63cb8713f02ee4eb81bad2ba0ba4c77870904e2e0bd794d9c04e34df",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-006",
+   "split": "test",
+   "group": "t-no-formal-or-informal",
+   "case_sha256": "af7fba2246b7c09bc5628258d12763461a1fb0f041aef28028e9143e579646da",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-007",
+   "split": "test",
+   "group": "t-isnt-something",
+   "case_sha256": "3782b821e7b88f2e4835febc48defc61b0571cb5f3a4251b691ac3a07e6c0f45",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-008",
+   "split": "test",
+   "group": "t-code-in",
+   "case_sha256": "b7c3dee16e1d143537585a9ff34f0deb18000cde07b38f30c1bc2ea11a2eee3f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-009",
+   "split": "test",
+   "group": "t-table-no",
+   "case_sha256": "f5b26145c42ff49d33b6c6a33aaa78942106eb6699c37dd44759f6d66db56ae1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-010",
+   "split": "test",
+   "group": "t-wrap-negator",
+   "case_sha256": "1c2e639847a9c4695669dabc78e71a41e3d14d35da05c4eebdb4f4645066be32",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-011",
+   "split": "test",
+   "group": "t-stranger",
+   "case_sha256": "d4971ec9b52396894f44355ad68dd0110c3d476a74f43d1cbc036eb394fe216d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-012",
+   "split": "test",
+   "group": "t-missing-from",
+   "case_sha256": "f6af15d2617dd44b188dcfe12a413521e7c8383d93339ed8f9fd3cde98ce66ea",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-013",
+   "split": "test",
+   "group": "t-devoid",
+   "case_sha256": "cd8300b16660b53d61c2692453c35055ddaa699b75654fec956f5ba7bf657ea9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-014",
+   "split": "test",
+   "group": "t-need-train",
+   "case_sha256": "14873154471936fd541d1cb6e463415886d2935a9f7b3f5eadf87ac684e0b459",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-015",
+   "split": "test",
+   "group": "t-absence",
+   "case_sha256": "bbfd44e1661808c0c74c9b29d6c208fddd7528a9926c32d0d87d15541309521f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-016",
+   "split": "test",
+   "group": "t-passed-me-by",
+   "case_sha256": "279d4262faa30ac2c84c59b8780b2a917ec5af20aae5e6c959bcd9f7c0fae119",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-017",
+   "split": "test",
+   "group": "t-left-to-others",
+   "case_sha256": "196bfd7e0c430f93252724b2a8db3b5b903e4aab4ff8f57fe41b821a76e2668f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-018",
+   "split": "test",
+   "group": "t-ignorant-of",
+   "case_sha256": "4a82aa99919d8a68eccb3d6bc41684ef9b8dc439697d851c02b30f68e2b0c7df",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-019",
+   "split": "test",
+   "group": "t-failed-to-learn",
+   "case_sha256": "c949b1c5a808f7454d808d739dfe6c0e6349cc2a0a03eabe4b320eb0402389bb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-020",
+   "split": "test",
+   "group": "t-any-but",
+   "case_sha256": "7c9c15327ea70323d61ca228084befa7f08757282e93e28adaaeb7cf89a153be",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-021",
+   "split": "test",
+   "group": "t-yes-no-dash",
+   "case_sha256": "d9c485abf814d80c8fd3fa442e2d6480d606f8825781d421ca05e40b910d80ce",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-022",
+   "split": "test",
+   "group": "t-as-opposed",
+   "case_sha256": "4c3d9658caacf178ce6ab34925b267abe8ba56fccbda9dedd483796596bea943",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-023",
+   "split": "test",
+   "group": "t-besides",
+   "case_sha256": "fef3b758078ee20f9a185f94333fd721f83bf87c0c059144696fd66cbc2cc502",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-024",
+   "split": "test",
+   "group": "t-both",
+   "case_sha256": "ea12329b0c68c248c8ea6517636d85dfd4d41ca56ecd08ba8052e64036e8e1f7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-025",
+   "split": "test",
+   "group": "t-yet-contrast",
+   "case_sha256": "eb3dc3524ae32af274681503bb08ca504020fa23c2e2effd66e4ab4f6833af4d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-026",
+   "split": "test",
+   "group": "t-despite",
+   "case_sha256": "2036aa145a61e8580e6852abb358b77d1e8786b7a11af8fe6873984cea6fb26e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-027",
+   "split": "test",
+   "group": "t-long-list",
+   "case_sha256": "9d10dda5656c0f6dfa93dd2816211e91b4578f01f2ce4c1f0d30101021d5c11f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-028",
+   "split": "test",
+   "group": "t-two-sentences",
+   "case_sha256": "a4534281a1ab37b559c2dfd36e6a396433d234ce49bceb033dfa3ed826a70ff5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-029",
+   "split": "test",
+   "group": "t-however",
+   "case_sha256": "75fbb8f99e33fbd38abd7f622ad9aec2e1d34949281abd592178c925f0cbf236",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-030",
+   "split": "test",
+   "group": "t-mid-denial",
+   "case_sha256": "3161da120d2ebf1a5dabbad1a35129ba4dc4370adb54d997a8af7a99a0668aa3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-031",
+   "split": "test",
+   "group": "t-not-in-job",
+   "case_sha256": "4dbc3fde36631c999502a44cfd7bde6feea557d4435af07d5de359b68f9a57af",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-032",
+   "split": "test",
+   "group": "t-no-enterprise",
+   "case_sha256": "a1665769d5689c7e5c9b8037423c9c4a4610156e2234cb746403c4db65e1785f",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-033",
+   "split": "test",
+   "group": "t-not-deeply",
+   "case_sha256": "6208f00529aec97ef08b45e3f50940b04a17cc12220f40584d0e374e7cee154c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-034",
+   "split": "test",
+   "group": "t-course-not-work",
+   "case_sha256": "26395043b6961e17b9cf697e94104b016f2980119e8f6ab560b1dff0074ddb63",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-035",
+   "split": "test",
+   "group": "t-hobby-no-prof",
+   "case_sha256": "d4bdbaf0a9210c2a1eed1f6cf6916a9af5d3dc0858503efae33ce133c02656dd",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-036",
+   "split": "test",
+   "group": "t-cannot-fault",
+   "case_sha256": "54c3f166493460c90c1057152d975cc704db088bf474da2b22f9839cdfea3ed9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-037",
+   "split": "test",
+   "group": "t-no-one-faster",
+   "case_sha256": "743a29974bc44d2a302f228b0ae7fb4d9a45465e53c6f55ae7f3e537179347a8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-038",
+   "split": "test",
+   "group": "t-no-fewer",
+   "case_sha256": "086abf3f896ff5c0cd5952c11ab11081c9c31213d673d8b2c88e0f75446da154",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-039",
+   "split": "test",
+   "group": "t-not-only-inverted",
+   "case_sha256": "3db7a34525da214fa102990e903f535df8b2191d0626273f1608815943d0bcc4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-040",
+   "split": "test",
+   "group": "t-undocumented",
+   "case_sha256": "e67c311b5be42913ddb58d2fc700770dc2b737985e92961f56a06313d96abf0c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-041",
+   "split": "test",
+   "group": "t-without-help",
+   "case_sha256": "a8f1d6b6aef32e2a46a347e911d7b9dcaffada306766a0a8ac6577596f4b9f6a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-042",
+   "split": "test",
+   "group": "t-never-late",
+   "case_sha256": "92cb05cc0993b9d1f775a4be14946d81cbda0c5a121db1e573e6226231044409",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-043",
+   "split": "test",
+   "group": "t-not-unfamiliar",
+   "case_sha256": "c7bf52a779e188a5e819272313f52d4cbe018c01cc0b0c57868ea85ddb3b8b58",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-044",
+   "split": "test",
+   "group": "t-why-not",
+   "case_sha256": "fef71838f1b02b2a91151aff098a236d09309c65d476695e0bf4cfa4a8498f24",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-045",
+   "split": "test",
+   "group": "t-no-code",
+   "case_sha256": "63ed042344c44df42c35f688444815022c50bfdfeb6fb5fc68839a8d90b0e42b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-046",
+   "split": "test",
+   "group": "t-cannot-do-without",
+   "case_sha256": "454b794a6c21ca54f5fb637f2947ee6793e3480193a010b8a1a8f9826382c957",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-047",
+   "split": "test",
+   "group": "t-never-been-easier",
+   "case_sha256": "a598d2b2a4d8ff8640249f2f7780e1d4984064641cacafe545dda4ddf804d9e1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-048",
+   "split": "test",
+   "group": "t-gave-up",
+   "case_sha256": "f4d3cc2c1f42d85484d8ce41046200820cbd6dc5946827a3880ddf189c13ea91",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-049",
+   "split": "test",
+   "group": "t-long-ago",
+   "case_sha256": "7dc6af3c80e44af2c846deefd47080f85d0fcc51b359e13bddd49269648b1cc0",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-050",
+   "split": "test",
+   "group": "t-any-more",
+   "case_sha256": "44cf080eb4a7d253d38f11bf1696a5ddf4c88a2026461e750d7e803ebd67d09a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-051",
+   "split": "test",
+   "group": "t-last-used",
+   "case_sha256": "7932009257b68d4f075fba83e1ece79e579dc9707731aaa6ded1d7b8bd447160",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-052",
+   "split": "test",
+   "group": "t-working-towards",
+   "case_sha256": "1a5bfa29df10a4973d5e5b19319da1091a19e423edc6d3e3725cc0d6be8af2d5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-053",
+   "split": "test",
+   "group": "t-self-study",
+   "case_sha256": "38ed4a0397f83183f70183a4bf1b8a3f54bc29f936faad232f06b756b6f94965",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-054",
+   "split": "test",
+   "group": "t-would-love",
+   "case_sha256": "40cb7e332a6f9d86dccffe0c36d63c4814984bc9f42c6dc3c19063166b8d5fb1",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-055",
+   "split": "test",
+   "group": "t-introductory",
+   "case_sha256": "8d60b1eeed465ed969167a63a6d72d7b07f7eb7099b7291397016c856c0307e8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-056",
+   "split": "test",
+   "group": "t-some",
+   "case_sha256": "fbbdcf4848ed980b3aee5499d3366c9ff8d63f83bb48dc87585e2cc254a79408",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-057",
+   "split": "test",
+   "group": "t-starting",
+   "case_sha256": "1019fe682ec464f68f3533580c321103657694fb5b860278712c7b033d87fdfe",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-058",
+   "split": "test",
+   "group": "t-wife",
+   "case_sha256": "946fd57dfb6fa7b9bfd5eaf1be4a0499d57ddf4ba3054fa1ee62578887f7d127",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-059",
+   "split": "test",
+   "group": "t-tester-beside",
+   "case_sha256": "b5fba179d38da001e15253b0f810af2e67e9641e40599a890a8ec29e6163ee73",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-060",
+   "split": "test",
+   "group": "t-outsourced",
+   "case_sha256": "3275b6e497ca0c8463e723c2d5dc0e126d0e02f87e8804c0798fe984a79e8221",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-061",
+   "split": "test",
+   "group": "t-product",
+   "case_sha256": "65fb8059a99de33db6ec40945600129a63861a4e91684285646e43223dce535a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-062",
+   "split": "test",
+   "group": "t-translated",
+   "case_sha256": "6a746dacdb529b69a53ebe52684448344cb71b59c472884f207aa3a810fa9ace",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-063",
+   "split": "test",
+   "group": "t-neg-others",
+   "case_sha256": "cc94dc507e8db18ca7fe20a9f8798b78b67209ad7e66c293d6c1011251db4e26",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-064",
+   "split": "test",
+   "group": "t-list-vs-unfamiliar",
+   "case_sha256": "2e49abab302812edda4271c8a75f0487679e79491dba4a7e1565bd58c95da3ba",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-065",
+   "split": "test",
+   "group": "t-work-vs-denied",
+   "case_sha256": "c556705d703a360d554c76703853e3e5ac635ca416638f412db2214699207b47",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-066",
+   "split": "test",
+   "group": "t-learning-vs-list",
+   "case_sha256": "a18f6648c29e295224b5384460c088f49445c64a5cd851efcf338044536f20fc",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-067",
+   "split": "test",
+   "group": "t-pos-prose",
+   "case_sha256": "94792cb2dc0df08c5b14d49d0d24c6e198f2e4575352af92804681107349a956",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-068",
+   "split": "test",
+   "group": "t-pos-bullets",
+   "case_sha256": "a7df8f24978e65c40de58a5829446ab4b03bb444f7b6ad7f267d2381441bc92e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-069",
+   "split": "test",
+   "group": "t-pos-team",
+   "case_sha256": "19b9d55c5924df958876d5135e11185fa574d2c5af3c0ef4c41080f7539339c7",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-070",
+   "split": "test",
+   "group": "t-pos-for-client",
+   "case_sha256": "c733a55c1a4a60e53ac237a64cfba41e49448c70961d6e7d119bcbb62f96e0a2",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-cv-071",
+   "split": "test",
+   "group": "t-pos-mentor",
+   "case_sha256": "b429aaecd13ec5b80d5486b901eaa12d3073e276581c6f9a124294bd075c116d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-000",
+   "split": "test",
+   "group": "j-arent-looking",
+   "case_sha256": "44925da563984a60a16eeba8db301e4ad4ddf7f3d2366f2274431281ba8f9f96",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-001",
+   "split": "test",
+   "group": "j-no-problem-if",
+   "case_sha256": "ee3947fda34965cb475641be86cc48c329cdd5912695bf2b15564f82ab83acf4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-002",
+   "split": "test",
+   "group": "j-prerequisite",
+   "case_sha256": "e5d72246e32d8a2dc5ccce076722726efad6b4c3fa9e61b3e097572f5ccd597c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-003",
+   "split": "test",
+   "group": "j-neednt",
+   "case_sha256": "d3ef6769bf8a1873a8b659a70aaf395be93590d7e9a60492777621d54dc3488b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-004",
+   "split": "test",
+   "group": "j-degree-unimportant",
+   "case_sha256": "d57b5fdd1dde86a6960c8ec02b08fb8c5715a45f338b394ce3ae473b1d019383",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-005",
+   "split": "test",
+   "group": "j-licence",
+   "case_sha256": "15ddf6ea0d6dc8f6de36f417c538aaaef8bb71bc09c8bfaf539d8f83755a0486",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-006",
+   "split": "test",
+   "group": "j-bonus",
+   "case_sha256": "9d48e9b839170ed71c3f021b2235ac4c22bc82cd51253eaf934b8a21aa00d61a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-007",
+   "split": "test",
+   "group": "j-advantage-not-must",
+   "case_sha256": "d61b4e7727980f1162e62b8ecb8820aa127fcfa9b6605309148bf9a68119ef54",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-008",
+   "split": "test",
+   "group": "j-split-while",
+   "case_sha256": "a7bd716e13df7286e172501dfdf4f01457b69147ad806772472595a58a315712",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-009",
+   "split": "test",
+   "group": "j-split-while",
+   "case_sha256": "ccf6a018397fae81754288efc42dc527eea1fdd313ecac77ec8a690d839ab30e",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-010",
+   "split": "test",
+   "group": "j-required-plain",
+   "case_sha256": "3f0411748f524b673cd80a47b089eed7423d91573590d544a50bb7dc23d0b8ab",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-011",
+   "split": "test",
+   "group": "j-without-no",
+   "case_sha256": "6eddc857657d2e58bd8d40584e83d9ac1160c268732ba09c044f78242ea870a9",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-012",
+   "split": "test",
+   "group": "j-not-negotiable",
+   "case_sha256": "1e4f62c31248178a586e8544e8ea8c59b5c8abc27c066533e05181e5588e19fb",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-013",
+   "split": "test",
+   "group": "j-not-only",
+   "case_sha256": "ec2805efe7f2cb8169de201bb69ec34b169560a58c853a9888e0b4a50a4a3cca",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-014",
+   "split": "test",
+   "group": "j-optional-brackets",
+   "case_sha256": "420535985a6a5175e5948779d5621d85da8a315940f73bed420284437d718acf",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-jd-015",
+   "split": "test",
+   "group": "j-ideally",
+   "case_sha256": "0343b42ba05cda33f39ae8c0b1df4c875e63d32d54759a7583dcd06a7ad38918",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-000",
+   "split": "test",
+   "group": "y-no-less",
+   "case_sha256": "b92c56c394c695043f8197d994495e436518b326e35c49b3fd98a9aba1878cff",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-001",
+   "split": "test",
+   "group": "y-minimum-maximum",
+   "case_sha256": "fb4dca6bf8ea3b331d0c21d74643b5fddd4a7c244c859d88b1e9fb5438f896e3",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-002",
+   "split": "test",
+   "group": "y-fewer",
+   "case_sha256": "5a906d67b69eb668667940f866f4da3d731fd94ef5b5e77e2203b43283078fd4",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-003",
+   "split": "test",
+   "group": "y-months-to-years",
+   "case_sha256": "f8e2c5e23834df7bd7b82c6c5d612ad5fc8ce3a3b6596bfe582ad3445ded5bb8",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-004",
+   "split": "test",
+   "group": "y-not-exceeding",
+   "case_sha256": "1314ea1894c8b3f7d73a15ad68bedaa3d0e991727a93be1e28b34d918c5ab76d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-005",
+   "split": "test",
+   "group": "y-word-min",
+   "case_sha256": "d899b2f358c0327d6b509e69282fc1f88fce84a1ccf13aab516c20bc2525efbe",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-006",
+   "split": "test",
+   "group": "y-half",
+   "case_sha256": "3f9904c2d2f3c665b1f0cb9f89867feb261644c657d1bd272f3c45bac8074c65",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-007",
+   "split": "test",
+   "group": "y-around",
+   "case_sha256": "25ed3312edddd4019c0d2294be13a9ff3cde92ce788d18108564f8f7b9820074",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-008",
+   "split": "test",
+   "group": "y-least-most",
+   "case_sha256": "726f23a6b7b9513084b0c38e8f364327ff3f055d35650ac4bbe4b5e3ddb0400b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-years-009",
+   "split": "test",
+   "group": "y-no-need",
+   "case_sha256": "e18b51020da3257daf10e06a771c675c42e256a945833a32ef93155a96a9fe35",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-000",
+   "split": "test",
+   "group": "m-just-short",
+   "case_sha256": "d3fb07370d7d2708b74b9d706e7c2b725c9afa109d1818965a648d6443569106",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-001",
+   "split": "test",
+   "group": "m-two-jobs-add-up",
+   "case_sha256": "d3c0aec09eeffbb59bfdfcf3adafd07e2ff57ebf7140d0e86b77d8ecf8addffe",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-002",
+   "split": "test",
+   "group": "m-partly-overlap",
+   "case_sha256": "6792b533dc289997a5e05095c7966acfc677c392a40f78dca224200517a9551b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-003",
+   "split": "test",
+   "group": "m-strict-max",
+   "case_sha256": "aa90fd2d8681feded563f08549ed93de642a4e912e4b050e0ba9a9aced63206b",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-004",
+   "split": "test",
+   "group": "m-undated-max",
+   "case_sha256": "6197ea6baa284ca0a87da6955398288242f8ffc856bed66e357bc118c29bbc8c",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-005",
+   "split": "test",
+   "group": "m-skill-over-years",
+   "case_sha256": "777fe19689e50ddb21c9e64bb01b0e3361298c735e5cf28ffd5ede343704dda5",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-006",
+   "split": "test",
+   "group": "m-skill-months",
+   "case_sha256": "5c7d2d344a6fc82b2a646e05667f80d87e1a86575e816d0cd387226ebfc30386",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-007",
+   "split": "test",
+   "group": "m-skill-denied-years",
+   "case_sha256": "3a4f6ac09868c3704c14ccbb467c673a6ce88402bcece4ffac5d2765ee68f731",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-008",
+   "split": "test",
+   "group": "m-none-required",
+   "case_sha256": "1f7af18aa5c75b58f632a37eb73d6406a6d7f9b7e2896ffeef3e75a29f13245d",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-009",
+   "split": "test",
+   "group": "m-language-some",
+   "case_sha256": "75e7e858491b915d89636ae36deadc4c4062f18d37e97f119897823bf8b48a1a",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-010",
+   "split": "test",
+   "group": "m-cert-planned",
+   "case_sha256": "72adb28e08bf580831251d083afaaae9da3244f482f8b6a54b0f0a1791b2e741",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-011",
+   "split": "test",
+   "group": "m-commercial-only-hobby",
+   "case_sha256": "7040898bc22398db7359300b22c98d9717fd3073b85b9153231d30d89aebd681",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-012",
+   "split": "test",
+   "group": "m-duty-positive",
+   "case_sha256": "0e5d19d970b693e932e7179e57741690a487640364cd5cd1a353286ad19866ad",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  },
+  {
+   "case_id": "test-match-013",
+   "split": "test",
+   "group": "m-duty-never",
+   "case_sha256": "e02022a9a9224084aeca1d66eab888f3cbb92322263600d693722277bca7a7ad",
+   "review_status": "not_reviewed",
+   "reviewer": null,
+   "reviewed_at": null,
+   "notes": null
+  }
+ ]
+}

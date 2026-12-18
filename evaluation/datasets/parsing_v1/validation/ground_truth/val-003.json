@@ -1,0 +1,145 @@
+{
+  "doc_id": "val-003",
+  "file": "docs/val-003.pdf",
+  "sha256": "2b16994af11a688f1f94fccc82741ee847f7543ce256a35e447af52970e12756",
+  "format": "pdf",
+  "template": "pdf_sidebar_left",
+  "split": "validation",
+  "domain": "healthcare",
+  "categories": [
+    "clean",
+    "multi_column",
+    "pdf"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "expected_segments": [
+    "Sam Whitcombe",
+    "Registered Nurse (Critical Care)",
+    "CONTACT",
+    "s.whitcombe@example.org",
+    "+44 20 7946 0456",
+    "Bristol, UK",
+    "SKILLS",
+    "• Critical care",
+    "• Mechanical ventilation",
+    "• Sepsis management",
+    "• IV therapy",
+    "• Patient assessment (NEWS2)",
+    "• Clinical audit",
+    "LANGUAGES",
+    "English (native)",
+    "Welsh (basic)",
+    "CERTIFICATIONS",
+    "Advanced Life Support (ALS)",
+    "NMC registration 18A1234E",
+    "PROFILE",
+    "Registered nurse with 6 years in adult intensive care, experienced in ventilated patients, sepsis management and mentoring student nurses.",
+    "EXPERIENCE",
+    "Senior Staff Nurse, ICU",
+    "Avonmere General Hospital | Bristol",
+    "Apr 2021 – Present",
+    "• Care for up to 2 ventilated patients per shift in a 24-bed intensive care unit.",
+    "• Lead the unit's sepsis audit; compliance with the 1-hour bundle rose to 92%.",
+    "• Mentor 6 student nurses per year as a practice assessor.",
+    "Staff Nurse",
+    "Severnside Community Hospital | Gloucester",
+    "Sep 2018 – Mar 2021",
+    "• Delivered post-operative care on a 30-bed surgical ward.",
+    "• Administered IV therapy and managed central venous catheters.",
+    "EDUCATION",
+    "BSc (Hons) Adult Nursing",
+    "University of the Severn – 2018"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Sam Whitcombe"
+    },
+    {
+      "type": "email",
+      "value": "s.whitcombe@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0456"
+    },
+    {
+      "type": "skill",
+      "value": "Critical care"
+    },
+    {
+      "type": "skill",
+      "value": "Mechanical ventilation"
+    },
+    {
+      "type": "skill",
+      "value": "Sepsis management"
+    },
+    {
+      "type": "skill",
+      "value": "IV therapy"
+    },
+    {
+      "type": "skill",
+      "value": "Patient assessment (NEWS2)"
+    },
+    {
+      "type": "skill",
+      "value": "Clinical audit"
+    },
+    {
+      "type": "certification",
+      "value": "Advanced Life Support (ALS)"
+    },
+    {
+      "type": "certification",
+      "value": "NMC registration 18A1234E"
+    },
+    {
+      "type": "job_title",
+      "value": "Senior Staff Nurse, ICU"
+    },
+    {
+      "type": "organisation",
+      "value": "Avonmere General Hospital"
+    },
+    {
+      "type": "date_range",
+      "value": "Apr 2021 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "Staff Nurse"
+    },
+    {
+      "type": "organisation",
+      "value": "Severnside Community Hospital"
+    },
+    {
+      "type": "date_range",
+      "value": "Sep 2018 – Mar 2021"
+    },
+    {
+      "type": "degree",
+      "value": "BSc (Hons) Adult Nursing"
+    },
+    {
+      "type": "institution",
+      "value": "University of the Severn"
+    }
+  ],
+  "technical_terms": [
+    "NEWS2",
+    "ALS",
+    "ICU",
+    "IV therapy"
+  ],
+  "expected_hyperlinks": [],
+  "expected_layout_labels": [
+    "multi_column"
+  ],
+  "expected_page_classes": {},
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

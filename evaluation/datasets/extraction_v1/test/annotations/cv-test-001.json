@@ -1,0 +1,305 @@
+{
+ "doc_id": "cv-test-001",
+ "kind": "cv",
+ "split": "test",
+ "domain": "data",
+ "level": "junior",
+ "difficult_cases": [
+  "internship",
+  "learning_skill",
+  "sri_lankan_qualification",
+  "year_only_dates"
+ ],
+ "layout": "grouped",
+ "date_style": "year_only",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Career Summary"
+  },
+  {
+   "type": "experience",
+   "heading": "Career History"
+  },
+  {
+   "type": "internships",
+   "heading": "Industrial Training"
+  },
+  {
+   "type": "skills",
+   "heading": "Areas of Expertise"
+  },
+  {
+   "type": "education",
+   "heading": "Academic Background"
+  },
+  {
+   "type": "certifications",
+   "heading": "Courses & Certifications"
+  }
+ ],
+ "contact": {
+  "name": "Priya Kowalski",
+  "emails": [
+   "priya.kowalski1@example.com"
+  ],
+  "phones": [
+   "+94 73 284 7940"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "skill:adaptability",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "adaptability"
+   ]
+  },
+  {
+   "skill_id": "skill:airflow",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Apache Airflow"
+   ]
+  },
+  {
+   "skill_id": "skill:data_visualization",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "data visualisation",
+    "data visualization"
+   ]
+  },
+  {
+   "skill_id": "skill:machine_learning",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "machine learning"
+   ]
+  },
+  {
+   "skill_id": "skill:r_lang",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "R programming"
+   ]
+  },
+  {
+   "skill_id": "skill:scikit_learn",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "sklearn"
+   ]
+  },
+  {
+   "skill_id": "skill:snowflake",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Snowflake"
+   ]
+  },
+  {
+   "skill_id": "skill:statistics",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "statistical analysis",
+    "statistics"
+   ]
+  },
+  {
+   "skill_id": "skill:tableau",
+   "in_taxonomy": true,
+   "status": "certified",
+   "asserted": true,
+   "contexts": [
+    "certification"
+   ],
+   "forms": [
+    "cert"
+   ]
+  },
+  {
+   "skill_id": "skill:tensorflow",
+   "in_taxonomy": true,
+   "status": "learning_only",
+   "asserted": false,
+   "contexts": [
+    "learning"
+   ],
+   "forms": [
+    "TensorFlow"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:machine_learning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:data_visualization",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:machine_learning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:machine_learning",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:airflow",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:statistics",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:airflow",
+   "job_index": 1
+  }
+ ],
+ "employment": [
+  {
+   "title": "Junior Business Intelligence Analyst",
+   "employer": "Ceylon Metrics Ltd",
+   "start": {
+    "year": 2024,
+    "month": null
+   },
+   "end": {
+    "year": 2026,
+    "month": null
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Business Intelligence Analyst",
+   "employer": "Quantica Analytics (Pvt) Ltd",
+   "start": {
+    "year": 2022,
+    "month": null
+   },
+   "end": {
+    "year": 2024,
+    "month": null
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Business Intelligence Analyst Intern",
+   "employer": "Meridian Data Co.",
+   "start": {
+    "year": 2021,
+    "month": 1
+   },
+   "end": {
+    "year": 2021,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "internship"
+  }
+ ],
+ "total_months": null,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Data Science",
+   "institution": "Northfield Metropolitan University",
+   "status": "completed"
+  },
+  {
+   "qualification_type": "school",
+   "field": null,
+   "institution": "St. Mary's College",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Microsoft Certified: Power BI Data Analyst Associate",
+   "issuer": null,
+   "status": "in_progress"
+  },
+  {
+   "name": "Tableau Desktop Specialist",
+   "issuer": "Tableau",
+   "status": "completed"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 30.0,
+   "type": "percentage_change"
+  }
+ ],
+ "languages": [],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

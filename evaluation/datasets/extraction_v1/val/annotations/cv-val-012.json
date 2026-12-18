@@ -1,0 +1,325 @@
+{
+ "doc_id": "cv-val-012",
+ "kind": "cv",
+ "split": "val",
+ "domain": "customer_service",
+ "level": "mid",
+ "difficult_cases": [
+  "career_gap",
+  "numeric_distractors",
+  "out_of_taxonomy_skill",
+  "overlapping_jobs"
+ ],
+ "layout": "two_line",
+ "date_style": "mon",
+ "sections": [
+  {
+   "type": "summary",
+   "heading": "Profile"
+  },
+  {
+   "type": "skills",
+   "heading": "Skills & Tools"
+  },
+  {
+   "type": "experience",
+   "heading": "Employment History"
+  },
+  {
+   "type": "education",
+   "heading": "Qualifications"
+  },
+  {
+   "type": "certifications",
+   "heading": "Certificates"
+  },
+  {
+   "type": "languages",
+   "heading": "LANGUAGES"
+  }
+ ],
+ "contact": {
+  "name": "Ken Rahman",
+  "emails": [
+   "ken.rahman12@example.com"
+  ],
+  "phones": [
+   "+94 75 496 6951"
+  ]
+ },
+ "skills": [
+  {
+   "skill_id": "oot:hootsuite",
+   "in_taxonomy": false,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Hootsuite"
+   ]
+  },
+  {
+   "skill_id": "skill:attention_to_detail",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "attention to detail"
+   ]
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "work"
+   ],
+   "forms": [
+    "call centre operations"
+   ]
+  },
+  {
+   "skill_id": "skill:complaint_handling",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "complaint handling"
+   ]
+  },
+  {
+   "skill_id": "skill:crm",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "CRM software"
+   ]
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "certification",
+    "list",
+    "work"
+   ],
+   "forms": [
+    "cert",
+    "customer service"
+   ]
+  },
+  {
+   "skill_id": "skill:data_entry",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "data entry"
+   ]
+  },
+  {
+   "skill_id": "skill:leadership",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "activity"
+   ],
+   "forms": [
+    "team"
+   ]
+  },
+  {
+   "skill_id": "skill:ms_office",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "list"
+   ],
+   "forms": [
+    "Microsoft Office"
+   ]
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Salesforce"
+   ]
+  },
+  {
+   "skill_id": "skill:time_management",
+   "in_taxonomy": true,
+   "status": "listed",
+   "asserted": true,
+   "contexts": [
+    "summary"
+   ],
+   "forms": [
+    "time management"
+   ]
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "in_taxonomy": true,
+   "status": "demonstrated",
+   "asserted": true,
+   "contexts": [
+    "list",
+    "work"
+   ],
+   "forms": [
+    "Zendesk"
+   ]
+  }
+ ],
+ "skill_record_links": [
+  {
+   "skill_id": "skill:zendesk",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:crm",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "job_index": 0
+  },
+  {
+   "skill_id": "skill:customer_service",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:salesforce",
+   "job_index": 1
+  },
+  {
+   "skill_id": "skill:call_centre",
+   "job_index": 2
+  },
+  {
+   "skill_id": "skill:zendesk",
+   "job_index": 2
+  }
+ ],
+ "employment": [
+  {
+   "title": "Client Service Officer",
+   "employer": "Brightcall Contact Centre",
+   "start": {
+    "year": 2024,
+    "month": 9
+   },
+   "end": null,
+   "is_current": true,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Client Service Officer",
+   "employer": "Swiftserve Solutions",
+   "start": {
+    "year": 2023,
+    "month": 8
+   },
+   "end": {
+    "year": 2024,
+    "month": 6
+   },
+   "is_current": false,
+   "employment_type": "unspecified"
+  },
+  {
+   "title": "Part-time Client Service Officer",
+   "employer": "Union Telecom PLC",
+   "start": {
+    "year": 2023,
+    "month": 8
+   },
+   "end": {
+    "year": 2024,
+    "month": 8
+   },
+   "is_current": false,
+   "employment_type": "part_time"
+  }
+ ],
+ "total_months": 35,
+ "education": [
+  {
+   "qualification_type": "bachelor",
+   "field": "Marketing",
+   "institution": "Royal Hill University",
+   "status": "completed"
+  }
+ ],
+ "certifications": [
+  {
+   "name": "Customer Service Excellence Certificate",
+   "issuer": "Institute of Customer Service",
+   "status": "completed"
+  },
+  {
+   "name": "Introduction to Zendesk",
+   "issuer": null,
+   "status": "training_course"
+  }
+ ],
+ "projects": [],
+ "achievements": [
+  {
+   "value": 30.0,
+   "type": "percentage_change"
+  },
+  {
+   "value": 12.0,
+   "type": "team_size"
+  }
+ ],
+ "languages": [
+  {
+   "language": "French",
+   "level_text": "Intermediate"
+  },
+  {
+   "language": "Tamil",
+   "level_text": "B2"
+  }
+ ],
+ "reference_date": "2026-06-30",
+ "labels": {
+  "synthetic": true,
+  "human_reviewed": false,
+  "annotation_source": "generator_spec"
+ }
+}

@@ -1,0 +1,188 @@
+{
+  "doc_id": "dev-012-v1",
+  "dataset_version": "parsing-v2.0.0",
+  "ground_truth_version": "2.0.0",
+  "file": "docs/dev-012-v1.pdf",
+  "sha256": "b99c12b930d6eaff52d50f97b9e96858d6297a7e2ac6fca2f20b720b0aa2b7d7",
+  "format": "pdf",
+  "template": "rl_ruled_single",
+  "split": "development",
+  "producer": "reportlab",
+  "drawing_order": "table_column_major",
+  "variant_of": "dev-012",
+  "candidate_id": "sec01",
+  "domain": "cybersecurity",
+  "categories": [
+    "clean",
+    "out_of_order",
+    "pdf",
+    "row_layout",
+    "single_column",
+    "table"
+  ],
+  "ground_truth_origin": "generated_from_spec",
+  "review_status": "unreviewed",
+  "automatic_checks": {
+    "text_presence_pypdf": 1.0,
+    "page_count_matches": true,
+    "pixel_identical_to_base_page1": true
+  },
+  "expected_segments": [
+    "Hana Ivanova",
+    "Penetration Tester",
+    "hana.ivanova@example.org  •  +44 20 7946 0560  •  Reading, UK",
+    "linkedin.com/in/hana-ivanova-example",
+    "hana-ivanova.example.org",
+    "Profile",
+    "Security analyst with SOC, incident-response and penetration-testing experience in regulated industries.",
+    "Experience",
+    "Penetration Tester",
+    "Oct 2022 – Present",
+    "Cobalt Ridge Bank",
+    "Reading, UK",
+    "• Triaged 200+ SIEM alerts per day in Splunk and Microsoft Sentinel.",
+    "• Automated IOC enrichment with Python and the VirusTotal API.",
+    "• Performed web and network penetration tests against OWASP Top 10 and MITRE ATT&CK.",
+    "SOC Team Lead",
+    "Dec 2020 – Aug 2022",
+    "Ironbridge Security",
+    "Washington, DC",
+    "• Hardened 300 Linux and Windows servers to CIS Benchmarks.",
+    "• Led incident response for a ransomware containment within 4 hours.",
+    "Education",
+    "BSc Cyber Security",
+    "2016 – 2019",
+    "University of Gresham Vale",
+    "MSc Information Security",
+    "2013 – 2016",
+    "Rowanmoor University",
+    "Skills",
+    "Python",
+    "TCP/IP",
+    "ISO 27001",
+    "Microsoft Sentinel",
+    "Splunk",
+    "Burp Suite",
+    "Incident response",
+    "Certifications",
+    "• OSCP",
+    "• CISSP",
+    "• CompTIA Security+",
+    "Languages",
+    "Spanish (B2), Portuguese (native)"
+  ],
+  "critical_fields": [
+    {
+      "type": "name",
+      "value": "Hana Ivanova"
+    },
+    {
+      "type": "email",
+      "value": "hana.ivanova@example.org"
+    },
+    {
+      "type": "phone",
+      "value": "+44 20 7946 0560"
+    },
+    {
+      "type": "job_title",
+      "value": "Penetration Tester"
+    },
+    {
+      "type": "organisation",
+      "value": "Cobalt Ridge Bank"
+    },
+    {
+      "type": "date_range",
+      "value": "Oct 2022 – Present"
+    },
+    {
+      "type": "job_title",
+      "value": "SOC Team Lead"
+    },
+    {
+      "type": "organisation",
+      "value": "Ironbridge Security"
+    },
+    {
+      "type": "date_range",
+      "value": "Dec 2020 – Aug 2022"
+    },
+    {
+      "type": "degree",
+      "value": "BSc Cyber Security"
+    },
+    {
+      "type": "institution",
+      "value": "University of Gresham Vale"
+    },
+    {
+      "type": "degree",
+      "value": "MSc Information Security"
+    },
+    {
+      "type": "institution",
+      "value": "Rowanmoor University"
+    },
+    {
+      "type": "skill",
+      "value": "Python"
+    },
+    {
+      "type": "skill",
+      "value": "TCP/IP"
+    },
+    {
+      "type": "skill",
+      "value": "ISO 27001"
+    },
+    {
+      "type": "skill",
+      "value": "Microsoft Sentinel"
+    },
+    {
+      "type": "skill",
+      "value": "Splunk"
+    },
+    {
+      "type": "skill",
+      "value": "Burp Suite"
+    },
+    {
+      "type": "skill",
+      "value": "Incident response"
+    },
+    {
+      "type": "certification",
+      "value": "OSCP"
+    },
+    {
+      "type": "certification",
+      "value": "CISSP"
+    },
+    {
+      "type": "certification",
+      "value": "CompTIA Security+"
+    }
+  ],
+  "technical_terms": [
+    "SIEM",
+    "MITRE ATT&CK",
+    "ISO 27001",
+    "TCP/IP",
+    "OSCP"
+  ],
+  "expected_hyperlinks": [
+    "https://linkedin.com/in/hana-ivanova-example",
+    "https://hana-ivanova.example.org"
+  ],
+  "expected_layout_labels": [
+    "hyperlinks",
+    "tables"
+  ],
+  "expected_page_classes": {
+    "1": "text"
+  },
+  "ocr_required_pages": [],
+  "expected_status_without_ocr": "success"
+}

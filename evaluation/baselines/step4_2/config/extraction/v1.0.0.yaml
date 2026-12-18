@@ -1,0 +1,32 @@
+# ATS Engine extraction configuration v1.0.0 (Phase 3)
+#
+# IMMUTABLE once released: add a new version file to change values. Values were chosen
+# on the extraction development split only (evaluation/datasets/extraction_v1/development).
+
+config_version: "1.0.0"
+description: Phase 3 rule-based CV and job description extraction.
+
+# null: the caller supplies the reference date (the API uses the request date and
+# reports it in the metadata; evaluation passes a fixed date).
+reference_date: null
+
+limits:
+  max_text_chars: 200000
+  max_job_description_chars: 50000
+  max_lines: 5000
+  timeout_seconds: 10.0
+  max_occurrences_per_skill: 25
+
+fuzzy:
+  enabled: true
+  min_alias_chars: 9
+  min_similarity: 92.0
+  max_ngram_tokens: 4
+
+skills:
+  context_window_tokens: 8
+  ambiguous_neighbour_window: 6
+
+sections:
+  max_heading_words: 6
+  max_heading_chars: 60
