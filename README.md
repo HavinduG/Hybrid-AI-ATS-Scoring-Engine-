@@ -273,5 +273,6 @@ Scoring weights, thresholds and deduction rules are in versioned files under
 * [docs/PHASE4_REPORT.md](docs/PHASE4_REPORT.md): Phase 4 final report
 * [docs/adr/](docs/adr/): architecture decision records
 * [evaluation/README.md](evaluation/README.md): evaluation layout and rules
-#   H y b r i d - A I - A T S - S c o r i n g - E n g i n e -  
- 
+#� �H�y�b�r�i�d�-�A�I�-�A�T�S�-�S�c�o�r�i�n�g�-�E�n�g�i�n�e�-�
+�
+�
