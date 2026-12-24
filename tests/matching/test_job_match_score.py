@@ -36,9 +36,12 @@ from ats_engine.semantic.pipeline import HybridMatchingService
 from tests.matching.conftest import REF
 from tests.matching.test_scoring_units import grouped
 from tests.semantic.test_pipeline import CONFIG, FakeModel
+from tests.versions import ACTIVE
 
 DIR = Path(__file__).resolve().parents[2] / "config" / "scoring"
-POLICY = load_scoring_policy(DIR, "2.2.0")
+# The policy of the run: weights, credits and formulas are the same from 2.2.0 on.
+POLICY = load_scoring_policy(DIR, Settings().scoring_config_version)
+POLICIES = {v: load_scoring_policy(DIR, v) for v in ("2.2.0", ACTIVE["scoring_config_version"])}
 CV = """Jordan Example
 jordan@example.com
 
@@ -66,7 +69,7 @@ TWO_YEARS = "2 years of software development experience is required"
 
 
 def policy_with(**changes: Any) -> ScoringPolicy:
-    """Policy 2.2.0 with other values in ``job_match.scoring``."""
+    """The policy of the run with other values in ``job_match.scoring``."""
     raw = POLICY.model_dump(mode="json")
     raw["job_match"]["scoring"] |= changes
     return ScoringPolicy.model_validate_json(json.dumps(raw))
@@ -433,11 +436,7 @@ def test_duty_and_the_skill_in_it_are_one_unit(service: MatchingService) -> None
 @pytest.mark.parametrize(
     ("requirement", "reason"),
     [
-        ("Advanced Python is required", "level 'advanced'"),
-        ("Python (expert) is required", "level 'expert'"),
         (f"Valid {AWS} is required", "validity"),
-        ("3+ years of Python or React", "members are met"),
-        ("Experience with PostgreSQL and 2 years of React", "meant for the skill"),
         ("Docker is required", "being learned"),
         ("Kubernetes is required if working remotely", "condition"),
         ("A driving licence is required for field assignments", "condition"),
@@ -452,6 +451,33 @@ def test_open_and_not_credited(service: MatchingService, requirement: str, reaso
     assert any(reason in c.reason for c in found if c.credit is None), [
         (c.credit, c.reason) for c in found
     ]
+
+
+@pytest.mark.parametrize(
+    ("requirement", "historical", "active"),
+    [
+        # The policies withhold the credit for different reasons; neither gives it.
+        ("Advanced Python is required", "level 'advanced'", "proficiency level is asked"),
+        ("Python (expert) is required", "level 'expert'", "proficiency level is asked"),
+        ("3+ years of Python or React", "members are met", "required: 3 year(s)"),
+        ("Experience with PostgreSQL and 2 years of React", "meant for the skill", "React"),
+    ],
+)
+def test_open_and_not_credited_by_version(
+    historical_service: MatchingService,
+    active_service: MatchingService,
+    requirement: str,
+    historical: str,
+    active: str,
+) -> None:
+    for service, version, reason in (
+        (historical_service, "2.2.0", historical),
+        (active_service, ACTIVE["scoring_config_version"], active),
+    ):
+        found = details(score(service, lines(requirement), policy=POLICIES[version]))
+        assert any(reason in c.reason for c in found if c.credit is None), [
+            (version, c.credit, c.reason) for c in found
+        ]
 
 
 @pytest.mark.parametrize(
@@ -540,15 +566,17 @@ def test_safeguards_give_no_credit(service: MatchingService, cv: str, need: str)
     ],
 )
 def test_known_false_confirmations_still_get_credit(
-    service: MatchingService, cv: str, need: str
+    historical_service: MatchingService, active_service: MatchingService, cv: str, need: str
 ) -> None:
-    """A documented defect of matching policy 1.1.0, and a release blocker.
+    """A documented defect of matching policy 1.1.0, corrected in 1.3.0.
 
-    The score cannot repair it. If this test fails, matching got better: update the documents.
+    The score cannot repair it. If the first half fails, the historical version changed.
     """
-    result = score(service, lines(need), cv)
+    result = score(historical_service, lines(need), cv, POLICIES["2.2.0"])
     assert result.value == 100
     assert "false_confirmations" in {x.limitation_id for x in result.limitations}
+    now = score(active_service, lines(need), cv, POLICIES[ACTIVE["scoring_config_version"]])
+    assert not now.value
 
 
 def test_confirmation_without_valid_evidence_is_open(service: MatchingService) -> None:
@@ -690,7 +718,7 @@ def test_bad_policy_is_refused(change: dict[str, Any]) -> None:
 
 def test_result_is_labelled_and_holds_no_personal_data(service: MatchingService) -> None:
     result = score(service, lines("Python is required", "Java is required"))
-    assert result.config_version == "2.2.0" and result.calibration is not None
+    assert result.config_version == POLICY.config_version and result.calibration is not None
     assert "uncalibrated" in result.calibration.model_dump_json()
     assert ScoreResult.model_validate_json(result.model_dump_json()) == result
     text = result.model_dump_json().casefold()

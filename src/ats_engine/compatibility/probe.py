@@ -63,6 +63,10 @@ class TextItem(DomainModel):
     page_number: int | None = None
     bbox: BoundingBox | None = None
     contrast: float | None = None
+    # DOCX: the paragraph the run belongs to and where the run starts in it, so that evidence
+    # eligibility can find this run, and not another run with the same words.
+    context: str | None = None
+    offset: int | None = None
 
 
 class PictureText(DomainModel):
@@ -91,6 +95,9 @@ class FileProbe(DomainModel):
     overlap_unchecked: list[int] = Field(default_factory=list)  # pages with too many letters
     items: list[TextItem] = Field(default_factory=list)
     item_totals: dict[str, int] = Field(default_factory=dict)  # kind -> characters
+    # PDF text drawn first and then completely covered by an opaque filled shape
+    # ("covered_by_shape") or a picture ("covered_by_picture"). Not used by compatibility rules.
+    covered: list[TextItem] = Field(default_factory=list)
     unread_parts: dict[str, int] = Field(default_factory=dict)  # DOCX part kind -> characters
     largest_image_ratio: float | None = None  # DOCX: share of the page area
 
@@ -309,6 +316,7 @@ def _pdf(path: Path, low_contrast: float, overlap: float) -> FileProbe:
     unclear = (raw.FPDF_PAGEOBJ_IMAGE, raw.FPDF_PAGEOBJ_SHADING, raw.FPDF_PAGEOBJ_FORM)
     items, paths, nested = _Items(), {}, []
     unsure: list[int] = []
+    covered_text: list[TextItem] = []
     looks: dict[int, PictureText] = {}
     overlaps: list[GlyphOverlap] = []
     unchecked: list[int] = []
@@ -320,6 +328,7 @@ def _pdf(path: Path, low_contrast: float, overlap: float) -> FileProbe:
             x_min, _, _, top = page.get_cropbox()
             textpage = page.get_textpage()
             areas: list[tuple[tuple[float, ...], RGB | None]] = []  # None: a picture
+            drawn: list[tuple[Box, str, BoundingBox]] = []  # text so far, for later coverings
             count, pictures, decodable = 0, 0, True
             for i, obj in enumerate(page.get_objects(max_depth=4)):
                 if i >= _MAX_OBJECTS:
@@ -330,12 +339,20 @@ def _pdf(path: Path, low_contrast: float, overlap: float) -> FileProbe:
                     fill = _fill(raw, obj)
                     if obj.level == 0 and fill and fill[1] > 127 and _path_is_filled(raw, obj):
                         areas.append((obj.get_bounds(), fill[0]))
+                        if fill[1] == 255:
+                            _cover(
+                                obj.get_bounds(), drawn, "covered_by_shape", number, covered_text
+                            )
                 elif obj.type in unclear:
                     if obj.type == raw.FPDF_PAGEOBJ_IMAGE:
                         pictures += 1
                         decodable = decodable and not _too_big(raw, obj)
                     if obj.level == 0:
                         areas.append((obj.get_bounds(), None))
+                        if obj.type == raw.FPDF_PAGEOBJ_IMAGE:
+                            _cover(
+                                obj.get_bounds(), drawn, "covered_by_picture", number, covered_text
+                            )
                 elif obj.type == raw.FPDF_PAGEOBJ_TEXT:
                     text = _text(raw, obj, textpage)
                     if not text.strip():
@@ -356,6 +373,8 @@ def _pdf(path: Path, low_contrast: float, overlap: float) -> FileProbe:
                         )
                         continue
                     colour = _fill(raw, obj)
+                    if len(drawn) < _MAX_AREAS:
+                        drawn.append(((left, bottom, right, upper), text, box))
                     if colour is None or mode != raw.FPDF_TEXTRENDERMODE_FILL:
                         continue
                     x, y = (left + right) / 2, (bottom + upper) / 2
@@ -417,10 +436,28 @@ def _pdf(path: Path, low_contrast: float, overlap: float) -> FileProbe:
         overlap_unchecked=unchecked,
         items=items.found,
         item_totals=items.totals,
+        covered=covered_text[:_MAX_ITEMS],
     )
 
 
-# ---------------------------------------------------------------------- DOCX
+def _cover(
+    bounds: tuple[float, ...],
+    drawn: list[tuple[Box, str, BoundingBox]],
+    kind: str,
+    page: int,
+    out: list[TextItem],
+) -> None:
+    """Text drawn earlier that lies completely under this shape or picture (1 point tolerance)."""
+    left, bottom, right, top = bounds[:4]
+    keep = []
+    for (a, b, c, d), text, box in drawn:
+        if left - 1 <= a and bottom - 1 <= b and c <= right + 1 and d <= top + 1:
+            out.append(TextItem(kind=kind, text=text, page_number=page, bbox=box))
+        else:
+            keep.append(((a, b, c, d), text, box))
+    drawn[:] = keep
+
+
 _PARTS: Final = (
     (re.compile(r"^word/(?:footnotes|endnotes)\.xml$"), "footnotes or endnotes", W),
     (re.compile(r"^word/diagrams/data\d*\.xml$"), "SmartArt diagrams", A),
@@ -541,17 +578,40 @@ def _run(run: Any, styles: dict[Any, Any], items: _Items, low: float, tiny: floa
     def setting(tag: str) -> str | None:
         return next((v for p in levels if (v := _value(p, tag)) is not None), None)
 
+    context, offset = _paragraph_of(run, paragraph)
     vanish = setting("vanish")
     if vanish is not None and vanish not in _OFF:
-        items.add(TextItem(kind="invisible", text=text))
+        items.add(TextItem(kind="invisible", text=text, context=context, offset=offset))
         return False
     colour, background = _rgb(setting("color")), _background(run)
     if colour and background:
         ratio = contrast(colour, background)
         if ratio < low:
             kind = "same_colour" if ratio < 1.05 else "low_contrast"
-            items.add(TextItem(kind=kind, text=text, contrast=round(ratio, 2)))
+            items.add(
+                TextItem(
+                    kind=kind,
+                    text=text,
+                    contrast=round(ratio, 2),
+                    context=context,
+                    offset=offset,
+                )
+            )
     size = setting("sz")  # half points
     if size and size.isdigit() and int(size) / 2 < tiny:
-        items.add(TextItem(kind="tiny", text=text))
+        items.add(TextItem(kind="tiny", text=text, context=context, offset=offset))
     return colour is not None and background is None
+
+
+def _paragraph_of(run: Any, paragraph: Any) -> tuple[str | None, int | None]:
+    """The text of the run's paragraph and the run's start in it."""
+    if paragraph is None:
+        return None, None
+    before, found = [], False
+    for el in paragraph.iter(f"{{{W}}}r"):
+        if el is run:
+            found = True
+            break
+        before.append("".join(t.text or "" for t in el.findall(f"{{{W}}}t")))
+    whole = "".join(t.text or "" for t in paragraph.iter(f"{{{W}}}t"))
+    return whole, len("".join(before)) if found else None

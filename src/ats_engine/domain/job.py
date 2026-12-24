@@ -7,11 +7,12 @@ character offsets and are never weighted or matched in this phase.
 from __future__ import annotations
 
 from enum import StrEnum
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import Field, model_validator
 
 from ats_engine.domain.common import DomainModel, NonEmptyStr
+from ats_engine.domain.evidence import TextSpan
 from ats_engine.domain.extraction import (
     ExtractionMetadata,
     ExtractionStatus,
@@ -126,6 +127,16 @@ class ExperienceRequirement(DomainModel):
         return self
 
 
+class RequirementQualifiers(DomainModel):
+    """How something is asked for. Words are verbatim; nothing is converted to a number."""
+
+    # "Familiarity with X" is not "knowledge of X", and neither is use at work.
+    depth: Literal["familiarity", "knowledge", "practical", "professional"] | None = None
+    level: str | None = None  # "advanced", "working knowledge"
+    validity: str | None = None  # "currently valid"
+    completion: str | None = None  # "completed"
+
+
 class JobRequirement(DomainModel):
     requirement_id: NonEmptyStr  # "req-001"
     category: RequirementCategory
@@ -144,6 +155,11 @@ class JobRequirement(DomainModel):
     certification: str | None = None
     language: str | None = None
     condition: str | None = None  # verbatim condition for conditional requirements
+    condition_evidence: SourceEvidence | None = None
+    # "unresolved": the text does not say whether the condition holds. Only the caller can (the
+    # ``applicability`` of the scoring endpoints).
+    applicability: Literal["unresolved"] | None = None
+    qualifiers: RequirementQualifiers | None = None  # extraction configuration 1.1.0 and later
     group_ids: list[str] = Field(default_factory=list)
     section_id: str | None = None
     is_explicit: bool  # False when only inferred (e.g. a skill inside a responsibility)
@@ -166,6 +182,7 @@ class RequirementGroup(DomainModel):
     min_count: Annotated[int, Field(ge=1)] | None = None
     basis: NonEmptyStr  # rule that formed the group
     priority: RequirementPriority
+    condition: str | None = None  # when every member has the same condition
     evidence: Annotated[list[SourceEvidence], Field(min_length=1)]
     status: ExtractionStatus = ExtractionStatus.CLEAR
 
@@ -194,8 +211,31 @@ class JobDescriptionProfile(DomainModel):
         return self
 
 
+class UnresolvedStatement(DomainModel):
+    span: TextSpan
+    snippet: NonEmptyStr
+    state: Literal["partially_extracted", "ambiguous", "unsupported", "not_evaluated"]
+    reason: NonEmptyStr
+
+
+class ExtractionCompleteness(DomainModel):
+    """How many statements were read. Not a measure of accuracy, readability or score coverage."""
+
+    statements: Annotated[int, Field(ge=0)]  # in parts of the text that can hold requirements
+    extracted: Annotated[int, Field(ge=0)]
+    partially_extracted: Annotated[int, Field(ge=0)]  # some words are in no requirement
+    ambiguous: Annotated[int, Field(ge=0)]  # conflicting priority or logic
+    unsupported: Annotated[int, Field(ge=0)]  # kept as text; the rules know no such kind
+    not_evaluated: Annotated[int, Field(ge=0)]  # may hold a requirement, but nothing says so
+    # False: something is known to be open. None: nothing is known to be open, which is no proof.
+    complete: Literal[False] | None
+    limitations: list[str] = Field(default_factory=list)
+    unresolved: list[UnresolvedStatement] = Field(default_factory=list)
+
+
 class JobExtractionResult(DomainModel):
     status: ExtractionStatus
     profile: JobDescriptionProfile
+    completeness: ExtractionCompleteness | None = None  # configuration 1.1.0 and later
     warnings: list[ExtractionWarning] = Field(default_factory=list)
     metadata: ExtractionMetadata

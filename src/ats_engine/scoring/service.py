@@ -36,6 +36,7 @@ from ats_engine.domain.compatibility import (
 )
 from ats_engine.domain.cv import CVExtractionResult
 from ats_engine.domain.document import ParsedDocument, ParseStatus
+from ats_engine.domain.eligibility import EvidenceEligibilityReport
 from ats_engine.domain.job import JobDescriptionInput, JobExtractionResult
 from ats_engine.domain.scoring import ScoreResult, ScoreStatus, ScoreType
 from ats_engine.domain.scoring_response import (
@@ -52,7 +53,7 @@ from ats_engine.domain.semantic import SemanticAnalysis, SemanticStatus
 from ats_engine.extraction.text import ExtractionTimeoutError
 from ats_engine.scoring.aggregation import empty_score
 from ats_engine.scoring.compatibility import CompatibilityScorer
-from ats_engine.scoring.job_match import JobMatchScorer
+from ats_engine.scoring.job_match import JobMatchScorer, conditional_requirements
 from ats_engine.scoring.policy import ScoringPolicy, load_scoring_policy
 from ats_engine.semantic.pipeline import HybridMatchingService
 
@@ -119,6 +120,7 @@ class _Outcome:
     issues: list[CompatibilityIssue] = field(default_factory=list)
     job_match: ScoreResult | None = None
     semantic: SemanticAnalysis | None = None
+    eligibility: EvidenceEligibilityReport | None = None
 
 
 class ScoringService:
@@ -181,6 +183,7 @@ class ScoringService:
             job_match=_given(outcome.job_match),
             requirement_count=_given(run.requirements),
             semantic=outcome.semantic,
+            evidence_eligibility=outcome.eligibility,
         )
 
     async def analyze(
@@ -212,6 +215,7 @@ class ScoringService:
             or self.job_scorer.score(None, None, self.policy),  # not_applicable: no value
             requirement_count=run.requirements,
             semantic=outcome.semantic,
+            evidence_eligibility=outcome.eligibility,
         )
 
     # ------------------------------------------------------------------ one request
@@ -283,9 +287,20 @@ class ScoringService:
                 f"The job description has more than {limit} requirements."
             )
         known = {r.requirement_id for r in needs.profile.requirements}
-        if applicability and not applicability.keys() <= known:
+        if not applicability:
+            return
+        help_ = "POST /api/v1/jobs/extract with the same text lists the ids that have a condition."
+        if not applicability.keys() <= known:
             raise InvalidInputError(
-                "The applicability names requirements that are not in the job description."
+                "The applicability names requirements that are not in the job description. " + help_
+            )
+        if needs.completeness is None:
+            return  # extraction 1.0.0 reads no conditions
+        # Ids count the requirements of one text: a map of another text would switch these off.
+        if applicability.keys() - conditional_requirements(needs, self.policy.job_match):
+            raise InvalidInputError(
+                "The applicability names requirements that have no condition in this job "
+                "description. " + help_
             )
 
     def _score(  # noqa: PLR0917 - runs in a worker thread
@@ -320,8 +335,16 @@ class ScoringService:
             run.lap("compatibility")
         if needs is not None and source is not None and cv is not None:
             matched = self.matching.matching.engine.match(
-                cv, needs, ref, cv_text=document.normalized_text, job_text=source.text
+                cv,
+                needs,
+                ref,
+                cv_text=document.normalized_text,
+                job_text=source.text,
+                document=document,
+                probe=found,
             )
+            if matched.evidence_eligibility is not None:  # no CV text in a scoring response
+                outcome.eligibility = matched.evidence_eligibility.without_text()
             run.lap("matching")
             outcome.job_match = self.job_scorer.score(
                 needs, matched, self.policy, applicability=applicability

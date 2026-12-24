@@ -70,6 +70,10 @@ pdfplumber).
 | `semantic/`, `domain/semantic.py` | Optional MiniLM evidence retrieval next to the matching report, `HybridMatchingService` ([docs/SEMANTIC_MATCHING.md](docs/SEMANTIC_MATCHING.md)) | experimental, off by default (Phase 5.0 step 9) |
 | `compatibility/`, `domain/compatibility.py` | Document compatibility: probe, rules, issues, coverage, unsupported checks, scoring eligibility, `CompatibilityAnalyzer` ([docs/ATS_COMPATIBILITY.md](docs/ATS_COMPATIBILITY.md)) | done (Phase 6, 6.1) |
 | `api/routes/compatibility.py` | `POST /api/v1/compatibility/analyze` | done (Phase 6) |
+| `extraction/jd_statements.py`, `extraction/cv_corrections.py` | Extraction configuration 1.1.0: job description statements (sections, priority, conditions, nested groups, qualifiers, completeness; [docs/JD_EXTRACTION_ACCURACY.md](docs/JD_EXTRACTION_ACCURACY.md)) and corrected skill levels, degrees and certificates ([docs/CV_EXTRACTION_CORRECTIONS.md](docs/CV_EXTRACTION_CORRECTIONS.md)); 1.0.0 keeps the older reader | done (Phase 8, step 8.5) |
+| `matching/experience_analysis.py`, `matching/experience.py` | Experience: dated periods with bounds, overlaps counted once, types, title relations, dated skill use, stated lengths ([docs/EXPERIENCE_CALCULATION.md](docs/EXPERIENCE_CALCULATION.md), [policy](docs/EXPERIENCE_MATCHING_POLICY.md)); matching 1.4.0 | done (Step 8.6) |
+| `matching/interpretation.py`, `matching/safeguards.py` | Evidence interpretation: each evidence sentence is read as own practice, listed, assisted, learning, training, planned, passive, environment, other people's work or denied, and one gate (rules MAT-IN-001..010) adjusts the status ([docs/EVIDENCE_INTERPRETATION.md](docs/EVIDENCE_INTERPRETATION.md)); matching policy 1.3.0 | done (Phase 8, step 8.4) |
+| `eligibility/`, `domain/eligibility.py` | Evidence eligibility: hidden, copied and keyword text found once per request and kept out of every matcher, the guard and the semantic advisory ([docs/EVIDENCE_ELIGIBILITY.md](docs/EVIDENCE_ELIGIBILITY.md)); matching policy 1.2.0 | done (Phase 8, step 8.3) |
 | `scoring/service.py`, `domain/scoring_response.py`, `api/routes/scoring.py` | `ScoringService`: one parse, one CV extraction, both scores; `POST /api/v1/scoring/{compatibility,job-match,analyze}` ([docs/SCORING_API.md](docs/SCORING_API.md)) | done (Phase 7.4) |
 
 ## 3. Pipeline (target design)
@@ -136,6 +140,14 @@ Scoring (Phase 7) decides how those affect the ATS Compatibility Score.
   file name matches `config_version`, and the strict schema rejects unknown keys.
 * `algorithm_version` changes when scorer code changes. `config_version` changes when
   the numbers change. Both are stored on every `ScoreResult` and on the report.
+* Matching and scoring policies are paired: scoring 2.5.0 accepts matching 1.1.0 to 1.4.0 (step 8.6,
+  `.env` activates 1.4.0 + 2.5.0); 2.4.0 accepts 1.1.0 to 1.3.0; 2.3.0 accepts 1.1.0 and 1.2.0; 2.2.0 accepts 1.1.0
+  only. Weights and formulas of 2.3.0 to 2.5.0 are those of 2.2.0. Roll back by setting both
+  versions back.
+* The extraction version is independent of that pair: 1.2.0 (step 8.6, active in `.env`), 1.1.0 and
+  1.0.0 (code default) work with every pair. Roll back with `ATS_EXTRACTION_CONFIG_VERSION=1.1.0`.
+* A third score, Resume Strength, is proposed for Phase 9.1 and not implemented
+  ([docs/RESUME_STRENGTH_ARCHITECTURE.md](docs/RESUME_STRENGTH_ARCHITECTURE.md)).
 * `calibration.status` is `uncalibrated` until the config has been fitted on the
   validation split. A `calibrated` config must record the dataset id, method and date.
 

@@ -1,0 +1,598 @@
+{
+  "split": "val",
+  "labels": "synthetic, written by the author of the rules, not independently reviewed",
+  "data_sha256": {
+    "val_jobs.txt": "0cfd25395f4ab8765e8d0114bfb419a4924068313ccba9ed2790a11fe28a3940",
+    "val_cvs.txt": "df44e4e28dba38be3e83b62961e2f6db8820552d939be1ed1e3e5fd873d0eff6"
+  },
+  "job_descriptions": 10,
+  "cvs": 4,
+  "systems": {
+    "1.1.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 71,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 71,
+            "n": 71,
+            "rate": 1.0,
+            "wilson_95": [
+              0.9487,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 71,
+            "n": 71,
+            "rate": 1.0,
+            "wilson_95": [
+              0.9487,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "groups": {
+          "true_positives": 12,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 12,
+            "n": 12,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7575,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 12,
+            "n": 12,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7575,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "sections": {
+          "true_positives": 19,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8318,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8318,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "conditionals": {
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 71,
+          "n": 71,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9487,
+            1.0
+          ]
+        },
+        "stated_lengths": {
+          "correct": 11,
+          "n": 11,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7412,
+            1.0
+          ]
+        },
+        "kind_of_knowledge_asked": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "requested_level": {
+          "correct": 4,
+          "n": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 98,
+          "n": 98,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9623,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 43,
+          "n": 43,
+          "rate": 1.0,
+          "wilson_95": [
+            0.918,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 71,
+          "n": 71,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9487,
+            1.0
+          ],
+          "macro_f1": 1.0,
+          "macro_f1_interval_95": [
+            1.0,
+            1.0
+          ],
+          "confusion": {
+            "not_required -> not_required": 4,
+            "optional -> optional": 1,
+            "preferred -> preferred": 14,
+            "required -> required": 43,
+            "unspecified -> unspecified": 9
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 1.0,
+          "administration": 1.0,
+          "civil engineering": 1.0,
+          "data analytics": 1.0,
+          "devops/cloud": 1.0,
+          "full-stack": 1.0,
+          "healthcare": 1.0,
+          "quality assurance": 1.0,
+          "sales": 1.0,
+          "software engineering": 1.0
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 5,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 6,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cv_skill_levels": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 41,
+          "n": 41,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9143,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {}
+      },
+      "repeatability": {
+        "correct": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7847,
+          1.0
+        ]
+      }
+    },
+    "1.2.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 71,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 71,
+            "n": 71,
+            "rate": 1.0,
+            "wilson_95": [
+              0.9487,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 71,
+            "n": 71,
+            "rate": 1.0,
+            "wilson_95": [
+              0.9487,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "groups": {
+          "true_positives": 12,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 12,
+            "n": 12,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7575,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 12,
+            "n": 12,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7575,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "sections": {
+          "true_positives": 19,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8318,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8318,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "conditionals": {
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 71,
+          "n": 71,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9487,
+            1.0
+          ]
+        },
+        "stated_lengths": {
+          "correct": 11,
+          "n": 11,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7412,
+            1.0
+          ]
+        },
+        "kind_of_knowledge_asked": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "requested_level": {
+          "correct": 4,
+          "n": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 98,
+          "n": 98,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9623,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 43,
+          "n": 43,
+          "rate": 1.0,
+          "wilson_95": [
+            0.918,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 71,
+          "n": 71,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9487,
+            1.0
+          ],
+          "macro_f1": 1.0,
+          "macro_f1_interval_95": [
+            1.0,
+            1.0
+          ],
+          "confusion": {
+            "not_required -> not_required": 4,
+            "optional -> optional": 1,
+            "preferred -> preferred": 14,
+            "required -> required": 43,
+            "unspecified -> unspecified": 9
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 1.0,
+          "administration": 1.0,
+          "civil engineering": 1.0,
+          "data analytics": 1.0,
+          "devops/cloud": 1.0,
+          "full-stack": 1.0,
+          "healthcare": 1.0,
+          "quality assurance": 1.0,
+          "sales": 1.0,
+          "software engineering": 1.0
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 5,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 6,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cv_skill_levels": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 41,
+          "n": 41,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9143,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {}
+      },
+      "repeatability": {
+        "correct": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7847,
+          1.0
+        ]
+      }
+    }
+  },
+  "errors": {
+    "1.1.0": [],
+    "1.2.0": []
+  }
+}

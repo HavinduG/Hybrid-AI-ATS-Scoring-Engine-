@@ -619,9 +619,20 @@ def test_unknown_configuration_version() -> None:
 
 
 def test_the_example_environment_file_gives_the_defaults() -> None:
-    """Copying .env.example must not select an older policy or switch anything on."""
+    """Copying .env.example must not select an older policy or switch anything on.
+
+    Step 8.4: the example activates matching 1.3.0 with scoring 2.4.0 (evidence interpretation;
+    step 8.3 activated 1.2.0 / 2.3.0); the code defaults stay 1.1.0 / 2.2.0. Step 8.5: also
+    extraction 1.1.0 (default 1.0.0). Step 8.6: 1.2.0 / 1.4.0 / 2.5.0 (experience calculation).
+    Everything else is the default."""
     example = Settings(_env_file=PROJECT_ROOT / ".env.example")  # type: ignore[call-arg]
-    assert example == Settings(_env_file=None)  # type: ignore[call-arg]
+    assert (example.matching_config_version, example.scoring_config_version) == ("1.4.0", "2.5.0")
+    activated = {
+        "extraction_config_version": "1.2.0",
+        "matching_config_version": "1.4.0",
+        "scoring_config_version": "2.5.0",
+    }
+    assert example == Settings(_env_file=None, **activated)  # type: ignore[call-arg]
 
 
 def test_old_variables_activate_nothing(monkeypatch: pytest.MonkeyPatch) -> None:

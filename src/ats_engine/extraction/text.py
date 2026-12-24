@@ -126,6 +126,8 @@ class Line:
     block_first_line: bool = True
     blank_before: bool = False
     _tokens: list[Token] | None = field(default=None, repr=False)
+    # Skill names of the line, for a reader that asks once per clause.
+    names: Any = field(default=None, repr=False, compare=False)
 
     @property
     def stripped(self) -> str:

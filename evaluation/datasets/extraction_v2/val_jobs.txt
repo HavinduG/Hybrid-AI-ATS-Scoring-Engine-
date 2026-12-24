@@ -1,0 +1,201 @@
+@@ JD-V01 | software engineering | text
+Senior Java Engineer
+Who we are
+=S company
+A payments firm. Our stack is Scala, Kafka and AWS.
+What you must have
+=S requirements
+- 5+ years of commercial Java experience
+=> exp | Java | required | min=60 type=skill_specific depth=professional
+- Spring Boot and Hibernate
+=> skill | Spring Boot | required
+- Good understanding of microservices
+=> skill | Microservices | required | depth=knowledge
+- Kotlin is not a requirement
+=> skill | Kotlin | not_required
+- PostgreSQL or Oracle Database, and Git
+=> skill | PostgreSQL | required
+=> skill | Oracle Database | required
+=> skill | Git | required
+=G ALL(ANY(PostgreSQL, Oracle Database), Git) | required
+Good to have
+=S preferred
+- At least one year of Kubernetes
+=> exp | Kubernetes | preferred | min=12 type=skill_specific
+- Exposure to Terraform
+=> skill | Terraform | preferred | depth=familiarity
+@@ JD-V02 | full-stack | docx
+Web Developer
+Technologies we use
+=S company
+Vue.js, Laravel, Redis
+Required skills
+=S requirements
+- PHP and JavaScript
+=> skill | PHP | required
+=> skill | JavaScript | required
+=G ALL(PHP, JavaScript) | required
+- One or more of Laravel, Django or Ruby on Rails
+=> skill | Laravel | required
+=> skill | Django | required
+=> skill | Ruby on Rails | required
+=G ANY(Laravel, Django, Ruby on Rails) | required
+- HTML and CSS at an expert level
+=> skill | HTML | required
+=> skill | CSS | required
+=G ALL(HTML, CSS) | required
+- MySQL (three years minimum)
+=> exp | MySQL | required | min=36
+Desired skills
+=S preferred
+- WordPress, when applicable to the role
+=> skill | WordPress | preferred | cond=when applicable to the role
+- Experience with Figma is not needed
+=> skill | Figma | not_required
+@@ JD-V03 | devops/cloud | text
+Cloud Engineer (AWS)
+
+You'll be a great fit if you have hands-on experience with Terraform and Ansible.
+=> skill | Terraform | unspecified | depth=practical
+=> skill | Ansible | unspecified | depth=practical
+=G ALL(Terraform, Ansible) | unspecified
+We require at least four years of experience with AWS.
+=> exp | AWS | required | min=48 type=skill_specific
+Knowledge of Prometheus or Grafana is a plus.
+=> skill | Prometheus | preferred | depth=knowledge
+=> skill | Grafana | preferred | depth=knowledge
+=G ANY(Prometheus, Grafana) | preferred
+On-call duty is needed only for certain client projects.
+Our own products are written in Rust.
+@@ JD-V04 | data analytics | text
+Data Analyst
+Key requirements
+=S requirements
+1) Bachelor's or master's degree in Economics, Statistics or a related field
+=> edu | bachelor | required | field=Economics
+2) Intermediate SQL and advanced Power BI skills
+=> skill | SQL | required | level=intermediate
+=> skill | Power BI | required | level=advanced
+3) 18 months of experience in data analysis
+=> exp | Data Analysis | required | min=18 type=skill_specific
+4) Python or R; Tableau is optional
+=> skill | Python | required
+=> skill | R | required
+=> skill | Tableau | optional
+=G ANY(Python, R) | required
+5) Ability to explain results to
+   non-technical colleagues
+=> other | Ability to explain results | required
+Perks
+=S benefits
+Paid Google Analytics certification.
+@@ JD-V05 | quality assurance | pdf
+Test Analyst
+What we're looking for
+=S skills
+- Experience as a test analyst for no more than five years
+=> exp | role:test analyst | unspecified | max=60 type=role_specific
+- Practical use of Jira and Confluence
+=> skill | Jira | unspecified | depth=practical
+=> skill | Confluence | unspecified | depth=practical
+=G ALL(Jira, Confluence) | unspecified
+- ISTQB certification is mandatory
+=> cert | ISTQB | required
+- Selenium is desirable, unless you apply for the manual testing team
+=> skill | Selenium | preferred | cond=unless you apply for the manual testing team
+Pluses
+=S preferred
+- Minimum of one year with pytest
+=> exp | pytest | preferred | min=12
+@@ JD-V06 | accounting | docx
+Payroll Officer
+Essential criteria
+=S requirements
+- AAT or CIMA certification
+=> cert | AAT | required
+=> cert | CIMA | required
+=G ANY(cert:AAT, cert:CIMA) | required
+- Three or more years of payroll experience
+=> exp | Payroll | required | min=36 type=skill_specific
+- Working knowledge of taxation
+=> skill | Taxation | required | depth=knowledge
+- Strong attention to detail
+=> skill | Attention to Detail | required
+Desirable criteria
+=S preferred
+- Degree in Accounting or five years of relevant experience
+=> edu | - | preferred | field=Accounting
+=> exp | relevant | preferred | min=60 type=general
+=G ANY(edu, exp:relevant) | preferred
+- Xero is useful but by no means necessary
+=> skill | Xero | preferred
+@@ JD-V07 | administration | text
+Receptionist
+
+We need someone who is organised and friendly. Customer service experience is a must. Microsoft Outlook is required and Microsoft PowerPoint is nice to have. If you work the evening shift, a driving licence is required. Tamil would be welcome. We are a family business founded in 1987 and we use Zendesk.
+=> skill | Customer Service | required
+=> skill | Microsoft Outlook | required
+=> skill | Microsoft PowerPoint | preferred
+=> cert | driving licence | required | cond=If you work the evening shift
+=> lang | Tamil | preferred
+@@ JD-V08 | sales | text
+ACCOUNT MANAGER
+REQUIREMENTS
+=S requirements
+* Minimum 2 years, maximum 6 years of experience in account management
+=> exp | Account Management | required | min=24 max=72 type=skill_specific
+* Lead generation, negotiation and presentation skills
+=> skill | Lead Generation | required
+=> skill | Negotiation | required
+=> skill | Presentation Skills | required
+=G ALL(Negotiation, Presentation Skills) | required
+* Fluency in English; French for the Canadian market only
+=> lang | English | required | level=fluen
+=> lang | French | required | cond=for the Canadian market only
+PREFERRED
+=S preferred
+* CRM knowledge (HubSpot is essential)
+=> skill | Customer Relationship Management | preferred
+=> skill | HubSpot | required
+COMPENSATION
+=S benefits
+* Base salary plus commission
+@@ JD-V09 | civil engineering | pdf
+Structural Engineer
+Person specification
+=S skills
+- MSc or BEng in Structural Engineering
+=> edu | master | unspecified | field=Structural Engineering
+- Chartered status is not essential
+=> other | Chartered status | not_required
+- Eight years of experience in structural analysis is required
+=> exp | Structural Analysis | required | min=96 type=skill_specific
+- AutoCAD at an advanced level
+=> skill | AutoCAD | unspecified | level=advanced
+- Overseas candidates must hold a valid work permit
+=> other | valid work permit | required
+@@ JD-V10 | healthcare | text
+Pharmacy Assistant
+
+Duties
+=S responsibilities
+Dispense prescriptions under supervision
+=> resp | - | unspecified
+Update electronic health records
+=> resp | - | unspecified
+Qualifications
+=S requirements
+NVQ in Pharmacy Services
+=> edu | vocational | required | field=Pharmacy Services
+One of the following:
+- Pharmacology
+=> skill | Pharmacology | required
+- Medication administration
+=> skill | Medication Administration | required
+=G ANY(Pharmacology, Medication Administration) | required
+Prior experience isn't necessary, but customer service experience helps.
+=> skill | Customer Service | preferred
+=> exp | none | not_required | type=none_required
+Equal opportunity
+=S equal_opportunity
+We welcome applicants from all backgrounds.

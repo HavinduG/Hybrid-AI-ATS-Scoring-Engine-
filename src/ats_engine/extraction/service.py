@@ -15,7 +15,9 @@ from ats_engine.domain.document import ParsedDocument
 from ats_engine.domain.job import JobDescriptionInput, JobExtractionResult
 from ats_engine.extraction.config import ExtractionConfig, load_extraction_config
 from ats_engine.extraction.cv_extractor import CVExtractor
+from ats_engine.extraction.dates import extended_dates
 from ats_engine.extraction.jd_extractor import JobRequirementExtractor
+from ats_engine.extraction.jd_statements import StatementRequirementExtractor
 from ats_engine.extraction.taxonomy import Taxonomy, load_taxonomy
 
 
@@ -34,15 +36,20 @@ class ExtractionService:
             settings.taxonomy_dir, settings.taxonomy_version, settings.taxonomy_extra_sources
         )
         self.cv = CVExtractor(self.config, self.taxonomy)
-        self.jobs = JobRequirementExtractor(self.config, self.taxonomy)
+        fixed = self.config.corrections is not None and self.config.corrections.job_statements
+        self._dates = self.config.corrections is not None and self.config.corrections.experience
+        reader = StatementRequirementExtractor if fixed else JobRequirementExtractor
+        self.jobs = reader(self.config, self.taxonomy)
 
     def extract_cv(
         self, document: ParsedDocument, reference_date: date | None = None
     ) -> CVExtractionResult:
-        return self.cv.extract(document, reference_date)
+        with extended_dates(self._dates):
+            return self.cv.extract(document, reference_date)
 
     def extract_cv_text(self, text: str, reference_date: date | None = None) -> CVExtractionResult:
-        return self.cv.extract_text(text, reference_date)
+        with extended_dates(self._dates):
+            return self.cv.extract_text(text, reference_date)
 
     def extract_job(
         self, job: JobDescriptionInput, reference_date: date | None = None

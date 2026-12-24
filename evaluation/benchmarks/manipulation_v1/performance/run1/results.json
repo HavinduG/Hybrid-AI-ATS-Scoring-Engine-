@@ -1,0 +1,179 @@
+{
+ "note": "One fresh process per policy, so that cold numbers and peak memory belong to that policy only. The parser runs in its own process as on the server; the semantic advisory is off. Timed: the whole /api/v1/scoring/analyze request (first request = cold, then ``--runs`` warm ones per document), the eligibility stage, and inside it the hidden-text, copied-text and keyword checks. Synthetic documents only. Results are never replaced. ",
+ "machine": {
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.1"
+ },
+ "runs": 10,
+ "before": {
+  "documents": {
+   "clean_pdf": {
+    "first_ms": 1139.6,
+    "warm_ms": {
+     "n": 10,
+     "median": 1043.75,
+     "p95": 1055.41,
+     "max": 1065.99
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   },
+   "hidden_pdf": {
+    "first_ms": 1082.1,
+    "warm_ms": {
+     "n": 10,
+     "median": 1058.24,
+     "p95": 1094.72,
+     "max": 1107.1
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   },
+   "copied_docx": {
+    "first_ms": 945.7,
+    "warm_ms": {
+     "n": 10,
+     "median": 935.58,
+     "p95": 954.31,
+     "max": 1009.22
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   },
+   "long_skills_pdf": {
+    "first_ms": 1036.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 1054.39,
+     "p95": 1140.03,
+     "max": 1147.44
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  "checks_ms": {},
+  "memory_mb": {
+   "before": {
+    "working_set": 63.9,
+    "peak": 63.9
+   },
+   "after": {
+    "working_set": 82.6,
+    "peak": 83.3
+   }
+  },
+  "process_seconds": 92.5
+ },
+ "after": {
+  "documents": {
+   "clean_pdf": {
+    "first_ms": 1136.4,
+    "warm_ms": {
+     "n": 10,
+     "median": 1036.18,
+     "p95": 1049.52,
+     "max": 1053.3
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.32,
+     "p95": 0.36,
+     "max": 0.38
+    }
+   },
+   "hidden_pdf": {
+    "first_ms": 1083.4,
+    "warm_ms": {
+     "n": 10,
+     "median": 1056.42,
+     "p95": 1077.87,
+     "max": 1153.43
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.61,
+     "p95": 0.69,
+     "max": 0.76
+    }
+   },
+   "copied_docx": {
+    "first_ms": 918.4,
+    "warm_ms": {
+     "n": 10,
+     "median": 927.57,
+     "p95": 950.89,
+     "max": 1007.39
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.55,
+     "p95": 0.68,
+     "max": 0.85
+    }
+   },
+   "long_skills_pdf": {
+    "first_ms": 1055.9,
+    "warm_ms": {
+     "n": 10,
+     "median": 1041.71,
+     "p95": 1060.41,
+     "max": 1063.52
+    },
+    "eligibility_ms": {
+     "n": 10,
+     "median": 0.37,
+     "p95": 0.4,
+     "max": 0.45
+    }
+   }
+  },
+  "checks_ms": {
+   "hidden_text": {
+    "n": 88,
+    "median": 0.03,
+    "p95": 0.16,
+    "max": 0.2
+   },
+   "copied_text": {
+    "n": 88,
+    "median": 0.18,
+    "p95": 0.42,
+    "max": 41.24
+   },
+   "keywords": {
+    "n": 88,
+    "median": 0.12,
+    "p95": 0.17,
+    "max": 0.3
+   }
+  },
+  "memory_mb": {
+   "before": {
+    "working_set": 64.7,
+    "peak": 64.7
+   },
+   "after": {
+    "working_set": 82.3,
+    "peak": 83.0
+   }
+  },
+  "process_seconds": 91.6
+ }
+}

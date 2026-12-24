@@ -144,7 +144,7 @@ uvicorn ats_engine.main:app --reload
 ```
 
 * `GET /health`: liveness
-* `GET /health/ready`: scoring policy (2.2.0), matching and compatibility versions, calibration status, and whether each
+* `GET /health/ready`: scoring policy (2.5.0), matching, compatibility and extraction versions, calibration status, and whether each
   optional component is installed, enabled and implemented
 * `POST /api/v1/documents/parse`: parse a PDF/DOCX into a `ParsedDocument` (text in reading
   order, blocks with source references, layout findings). **The response contains the
@@ -213,7 +213,8 @@ Scoring weights, thresholds and deduction rules are in versioned files under
 [config/scoring/](config/scoring/), and parsing and layout thresholds under
 [config/parsing/](config/parsing/), extraction limits and thresholds under
 [config/extraction/](config/extraction/), the matching policy under
-[config/matching/](config/matching/), semantic retrieval under
+[config/matching/](config/matching/) (1.2.0 adds evidence eligibility: hidden, copied and keyword text earns nothing; 1.3.0 adds evidence interpretation; 1.4.0 adds experience calculation),
+semantic retrieval under
 [config/semantic/](config/semantic/), and the skills taxonomy under
 [data/taxonomy/](data/taxonomy/). They are immutable once released: to change anything, add a new version.
 
@@ -263,6 +264,13 @@ Scoring weights, thresholds and deduction rules are in versioned files under
 * [docs/HUMAN_REVIEW_INSTRUCTIONS.md](docs/HUMAN_REVIEW_INSTRUCTIONS.md): instructions for reviewers A and B and the adjudicator
 * [docs/INDEPENDENT_EVALUATION_PROTOCOL.md](docs/INDEPENDENT_EVALUATION_PROTOCOL.md) and [docs/DATASET_ACQUISITION_PLAN.md](docs/DATASET_ACQUISITION_PLAN.md): how the evaluation will be run and the data obtained
 * [docs/PHASE8_2_HANDOVER.md](docs/PHASE8_2_HANDOVER.md): what Step 8.2 starts from
+* [docs/PHASE8_3_REPORT.md](docs/PHASE8_3_REPORT.md): Step 8.3, score manipulation protection and evidence eligibility
+  ([eligibility rules](docs/EVIDENCE_ELIGIBILITY.md), [protection](docs/SCORE_MANIPULATION_PROTECTION.md),
+  [evaluation](docs/MANIPULATION_EVALUATION.md), [handover](docs/PHASE8_4_HANDOVER.md)); Step 8.2B (human review) is postponed
+* [docs/PHASE8_6_REPORT.md](docs/PHASE8_6_REPORT.md): Step 8.6, experience analysis ([calculation](docs/EXPERIENCE_CALCULATION.md), [policy](docs/EXPERIENCE_MATCHING_POLICY.md), [evaluation](docs/EXPERIENCE_EVALUATION.md), [handover](docs/PHASE8_7_HANDOVER.md))
+* [docs/RESUME_STRENGTH_ARCHITECTURE.md](docs/RESUME_STRENGTH_ARCHITECTURE.md): proposal for a third score, Resume Strength (Phase 9.1, not implemented)
+* [docs/PHASE8_5_REPORT.md](docs/PHASE8_5_REPORT.md): Step 8.5, job description and CV extraction ([job rules](docs/JD_EXTRACTION_ACCURACY.md), [CV rules](docs/CV_EXTRACTION_CORRECTIONS.md), [evaluation](docs/EXTRACTION_EVALUATION_V2.md), [handover](docs/PHASE8_6_HANDOVER.md))
+* [docs/PHASE8_4_REPORT.md](docs/PHASE8_4_REPORT.md): Step 8.4, evidence interpretation ([rules](docs/EVIDENCE_INTERPRETATION.md), [evaluation](docs/MATCHING_ACCURACY_EVALUATION.md))
 * [docs/PHASE8_2A_REPORT.md](docs/PHASE8_2A_REPORT.md): Step 8.2A, the 30-case matching pilot ([protocol](docs/PILOT_PROTOCOL.md), [reviewer guide](docs/PILOT_REVIEWER_GUIDE.md), [first data collection](docs/PILOT_DATA_COLLECTION_PLAN.md))
 * [docs/PHASE6_HANDOVER.md](docs/PHASE6_HANDOVER.md): what ATS compatibility analysis can build on
 * [docs/HYBRID_INTEGRATION_REPORT.md](docs/HYBRID_INTEGRATION_REPORT.md): step 9 results

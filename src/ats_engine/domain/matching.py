@@ -16,6 +16,7 @@ from pydantic import Field, model_validator
 
 from ats_engine.domain.common import DomainModel, NonEmptyStr, UnitInterval
 from ats_engine.domain.cv import MentionQualifier
+from ats_engine.domain.eligibility import EvidenceEligibility, EvidenceEligibilityReport
 from ats_engine.domain.evidence import Evidence, EvidenceOrigin
 
 NonNegInt = Annotated[int, Field(ge=0)]
@@ -68,6 +69,22 @@ class MatchSignals(DomainModel):
     calibrated_probability: UnitInterval | None = None
 
 
+class EvidenceReading(StrEnum):
+    """What the sentence of a piece of evidence says the candidate did (policy 1.3.0 and later)."""
+
+    OWN_PRACTICE = "own_practice"  # the candidate did something with it ("built", "I use")
+    OWN_STATEMENT = "own_statement"  # the candidate claims it without describing use
+    LISTED = "listed"  # an entry of a list
+    ASSISTED = "assisted"  # helped with or contributed to someone else's activity
+    LEARNING = "learning"  # being learned, explored or self-taught
+    TRAINING = "training"  # a course, tutorial or training was completed
+    PLANNED = "planned"  # only an intention
+    PASSIVE_EXPOSURE = "passive_exposure"  # received, watched, reviewed others' output
+    ENVIRONMENT = "environment"  # named only as the setting of the work
+    OTHERS_WORK = "others_work"  # belongs to a team, vendor, client or colleague
+    DENIED = "denied"  # an indirect denial ("stops short of", "rather than")
+
+
 class MatchEvidence(Evidence):
     """A verbatim span with its matching provenance."""
 
@@ -80,6 +97,11 @@ class MatchEvidence(Evidence):
     # True/False after span validation against the source text; None when the source
     # text was not available to check.
     valid: bool | None = None
+    # Matching policy 1.2.0 and later: may this text count, and what does it show. None before.
+    eligibility: EvidenceEligibility | None = None
+    # Matching policy 1.3.0 and later: how the sentence was read, and the words that decided it.
+    reading: EvidenceReading | None = None
+    reading_cue: str | None = None
 
 
 class MatchingWarning(DomainModel):
@@ -103,6 +125,59 @@ class SkillMatch(DomainModel):
     occurrence_count: NonNegInt = 0  # repetitions are counted once for the decision
 
 
+class ExperienceInterval(DomainModel):
+    """One counted or possible period. Year-only dates give an earliest and a latest month."""
+
+    source: NonEmptyStr  # dated_role | dated_project | dated_statement | continuous_role | ...
+    experience_type: NonEmptyStr  # employment | freelance | internship | academic_project | ...
+    record_id: str | None = None
+    title: str | None = None
+    start_earliest: NonEmptyStr  # YYYY-MM
+    start_latest: NonEmptyStr
+    end_earliest: NonEmptyStr
+    end_latest: NonEmptyStr
+    months_min: NonNegInt  # 0 when the period is possible but not documented
+    months_max: NonNegInt
+    evidence: MatchEvidence | None = None
+
+
+class ExperienceTotal(DomainModel):
+    """Calendar time of one type of experience, overlaps counted once."""
+
+    experience_type: NonEmptyStr
+    months_min: NonNegInt
+    months_max: NonNegInt
+    overlap_months: NonNegInt = 0  # what a simple sum of the periods would count twice
+    intervals: list[ExperienceInterval] = Field(default_factory=list)
+    undated_records: dict[str, str] = Field(default_factory=dict)  # record id -> reason
+    excluded_records: dict[str, str] = Field(default_factory=dict)
+
+
+class ExperienceAnalysis(DomainModel):
+    """How the length of experience was worked out (matching policy 1.4.0 and later)."""
+
+    experience_kinds: list[str] = Field(default_factory=list)  # types that may count
+    required_months_min: NonNegInt | None = None
+    required_months_max: NonNegInt | None = None
+    documented_months_min: NonNegInt = 0
+    documented_months_max: NonNegInt = 0  # above the minimum only for year-only dates
+    # With every period that is possible but not documented. None: the CV sets no upper bound.
+    possible_months_max: NonNegInt | None = None
+    # Documented minus required minimum, for the lower and the upper bound.
+    difference_months_min: int | None = None
+    difference_months_max: int | None = None
+    precision: NonEmptyStr = "unknown"  # month | approximate | unknown
+    skill_evidence: str | None = None  # the strongest kind of evidence for the length of use
+    role_relations: dict[str, str] = Field(default_factory=dict)  # record id -> relation
+    counted_intervals: list[ExperienceInterval] = Field(default_factory=list)
+    possible_intervals: list[ExperienceInterval] = Field(default_factory=list)
+    overlap_months: NonNegInt = 0
+    excluded_records: dict[str, str] = Field(default_factory=dict)
+    stated_months: NonNegInt | None = None  # a length the candidate states
+    stated_evidence: MatchEvidence | None = None
+    discrepancy: str | None = None  # a stated length that the dated records do not reach
+
+
 class ExperienceMatch(DomainModel):
     experience_type: NonEmptyStr  # general | skill_specific | role_specific | internship …
     required_min_years: float | None = None
@@ -119,6 +194,7 @@ class ExperienceMatch(DomainModel):
     occupation_family: str | None = None
     required_seniority: str | None = None
     candidate_seniority: str | None = None
+    analysis: ExperienceAnalysis | None = None  # matching policy 1.4.0 and later
 
 
 class EducationMatch(DomainModel):
@@ -299,6 +375,10 @@ class CandidateJobMatchReport(DomainModel):
     recommendations: list[MatchRecommendation] = Field(default_factory=list)
     warnings: list[MatchingWarning] = Field(default_factory=list)
     disclaimer: str = MATCHING_DISCLAIMER
+    # Matching policy 1.2.0 and later: the text that was not counted, and why. None before.
+    evidence_eligibility: EvidenceEligibilityReport | None = None
+    # Matching policy 1.4.0 and later: calendar time per type of experience. Empty before.
+    experience_totals: list[ExperienceTotal] = Field(default_factory=list)
 
     @model_validator(mode="after")
     def _check(self) -> CandidateJobMatchReport:

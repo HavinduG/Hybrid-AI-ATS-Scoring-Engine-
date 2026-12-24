@@ -13,6 +13,7 @@ from collections.abc import Sequence
 from datetime import date
 from typing import Final
 
+from ats_engine.compatibility.probe import FileProbe
 from ats_engine.core.config import Settings
 from ats_engine.core.errors import ATSEngineError, DependencyUnavailableError
 from ats_engine.core.logging import get_logger
@@ -49,6 +50,7 @@ from ats_engine.domain.semantic import (
     SemanticStatus,
     SemanticWarning,
 )
+from ats_engine.eligibility import mask_document, mask_text
 from ats_engine.extraction.text import ExtractionText
 from ats_engine.matching.service import MatchingService
 from ats_engine.semantic.config import SemanticConfig, load_semantic_config
@@ -129,32 +131,36 @@ class HybridMatchingService:
         job: JobDescriptionInput,
         reference_date: date | None = None,
         mode: MatchingMode | None = None,
+        probe: FileProbe | None = None,
     ) -> CandidateJobMatchReport:
         """For a parsed document or plain text. A ``HybridMatchReport`` in the semantic modes,
-        and exactly the report of ``MatchingService`` in the deterministic mode."""
+        and exactly the report of ``MatchingService`` in the deterministic mode.
+
+        ``probe``: the file probe of the document, for the visibility of its text."""
         mode = mode or self.config.default_mode
         if mode is MatchingMode.DETERMINISTIC:
             if isinstance(cv_source, str):
                 return self.matching.analyze_text(cv_source, job, reference_date)
-            return self.matching.analyze(cv_source, job, reference_date)
+            return self.matching.analyze(cv_source, job, reference_date, probe=probe)
         reason = self._switched_off(mode)
         if reason:
             self._refuse_if_configured(reason)
         extraction = self.matching.extraction
         ref = reference_date or extraction.config.reference_date or date.today()
         clock = _Clock()
+        document = None if isinstance(cv_source, str) else cv_source
         if isinstance(cv_source, str):
             cv, cv_text = extraction.extract_cv_text(cv_source, ref), cv_source
-            searched = cv_source[: extraction.config.limits.max_text_chars]
-            text = ExtractionText.from_plain_text(searched)
         else:
             cv, cv_text = extraction.extract_cv(cv_source, ref), cv_source.normalized_text
-            text = ExtractionText.from_document(cv_source)
         clock.lap("cv_extraction")
         needs = extraction.extract_job(job, ref)
         clock.lap("jd_extraction")
-        report = self.matching.engine.match(cv, needs, ref, cv_text=cv_text, job_text=job.text)
+        report = self.matching.engine.match(
+            cv, needs, ref, cv_text=cv_text, job_text=job.text, document=document, probe=probe
+        )
         clock.lap("deterministic_matching")
+        text = _visible_text(cv_source, report, extraction.config.limits.max_text_chars)
         analysis = self._semantic_step(mode, reason, text, cv, needs, report, clock)
         return HybridMatchReport(**dict(report), semantic=_logged(analysis))
 
@@ -172,7 +178,7 @@ class HybridMatchingService:
         reason = self._switched_off(mode)
         if reason:
             self._refuse_if_configured(reason)
-        text = ExtractionText.from_document(document)
+        text = _visible_text(document, report)
         return _logged(self._semantic_step(mode, reason, text, cv, needs, report, _Clock()))
 
     # ------------------------------------------------------------------ availability
@@ -470,3 +476,13 @@ def _row(
         explanation=f"The status comes from the rules alone. {more} further passage(s) were "
         "retrieved for reading" + (", and the CV contains a denial." if against else "."),
     )
+
+
+def _visible_text(
+    source: ParsedDocument | str, report: CandidateJobMatchReport, limit: int | None = None
+) -> ExtractionText:
+    """The text the advisory may search: without text that may not count as evidence."""
+    regions = report.evidence_eligibility.regions if report.evidence_eligibility else []
+    if isinstance(source, str):
+        return ExtractionText.from_plain_text(mask_text(source[:limit], regions))
+    return ExtractionText.from_document(mask_document(source, regions))

@@ -61,6 +61,8 @@ Every component reports its name, version and configuration version in `metadata
 
 ## 4. Experience
 
+**Since policy 1.4.0 (step 8.6)** lengths, titles, types and skills are decided as described in [EXPERIENCE_CALCULATION.md](EXPERIENCE_CALCULATION.md) and [EXPERIENCE_MATCHING_POLICY.md](EXPERIENCE_MATCHING_POLICY.md). The list below is the behaviour of 1.0.0 to 1.3.0.
+
 * Durations are intervals. "2020 – 2025" is 4 to 6 years. If the whole interval reaches the requirement it is `confirmed`; if none of it does, `partial` (or `not_evidenced` with no relevant job); if it straddles, `ambiguous`.
 * Overlapping jobs are counted once (calendar months).
 * Internships count only when the job says so. Volunteering never counts. Part-time work counts as calendar time, with a note.
@@ -87,15 +89,16 @@ Every component reports its name, version and configuration version in `metadata
 * If part of the CV could not be read, `not_evidenced` becomes `insufficient_information` (except explicit denials).
 * Every evidence span is compared with the source text. A span that does not match is dropped, and a decision left without evidence becomes `insufficient_information` (MAT-004).
 
+* Policy 1.3.0 reads every evidence sentence before the last check: own practice, a list entry, assisting, learning, training, plans, passive contact, the employer's environment, other people's work or a denial, and a stated level. Rules MAT-IN-001 to 010 adjust the status in one place ([EVIDENCE_INTERPRETATION.md](EVIDENCE_INTERPRETATION.md)); each evidence span carries its `reading`.
 * Every `confirmed` decision passes a last check (`matching/safeguards.py`, rules MAT-SG-001 to 008): the job asks for it, the evidence positively says that the candidate has it, the sentence does not deny it, no denial elsewhere is ignored, private projects or a bare skills list do not stand in for requested professional use, the minimum number of years is reached, and the qualification is completed. For a match proposed by a model, the check reads the sentence itself. The check can only lower a decision.
 
 ## 8. Keyword stuffing
 
-Repeated mentions are one piece of evidence, so repetition never changes a decision. More than 3 mentions of a skill in a list, or more than 40 listed skills in one section, raises a flag for a person to read. Nothing is deducted.
+Repeated mentions are one piece of evidence, so repetition never changes a decision. Policy 1.2.0 also sets aside "Keywords" sections and lines, bare runs of skill names outside a skills section, hidden text and text copied from the job description ([EVIDENCE_ELIGIBILITY.md](EVIDENCE_ELIGIBILITY.md)); skills sections and long lists are never excluded. More than 3 mentions of a skill in a list, or more than 40 listed skills in one section, raises a flag for a person to read. Nothing is deducted.
 
 ## 9. Configuration
 
-`config/matching/v1.1.0.yaml` (default; v1.0.0 is kept), selected by `ATS_MATCHING_CONFIG_VERSION`. Unknown keys, missing statuses and version mismatches are rejected at load time. `calibrated: false`: every value is a policy choice, not a value learned from recruitment data. To change a released policy, add a new version file.
+`config/matching/v1.4.0.yaml` (step 8.6: 1.3.0 plus an `experience_analysis` section and eight occupation families; activated in `.env`, needs scoring 2.5.0), `v1.3.0.yaml` (step 8.4: 1.2.0 plus an `interpretation` section; needs scoring 2.4.0 or later), `v1.2.0.yaml` (step 8.3: 1.1.0 plus an `eligibility` section and the guards MAT-SG-009/010; needs scoring 2.3.0 or 2.4.0), `v1.1.0.yaml` (code default, unchanged) and `v1.0.0.yaml` are kept, selected by `ATS_MATCHING_CONFIG_VERSION`. Unknown keys, missing statuses and version mismatches are rejected at load time. `calibrated: false`: every value is a policy choice, not a value learned from recruitment data. To change a released policy, add a new version file.
 
 ## 10. Diagnostic API
 
@@ -153,5 +156,6 @@ Configuration and taxonomy are loaded once per process. Python memory for them i
 * Occupations, related skills and field families are small hand-written tables. Anything outside them is reported as ambiguous or unknown, or not found.
 * Duties are compared only by identical wording or by the skills they name. Paraphrases give `insufficient_information`.
 * Denials, third-party use and uncertainty depend on recognised sentence structures. The first held-out run showed how costly a gap is: one unseen phrasing made every denial in that split fail ([MATCHING_EVALUATION.md](MATCHING_EVALUATION.md)). Step 4.1 rewrote this part, and still missed 10 of 39 unseen denials ([MATCHING_RELIABILITY_REPORT.md](MATCHING_RELIABILITY_REPORT.md)). Since step 4.2 unrecognised wording is no longer a claim, except for sentences without a subject in a job or project entry ([POSITIVE_EVIDENCE_REPORT.md](POSITIVE_EVIDENCE_REPORT.md)).
+* Step 8.4 interpretation recognises phrasings, not meaning: on its frozen synthetic test split it reached 64.8% accuracy and 80.5% confirmed precision ([MATCHING_ACCURACY_EVALUATION.md](MATCHING_ACCURACY_EVALUATION.md)).
 * Skills outside the taxonomy are not extracted, so they cannot be matched.
 * English only.

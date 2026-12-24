@@ -14,6 +14,7 @@ from pydantic import Field
 from ats_engine.domain.common import DomainModel, MediaType
 from ats_engine.domain.compatibility import CompatibilityIssue, DocumentState
 from ats_engine.domain.document import ParseStatus
+from ats_engine.domain.eligibility import EvidenceEligibilityReport
 from ats_engine.domain.extraction import ExtractionStatus
 from ats_engine.domain.scoring import CalibrationStatus, ScoreResult
 from ats_engine.domain.semantic import SemanticAnalysis
@@ -101,6 +102,8 @@ class JobMatchScoringResponse(_ScoringResponse):
     job_match: ScoreResult
     requirement_count: int
     semantic: SemanticAnalysis | None = None  # advisory only: changes no status and no score
+    # Matching policy 1.2.0 and later: text not counted as evidence, located but not quoted.
+    evidence_eligibility: EvidenceEligibilityReport | None = None
 
 
 class CombinedScoringResponse(_ScoringResponse):
@@ -111,3 +114,4 @@ class CombinedScoringResponse(_ScoringResponse):
     job_match: ScoreResult  # not_applicable without a job description, never zero
     requirement_count: int | None = None
     semantic: SemanticAnalysis | None = None
+    evidence_eligibility: EvidenceEligibilityReport | None = None  # see JobMatchScoringResponse

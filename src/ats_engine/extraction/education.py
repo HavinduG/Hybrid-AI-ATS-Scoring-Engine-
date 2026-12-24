@@ -21,6 +21,12 @@ from ats_engine.domain.cv import (
     QualificationType,
 )
 from ats_engine.domain.extraction import DateRange, ExtractionStatus
+from ats_engine.extraction.cv_corrections import (
+    degree_name_end,
+    institution_in,
+    subject_before,
+    without_status,
+)
 from ats_engine.extraction.dates import find_dates
 from ats_engine.extraction.segments import org_score, split_fields
 from ats_engine.extraction.text import Deadline, ExtractionText, Line
@@ -107,6 +113,12 @@ _ONGOING_RE: Final = re.compile(
 _INCOMPLETE_RE: Final = re.compile(
     r"\b(?:incomplete|not completed|did not complete|discontinued|withdrew|withdrawn)\b", re.I
 )
+# Configuration 1.1.0: the course was given up. Years beside it say nothing about an award.
+_LEFT_RE: Final = re.compile(
+    r"\b(?:left (?:after|before|during|in|without)|dropped out|(?:did not|didn't|never) (?:finish|graduate|"
+    r"complete)|not finished|unfinished|abandoned)\b",
+    re.I,
+)
 _COMPLETED_RE: Final = re.compile(r"\b(?:graduated|completed|awarded|conferred)\b", re.I)
 
 
@@ -145,12 +157,13 @@ def _field_of_study(segment: str, qual_match_end: int) -> str | None:
 
 
 class EducationExtractor:
-    def __init__(self, reference_date: date) -> None:
+    def __init__(self, reference_date: date, corrected: bool = False) -> None:
         self.reference_date = reference_date
+        self.corrected = corrected  # extraction configuration 1.1.0
         self._counter = 0
 
     def _status(self, line_text: str, period: DateRange | None) -> CompletionStatus:
-        if _INCOMPLETE_RE.search(line_text):
+        if _INCOMPLETE_RE.search(line_text) or (self.corrected and _LEFT_RE.search(line_text)):
             return CompletionStatus.INCOMPLETE
         if period is not None and period.is_expected:
             return CompletionStatus.EXPECTED
@@ -219,11 +232,30 @@ class EducationExtractor:
         field = None
         if qual_seg is not None:
             local_end = head.content_start + qmatch.end() - qual_seg.start
-            field = _field_of_study(qual_seg.text, max(local_end, 0))
+            local_end = max(local_end, 0)
+            if self.corrected:
+                local_end = degree_name_end(qual_seg.text, local_end)
+            field = _field_of_study(qual_seg.text, local_end)
         institution = None
+        subject_seg = None
+        if self.corrected and qual_seg is not None:
+            if field is None:
+                # Subject first: "Computer Science BSc (Hons)", "Accounting and Finance, BA (Hons)"
+                index = segments.index(qual_seg)
+                earlier = segments[index - 1] if index else None
+                if earlier is not None and (named := subject_before(earlier.text)):
+                    field, subject_seg = named, earlier
+                else:
+                    lead = head.content_start + qmatch.start() - qual_seg.start
+                    field = subject_before(qual_seg.text[: max(lead, 0)][-80:])
+            institution = institution_in(qual_seg.text)
+            if field and institution:  # "Nursing from Lakeside College"
+                field = re.sub(
+                    rf"\s+(?:at|from)\s+(?:the\s+)?{re.escape(institution)}.*", "", field
+                )
         uncertainty: list[str] = []
-        for seg in segments:
-            if seg is qual_seg:
+        for seg in segments if institution is None else ():
+            if seg is qual_seg or seg is subject_seg:
                 continue
             if _INSTITUTION_RE.search(seg.text) or org_score(seg.text) >= 3:
                 institution = seg.text
@@ -231,12 +263,14 @@ class EducationExtractor:
         if institution is None:
             leftovers = [
                 s for s in segments
-                if s is not qual_seg and not _GRADE_RE.search(s.text) and not _ONGOING_RE.search(s.text)
+                if s is not qual_seg and s is not subject_seg and not _GRADE_RE.search(s.text) and not _ONGOING_RE.search(s.text)
                 and not _COMPLETED_RE.fullmatch(s.text.strip()) and len(s.text.split()) <= 8
             ]  # fmt: skip
             if leftovers:
                 institution = leftovers[0].text
                 uncertainty.append("institution identified by position only")
+        if self.corrected and institution is not None:
+            institution = without_status(institution)
         ranges = [m for m in dates if m.is_range or m.range.is_current]
         period = (ranges[0] if ranges else dates[0]).range if dates else None
         joined = " ".join(ln.content for ln in group)

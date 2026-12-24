@@ -1,0 +1,1940 @@
+{
+  "split": "test",
+  "matching": "1.3.0",
+  "scoring": "2.4.0",
+  "systems": {
+    "A": {
+      "requirements": 244,
+      "confirmed": 57,
+      "confirmed_without_label": 3,
+      "scores_with_value": 34,
+      "scores_computed": 7,
+      "bounds_given": 12,
+      "same_status_as_reference": 186,
+      "labels": 296,
+      "missing": 102,
+      "confirmed_like_reference": 52,
+      "false_confirmations": 5,
+      "false_downgrades": 0,
+      "same_mandatory_summary": 8,
+      "pairs": 40,
+      "same_availability": 33,
+      "same_value_within_1": 9,
+      "mean_weighted_coverage": 0.8202,
+      "confirmed_precision": 0.8667,
+      "confirmed_recall": 0.6753,
+      "mean_score_difference": 18.32,
+      "largest_score_difference": 48.39
+    },
+    "B": {
+      "requirements": 324,
+      "confirmed": 73,
+      "confirmed_without_label": 4,
+      "scores_with_value": 37,
+      "scores_computed": 8,
+      "bounds_given": 16,
+      "same_status_as_reference": 280,
+      "labels": 296,
+      "missing": 14,
+      "confirmed_like_reference": 72,
+      "false_confirmations": 1,
+      "false_downgrades": 0,
+      "same_mandatory_summary": 22,
+      "pairs": 40,
+      "same_availability": 36,
+      "same_value_within_1": 19,
+      "mean_weighted_coverage": 0.781,
+      "confirmed_precision": 0.9351,
+      "confirmed_recall": 0.9351,
+      "mean_score_difference": 6.23,
+      "largest_score_difference": 57.14
+    },
+    "C": {
+      "requirements": 296,
+      "confirmed": 77,
+      "confirmed_without_label": 0,
+      "scores_with_value": 37,
+      "scores_computed": 10,
+      "bounds_given": 28,
+      "mean_weighted_coverage": 0.7175
+    }
+  },
+  "pairs": {
+    "JD-T01/0": {
+      "A": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 28.571428571428577,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 34.28571428571429,
+        "bounds": [
+          34.28571428571429,
+          34.28571428571429
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T01/1": {
+      "A": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 28.571428571428577,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 22.857142857142858,
+        "bounds": [
+          22.857142857142858,
+          22.857142857142858
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T02/0": {
+      "A": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          50.0
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T02/1": {
+      "A": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 25.0,
+        "bounds": [
+          12.5,
+          62.5
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T03/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 50.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 50.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": [
+          0.0,
+          100.0
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T03/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 50.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 50.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": [
+          0.0,
+          100.0
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T04/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 25.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "computed",
+        "value": 24.48979591836735,
+        "bounds": [
+          24.48979591836735,
+          24.48979591836735
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 24.48979591836735,
+        "bounds": [
+          24.48979591836735,
+          24.48979591836735
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      }
+    },
+    "JD-T04/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 25.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "computed",
+        "value": 16.3265306122449,
+        "bounds": [
+          16.3265306122449,
+          16.3265306122449
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 16.3265306122449,
+        "bounds": [
+          16.3265306122449,
+          16.3265306122449
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      }
+    },
+    "JD-T05/0": {
+      "A": {
+        "status": "computed",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          0.0
+        ],
+        "mandatory": []
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 33.333333333333336,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 33.333333333333336,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T05/1": {
+      "A": {
+        "status": "computed",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          0.0
+        ],
+        "mandatory": []
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      }
+    },
+    "JD-T06/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 34.28571428571429,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 34.28571428571429,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 34.28571428571429,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T06/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 11.428571428571429,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 11.428571428571429,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 11.428571428571429,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      }
+    },
+    "JD-T07/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          50.0
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T07/1": {
+      "A": {
+        "status": "computed",
+        "value": 12.5,
+        "bounds": [
+          12.5,
+          12.5
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 37.50000000000001,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 37.50000000000001,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T08/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 47.5,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 29.166666666666668,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 16.666666666666664,
+        "bounds": [
+          16.666666666666664,
+          16.666666666666664
+        ],
+        "mandatory": []
+      }
+    },
+    "JD-T08/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 47.5,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 41.66666666666667,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 16.666666666666664,
+        "bounds": [
+          16.666666666666664,
+          16.666666666666664
+        ],
+        "mandatory": []
+      }
+    },
+    "JD-T09/0": {
+      "A": {
+        "status": "computed",
+        "value": 19.04761904761905,
+        "bounds": [
+          19.04761904761905,
+          19.04761904761905
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            5
+          ]
+        ]
+      },
+      "B": {
+        "status": "computed",
+        "value": 29.629629629629626,
+        "bounds": [
+          29.629629629629626,
+          29.629629629629626
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 34.78260869565218,
+        "bounds": [
+          29.629629629629626,
+          44.44444444444445
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T09/1": {
+      "A": {
+        "status": "computed",
+        "value": 52.38095238095239,
+        "bounds": [
+          52.38095238095239,
+          52.38095238095239
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            3
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "B": {
+        "status": "computed",
+        "value": 44.44444444444445,
+        "bounds": [
+          44.44444444444445,
+          44.44444444444445
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 34.78260869565218,
+        "bounds": [
+          29.629629629629626,
+          44.44444444444445
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T10/0": {
+      "A": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "B": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            3
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            3
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T10/1": {
+      "A": {
+        "status": "insufficient_information",
+        "value": null,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 20.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 20.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T11/0": {
+      "A": {
+        "status": "computed",
+        "value": 30.000000000000004,
+        "bounds": [
+          30.000000000000004,
+          30.000000000000004
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            4
+          ]
+        ]
+      },
+      "B": {
+        "status": "computed",
+        "value": 25.0,
+        "bounds": [
+          25.0,
+          25.0
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 25.0,
+        "bounds": [
+          25.0,
+          25.0
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      }
+    },
+    "JD-T11/1": {
+      "A": {
+        "status": "computed",
+        "value": 10.0,
+        "bounds": [
+          10.0,
+          10.0
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            5
+          ]
+        ]
+      },
+      "B": {
+        "status": "computed",
+        "value": 8.333333333333332,
+        "bounds": [
+          8.333333333333332,
+          8.333333333333332
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            4
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 8.333333333333332,
+        "bounds": [
+          8.333333333333332,
+          8.333333333333332
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            4
+          ]
+        ]
+      }
+    },
+    "JD-T12/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 66.99029126213591,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 34.78260869565218,
+        "bounds": [
+          29.629629629629626,
+          44.44444444444445
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 34.78260869565218,
+        "bounds": [
+          29.629629629629626,
+          44.44444444444445
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T12/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 48.38709677419354,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          25.925925925925924
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          25.925925925925924
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T13/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 40.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 46.15384615384615,
+        "bounds": [
+          25.0,
+          70.83333333333333
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T13/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 40.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 46.15384615384615,
+        "bounds": [
+          25.0,
+          70.83333333333333
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T14/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 40.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            2
+          ],
+          [
+            "unresolved",
+            3
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 57.14285714285715,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            2
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T14/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            3
+          ],
+          [
+            "unsatisfied",
+            5
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T15/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 66.66666666666666,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            2
+          ],
+          [
+            "unresolved",
+            3
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 61.9047619047619,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 68.42105263157893,
+        "bounds": [
+          43.333333333333336,
+          80.0
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T15/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 50.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            3
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 74.99999999999999,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 83.33333333333333,
+        "bounds": [
+          50.0,
+          90.0
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T16/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 30.769230769230766,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "computed",
+        "value": 30.000000000000004,
+        "bounds": [
+          30.000000000000004,
+          30.000000000000004
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 16.666666666666664,
+        "bounds": [
+          16.666666666666664,
+          16.666666666666664
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T16/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 61.53846153846153,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "computed",
+        "value": 20.000000000000004,
+        "bounds": [
+          20.000000000000004,
+          20.000000000000004
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "computed",
+        "value": 33.33333333333333,
+        "bounds": [
+          33.33333333333333,
+          33.33333333333333
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T17/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            4
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            4
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": null,
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            4
+          ]
+        ]
+      }
+    },
+    "JD-T17/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 11.111111111111112,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 11.111111111111112,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 11.111111111111112,
+        "bounds": null,
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      }
+    },
+    "JD-T18/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 40.0,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 40.0,
+        "bounds": [
+          25.0,
+          62.5
+        ],
+        "mandatory": []
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 40.0,
+        "bounds": [
+          25.0,
+          62.5
+        ],
+        "mandatory": []
+      }
+    },
+    "JD-T18/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 40.0,
+        "bounds": null,
+        "mandatory": []
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 60.00000000000001,
+        "bounds": [
+          37.50000000000001,
+          74.99999999999999
+        ],
+        "mandatory": []
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 60.00000000000001,
+        "bounds": [
+          37.50000000000001,
+          74.99999999999999
+        ],
+        "mandatory": []
+      }
+    },
+    "JD-T19/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 33.33333333333333,
+        "bounds": [
+          22.222222222222225,
+          55.55555555555556
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 28.57142857142857,
+        "bounds": [
+          20.0,
+          50.0
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          50.0
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      }
+    },
+    "JD-T19/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          33.33333333333333
+        ],
+        "mandatory": [
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            4
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 14.285714285714285,
+        "bounds": [
+          10.0,
+          40.0
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            1
+          ],
+          [
+            "unsatisfied",
+            3
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 20.0,
+        "bounds": [
+          10.0,
+          60.0
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unresolved",
+            2
+          ],
+          [
+            "unsatisfied",
+            2
+          ]
+        ]
+      }
+    },
+    "JD-T20/0": {
+      "A": {
+        "status": "incomplete",
+        "value": 88.8888888888889,
+        "bounds": [
+          50.0,
+          93.75
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            2
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 88.8888888888889,
+        "bounds": [
+          50.0,
+          93.75
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 80.0,
+        "bounds": [
+          50.0,
+          87.49999999999999
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ]
+        ]
+      }
+    },
+    "JD-T20/1": {
+      "A": {
+        "status": "incomplete",
+        "value": 44.44444444444445,
+        "bounds": [
+          25.0,
+          68.75
+        ],
+        "mandatory": [
+          [
+            "confirmed",
+            1
+          ],
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "B": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          43.74999999999999
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      },
+      "C": {
+        "status": "incomplete",
+        "value": 0.0,
+        "bounds": [
+          0.0,
+          37.49999999999999
+        ],
+        "mandatory": [
+          [
+            "unsatisfied",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

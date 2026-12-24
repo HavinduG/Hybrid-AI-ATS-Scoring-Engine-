@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from datetime import date
 
+from ats_engine.compatibility.probe import FileProbe
 from ats_engine.core.config import Settings
 from ats_engine.domain.document import ParsedDocument
 from ats_engine.domain.job import JobDescriptionInput
@@ -31,9 +32,15 @@ class MatchingService:
         self.engine = MatchingEngine(self.config, extraction.taxonomy)
 
     def analyze(
-        self, document: ParsedDocument, job: JobDescriptionInput, reference_date: date | None = None
+        self,
+        document: ParsedDocument,
+        job: JobDescriptionInput,
+        reference_date: date | None = None,
+        *,
+        probe: FileProbe | None = None,
     ) -> CandidateJobMatchReport:
-        """Extract both sides and match them (parsed document)."""
+        """Extract both sides and match them (parsed document). ``probe``: the file probe of the
+        same file, so that evidence eligibility can see which text a reader cannot see."""
         ref = reference_date or self.extraction.config.reference_date or date.today()
         return self.engine.match(
             self.extraction.extract_cv(document, ref),
@@ -41,6 +48,8 @@ class MatchingService:
             ref,
             cv_text=document.normalized_text,
             job_text=job.text,
+            document=document,
+            probe=probe,
         )
 
     def analyze_text(

@@ -40,6 +40,7 @@ SAFE_EXTRA_KEYS: Final[frozenset[str]] = frozenset(
         "scoring_config_version",
         "matching_config_version",
         "compatibility_config_version",
+        "extraction_config_version",
         "compatibility_status",
         "job_match_status",
         "environment",

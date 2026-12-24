@@ -58,7 +58,7 @@ def period_intervals(
     return (s_hi, e_lo), (s_mid, max(e_mid, s_mid)), (s_lo, e_hi)
 
 
-def _union_length(intervals: Iterable[Interval]) -> int:
+def union_months(intervals: Iterable[Interval]) -> int:
     merged: list[list[int]] = []
     for a, b in sorted(i for i in intervals if i[1] >= i[0]):
         if merged and a <= merged[-1][1] + 1:
@@ -96,9 +96,9 @@ def single_duration(
         )
     lo, mid, hi = iv
     return ExperienceDuration(
-        months_estimate=_union_length([mid]),
-        months_min=_union_length([lo]),
-        months_max=_union_length([hi]),
+        months_estimate=union_months([mid]),
+        months_min=union_months([lo]),
+        months_max=union_months([hi]),
         precision=_precision([period]),
         basis=basis,
         record_ids=ids,
@@ -125,14 +125,14 @@ def union_duration(
             record_ids=[],
             notes=notes or ["no records"],
         )
-    total_naive = sum(_union_length([iv[1]]) for _, _, iv in usable)
-    est = _union_length(iv[1] for _, _, iv in usable)
+    total_naive = sum(union_months([iv[1]]) for _, _, iv in usable)
+    est = union_months(iv[1] for _, _, iv in usable)
     if est < total_naive:
         notes.append(f"overlapping periods counted once ({total_naive - est} month(s) of overlap)")
     return ExperienceDuration(
         months_estimate=est,
-        months_min=_union_length(iv[0] for _, _, iv in usable),
-        months_max=_union_length(iv[2] for _, _, iv in usable),
+        months_min=union_months(iv[0] for _, _, iv in usable),
+        months_max=union_months(iv[2] for _, _, iv in usable),
         precision=_precision([p for _, p, _ in usable]),
         basis=basis,
         record_ids=[rid for rid, _, _ in usable],

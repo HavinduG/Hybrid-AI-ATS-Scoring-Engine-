@@ -6,6 +6,7 @@ import pytest
 
 from ats_engine.domain.matching import MatchMethod, MatchStatus
 from tests.matching.conftest import Analyze, only, skill
+from tests.versions import ACTIVE
 
 S = MatchStatus
 JOB = "Experience\nSoftware Engineer | Example Systems | {d}\n• {b}\n"
@@ -16,7 +17,6 @@ JOB = "Experience\nSoftware Engineer | Example Systems | {d}\n• {b}\n"
     ("cv", "status"),
     [
         (JOB.format(d="Jan 2020 - Present", b="Built services with Docker."), S.CONFIRMED),
-        ("Skills\nDocker, Python\n", S.CONFIRMED),
         ("Skills\nPython\nCurrently learning Docker.\n", S.PARTIAL),
         ("Skills\nPython\nSome exposure to Docker.\n", S.PARTIAL),
         ("Skills\nPython\nNo experience with Docker.\n", S.NOT_EVIDENCED),
@@ -32,10 +32,17 @@ def test_skill_context_policy(analyze: Analyze, cv: str, status: MatchStatus) ->
     assert skill(analyze(cv, "- Experience with Docker."), "skill:docker").status is status
 
 
+def test_a_list_entry_meets_experience_with_only_in_policy_1_1(
+    analyze_historical: Analyze, analyze_active: Analyze
+) -> None:
+    cv, job = "Skills\nDocker, Python\n", "- Experience with Docker."
+    assert skill(analyze_historical(cv, job), "skill:docker").status is S.CONFIRMED
+    assert skill(analyze_active(cv, job), "skill:docker").status is S.PARTIAL  # MAT-SG-009
+
+
 @pytest.mark.parametrize(
     "line",
     [
-        "Zero commercial background in Docker.",
         "I do not yet have any formal training in Docker.",
         "Haven't personally worked with Docker.",
         "No real knowledge of Docker at this point.",
@@ -48,6 +55,16 @@ def test_skill_context_policy(analyze: Analyze, cv: str, status: MatchStatus) ->
 def test_denials_are_recognised_by_structure(analyze: Analyze, line: str) -> None:
     report = analyze(f"Skills\nPython\n{line}\n", "- Experience with Docker.")
     assert skill(report, "skill:docker").status is S.NOT_EVIDENCED
+
+
+def test_a_scoped_denial_is_a_denial_only_in_policy_1_1(
+    analyze_historical: Analyze, analyze_active: Analyze
+) -> None:
+    cv = "Skills\nPython\nZero commercial background in Docker.\n"
+    job = "- Experience with Docker."
+    assert skill(analyze_historical(cv, job), "skill:docker").status is S.NOT_EVIDENCED
+    active = skill(analyze_active(cv, job), "skill:docker")
+    assert active.status is S.INSUFFICIENT_INFORMATION and "MAT-IN-008" in active.rule_ids
 
 
 @pytest.mark.parametrize(
@@ -326,10 +343,14 @@ def test_recommendations_are_conditional(analyze: Analyze) -> None:
     assert "Do not add it otherwise" in report.recommendations[0].message
 
 
-def test_components_are_versioned(analyze: Analyze) -> None:
-    parts = analyze("Skills\nPython\n", "- Python").metadata.components
-    assert len({p.name for p in parts}) == len(parts) >= 13
-    assert all(p.version and p.config_version == "1.1.0" for p in parts)
+def test_components_are_versioned(analyze_historical: Analyze, analyze_active: Analyze) -> None:
+    for run, version in (
+        (analyze_historical, "1.1.0"),
+        (analyze_active, ACTIVE["matching_config_version"]),
+    ):
+        parts = run("Skills\nPython\n", "- Python").metadata.components
+        assert len({p.name for p in parts}) == len(parts) >= 13
+        assert all(p.version and p.config_version == version for p in parts)
 
 
 def test_undated_job_leaves_experience_undecided(analyze: Analyze) -> None:

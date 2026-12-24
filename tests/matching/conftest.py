@@ -23,8 +23,7 @@ def service() -> MatchingService:
     return MatchingService(settings, ExtractionService(settings))
 
 
-@pytest.fixture(scope="session")
-def analyze(service: MatchingService) -> Analyze:
+def analyzer(service: MatchingService) -> Analyze:
     def run(
         cv: str, requirements: str, title: str = "Software Engineer"
     ) -> CandidateJobMatchReport:
@@ -32,6 +31,21 @@ def analyze(service: MatchingService) -> Analyze:
         return service.analyze_text(cv, JobDescriptionInput(text=job), REF)
 
     return run
+
+
+@pytest.fixture(scope="session")
+def analyze(service: MatchingService) -> Analyze:
+    return analyzer(service)
+
+
+@pytest.fixture(scope="session")
+def analyze_historical(historical_service: MatchingService) -> Analyze:
+    return analyzer(historical_service)
+
+
+@pytest.fixture(scope="session")
+def analyze_active(active_service: MatchingService) -> Analyze:
+    return analyzer(active_service)
 
 
 def only(report: CandidateJobMatchReport, category: str) -> RequirementMatch:

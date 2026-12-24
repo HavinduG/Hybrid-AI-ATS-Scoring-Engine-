@@ -7,11 +7,12 @@ matching-relevant :class:`CandidateProfile`. Future scoring must not read it.
 from __future__ import annotations
 
 from enum import StrEnum
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import Field
 
 from ats_engine.domain.common import DomainModel, NonEmptyStr
+from ats_engine.domain.evidence import TextSpan
 from ats_engine.domain.extraction import (
     DateRange,
     ExperienceDuration,
@@ -155,6 +156,7 @@ class SkillOccurrence(DomainModel):
     section_type: CVSectionType
     record_id: str | None = None  # employment/project/education record it belongs to
     proficiency_text: str | None = None  # explicit, verbatim ("advanced", "5 years")
+    proficiency_span: TextSpan | None = None  # where that wording stands (configuration 1.1.0)
     evidence: SourceEvidence
 
 
@@ -275,6 +277,8 @@ class CertificationRecord(DomainModel):
     expiry_date: DateRange | None = None
     credential_id: str | None = None
     certification_status: CertificationStatus = CertificationStatus.UNKNOWN
+    # A stated exam result is not a certificate: "passed" leaves the status unknown.
+    exam_result: Literal["passed", "partial", "failed"] | None = None
     skill_ids: list[str] = Field(default_factory=list)
     verified: bool = False  # always False: credentials are never verified externally
     evidence: list[SourceEvidence] = Field(default_factory=list)

@@ -35,6 +35,7 @@ from ats_engine.domain.extraction import (
 from ats_engine.domain.job import (
     NON_REQUIREMENT_SECTIONS,
     ExperienceRequirement,
+    ExtractionCompleteness,
     GroupRelation,
     JDSection,
     JDSectionType,
@@ -47,6 +48,7 @@ from ats_engine.domain.job import (
     RequirementGroup,
     RequirementPolarity,
     RequirementPriority,
+    RequirementQualifiers,
 )
 from ats_engine.extraction.config import ExtractionConfig
 from ats_engine.extraction.education import find_qualification
@@ -294,10 +296,35 @@ class _Req:
     uncertainty: list[str] = field(default_factory=list)
     mention: RawMention | None = None
     rule: str = "REQ-000"
+    # Set by the statement reader (configuration 1.1.0); the older rules decide these later.
+    decided: tuple[RequirementPriority, PriorityBasis, str | None] | None = None
+    condition: tuple[int, int] | None = None
+    qualifiers: RequirementQualifiers | None = None
+    one_of: tuple[int, int] | None = None  # (offset of "one of the following:", how many)
+
+
+@dataclass(slots=True)
+class _Reading:
+    """What the text says, before ids are given."""
+
+    sections: list[JDSection]
+    pending: list[tuple[_Req, JDSection]]
+    title: str | None
+    employment_type: str | None
+    statements: list[_Statement] = field(default_factory=list)
+
+
+@dataclass(slots=True)
+class _Statement:
+    start: int
+    end: int
+    problem: str | None = None  # why it was not evaluated
 
 
 class JobRequirementExtractor:
     """Implements the ``RequirementExtractor`` contract."""
+
+    version = VERSION
 
     def __init__(self, config: ExtractionConfig, taxonomy: Taxonomy) -> None:
         self.config = config
@@ -307,7 +334,7 @@ class JobRequirementExtractor:
 
     @property
     def info(self) -> ComponentInfo:
-        return ComponentInfo(name=COMPONENT, version=VERSION)
+        return ComponentInfo(name=COMPONENT, version=self.version)
 
     # ------------------------------------------------------------------ sections
     def _heading(self, line: Line) -> tuple[JDSectionType, RequirementPriority | None, int] | None:
@@ -762,36 +789,10 @@ class JobRequirementExtractor:
         return out
 
     # ------------------------------------------------------------------ main
-    def extract(
-        self, job_description: JobDescriptionInput, reference_date: date | None = None
-    ) -> JobExtractionResult:
-        started = time.perf_counter()
-        ref = reference_date or self.config.reference_date or date.today()
-        deadline = Deadline(self.config.limits.timeout_seconds)
-        raw = job_description.text
-        warnings: list[ExtractionWarning] = []
-        if len(raw) > self.config.limits.max_job_description_chars:
-            raw = raw[: self.config.limits.max_job_description_chars]
-            warnings.append(
-                ExtractionWarning(
-                    code="JDX-001",
-                    message="Job description truncated at the configured limit.",
-                    component=COMPONENT,
-                )
-            )
-        text = ExtractionText.from_plain_text(raw, EvidenceTextBasis.JOB_DESCRIPTION_TEXT)
-        if len(text.lines) > self.config.limits.max_lines:
-            text.lines = text.lines[: self.config.limits.max_lines]
-        self._lang_cache = {}
+    def _read(
+        self, text: ExtractionText, job_description: JobDescriptionInput, deadline: Deadline
+    ) -> _Reading:
         secs, line_section = self.sections(text)
-        if not any(s.heading for s in secs):
-            warnings.append(
-                ExtractionWarning(
-                    code="JDX-002",
-                    message="No section headings found; requirements were inferred from requirement wording only.",
-                    component=COMPONENT,
-                )
-            )
         title, emp_type = job_description.title, None
         pending: list[tuple[_Req, JDSection]] = []
         for line in text.lines:
@@ -834,6 +835,41 @@ class JobRequirementExtractor:
                 for r in reqs:
                     r.seg = next((s for s in segs if s[0] <= r.start < s[1] + 1), (a, b))
                     pending.append((r, sec))
+        return _Reading(secs, pending, title, emp_type)
+
+    def extract(
+        self, job_description: JobDescriptionInput, reference_date: date | None = None
+    ) -> JobExtractionResult:
+        started = time.perf_counter()
+        ref = reference_date or self.config.reference_date or date.today()
+        deadline = Deadline(self.config.limits.timeout_seconds)
+        raw = job_description.text
+        warnings: list[ExtractionWarning] = []
+        if len(raw) > self.config.limits.max_job_description_chars:
+            raw = raw[: self.config.limits.max_job_description_chars]
+            warnings.append(
+                ExtractionWarning(
+                    code="JDX-001",
+                    message="Job description truncated at the configured limit.",
+                    component=COMPONENT,
+                )
+            )
+        text = ExtractionText.from_plain_text(raw, EvidenceTextBasis.JOB_DESCRIPTION_TEXT)
+        if len(text.lines) > self.config.limits.max_lines:
+            text.lines = text.lines[: self.config.limits.max_lines]
+        self._lang_cache = {}
+        view = self._view(text)
+        reading = self._read(view, job_description, deadline)
+        secs, title, emp_type = reading.sections, reading.title, reading.employment_type
+        pending = reading.pending
+        if not any(s.heading for s in secs):
+            warnings.append(
+                ExtractionWarning(
+                    code="JDX-002",
+                    message="No section headings found; requirements were inferred from requirement wording only.",
+                    component=COMPONENT,
+                )
+            )
         # Deduplicate identical (category, key) requirements inside one clause.
         seen: set[tuple[object, ...]] = set()
         unique: list[tuple[_Req, JDSection]] = []
@@ -853,7 +889,7 @@ class JobRequirementExtractor:
                 )
             )
         reqs_only = [r for r, _ in unique]
-        groups_raw = self._groups(text.text, reqs_only)
+        groups_raw = self._groups(view.text, reqs_only)
         requirements: list[JobRequirement] = []
         ids = [f"req-{i + 1:03d}" for i in range(len(unique))]
         member_groups: dict[int, list[str]] = {}
@@ -864,6 +900,9 @@ class JobRequirementExtractor:
         ] = {}
         clause_texts: dict[tuple[int, int], str] = {}
         for r, sec in unique:
+            if r.decided is not None:
+                priorities.append(r.decided)
+                continue
             seg_key = (r.seg, sec.section_id)
             if seg_key not in seg_cache:
                 seg_cache[seg_key] = self._priority(text.text[r.seg[0] : r.seg[1]], sec)
@@ -873,16 +912,24 @@ class JobRequirementExtractor:
             priorities.append(decided)
         for gi, (rel, members, min_count, basis, gstatus) in enumerate(groups_raw, start=1):
             gid = f"grp-{gi:03d}"
-            for i in members:
+            # A negative member -n is the n-th group (nested logic).
+            own = [i for i in members if i >= 0]
+            inner = [group_models[-i - 1] for i in members if i < 0]
+            for i in own:
                 member_groups.setdefault(i, []).append(gid)
-            mprios = {priorities[i][0] for i in members}
+            mprios = {priorities[i][0] for i in own} | {g.priority for g in inner}
             gprio = mprios.pop() if len(mprios) == 1 else P.AMBIGUOUS
-            a = min(reqs_only[i].start for i in members)
-            b = max(reqs_only[i].end for i in members)
+            inside = [g.evidence[0].span for g in inner]
+            a = min([reqs_only[i].start for i in own] + [s.start for s in inside if s])
+            b = max([reqs_only[i].end for i in own] + [s.end for s in inside if s])
+            conditions = {self._words(text, reqs_only[i].condition) for i in own}
+            conditions |= {g.condition for g in inner}
             group_models.append(
                 RequirementGroup(
-                    group_id=gid, relation=rel, member_ids=[ids[i] for i in members], min_count=min_count,
-                    basis=basis, priority=gprio,
+                    group_id=gid, relation=rel,
+                    member_ids=[ids[i] if i >= 0 else f"grp-{-i:03d}" for i in members],
+                    min_count=min_count, basis=basis, priority=gprio,
+                    condition=conditions.pop() if len(conditions) == 1 else None,
                     evidence=[self._ev(text, a, b, f"GRP-{rel.value}")], status=gstatus,
                 )
             )  # fmt: skip
@@ -920,6 +967,12 @@ class JobRequirementExtractor:
                     qualification_level=r.level,
                     certification=r.certification,
                     language=r.language,
+                    condition=self._words(text, r.condition),
+                    condition_evidence=self._ev(text, *r.condition, "REQ-COND", sec)
+                    if r.condition
+                    else None,
+                    applicability="unresolved" if r.condition else None,
+                    qualifiers=r.qualifiers,
                     group_ids=member_groups.get(i, []),
                     section_id=sec.section_id,
                     is_explicit=r.is_explicit,
@@ -953,7 +1006,7 @@ class JobRequirementExtractor:
             taxonomy_sources=self.taxonomy.sources,
             components=[
                 ComponentVersion(
-                    name=COMPONENT, version=VERSION, config_version=self.config.config_version
+                    name=COMPONENT, version=self.version, config_version=self.config.config_version
                 ),
                 ComponentVersion(
                     name="skill_extractor", version=self.skills.__class__.__module__ and "1.0.0"
@@ -964,8 +1017,32 @@ class JobRequirementExtractor:
             duration_ms=(time.perf_counter() - started) * 1000,
         )
         return JobExtractionResult(
-            status=status, profile=profile, warnings=warnings, metadata=metadata
+            status=status,
+            profile=profile,
+            completeness=self._completeness(text, view, reading, reqs_only, profile, warnings),
+            warnings=warnings,
+            metadata=metadata,
         )
+
+    @staticmethod
+    def _words(text: ExtractionText, span: tuple[int, int] | None) -> str | None:
+        return text.text[span[0] : span[1]].strip() if span else None
+
+    # Steps that the statement reader (configuration 1.1.0) replaces.
+    def _view(self, text: ExtractionText) -> ExtractionText:
+        """The text the rules read: the same length, so that every offset stays valid."""
+        return text
+
+    def _completeness(
+        self,
+        text: ExtractionText,
+        view: ExtractionText,
+        reading: _Reading,
+        reqs: list[_Req],
+        profile: JobDescriptionProfile,
+        warnings: list[ExtractionWarning],
+    ) -> ExtractionCompleteness | None:
+        return None
 
     def _ev(
         self,
@@ -976,6 +1053,6 @@ class JobRequirementExtractor:
         sec: JDSection | None = None,
         taxonomy_version: str | None = None,
     ) -> SourceEvidence:
-        return text.evidence(a, b, method="rule", extractor=COMPONENT, version=VERSION, rule_id=rule,
+        return text.evidence(a, b, method="rule", extractor=COMPONENT, version=self.version, rule_id=rule,
                              section=sec.section_type.value if sec else None,
                              section_id=sec.section_id if sec else None, taxonomy_version=taxonomy_version)  # fmt: skip

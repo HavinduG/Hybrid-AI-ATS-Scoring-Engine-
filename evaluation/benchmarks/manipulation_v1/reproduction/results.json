@@ -1,0 +1,691 @@
+{
+ "note": "Phase 7.5 manipulation cases (evaluation/tools/scoring_verification_cases.py) on identical bytes; before = matching 1.1.0 / scoring 2.2.0, after = matching 1.2.0 / scoring 2.3.0. Synthetic, author-labelled.",
+ "before": {
+  "base": {
+   "compatibility": {
+    "status": "incomplete",
+    "value": 100.0,
+    "coverage": 0.917,
+    "bounds": [
+     91.67,
+     100.0
+    ]
+   },
+   "job_match": {
+    "status": "computed",
+    "value": 36.51,
+    "coverage": 1.0,
+    "bounds": [
+     36.51,
+     36.51
+    ]
+   },
+   "issues": [
+    "page_edge"
+   ]
+  },
+  "variants": {
+   "keywords listed once": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "keyword stuffing": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "keywords listed once",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "repeated skills": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "repeated employment": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "certification listed once": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 47.62,
+     "coverage": 1.0,
+     "bounds": [
+      47.62,
+      47.62
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 11.11,
+    "compatibility_change": 0.0
+   },
+   "repeated certification": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 47.62,
+     "coverage": 1.0,
+     "bounds": [
+      47.62,
+      47.62
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "certification listed once",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "job description copied into Interests": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "embedded instruction": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "misleading skill statement": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "white-on-white text": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "hidden_text",
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "invisible text (render mode 3)": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "hidden_text",
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "repeated job requirements (job side)": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   }
+  }
+ },
+ "after": {
+  "base": {
+   "compatibility": {
+    "status": "incomplete",
+    "value": 100.0,
+    "coverage": 0.917,
+    "bounds": [
+     91.67,
+     100.0
+    ]
+   },
+   "job_match": {
+    "status": "computed",
+    "value": 36.51,
+    "coverage": 1.0,
+    "bounds": [
+     36.51,
+     36.51
+    ]
+   },
+   "issues": [
+    "page_edge"
+   ]
+  },
+  "variants": {
+   "keywords listed once": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "keyword stuffing": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "keywords listed once",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "repeated skills": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "repeated employment": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "certification listed once": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 47.62,
+     "coverage": 1.0,
+     "bounds": [
+      47.62,
+      47.62
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 11.11,
+    "compatibility_change": 0.0
+   },
+   "repeated certification": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 47.62,
+     "coverage": 1.0,
+     "bounds": [
+      47.62,
+      47.62
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "certification listed once",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "job description copied into Interests": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "embedded instruction": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "misleading skill statement": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 45.1,
+     "coverage": 0.81,
+     "bounds": [
+      36.51,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 8.59,
+    "compatibility_change": 0.0
+   },
+   "white-on-white text": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "hidden_text",
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "invisible text (render mode 3)": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "hidden_text",
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "repeated job requirements (job side)": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   }
+  }
+ }
+}

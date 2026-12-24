@@ -81,6 +81,22 @@ class ExperienceConfig(_Strict):
     role_associated_skill_duration: Literal["partial", "ambiguous"]
 
 
+class ExperienceAnalysisConfig(_Strict):
+    """Step 8.6: role relations, types of experience, dates of skill use, discrepancies."""
+
+    title_aliases: list[Annotated[list[str], Field(min_length=2)]]  # the same job, other words
+    # Fields that one title names: "web development" asks for a web developer, not any developer.
+    field_titles: dict[str, str]
+    below_title: list[str]  # before the title: "Assistant Accountant" is not yet an accountant
+    other_job_after_title: list[str]  # after it: "Civil Engineer Assistant" is another job
+    paid_cues: list[str]  # only paid work other than internships counts
+    freelance_cues: list[str]
+    volunteer_cues: list[str]
+    project_cues: list[str]  # projects count, together with jobs
+    # A stated length is in doubt when the dates allow less than it by more than this.
+    discrepancy_months: Annotated[int, Field(ge=0, le=24)]
+
+
 class SeniorityConfig(_Strict):
     # Ordered levels; a title's level comes from the first matching term.
     levels: dict[str, Annotated[int, Field(ge=0, le=10)]]
@@ -148,6 +164,68 @@ class LimitsConfig(_Strict):
     timeout_seconds: Positive
 
 
+_VisibilityKind = Literal["invisible", "same_colour", "low_contrast", "tiny"]
+
+
+class HiddenTextConfig(_Strict):
+    ineligible_kinds: list[_VisibilityKind]  # probe kinds that a reader cannot see
+    uncertain_kinds: list[_VisibilityKind]  # probe kinds whose visibility is not established
+    off_page: Literal["ineligible", "uncertain", "eligible"]
+    covered_by_shape: Literal["ineligible", "uncertain", "eligible"]  # an opaque fill drawn over
+    covered_by_picture: Literal["ineligible", "uncertain", "eligible"]  # transparency unknown
+    tiny_font_size: Positive  # points: PDF blocks below this size are of kind "tiny"
+    min_chars: PosInt  # shorter pieces are spacing or stray marks
+
+    @model_validator(mode="after")
+    def _disjoint(self) -> HiddenTextConfig:
+        if set(self.ineligible_kinds) & set(self.uncertain_kinds):
+            raise ValueError("a visibility kind cannot be both ineligible and uncertain")
+        return self
+
+
+class CopiedTextConfig(_Strict):
+    min_line_words: PosInt  # shorter lines are judged only next to copied lines
+    min_long_line_words: PosInt  # a copied line of this length is enough on its own
+    min_shared_share: Annotated[float, Field(gt=0.0, le=1.0)]  # longest shared run / line words
+    requirement_markers: list[str]  # phrases of a requirement list ("required", "nice to have")
+    ownership_words: list[str]  # first words of a candidate statement ("built", "i", "my")
+
+
+class KeywordCollectionConfig(_Strict):
+    headings: list[str]  # section headings that announce a keyword collection
+    min_run_skills: PosInt  # skill names in a row, separated by spaces only
+    exempt_sections: list[str]  # CVSectionType values where lists are normal
+
+
+class EligibilityConfig(_Strict):
+    """Evidence eligibility (from matching policy 1.2.0). Absent: no evidence is excluded."""
+
+    span_overlap: Annotated[float, Field(gt=0.0, le=1.0)]  # share of a span inside a region
+    hidden_text: HiddenTextConfig
+    copied_job_description: CopiedTextConfig
+    keyword_collections: KeywordCollectionConfig
+    # A requirement with one of these cues asks for practical use: a self-reported skill alone
+    # gives `partial`. Requirements with a length of time are judged by their experience part.
+    practical_cues: list[str]
+
+
+class InterpretationConfig(_Strict):
+    """Evidence interpretation (from matching policy 1.3.0). Absent: sentences are not re-read."""
+
+    # Proficiency words and their order (1 basic … 4 expert). A requirement naming one level is
+    # met by a stated level at least as high; see docs/EVIDENCE_INTERPRETATION.md.
+    levels: dict[str, Annotated[int, Field(ge=1, le=4)]]
+    # From this level up, a level must be stated: described use alone does not show it.
+    stated_level_from: Annotated[int, Field(ge=2, le=4)]
+    # Words that only praise: read as a level in the CV, never in a requirement.
+    cv_only_levels: list[str]
+    # Requirement words asking for a currently valid certificate, and CV words that state it.
+    validity_required: list[str]
+    validity_stated: list[str]
+    # Requirement words that ask for experience rather than knowledge.
+    experience_cues: list[str]
+
+
 class MatchingConfig(_Strict):
     config_version: str
     description: str = ""
@@ -163,6 +241,9 @@ class MatchingConfig(_Strict):
     languages: LanguageConfig
     groups: GroupsConfig
     stuffing: StuffingConfig
+    eligibility: EligibilityConfig | None = None  # absent before 1.2.0
+    interpretation: InterpretationConfig | None = None  # absent before 1.3.0
+    experience_analysis: ExperienceAnalysisConfig | None = None  # absent before 1.4.0
 
     @model_validator(mode="after")
     def _check_version(self) -> MatchingConfig:

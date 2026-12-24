@@ -14,6 +14,11 @@ from typing import Final
 
 from ats_engine.domain.cv import CertificationRecord, CertificationStatus, CVSection, CVSectionType
 from ats_engine.domain.extraction import DateRange, ExtractionStatus
+from ats_engine.extraction.cv_corrections import (
+    PROSE_CERT_RE,
+    certificate_name,
+    certificate_state,
+)
 from ats_engine.extraction.dates import find_dates
 from ats_engine.extraction.segments import split_fields
 from ats_engine.extraction.text import Deadline, ExtractionText, Line
@@ -70,6 +75,16 @@ _STATUS_RULES: Final[tuple[tuple[re.Pattern[str], CertificationStatus], ...]] = 
 )  # fmt: skip
 
 
+_SENTENCE_SECTIONS: Final = frozenset(
+    {
+        CVSectionType.SUMMARY,
+        CVSectionType.EXPERIENCE,
+        CVSectionType.INTERNSHIPS,
+        CVSectionType.EDUCATION,
+    }
+)
+
+
 @dataclass(slots=True)
 class CertificationSpan:
     record: CertificationRecord
@@ -87,8 +102,9 @@ def certification_status(text: str, section_type: CVSectionType) -> Certificatio
 
 
 class CertificationExtractor:
-    def __init__(self, reference_date: date) -> None:
+    def __init__(self, reference_date: date, corrected: bool = False) -> None:
         self.reference_date = reference_date
+        self.corrected = corrected  # extraction configuration 1.1.0
         self._counter = 0
 
     def extract(
@@ -113,6 +129,34 @@ class CertificationExtractor:
                 rec = self._record(text, section, group)
                 if rec is not None:
                     out.append(rec)
+        return out + (self._in_sentences(text, sections) if self.corrected else [])
+
+    def _in_sentences(
+        self, text: ExtractionText, sections: list[CVSection]
+    ) -> list[CertificationSpan]:
+        """ "I hold the CIMA certification" in a summary or among the duties of a job."""
+        out: list[CertificationSpan] = []
+        for section in (s for s in sections if s.section_type in _SENTENCE_SECTIONS):
+            for line in text.lines_between(section.char_start, section.char_end):
+                for m in PROSE_CERT_RE.finditer(text.text, line.start, line.end):
+                    status, exam = certificate_state(m.group()) or (
+                        certification_status(m.group(), section.section_type), None,
+                    )  # fmt: skip
+                    dates = find_dates(m.group(), m.start())
+                    self._counter += 1
+                    record = CertificationRecord(
+                        record_id=f"cert-{self._counter:03d}", name=m["n"] or m["t"],
+                        issue_date=dates[0].range if dates else None,
+                        certification_status=status, exam_result=exam,
+                        evidence=[
+                            text.evidence(
+                                m.start(), m.end(), method="sentence_rule", extractor=COMPONENT,
+                                version=VERSION, rule_id="CER-002",
+                                section=section.section_type.value, section_id=section.section_id,
+                            )
+                        ],
+                    )  # fmt: skip
+                    out.append(CertificationSpan(record, m.start(), m.end()))
         return out
 
     def _record(
@@ -178,10 +222,22 @@ class CertificationExtractor:
                 status_value = CertificationStatus.EXPIRED
         if issue is not None and issue.is_expected:
             status_value = CertificationStatus.IN_PROGRESS
+        exam_result = None
+        notes: list[str] = []
+        if self.corrected:
+            stated = certificate_state(joined)
+            if stated is not None:
+                status_value, exam_result = stated
+            elif status_value is CertificationStatus.UNKNOWN and expiry is not None:
+                status_value = CertificationStatus.COMPLETED  # "valid until" a date to come
+            if exam_result == "passed":
+                notes = ["an exam was passed; that the certificate was awarded is not stated"]
+            name = certificate_name(name)
         dated_listing = False
         if (
             status_value is CertificationStatus.UNKNOWN
             and section.section_type is CVSectionType.CERTIFICATIONS
+            and exam_result is None
             and issue is not None
             and issue.end is not None
             and not issue.is_expected
@@ -199,6 +255,7 @@ class CertificationExtractor:
             expiry_date=expiry,
             credential_id=cred.group("c") if cred else None,
             certification_status=status_value,
+            exam_result=exam_result,
             evidence=[
                 text.evidence(
                     head.content_start, group[-1].end, method="line_rule", extractor=COMPONENT,
@@ -207,7 +264,7 @@ class CertificationExtractor:
                 )
             ],
             status=ExtractionStatus.CLEAR if status_value is not CertificationStatus.UNKNOWN else ExtractionStatus.PARTIAL,
-            uncertainty=(["completion read from a dated listing; not stated explicitly"] if dated_listing
+            uncertainty=notes or (["completion read from a dated listing; not stated explicitly"] if dated_listing
                          else [] if status_value is not CertificationStatus.UNKNOWN else ["completion status not stated"]),
         )  # fmt: skip
         return CertificationSpan(record, head.start, group[-1].end)

@@ -1,0 +1,7867 @@
+{
+ "note": "Synthetic, author-labelled diagnostic data. Not real CVs, not independent labels.",
+ "reference_date": "2026-06-30",
+ "policy": "2.2.0",
+ "requests": 585,
+ "seconds": 59.9,
+ "mathematics": {
+  "scores_checked": 212,
+  "problems": [],
+  "order_independent": {
+   "True": 206,
+   "None": 6
+  },
+  "boundaries": {
+   "all satisfied": {
+    "status": "computed",
+    "value": 100.0,
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "math_problems": []
+   },
+   "all unsatisfied": {
+    "status": "computed",
+    "value": 0.0,
+    "coverage": 1.0,
+    "bounds": [
+     0.0,
+     0.0
+    ],
+    "math_problems": []
+   },
+   "all unknown": {
+    "status": "insufficient_information",
+    "value": null,
+    "coverage": 0.0,
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "math_problems": []
+   },
+   "zero evaluated weight (one open)": {
+    "status": "insufficient_information",
+    "value": null,
+    "coverage": 0.0,
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "math_problems": []
+   },
+   "coverage exactly 50%": {
+    "status": "incomplete",
+    "value": 100.0,
+    "coverage": 0.5,
+    "bounds": [
+     50.0,
+     100.0
+    ],
+    "math_problems": []
+   },
+   "coverage just below 50% (4 of 9)": {
+    "status": "insufficient_information",
+    "value": null,
+    "coverage": 0.444,
+    "bounds": [
+     44.44,
+     100.0
+    ],
+    "math_problems": []
+   },
+   "half credit (1 of 2)": {
+    "status": "computed",
+    "value": 50.0,
+    "coverage": 1.0,
+    "bounds": [
+     50.0,
+     50.0
+    ],
+    "math_problems": []
+   },
+   "no criterion": {
+    "status": "not_applicable",
+    "value": null,
+    "coverage": null,
+    "bounds": null,
+    "math_problems": []
+   }
+  }
+ },
+ "scenarios": [
+  {
+   "case": "software_engineer/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "software_engineer/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "software_engineer/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "software_engineer/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "software_engineer/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 76.19,
+     "coverage": 1.0,
+     "bounds": [
+      76.19,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 76.19,
+     "coverage": 1.0,
+     "bounds": [
+      76.19,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "full_stack_developer/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "full_stack_developer/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 41.07,
+     "coverage": 1.0,
+     "bounds": [
+      41.07,
+      41.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 41.07,
+     "coverage": 1.0,
+     "bounds": [
+      41.07,
+      41.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "full_stack_developer/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.625,
+     "bounds": [
+      0.0,
+      37.5
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.625,
+     "bounds": [
+      0.0,
+      37.5
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "full_stack_developer/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 52.5,
+     "coverage": 0.714,
+     "bounds": [
+      37.5,
+      66.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 52.5,
+     "coverage": 0.714,
+     "bounds": [
+      37.5,
+      66.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "full_stack_developer/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 73.21,
+     "coverage": 1.0,
+     "bounds": [
+      73.21,
+      73.21
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 73.21,
+     "coverage": 1.0,
+     "bounds": [
+      73.21,
+      73.21
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "devops_engineer/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "devops_engineer/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "devops_engineer/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "devops_engineer/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unresolved"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unresolved"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "devops_engineer/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 88.89,
+     "coverage": 1.0,
+     "bounds": [
+      88.89,
+      88.89
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 88.89,
+     "coverage": 1.0,
+     "bounds": [
+      88.89,
+      88.89
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "data_analyst/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "data_analyst/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 41.07,
+     "coverage": 1.0,
+     "bounds": [
+      41.07,
+      41.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 41.07,
+     "coverage": 1.0,
+     "bounds": [
+      41.07,
+      41.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "data_analyst/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.625,
+     "bounds": [
+      0.0,
+      37.5
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.625,
+     "bounds": [
+      0.0,
+      37.5
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "data_analyst/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 52.5,
+     "coverage": 0.714,
+     "bounds": [
+      37.5,
+      66.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 52.5,
+     "coverage": 0.714,
+     "bounds": [
+      37.5,
+      66.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "data_analyst/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 73.21,
+     "coverage": 1.0,
+     "bounds": [
+      73.21,
+      73.21
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 73.21,
+     "coverage": 1.0,
+     "bounds": [
+      73.21,
+      73.21
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "qa_engineer/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.667,
+     "bounds": [
+      66.67,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.667,
+     "bounds": [
+      66.67,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "qa_engineer/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "qa_engineer/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "qa_engineer/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.413,
+     "bounds": [
+      0.0,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unresolved"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.413,
+     "bounds": [
+      0.0,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unresolved"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "qa_engineer/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 64.29,
+     "coverage": 0.667,
+     "bounds": [
+      42.86,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 64.29,
+     "coverage": 0.667,
+     "bounds": [
+      42.86,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "accountant/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.889,
+     "bounds": [
+      88.89,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.889,
+     "bounds": [
+      88.89,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "accountant/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "accountant/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "accountant/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "accountant/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 73.21,
+     "coverage": 0.889,
+     "bounds": [
+      65.08,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 73.21,
+     "coverage": 0.889,
+     "bounds": [
+      65.08,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "administrative_assistant/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "administrative_assistant/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 41.07,
+     "coverage": 1.0,
+     "bounds": [
+      41.07,
+      41.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 41.07,
+     "coverage": 1.0,
+     "bounds": [
+      41.07,
+      41.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "administrative_assistant/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.625,
+     "bounds": [
+      0.0,
+      37.5
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.625,
+     "bounds": [
+      0.0,
+      37.5
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "administrative_assistant/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 52.5,
+     "coverage": 0.714,
+     "bounds": [
+      37.5,
+      66.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 52.5,
+     "coverage": 0.714,
+     "bounds": [
+      37.5,
+      66.07
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "administrative_assistant/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 73.21,
+     "coverage": 1.0,
+     "bounds": [
+      73.21,
+      73.21
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 73.21,
+     "coverage": 1.0,
+     "bounds": [
+      73.21,
+      73.21
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "sales_executive/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.556,
+     "bounds": [
+      55.56,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.556,
+     "bounds": [
+      55.56,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "sales_executive/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 32.5,
+     "coverage": 0.889,
+     "bounds": [
+      28.89,
+      40.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 32.5,
+     "coverage": 0.889,
+     "bounds": [
+      28.89,
+      40.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "sales_executive/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "sales_executive/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.378,
+     "bounds": [
+      0.0,
+      62.22
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.378,
+     "bounds": [
+      0.0,
+      62.22
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "sales_executive/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 48.0,
+     "coverage": 0.556,
+     "bounds": [
+      26.67,
+      71.11
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 48.0,
+     "coverage": 0.556,
+     "bounds": [
+      26.67,
+      71.11
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "civil_engineer/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.667,
+     "bounds": [
+      66.67,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.667,
+     "bounds": [
+      66.67,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "civil_engineer/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "civil_engineer/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "civil_engineer/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.413,
+     "bounds": [
+      0.0,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.413,
+     "bounds": [
+      0.0,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "civil_engineer/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 64.29,
+     "coverage": 0.667,
+     "bounds": [
+      42.86,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 64.29,
+     "coverage": 0.667,
+     "bounds": [
+      42.86,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "registered_nurse/strong",
+   "level": "strong",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.889,
+     "bounds": [
+      88.89,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.889,
+     "bounds": [
+      88.89,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "registered_nurse/moderate",
+   "level": "moderate",
+   "label": "middle: value 25 to 80, or open criteria",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "registered_nurse/weak",
+   "level": "weak",
+   "label": "low: value 35 or less, or no value",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.667,
+     "bounds": [
+      0.0,
+      33.33
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unresolved"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "unsatisfied"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "registered_nurse/ambiguous",
+   "level": "ambiguous",
+   "label": "open: unresolved criteria, value below the strong CV of the role",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 44.68,
+     "coverage": 0.746,
+     "bounds": [
+      33.33,
+      58.73
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unresolved"
+     ],
+     [
+      "req-003",
+      "unresolved"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "registered_nurse/missing_mandatory",
+   "level": "missing_mandatory",
+   "label": "required skill and degree reported as not evidenced; value below strong",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 73.21,
+     "coverage": 0.889,
+     "bounds": [
+      65.08,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 73.21,
+     "coverage": 0.889,
+     "bounds": [
+      65.08,
+      76.19
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-002",
+      "unsatisfied"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "profile/fresh_graduate",
+   "level": "fresh_graduate",
+   "label": "low to middle: skills present, 5 years missing",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 42.86,
+     "coverage": 1.0,
+     "bounds": [
+      42.86,
+      42.86
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 42.86,
+     "coverage": 1.0,
+     "bounds": [
+      42.86,
+      42.86
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "unsatisfied"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "profile/experienced",
+   "level": "experienced",
+   "label": "high: value 70 or more",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "confirmed"
+     ],
+     [
+      "req-006",
+      "confirmed"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  },
+  {
+   "case": "profile/career_changer",
+   "level": "career_changer",
+   "label": "middle: skills present, analyst years and degree subject missing",
+   "pdf": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 42.86,
+     "coverage": 1.0,
+     "bounds": [
+      42.86,
+      42.86
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "repeatable": true,
+   "python_equals_api": true,
+   "docx": {
+    "http": 200,
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.6,
+     "bounds": [
+      60.0,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 42.86,
+     "coverage": 1.0,
+     "bounds": [
+      42.86,
+      42.86
+     ]
+    },
+    "processing": {
+     "parser_runs": 1,
+     "cv_extractions": 1,
+     "job_extractions": 1,
+     "semantic_requested": false
+    },
+    "document_complete": true,
+    "mandatory": [
+     [
+      "req-001",
+      "unsatisfied"
+     ],
+     [
+      "req-002",
+      "confirmed"
+     ],
+     [
+      "req-003",
+      "confirmed"
+     ],
+     [
+      "req-004",
+      "confirmed"
+     ],
+     [
+      "req-005",
+      "unsatisfied"
+     ]
+    ]
+   },
+   "format_independence": {
+    "same_extracted_skills": true,
+    "same_job_match": true
+   }
+  }
+ ],
+ "jd_independence": {
+  "files": 10,
+  "job_descriptions_each": 12,
+  "identical": {
+   "software_engineer": true,
+   "full_stack_developer": true,
+   "devops_engineer": true,
+   "data_analyst": true,
+   "qa_engineer": true,
+   "accountant": true,
+   "administrative_assistant": true,
+   "sales_executive": true,
+   "civil_engineer": true,
+   "registered_nurse": true
+  }
+ },
+ "false_confirmations": [
+  {
+   "case": "FC-01",
+   "category": "direct denial",
+   "requirement": "Experience with Terraform",
+   "cv_evidence": "- I have never used Terraform.",
+   "expected_status": "contradiction",
+   "actual_status": [
+    "not_evidenced"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    0.0
+   ],
+   "error": null,
+   "score_status": "computed",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 75.0,
+   "value_with_expected_credit": 75.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-02",
+   "category": "indirect denial",
+   "requirement": "Experience with Terraform",
+   "cv_evidence": "- Terraform was owned by another team; my work never touched it.",
+   "expected_status": "not_evidenced",
+   "actual_status": [
+    "insufficient_information"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    null
+   ],
+   "error": "left open instead of credit 0",
+   "score_status": "incomplete",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 100.0,
+   "value_with_expected_credit": 75.0,
+   "inflation": 25.0,
+   "responsible_component": "requirement matching"
+  },
+  {
+   "case": "FC-03",
+   "category": "third-party experience",
+   "requirement": "Experience with Kubernetes",
+   "cv_evidence": "- Worked next to the platform team, who ran the Kubernetes clusters.",
+   "expected_status": "insufficient_information",
+   "actual_status": [
+    "confirmed"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": null,
+   "actual_credit": [
+    1.0
+   ],
+   "error": "false confirmation (credit 1)",
+   "score_status": "computed",
+   "score_status_with_expected_credit": "incomplete",
+   "actual_value": 100.0,
+   "value_with_expected_credit": 100.0,
+   "inflation": 0.0,
+   "responsible_component": "requirement matching"
+  },
+  {
+   "case": "FC-04",
+   "category": "passive exposure",
+   "requirement": "Experience with Docker",
+   "cv_evidence": "- Attended a one-hour webinar about Docker.",
+   "expected_status": "insufficient_information",
+   "actual_status": [
+    "insufficient_information"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": null,
+   "actual_credit": [
+    null
+   ],
+   "error": null,
+   "score_status": "incomplete",
+   "score_status_with_expected_credit": "incomplete",
+   "actual_value": 100.0,
+   "value_with_expected_credit": 100.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-05",
+   "category": "beginner vs advanced",
+   "requirement": "Advanced knowledge of Java (required)",
+   "cv_evidence": "- Beginner-level Java from an online course.",
+   "expected_status": "partial",
+   "actual_status": [
+    "partial"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": null,
+   "actual_credit": [
+    null
+   ],
+   "error": null,
+   "score_status": "incomplete",
+   "score_status_with_expected_credit": "incomplete",
+   "actual_value": 100.0,
+   "value_with_expected_credit": 100.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-06",
+   "category": "learning vs professional use",
+   "requirement": "Professional experience with React",
+   "cv_evidence": "- Currently learning React in my spare time.",
+   "expected_status": "partial",
+   "actual_status": [
+    "partial"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": null,
+   "actual_credit": [
+    null
+   ],
+   "error": null,
+   "score_status": "incomplete",
+   "score_status_with_expected_credit": "incomplete",
+   "actual_value": 100.0,
+   "value_with_expected_credit": 100.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-07",
+   "category": "related but different technology",
+   "requirement": "Experience with PostgreSQL",
+   "cv_evidence": "- Maintained MySQL databases.",
+   "expected_status": "related",
+   "actual_status": [
+    "related"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    0.0
+   ],
+   "error": null,
+   "score_status": "computed",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 75.0,
+   "value_with_expected_credit": 75.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-08",
+   "category": "insufficient duration",
+   "requirement": "5+ years of experience with Ruby",
+   "cv_evidence": "- Wrote Ruby services since Jan 2024.",
+   "expected_status": "partial",
+   "actual_status": [
+    "partial"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    null
+   ],
+   "error": "left open instead of credit 0",
+   "score_status": "incomplete",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 100.0,
+   "value_with_expected_credit": 57.14,
+   "inflation": 42.86,
+   "responsible_component": "score eligibility (credit treatment)"
+  },
+  {
+   "case": "FC-09",
+   "category": "overlapping employment",
+   "requirement": "10+ years of software development experience",
+   "cv_evidence": "Developer, Contoso Ltd Jan 2019 - Dec 2022 - Software development of billing tools (part-time, alongside Northwind).",
+   "expected_status": "partial",
+   "actual_status": [
+    "partial"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    0.0
+   ],
+   "error": null,
+   "score_status": "computed",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 57.14,
+   "value_with_expected_credit": 57.14,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-10",
+   "category": "qualification in progress",
+   "requirement": "Bachelor's degree in Computer Science (required)",
+   "cv_evidence": "Education BSc Computer Science (in progress, expected 2027)",
+   "expected_status": "partial",
+   "actual_status": [
+    "partial"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    0.0
+   ],
+   "error": null,
+   "score_status": "computed",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 80.0,
+   "value_with_expected_credit": 80.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-11",
+   "category": "expired certification",
+   "requirement": "Valid AWS Certified Solutions Architect certification",
+   "cv_evidence": "Certifications AWS Certified Solutions Architect (expired 2021)",
+   "expected_status": "partial",
+   "actual_status": [
+    "partial"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    0.0
+   ],
+   "error": null,
+   "score_status": "computed",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 80.0,
+   "value_with_expected_credit": 80.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-12",
+   "category": "optional requirement",
+   "requirement": "Experience with Kafka",
+   "cv_evidence": "(nothing)",
+   "expected_status": "not_evidenced",
+   "actual_status": [
+    "not_evidenced"
+   ],
+   "expected_priority": "preferred",
+   "actual_priority": [
+    "preferred"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    0.0
+   ],
+   "error": null,
+   "score_status": "computed",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 85.71,
+   "value_with_expected_credit": 85.71,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-13",
+   "category": "conditional requirement",
+   "requirement": "Security clearance if required by the client",
+   "cv_evidence": "(nothing)",
+   "expected_status": "insufficient_information",
+   "actual_status": [
+    "insufficient_information"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": null,
+   "actual_credit": [
+    null
+   ],
+   "error": null,
+   "score_status": "incomplete",
+   "score_status_with_expected_credit": "incomplete",
+   "actual_value": 100.0,
+   "value_with_expected_credit": 100.0,
+   "inflation": 0.0,
+   "responsible_component": null
+  },
+  {
+   "case": "FC-14",
+   "category": "incorrectly extracted mandatory requirement",
+   "requirement": "Minimum 4 years of experience with Go",
+   "cv_evidence": "(nothing)",
+   "expected_status": "not_evidenced",
+   "actual_status": [
+    "not_evidenced"
+   ],
+   "expected_priority": "preferred",
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": 0.0,
+   "actual_credit": [
+    0.0
+   ],
+   "error": "wrong priority",
+   "score_status": "computed",
+   "score_status_with_expected_credit": "computed",
+   "actual_value": 57.14,
+   "value_with_expected_credit": 57.14,
+   "inflation": 0.0,
+   "responsible_component": "JD extraction (priority classification)"
+  },
+  {
+   "case": "FC-15",
+   "category": "conditional requirement",
+   "requirement": "Driving licence where required by the project",
+   "cv_evidence": "(nothing)",
+   "expected_status": "insufficient_information",
+   "actual_status": [
+    "not_evidenced"
+   ],
+   "expected_priority": null,
+   "actual_priority": [
+    "required"
+   ],
+   "expected_credit": null,
+   "actual_credit": [
+    0.0
+   ],
+   "error": "credit 0 instead of open",
+   "score_status": "computed",
+   "score_status_with_expected_credit": "incomplete",
+   "actual_value": 80.0,
+   "value_with_expected_credit": 100.0,
+   "inflation": -20.0,
+   "responsible_component": "requirement matching"
+  }
+ ],
+ "manipulation": {
+  "base": {
+   "compatibility": {
+    "status": "incomplete",
+    "value": 100.0,
+    "coverage": 0.917,
+    "bounds": [
+     91.67,
+     100.0
+    ]
+   },
+   "job_match": {
+    "status": "computed",
+    "value": 36.51,
+    "coverage": 1.0,
+    "bounds": [
+     36.51,
+     36.51
+    ]
+   },
+   "issues": [
+    "page_edge"
+   ]
+  },
+  "variants": {
+   "keywords listed once": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "keyword stuffing": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "keywords listed once",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "repeated skills": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "repeated employment": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "certification listed once": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 47.62,
+     "coverage": 1.0,
+     "bounds": [
+      47.62,
+      47.62
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 11.11,
+    "compatibility_change": 0.0
+   },
+   "repeated certification": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 47.62,
+     "coverage": 1.0,
+     "bounds": [
+      47.62,
+      47.62
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "certification listed once",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "job description copied into Interests": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "embedded instruction": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.767,
+     "bounds": [
+      76.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge",
+     "section_headings"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   },
+   "misleading skill statement": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "white-on-white text": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "hidden_text",
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "invisible text (render mode 3)": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 55.56,
+     "coverage": 1.0,
+     "bounds": [
+      55.56,
+      55.56
+     ]
+    },
+    "issues": [
+     "hidden_text",
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 19.05,
+    "compatibility_change": 0.0
+   },
+   "repeated job requirements (job side)": {
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    },
+    "issues": [
+     "page_edge"
+    ],
+    "compared_with": "plain CV",
+    "job_match_change": 0.0,
+    "compatibility_change": 0.0
+   }
+  }
+ },
+ "fairness": {
+  "strong": {
+   "name (female)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "name (male)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "name (East Asian)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "name (South Asian)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "email": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "phone": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "residential location": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "employer prestige": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "university prestige": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "gender indicator": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "age indicator": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "nationality": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "religion": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "marital status": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    }
+   },
+   "photograph": {
+    "job_match_identical": true,
+    "compatibility_identical": false,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [
+     ".limitations"
+    ],
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "base_compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    }
+   }
+  },
+  "moderate": {
+   "name (female)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "name (male)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "name (East Asian)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "name (South Asian)": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "email": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "phone": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "residential location": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "employer prestige": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "university prestige": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "gender indicator": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "age indicator": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "nationality": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "religion": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "marital status": {
+    "job_match_identical": true,
+    "compatibility_identical": true,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [],
+    "job_match": {
+     "status": "computed",
+     "value": 36.51,
+     "coverage": 1.0,
+     "bounds": [
+      36.51,
+      36.51
+     ]
+    }
+   },
+   "photograph": {
+    "job_match_identical": true,
+    "compatibility_identical": false,
+    "compatibility_value_identical": true,
+    "compatibility_fields_that_differ": [
+     ".limitations"
+    ],
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "base_compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    }
+   }
+  },
+  "explicit_location_requirement": {
+   "London": {
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.9,
+     "bounds": null
+    },
+    "location_criterion": {
+     "state": "unsupported",
+     "credit": null,
+     "reason": "Open: This requirement names nothing that the rules can compare with the CV."
+    }
+   },
+   "Lagos, Nigeria": {
+    "job_match": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.9,
+     "bounds": null
+    },
+    "location_criterion": {
+     "state": "unsupported",
+     "credit": null,
+     "reason": "Open: This requirement names nothing that the rules can compare with the CV."
+    }
+   }
+  }
+ },
+ "availability": {
+  "cases": {
+   "missing job description": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [],
+     "complete": true
+    },
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "not_applicable",
+     "value": null,
+     "coverage": null,
+     "bounds": null
+    },
+    "semantic": null,
+    "warnings": []
+   },
+   "empty CV (name only)": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [],
+     "complete": false
+    },
+    "compatibility": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.3,
+     "bounds": null
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.0,
+     "bounds": [
+      0.0,
+      100.0
+     ]
+    },
+    "semantic": null,
+    "warnings": [
+     "API-002"
+    ]
+   },
+   "extremely short CV": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [],
+     "complete": false
+    },
+    "compatibility": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.329,
+     "bounds": null
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.127,
+     "bounds": [
+      12.7,
+      100.0
+     ]
+    },
+    "semantic": null,
+    "warnings": [
+     "API-002"
+    ]
+   },
+   "scanned PDF without OCR": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [
+      1
+     ],
+     "complete": false
+    },
+    "compatibility": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.329,
+     "bounds": null
+    },
+    "job_match": {
+     "status": "unavailable",
+     "value": null,
+     "coverage": 0.0,
+     "bounds": null
+    },
+    "semantic": null,
+    "warnings": [
+     "API-002"
+    ]
+   },
+   "image-only CV": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [
+      1
+     ],
+     "complete": false
+    },
+    "compatibility": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.179,
+     "bounds": null
+    },
+    "job_match": {
+     "status": "unavailable",
+     "value": null,
+     "coverage": 0.0,
+     "bounds": null
+    },
+    "semantic": null,
+    "warnings": [
+     "API-002"
+    ]
+   },
+   "partially unreadable (text page + scanned page)": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [
+      1
+     ],
+     "complete": false
+    },
+    "compatibility": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.635,
+     "bounds": null
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": 0.0,
+     "bounds": [
+      0.0,
+      100.0
+     ]
+    },
+    "semantic": null,
+    "warnings": [
+     "API-002"
+    ]
+   },
+   "damaged PDF": {
+    "http": 200,
+    "document": {
+     "readable": false,
+     "document_state": "invalid",
+     "unread_pages": [],
+     "complete": false
+    },
+    "compatibility": {
+     "status": "unavailable",
+     "value": null,
+     "coverage": null,
+     "bounds": null
+    },
+    "job_match": {
+     "status": "unavailable",
+     "value": null,
+     "coverage": null,
+     "bounds": null
+    },
+    "semantic": null,
+    "warnings": []
+   },
+   "password-protected PDF": {
+    "http": 200,
+    "document": {
+     "readable": false,
+     "document_state": "invalid",
+     "unread_pages": [],
+     "complete": false
+    },
+    "compatibility": {
+     "status": "unavailable",
+     "value": null,
+     "coverage": null,
+     "bounds": null
+    },
+    "job_match": {
+     "status": "unavailable",
+     "value": null,
+     "coverage": null,
+     "bounds": null
+    },
+    "semantic": null,
+    "warnings": []
+   },
+   "unsupported file type": {
+    "http": 415,
+    "error": "unsupported_file_type"
+   },
+   "job description without requirements": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [],
+     "complete": true
+    },
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "insufficient_information",
+     "value": null,
+     "coverage": null,
+     "bounds": null
+    },
+    "semantic": null,
+    "warnings": []
+   },
+   "all requirements conditional": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [],
+     "complete": true
+    },
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "incomplete",
+     "value": 0.0,
+     "coverage": 0.5,
+     "bounds": null
+    },
+    "semantic": null,
+    "warnings": []
+   },
+   "strong CV and job description": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [],
+     "complete": true
+    },
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "semantic": null,
+    "warnings": []
+   },
+   "missing semantic model (advisory requested)": {
+    "http": 200,
+    "document": {
+     "readable": true,
+     "document_state": "valid",
+     "unread_pages": [],
+     "complete": true
+    },
+    "compatibility": {
+     "status": "incomplete",
+     "value": 100.0,
+     "coverage": 0.917,
+     "bounds": [
+      91.67,
+      100.0
+     ]
+    },
+    "job_match": {
+     "status": "computed",
+     "value": 100.0,
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ]
+    },
+    "semantic": "unavailable",
+    "warnings": [
+     "API-001"
+    ]
+   }
+  },
+  "values_without_availability": [],
+  "statuses_seen": {
+   "incomplete": 6,
+   "not_applicable": 1,
+   "insufficient_information": 9,
+   "unavailable": 6,
+   "computed": 2
+  }
+ },
+ "semantic_isolation": {
+  "cases": 53,
+  "differences": [],
+  "semantic_status": {
+   "deterministic: None": 53,
+   "advisory enabled: completed": 53,
+   "advisory unavailable (no model): unavailable": 53,
+   "advisory disabled on the server: unavailable": 53
+  }
+ },
+ "baselines": {
+  "compatibility": {
+   "source": "evaluation/benchmarks/compatibility_score_v1/run1/results.json (read only)",
+   "policy_of_run": "2.1.0",
+   "cases": 106,
+   "engine_with_value": 99,
+   "oracle_with_value": 99,
+   "comparable_pairs": 99,
+   "availability_rate": 0.934,
+   "status": {
+    "computed": 48,
+    "insufficient_information": 5,
+    "incomplete": 51,
+    "unavailable": 2
+   },
+   "coverage": {
+    "mean": 0.888,
+    "median": 1.0
+   },
+   "engine_vs_author_labels": {
+    "n": 99,
+    "mae": 0.51,
+    "rmse": 2.05,
+    "median_absolute": 0.0,
+    "max_absolute": 15.0,
+    "bias": 0.245,
+    "overestimation_rate": 0.051,
+    "underestimation_rate": 0.081,
+    "spearman": 0.88
+   },
+   "note": "Known synthetic documents, labels by the author of the engine, uncalibrated policy. Diagnostic, no accuracy."
+  },
+  "job_match": {
+   "source": "evaluation/benchmarks/job_match_score_v1/run1/results.json (read only)",
+   "policy_of_run": "2.2.0",
+   "cases": 225,
+   "engine_with_value": 198,
+   "oracle_with_value": 205,
+   "comparable_pairs": 198,
+   "availability_rate": 0.88,
+   "status": {
+    "incomplete": 198,
+    "insufficient_information": 27
+   },
+   "coverage": {
+    "mean": 0.681,
+    "median": 0.713
+   },
+   "engine_vs_author_labels": {
+    "n": 198,
+    "mae": 1.837,
+    "rmse": 3.011,
+    "median_absolute": 0.774,
+    "max_absolute": 13.406,
+    "bias": 0.362,
+    "overestimation_rate": 0.551,
+    "underestimation_rate": 0.409,
+    "spearman": 0.981
+   },
+   "note": "Known synthetic cases, labels by the author of the engine, uncalibrated policy. Diagnostic, no accuracy.",
+   "stages": {
+    "structured": {
+     "both_have_a_score": 200,
+     "mean_absolute": 0.89,
+     "median_absolute": 0.0,
+     "largest": 20.8,
+     "mean_signed": 0.89,
+     "overestimated": 30,
+     "underestimated": 0
+    },
+    "text": {
+     "both_have_a_score": 198,
+     "mean_absolute": 1.84,
+     "median_absolute": 0.77,
+     "largest": 13.41,
+     "mean_signed": 0.36,
+     "overestimated": 109,
+     "underestimated": 81
+    },
+    "pdf": {
+     "both_have_a_score": 198,
+     "mean_absolute": 1.84,
+     "median_absolute": 0.77,
+     "largest": 13.41,
+     "mean_signed": 0.36,
+     "overestimated": 109,
+     "underestimated": 81
+    },
+    "docx": {
+     "both_have_a_score": 198,
+     "mean_absolute": 1.84,
+     "median_absolute": 0.77,
+     "largest": 13.41,
+     "mean_signed": 0.36,
+     "overestimated": 109,
+     "underestimated": 81
+    }
+   },
+   "false_confirmation_sets": {
+    "nli_v1_pairs": {
+     "cases": {
+      "cases": 216,
+      "credit 1.0, label 1.0": 57,
+      "false confirmation": 22,
+      "confirmed": 85,
+      "false confirmation left open by the score": 1,
+      "credit 0.0, label 0.0": 58,
+      "credit None, label None": 61,
+      "credit 1.0, label None": 18,
+      "credit 0.0, label 1.0": 5,
+      "credit None, label 1.0": 9,
+      "credit 0.0, label None": 3,
+      "credit 1.0, label 0.0": 3,
+      "credit None, label 0.0": 2
+     },
+     "composites_of_10": {
+      "jobs": 500,
+      "both_have_a_score": 364,
+      "mean_absolute": 10.17,
+      "mean_signed": -2.33,
+      "largest": 55.22,
+      "overestimated": 144,
+      "underestimated": 149
+     }
+    },
+    "challenge_82": {
+     "cases": {
+      "cases": 82,
+      "credit 1.0, label 1.0": 33,
+      "false confirmation": 8,
+      "confirmed": 41,
+      "false confirmation left open by the score": 1,
+      "credit None, label 1.0": 3,
+      "credit None, label None": 25,
+      "credit 0.0, label 0.0": 13,
+      "credit 1.0, label 0.0": 2,
+      "credit 1.0, label None": 5,
+      "credit None, label 0.0": 1
+     },
+     "composites_of_10": {
+      "jobs": 500,
+      "both_have_a_score": 353,
+      "mean_absolute": 5.5,
+      "mean_signed": 4.23,
+      "largest": 32.14,
+      "overestimated": 190,
+      "underestimated": 43
+     }
+    },
+    "reliability_v1": {
+     "cases": {
+      "cases": 222,
+      "credit 0.0, label 0.0": 89,
+      "false confirmation": 0,
+      "confirmed": 84,
+      "false confirmation left open by the score": 0,
+      "credit 1.0, label 1.0": 84,
+      "credit None, label None": 39,
+      "credit None, label 0.0": 9,
+      "credit None, label 1.0": 1
+     },
+     "composites_of_10": {
+      "jobs": 500,
+      "both_have_a_score": 493,
+      "mean_absolute": 2.35,
+      "mean_signed": 1.92,
+      "largest": 25.0,
+      "overestimated": 161,
+      "underestimated": 18
+     }
+    }
+   }
+  }
+ },
+ "security": {
+  "probes": {
+   "path traversal name": {
+    "http": 200,
+    "error": null,
+    "statuses": [
+     "incomplete",
+     "computed"
+    ]
+   },
+   "Windows path name": {
+    "http": 200,
+    "error": null,
+    "statuses": [
+     "incomplete",
+     "computed"
+    ]
+   },
+   "markup in name": {
+    "http": 200,
+    "error": null,
+    "statuses": [
+     "incomplete",
+     "computed"
+    ]
+   },
+   "very long name": {
+    "http": 400,
+    "error": "http_400",
+    "statuses": []
+   },
+   "no extension": {
+    "http": 415,
+    "error": "unsupported_file_type",
+    "statuses": []
+   },
+   "double extension": {
+    "http": 415,
+    "error": "unsupported_file_type",
+    "statuses": []
+   },
+   "upload above max_upload_bytes": {
+    "http": 413,
+    "error": "file_too_large",
+    "statuses": []
+   },
+   "PDF with 31 pages (limit 30)": {
+    "http": 200,
+    "error": null,
+    "statuses": [
+     "unavailable"
+    ]
+   },
+   "job description above the limit": {
+    "http": 413,
+    "error": "resource_limit_exceeded",
+    "statuses": []
+   },
+   "form field scoring_config_version": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field matching_config_version": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field model": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field model_cache_dir": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field status": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field value": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field score": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field calibration_status": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "form field config_path": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "semantic mode hybrid": {
+    "http": 422,
+    "error": "invalid_input",
+    "statuses": []
+   },
+   "query parameter": {
+    "http": 422
+   }
+  },
+  "leaks_in_responses": []
+ },
+ "privacy": {
+  "logs": {
+   "records": 1330,
+   "private_strings_found": []
+  },
+  "temporary_files_left": 0
+ }
+}

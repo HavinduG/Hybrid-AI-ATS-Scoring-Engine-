@@ -63,6 +63,7 @@ def _period(header: list[Line]) -> tuple[DateMatch | None, list[DateMatch]]:
     return None, found
 
 
+_BRACKETED_RE: Final = re.compile(r"(?<=\w)\s*\([^()]{1,40}\)$")
 # Headless CVs only: dated lines naming a qualification or credential are not jobs.
 _QUALIFICATION_HINT_RE: Final = re.compile(
     r"\b(?:BSc|BA|BBA|BEng|MSc|MBA|MA|PhD|HND|NVQ|GCE|Bachelor|Master|Diploma|Degree|Certificate|"
@@ -71,8 +72,9 @@ _QUALIFICATION_HINT_RE: Final = re.compile(
 
 
 class EmploymentExtractor:
-    def __init__(self, reference_date: date) -> None:
+    def __init__(self, reference_date: date, bracketed_types: bool = False) -> None:
         self.reference_date = reference_date
+        self.bracketed_types = bracketed_types  # extraction 1.2.0: "Accountant (part-time), Firm"
         self._counter = 0
 
     def _new_id(self) -> str:
@@ -110,8 +112,12 @@ class EmploymentExtractor:
         department: Segment | None = None
         unknown: list[Segment] = []
         emp_type: str | None = None
-        for seg in segments:
-            kind = employment_type_of(seg.text)
+        for field_ in segments:
+            seg, kind = field_, employment_type_of(field_.text)
+            if self.bracketed_types and kind and (m := _BRACKETED_RE.search(seg.text)):
+                emp_type = emp_type or kind
+                seg = Segment(seg.text[: m.start()], seg.start, seg.start + m.start())
+                kind = None
             lowered = seg.text.casefold()
             if kind and len(seg.text.split()) <= 3 and title_score(seg.text) < 3:
                 emp_type = emp_type or kind
@@ -230,7 +236,7 @@ class EmploymentExtractor:
                 if not (section.evidence and ln.start == section.char_start)
             ]
             inherited: str | None = None
-            for entry in group_entries(lines):
+            for entry in group_entries(lines, repeats=self.bracketed_types):
                 if headless and (
                     not any(
                         m.is_range or m.range.is_current

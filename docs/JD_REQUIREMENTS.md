@@ -71,6 +71,10 @@ The JD is limited to 50,000 characters (413 at the API), with at most 500 requir
 * "5+ years of experience in Node.js" was read once as general experience, not skill-specific.
 * Out-of-taxonomy tools (e.g. Quarkus, Odoo, Asana) are not extracted as skill requirements. That is by design: there is no open-vocabulary extraction.
 
+## Step 8.5
+
+This page describes configuration 1.0.0. Configuration 1.1.0 (active in `.env`) reads statements differently: [JD_EXTRACTION_ACCURACY.md](JD_EXTRACTION_ACCURACY.md).
+
 ## Corrections made in Phase 4
 
 * Soft skills joined by "and" or "or" form a group.

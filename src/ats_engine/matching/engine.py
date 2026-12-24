@@ -7,6 +7,8 @@ explain), so the same input always gives the same decisions.
 
 from __future__ import annotations
 
+import dataclasses
+import re
 import time
 from collections import Counter
 from collections.abc import Sequence
@@ -14,7 +16,9 @@ from datetime import date
 from typing import Final
 
 from ats_engine import __version__
+from ats_engine.compatibility.probe import FileProbe
 from ats_engine.domain.cv import CVExtractionResult, SkillEvidenceStatus
+from ats_engine.domain.document import ParsedDocument
 from ats_engine.domain.evidence import EvidenceOrigin, TextSpan
 from ats_engine.domain.extraction import ExtractionStatus
 from ats_engine.domain.job import (
@@ -35,6 +39,7 @@ from ats_engine.domain.matching import (
     MatchStatus,
     RequirementMatch,
 )
+from ats_engine.eligibility import EligibilityMap, EvidenceEligibilityAssessor
 from ats_engine.extraction.taxonomy import Taxonomy
 from ats_engine.extraction.text import Deadline
 from ats_engine.interfaces.matching import MatchInput, RequirementMatcher
@@ -51,6 +56,7 @@ from ats_engine.matching.credentials import (
     LanguageMatcher,
 )
 from ats_engine.matching.experience import ExperienceMatcher, OccupationMapper
+from ats_engine.matching.experience_analysis import experience_totals
 from ats_engine.matching.groups import LogicalGroupEvaluator
 from ats_engine.matching.safeguards import ConfirmationGuard
 from ats_engine.matching.skills import SkillMatcher
@@ -202,6 +208,11 @@ class MatchingEngine:
         self.stuffing = KeywordStuffingDetector(config)
         self.uncertainty = UncertaintyPropagator(config)
         self.explanations = ExplanationGenerator(config)
+        self.eligibility = (
+            EvidenceEligibilityAssessor(config.eligibility, config.config_version)
+            if config.eligibility is not None
+            else None
+        )
         experience = ExperienceMatcher(config, self.skills, self.occupations)
         education = EducationMatcher(config)
         certifications = CertificationMatcher(config)
@@ -227,48 +238,49 @@ class MatchingEngine:
         *,
         cv_text: str | None = None,
         job_text: str | None = None,
+        document: ParsedDocument | None = None,
+        probe: FileProbe | None = None,
     ) -> CandidateJobMatchReport:
+        """``document`` and ``probe`` let evidence eligibility (policy 1.2.0 and later) find text
+        that a reader cannot see; without them only copied and keyword text is checked."""
         started = time.perf_counter()
         deadline = Deadline(self.config.limits.timeout_seconds)
         data = MatchInput(cv, job, reference_date or cv.metadata.reference_date, cv_text, job_text)
         warnings = self._validate(data)
         timings: dict[str, float] = {}
 
-        requirements = job.profile.requirements
-        limit = self.config.limits.max_requirements
-        decided: dict[str, RequirementMatch] = {}
-        duties: list[JobRequirement] = []
-        for i, req in enumerate(requirements):
-            deadline.check()
-            if req.category is C.RESPONSIBILITY and i < limit:
-                duties.append(req)
-                continue
+        emap: EligibilityMap | None = None
+        excluded, affected = 0, []
+        if self.eligibility is None:
+            matches, invalid = self._decide_all(data, deadline, timings)
+        else:
             t0 = time.perf_counter()
-            m = self._decide(req, data) if i < limit else self._over_limit(req)
-            m = self.contradictions.apply(self.uncertainty.apply(m, cv), cv)
-            decided[req.requirement_id] = m
-            key = m.component or "engine"
-            timings[key] = timings.get(key, 0.0) + (time.perf_counter() - t0) * 1000
-        for req in duties:
-            deadline.check()
-            named = [
-                decided[r.requirement_id]
-                for r in requirements
-                if r.category in _SKILL_CATEGORIES
-                and r.requirement_id in decided
-                and r.clause_text == req.clause_text
-            ]
-            decided[req.requirement_id] = self.uncertainty.apply(
-                self.responsibilities.match_duty(req, data, named), cv
-            )
-
-        invalid = 0
-        matches: list[RequirementMatch] = []
-        for req in requirements:
-            m = self.guard.apply(decided[req.requirement_id], req, cv_text)
-            m, bad = self.evidence.validate(m, cv_text, job_text)
-            invalid += bad
-            matches.append(m.model_copy(update={"recommendation": self.explanations.recommend(m)}))
+            emap = self.eligibility.assess(cv, cv_text, job_text, document, probe)
+            timings["evidence-eligibility"] = (time.perf_counter() - t0) * 1000
+            whole: list[RequirementMatch | None]
+            if emap.located:
+                # The whole profile only shows which evidence the eligible one has lost.
+                whole = list(self._decide_all(data, deadline, {})[0])
+                eligible = dataclasses.replace(
+                    data,
+                    cv=self.eligibility.eligible_profile(cv, emap),
+                    usable_text=self._without(cv_text, emap),
+                )
+                matches, invalid = self._decide_all(eligible, deadline, timings)
+            else:
+                matches, invalid = self._decide_all(data, deadline, timings)
+                whole = [None] * len(matches)
+            merged = []
+            for one, w in zip(matches, whole, strict=True):
+                kept, n = self.eligibility.merge(one, w, emap)
+                excluded += n
+                if n:
+                    affected.append(kept.requirement_id)
+                merged.append(kept)
+            matches = merged
+        matches = [
+            m.model_copy(update={"recommendation": self.explanations.recommend(m)}) for m in matches
+        ]
         if invalid:
             warnings.append(
                 MatchingWarning(
@@ -278,10 +290,11 @@ class MatchingEngine:
                     component=self.evidence.name,
                 )
             )
+        shown = self.eligibility.eligible_profile(cv, emap) if self.eligibility and emap else cv
         groups = self.groups.evaluate(
             job.profile.groups,
             {m.requirement_id: m.status for m in matches},
-            {r.requirement_id: self._identity(r) for r in requirements},
+            {r.requirement_id: self._identity(r) for r in job.profile.requirements},
         )
         conflicts = self.contradictions.collect(matches)
         flags = self.stuffing.detect(cv)
@@ -311,7 +324,63 @@ class MatchingEngine:
             stuffing_flags=flags,
             recommendations=self._recommendations(matches),
             warnings=warnings,
+            evidence_eligibility=emap.report(excluded, affected) if emap is not None else None,
+            experience_totals=experience_totals(shown.profile, data.reference_date)
+            if self.config.experience_analysis is not None
+            else [],
         )
+
+    @staticmethod
+    def _without(text: str | None, emap: EligibilityMap) -> str | None:
+        """``text`` with the excluded regions blanked; offsets stay the same."""
+        if text is None:
+            return None
+        for region in emap.regions:
+            if region.span is not None:
+                a, b = region.span.start, region.span.end
+                text = text[:a] + re.sub(r"[^\n]", " ", text[a:b]) + text[b:]
+        return text
+
+    def _decide_all(
+        self, data: MatchInput, deadline: Deadline, timings: dict[str, float]
+    ) -> tuple[list[RequirementMatch], int]:
+        """Every requirement in a fixed order; duties after the skills they name."""
+        cv = data.cv
+        requirements = data.job.profile.requirements
+        limit = self.config.limits.max_requirements
+        decided: dict[str, RequirementMatch] = {}
+        duties: list[JobRequirement] = []
+        for i, req in enumerate(requirements):
+            deadline.check()
+            if req.category is C.RESPONSIBILITY and i < limit:
+                duties.append(req)
+                continue
+            t0 = time.perf_counter()
+            m = self._decide(req, data) if i < limit else self._over_limit(req)
+            m = self.contradictions.apply(self.uncertainty.apply(m, cv), cv)
+            decided[req.requirement_id] = m
+            key = m.component or "engine"
+            timings[key] = timings.get(key, 0.0) + (time.perf_counter() - t0) * 1000
+        for req in duties:
+            deadline.check()
+            named = [
+                decided[r.requirement_id]
+                for r in requirements
+                if r.category in _SKILL_CATEGORIES
+                and r.requirement_id in decided
+                and r.clause_text == req.clause_text
+            ]
+            decided[req.requirement_id] = self.uncertainty.apply(
+                self.responsibilities.match_duty(req, data, named), cv
+            )
+        invalid = 0
+        matches: list[RequirementMatch] = []
+        for req in requirements:
+            m = self.guard.apply(decided[req.requirement_id], req, data.cv_text)
+            m, bad = self.evidence.validate(m, data.cv_text, data.job_text)
+            invalid += bad
+            matches.append(m)
+        return matches, invalid
 
     # ------------------------------------------------------------------ steps
     def _validate(self, data: MatchInput) -> list[MatchingWarning]:

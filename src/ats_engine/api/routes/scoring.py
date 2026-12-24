@@ -34,7 +34,7 @@ _ERRORS: Final[dict[int | str, dict[str, Any]]] = {
 }
 
 _COMMON: Final = (
-    "**Experimental and uncalibrated.** The value is the arithmetic of scoring policy 2.2.0 "
+    "**Experimental and uncalibrated.** The value is the arithmetic of the scoring policy "
     "over rule-based findings: not a probability, not measured accuracy, not validated "
     "against any commercial applicant tracking system, and not for hiring, rejection or "
     "ranking decisions. Every score comes with its status (`computed`, `incomplete`, "
@@ -73,9 +73,11 @@ Semantic = Form(
 Applicability = Form(
     None,
     max_length=20_000,
-    description="Optional JSON object: requirement id -> whether its condition applies, e.g. "
-    '`{"req-004": true}`. Ids come from the job description extraction.',
-    examples=['{"req-004": true}'],
+    description="Leave empty unless a requirement has a condition you can decide. A JSON object: "
+    'requirement id -> whether its condition applies, for example `{"req-004": true}`. '
+    "`POST /api/v1/jobs/extract` with the same text lists the ids; use those whose `applicability` "
+    "is `unresolved`. The ids belong to one exact text: read them again after any change.",
+    examples=[None],
 )
 
 

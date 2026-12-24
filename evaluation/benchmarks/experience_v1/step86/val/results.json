@@ -1,0 +1,1314 @@
+{
+ "dataset": "experience_v1/val",
+ "extraction": "1.2.0",
+ "matching": "1.4.0",
+ "scoring": "2.5.0",
+ "reference_records": false,
+ "labels": "synthetic; written by an AI assistant; not reviewed by a human",
+ "metrics": {
+  "constraints": {
+   "value": 100.0,
+   "correct": 23,
+   "n": 23,
+   "ci95": [
+    85.7,
+    100.0
+   ]
+  },
+  "dates": {
+   "value": 100.0,
+   "correct": 12,
+   "n": 12,
+   "ci95": [
+    75.7,
+    100.0
+   ]
+  },
+  "duration_all": {
+   "value": 100.0,
+   "correct": 23,
+   "n": 23,
+   "ci95": [
+    85.7,
+    100.0
+   ]
+  },
+  "duration_domain": {
+   "value": 100.0,
+   "correct": 3,
+   "n": 3,
+   "ci95": [
+    43.8,
+    100.0
+   ]
+  },
+  "duration_general": {
+   "value": 100.0,
+   "correct": 4,
+   "n": 4,
+   "ci95": [
+    51.0,
+    100.0
+   ]
+  },
+  "duration_role": {
+   "value": 100.0,
+   "correct": 5,
+   "n": 5,
+   "ci95": [
+    56.6,
+    100.0
+   ]
+  },
+  "duration_skill": {
+   "value": 100.0,
+   "correct": 10,
+   "n": 10,
+   "ci95": [
+    72.2,
+    100.0
+   ]
+  },
+  "duration_type": {
+   "value": 100.0,
+   "correct": 1,
+   "n": 1,
+   "ci95": [
+    20.7,
+    100.0
+   ]
+  },
+  "evidence": {
+   "value": 100.0,
+   "correct": 63,
+   "n": 63,
+   "ci95": [
+    94.3,
+    100.0
+   ]
+  },
+  "provenance": {
+   "value": 100.0,
+   "correct": 23,
+   "n": 23,
+   "ci95": [
+    85.7,
+    100.0
+   ]
+  },
+  "records": {
+   "value": 100.0,
+   "correct": 11,
+   "n": 11,
+   "ci95": [
+    74.1,
+    100.0
+   ],
+   "extra": 0,
+   "precision": 100.0
+  },
+  "stated": {
+   "value": 100.0,
+   "correct": 1,
+   "n": 1,
+   "ci95": [
+    20.7,
+    100.0
+   ]
+  },
+  "status": {
+   "value": 100.0,
+   "correct": 23,
+   "n": 23,
+   "ci95": [
+    85.7,
+    100.0
+   ]
+  },
+  "types": {
+   "value": 100.0,
+   "correct": 11,
+   "n": 11,
+   "ci95": [
+    74.1,
+    100.0
+   ]
+  },
+  "confirmed": {
+   "precision": 100.0,
+   "recall": 100.0,
+   "f1": 100.0,
+   "false_confirmations": 0,
+   "false_downgrades": 0,
+   "unresolved": 1,
+   "n": 23
+  },
+  "exact_periods": {
+   "mean_absolute_error_months": 0.0,
+   "overestimated": 0,
+   "underestimated": 0,
+   "n": 17
+  },
+  "scores": {
+   "with_value": 7,
+   "cases": 7,
+   "mean_value": 66.7,
+   "mean_coverage": 0.795
+  }
+ },
+ "rows": [
+  {
+   "id": "V01",
+   "text": "7 years of experience as a Cloud Engineer",
+   "scope": "role",
+   "tags": [
+    "mid",
+    "cloud_engineer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    89,
+    89
+   ],
+   "expected_months": [
+    89,
+    89
+   ]
+  },
+  {
+   "id": "V01",
+   "text": "3 years of AWS experience",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "cloud_engineer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    47,
+    47
+   ],
+   "expected_months": [
+    47,
+    47
+   ]
+  },
+  {
+   "id": "V01",
+   "text": "2 years of Terraform",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "cloud_engineer"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    23,
+    23
+   ],
+   "expected_months": [
+    23,
+    23
+   ]
+  },
+  {
+   "id": "V01",
+   "text": "3 years of Azure",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "cloud_engineer"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V01",
+   "text": "4 years as a Senior Cloud Engineer",
+   "scope": "role",
+   "tags": [
+    "mid",
+    "cloud_engineer"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    47,
+    47
+   ],
+   "expected_months": [
+    47,
+    47
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 0.8,
+    "status": "incomplete",
+    "bounds": [
+     40.0,
+     60.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 84,
+       "evidenced_months": 89,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 31,
+          "end": 88
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 163,
+          "end": 214
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 47,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 101,
+          "end": 104
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 23,
+       "reason": "23 of 24 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-004"
+       ],
+       "requirement_texts": [
+        "2 years of Terraform"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 137,
+          "end": 146
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-006",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": null,
+       "reason": "Open: Microsoft Azure is used in roles spanning 3 year(s) 6 month(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-006"
+       ],
+       "requirement_texts": [
+        "3 years of Azure"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-006",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 238,
+          "end": 243
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-008",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 47,
+       "reason": "47 of 48 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-008"
+       ],
+       "requirement_texts": [
+        "4 years as a Senior Cloud Engineer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-008",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 31,
+          "end": 88
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "V02",
+   "text": "3+ years of experience as an Accountant",
+   "scope": "role",
+   "tags": [
+    "career_changer"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    33,
+    33
+   ],
+   "expected_months": [
+    33,
+    33
+   ]
+  },
+  {
+   "id": "V02",
+   "text": "2 years of accounting experience",
+   "scope": "domain",
+   "tags": [
+    "career_changer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    33,
+    33
+   ],
+   "expected_months": [
+    33,
+    33
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     50.0,
+     50.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 33,
+       "reason": "33 of 36 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "3+ years of experience as an Accountant"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 25,
+          "end": 66
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 33,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 25,
+          "end": 66
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "V03",
+   "text": "2 years of Python",
+   "scope": "skill",
+   "tags": [
+    "graduate"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V03",
+   "text": "2 years of experience",
+   "scope": "general",
+   "tags": [
+    "graduate"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    10,
+    10
+   ],
+   "expected_months": [
+    10,
+    10
+   ]
+  },
+  {
+   "id": "V03",
+   "text": "1 year of Java",
+   "scope": "skill",
+   "tags": [
+    "graduate"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 0.6666666666666666,
+    "status": "incomplete",
+    "bounds": [
+     33.33333333333333,
+     66.66666666666666
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 36,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 170,
+          "end": 176
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 69,
+          "end": 75
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 10,
+       "reason": "10 of 24 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "2 years of experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 104,
+          "end": 151
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 12,
+       "evidenced_months": null,
+       "reason": "Open: Java is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-004"
+       ],
+       "requirement_texts": [
+        "1 year of Java"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 87,
+          "end": 91
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "V04",
+   "text": "5 years of experience as a Data Analyst",
+   "scope": "role",
+   "tags": [
+    "concurrent",
+    "freelance"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "V04",
+   "text": "6 years of professional experience",
+   "scope": "general",
+   "tags": [
+    "concurrent",
+    "freelance"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "V04",
+   "text": "4 years of freelance experience",
+   "scope": "type",
+   "tags": [
+    "concurrent",
+    "freelance"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ],
+   "score": {
+    "value": 66.66666666666666,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     66.66666666666666,
+     66.66666666666666
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 60,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 67
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 86,
+          "end": 128
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": 60,
+       "reason": "60 of 72 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "6 years of professional experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 67
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 86,
+          "end": 128
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 155,
+          "end": 199
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 60,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 86,
+          "end": 128
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 155,
+          "end": 199
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "V05",
+   "text": "3 years of Kotlin",
+   "scope": "skill",
+   "tags": [
+    "switch"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ]
+  },
+  {
+   "id": "V05",
+   "text": "1 year of PHP",
+   "scope": "skill",
+   "tags": [
+    "switch"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    14,
+    36
+   ],
+   "expected_months": [
+    14,
+    36
+   ]
+  },
+  {
+   "id": "V05",
+   "text": "2 years of Go",
+   "scope": "skill",
+   "tags": [
+    "switch"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    22,
+    22
+   ],
+   "expected_months": [
+    22,
+    22
+   ]
+  },
+  {
+   "id": "V05",
+   "text": "3 years of Redis",
+   "scope": "skill",
+   "tags": [
+    "switch"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    43,
+    43
+   ],
+   "expected_months": [
+    43,
+    43
+   ]
+  },
+  {
+   "id": "V05",
+   "text": "3 years of Java",
+   "scope": "skill",
+   "tags": [
+    "switch"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": 100.0,
+    "coverage": 0.6,
+    "status": "incomplete",
+    "bounds": [
+     60.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 36,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 89,
+          "end": 95
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 12,
+       "evidenced_months": 14,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 120,
+          "end": 123
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: Dated use of Go covers 1 year(s) 10 month(s); required: 2 year(s). Go is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-005"
+       ],
+       "requirement_texts": [
+        "2 years of Go"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 185,
+          "end": 187
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-007",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 43,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-007",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 204,
+          "end": 209
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-009",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": null,
+       "reason": "Open: Java is used in roles spanning 7 year(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-009"
+       ],
+       "requirement_texts": [
+        "3 years of Java"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-009",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 81,
+          "end": 85
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "V06",
+   "text": "12 years of experience",
+   "scope": "general",
+   "tags": [
+    "stated_total"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    78,
+    78
+   ],
+   "expected_months": [
+    78,
+    78
+   ]
+  },
+  {
+   "id": "V06",
+   "text": "20 years of experience",
+   "scope": "general",
+   "tags": [
+    "stated_total"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    78,
+    78
+   ],
+   "expected_months": [
+    78,
+    78
+   ]
+  },
+  {
+   "id": "V06",
+   "text": "6 years of sales experience",
+   "scope": "domain",
+   "tags": [
+    "stated_total"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    78,
+    78
+   ],
+   "expected_months": [
+    78,
+    78
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     50.0,
+     50.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-002",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 240,
+       "evidenced_months": 78,
+       "reason": "78 of 240 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "20 years of experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 77,
+          "end": 122
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": 78,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 77,
+          "end": 122
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "V07",
+   "text": "3 years of experience as an Accountant",
+   "scope": "role",
+   "tags": [
+    "related"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "V07",
+   "text": "3 years of accounting experience",
+   "scope": "domain",
+   "tags": [
+    "related"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    48,
+    48
+   ],
+   "expected_months": [
+    48,
+    48
+   ],
+   "score": {
+    "value": 100.0,
+    "coverage": 0.5,
+    "status": "incomplete",
+    "bounds": [
+     50.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 0,
+       "reason": "Open: a part of the CV that was not read can show more.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "3 years of experience as an Accountant"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 74
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 48,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 74
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  }
+ ],
+ "errors": []
+}

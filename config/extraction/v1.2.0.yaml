@@ -1,0 +1,40 @@
+# ATS Engine extraction configuration v1.2.0 (Phase 8, step 8.6)
+#
+# Identical to v1.1.0 except for `corrections.experience`: more date forms, job types in brackets
+# after a title, and the stated length of an internship (docs/EXPERIENCE_CALCULATION.md). Roll back
+# with ATS_EXTRACTION_CONFIG_VERSION=1.1.0.
+#
+# IMMUTABLE once released: add a new version file to change values.
+
+config_version: "1.2.0"
+description: Rule-based CV and job description extraction with the corrections of steps 8.5 and 8.6.
+
+# null: the caller supplies the reference date (the API uses the request date and
+# reports it in the metadata; evaluation passes a fixed date).
+reference_date: null
+
+limits:
+  max_text_chars: 200000
+  max_job_description_chars: 50000
+  max_lines: 5000
+  timeout_seconds: 10.0
+  max_occurrences_per_skill: 25
+
+fuzzy:
+  enabled: true
+  min_alias_chars: 9
+  min_similarity: 92.0
+  max_ngram_tokens: 4
+
+skills:
+  context_window_tokens: 8
+  ambiguous_neighbour_window: 6
+
+sections:
+  max_heading_words: 6
+  max_heading_chars: 60
+
+corrections:
+  job_statements: true
+  cv_records: true
+  experience: true

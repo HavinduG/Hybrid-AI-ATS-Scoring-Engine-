@@ -1,0 +1,673 @@
+{
+  "split": "val",
+  "labels": "synthetic, written by the author of the rules, not independently reviewed",
+  "data_sha256": {
+    "val_jobs.txt": "0cfd25395f4ab8765e8d0114bfb419a4924068313ccba9ed2790a11fe28a3940",
+    "val_cvs.txt": "df44e4e28dba38be3e83b62961e2f6db8820552d939be1ed1e3e5fd873d0eff6"
+  },
+  "job_descriptions": 10,
+  "cvs": 4,
+  "systems": {
+    "1.0.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 65,
+          "false_positives": 7,
+          "false_negatives": 6,
+          "precision": {
+            "correct": 65,
+            "n": 72,
+            "rate": 0.9028,
+            "wilson_95": [
+              0.8126,
+              0.9521
+            ]
+          },
+          "recall": {
+            "correct": 65,
+            "n": 71,
+            "rate": 0.9155,
+            "wilson_95": [
+              0.8276,
+              0.9607
+            ]
+          },
+          "f1": 0.9091,
+          "f1_interval_95": [
+            0.8784,
+            0.9487
+          ]
+        },
+        "groups": {
+          "true_positives": 8,
+          "false_positives": 1,
+          "false_negatives": 4,
+          "precision": {
+            "correct": 8,
+            "n": 9,
+            "rate": 0.8889,
+            "wilson_95": [
+              0.565,
+              0.9801
+            ]
+          },
+          "recall": {
+            "correct": 8,
+            "n": 12,
+            "rate": 0.6667,
+            "wilson_95": [
+              0.3906,
+              0.8619
+            ]
+          },
+          "f1": 0.7619,
+          "f1_interval_95": [
+            0.3636,
+            0.9655
+          ]
+        },
+        "sections": {
+          "true_positives": 18,
+          "false_positives": 0,
+          "false_negatives": 1,
+          "precision": {
+            "correct": 18,
+            "n": 18,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8241,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 18,
+            "n": 19,
+            "rate": 0.9474,
+            "wilson_95": [
+              0.7536,
+              0.9906
+            ]
+          },
+          "f1": 0.973,
+          "f1_interval_95": [
+            0.9167,
+            1.0
+          ]
+        },
+        "conditionals": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 4,
+          "precision": {
+            "correct": 0,
+            "n": 0,
+            "rate": null
+          },
+          "recall": {
+            "correct": 0,
+            "n": 4,
+            "rate": 0.0,
+            "wilson_95": [
+              0.0,
+              0.4899
+            ]
+          },
+          "f1": 0.0,
+          "f1_interval_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 41,
+          "n": 71,
+          "rate": 0.5775,
+          "wilson_95": [
+            0.4615,
+            0.6855
+          ]
+        },
+        "stated_lengths": {
+          "correct": 8,
+          "n": 8,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6756,
+            1.0
+          ]
+        },
+        "kind_of_knowledge_asked": {
+          "correct": 0,
+          "n": 10,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.2775
+          ]
+        },
+        "requested_level": {
+          "correct": 0,
+          "n": 4,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.4899
+          ]
+        },
+        "missed_requirements_reported_as_unresolved": {
+          "correct": 0,
+          "n": 6,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.3903
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 88,
+          "n": 88,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9582,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 43,
+          "n": 43,
+          "rate": 1.0,
+          "wilson_95": [
+            0.918,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 60,
+          "n": 65,
+          "rate": 0.9231,
+          "wilson_95": [
+            0.8322,
+            0.9667
+          ],
+          "macro_f1": 0.9259,
+          "macro_f1_interval_95": [
+            0.8266,
+            0.9819
+          ],
+          "confusion": {
+            "not_required -> not_required": 4,
+            "optional -> optional": 1,
+            "preferred -> ambiguous": 1,
+            "preferred -> not_required": 1,
+            "preferred -> preferred": 7,
+            "preferred -> required": 2,
+            "required -> ambiguous": 1,
+            "required -> required": 39,
+            "unspecified -> unspecified": 9
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 0.9333,
+          "administration": 0.8889,
+          "civil engineering": 0.9091,
+          "data analytics": 0.8235,
+          "devops/cloud": 1.0,
+          "full-stack": 0.9,
+          "healthcare": 0.9333,
+          "quality assurance": 0.8333,
+          "sales": 1.0,
+          "software engineering": 0.8889
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 2,
+          "false_positives": 3,
+          "false_negatives": 3,
+          "precision": {
+            "correct": 2,
+            "n": 5,
+            "rate": 0.4,
+            "wilson_95": [
+              0.1176,
+              0.7693
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "n": 5,
+            "rate": 0.4,
+            "wilson_95": [
+              0.1176,
+              0.7693
+            ]
+          },
+          "f1": 0.4,
+          "f1_interval_95": [
+            0.0,
+            0.75
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 2,
+          "false_positives": 3,
+          "false_negatives": 4,
+          "precision": {
+            "correct": 2,
+            "n": 5,
+            "rate": 0.4,
+            "wilson_95": [
+              0.1176,
+              0.7693
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "n": 6,
+            "rate": 0.3333,
+            "wilson_95": [
+              0.0968,
+              0.7
+            ]
+          },
+          "f1": 0.3636,
+          "f1_interval_95": [
+            0.0,
+            0.8571
+          ]
+        },
+        "cv_skill_levels": {
+          "correct": 1,
+          "n": 10,
+          "rate": 0.1,
+          "wilson_95": [
+            0.0179,
+            0.4042
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 38,
+          "n": 38,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9082,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {}
+      },
+      "repeatability": {
+        "correct": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7847,
+          1.0
+        ]
+      }
+    },
+    "1.1.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 71,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 71,
+            "n": 71,
+            "rate": 1.0,
+            "wilson_95": [
+              0.9487,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 71,
+            "n": 71,
+            "rate": 1.0,
+            "wilson_95": [
+              0.9487,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "groups": {
+          "true_positives": 12,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 12,
+            "n": 12,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7575,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 12,
+            "n": 12,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7575,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "sections": {
+          "true_positives": 19,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8318,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 19,
+            "n": 19,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8318,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "conditionals": {
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 71,
+          "n": 71,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9487,
+            1.0
+          ]
+        },
+        "stated_lengths": {
+          "correct": 11,
+          "n": 11,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7412,
+            1.0
+          ]
+        },
+        "kind_of_knowledge_asked": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "requested_level": {
+          "correct": 4,
+          "n": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 98,
+          "n": 98,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9623,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 43,
+          "n": 43,
+          "rate": 1.0,
+          "wilson_95": [
+            0.918,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 71,
+          "n": 71,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9487,
+            1.0
+          ],
+          "macro_f1": 1.0,
+          "macro_f1_interval_95": [
+            1.0,
+            1.0
+          ],
+          "confusion": {
+            "not_required -> not_required": 4,
+            "optional -> optional": 1,
+            "preferred -> preferred": 14,
+            "required -> required": 43,
+            "unspecified -> unspecified": 9
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 1.0,
+          "administration": 1.0,
+          "civil engineering": 1.0,
+          "data analytics": 1.0,
+          "devops/cloud": 1.0,
+          "full-stack": 1.0,
+          "healthcare": 1.0,
+          "quality assurance": 1.0,
+          "sales": 1.0,
+          "software engineering": 1.0
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 5,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 6,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "cv_skill_levels": {
+          "correct": 10,
+          "n": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7225,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 41,
+          "n": 41,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9143,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {}
+      },
+      "repeatability": {
+        "correct": 14,
+        "n": 14,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7847,
+          1.0
+        ]
+      }
+    }
+  },
+  "errors": {
+    "1.0.0": [
+      "JD-V01 EXTRA technical_skill 'Kubernetes' required",
+      "JD-V01 depth exp 'Java': wanted ['required'] {'min': '60', 'type': 'skill_specific', 'depth': 'professional'}; got required cond=None (5.0, None, 'skill_specific') None",
+      "JD-V01 depth skill 'Microservices': wanted ['required'] {'depth': 'knowledge'}; got required cond=None None None",
+      "JD-V01 MISSED exp 'Kubernetes' in '- At least one year of Kubernetes'",
+      "JD-V01 depth skill 'Terraform': wanted ['preferred'] {'depth': 'familiarity'}; got preferred cond=None None None",
+      "JD-V01 GROUP missing ['ALL(ANY(PostgreSQL, Oracle Database), Git)', 'required']",
+      "JD-V01 GROUP extra (('MIX', frozenset({'Oracle Database', 'Git', 'PostgreSQL'})), 'required')",
+      "JD-V02 EXTRA technical_skill 'MySQL' required",
+      "JD-V02 MISSED exp 'MySQL' in '- MySQL (three years minimum)'",
+      "JD-V02 condition skill 'WordPress': wanted ['preferred'] {'cond': 'when applicable to the role'}; got preferred cond=None None None",
+      "JD-V02 SECTION missing 'Technologies we use'",
+      "JD-V03 depth skill 'Terraform': wanted ['unspecified'] {'depth': 'practical'}; got unspecified cond=None None None",
+      "JD-V03 depth skill 'Ansible': wanted ['unspecified'] {'depth': 'practical'}; got unspecified cond=None None None",
+      "JD-V03 depth skill 'Prometheus': wanted ['preferred'] {'depth': 'knowledge'}; got preferred cond=None None None",
+      "JD-V03 depth skill 'Grafana': wanted ['preferred'] {'depth': 'knowledge'}; got preferred cond=None None None",
+      "JD-V04 EXTRA other '5) Ability to explain results to' required",
+      "JD-V04 EXTRA other 'non-technical colleagues' required",
+      "JD-V04 level skill 'SQL': wanted ['required'] {'level': 'intermediate'}; got required cond=None None None",
+      "JD-V04 level skill 'Power BI': wanted ['required'] {'level': 'advanced'}; got required cond=None None None",
+      "JD-V04 MISSED other 'Ability to explain results' in '   non-technical colleagues'",
+      "JD-V05 EXTRA technical_skill 'pytest' required",
+      "JD-V05 type exp 'role:test analyst': wanted ['unspecified'] {'max': '60', 'type': 'role_specific'}; got unspecified cond=None (None, 5.0, 'general') None",
+      "JD-V05 depth skill 'Jira': wanted ['unspecified'] {'depth': 'practical'}; got unspecified cond=None None None",
+      "JD-V05 depth skill 'Confluence': wanted ['unspecified'] {'depth': 'practical'}; got unspecified cond=None None None",
+      "JD-V05 condition skill 'Selenium': wanted ['preferred'] {'cond': 'unless you apply for the manual testing team'}; got preferred cond=None None None",
+      "JD-V05 MISSED exp 'pytest' in '- Minimum of one year with pytest'",
+      "JD-V06 MISSED cert 'CIMA' in '- AAT or CIMA certification'",
+      "JD-V06 depth skill 'Taxation': wanted ['required'] {'depth': 'knowledge'}; got required cond=None None None",
+      "JD-V06 priority skill 'Xero': wanted ['preferred'] {}; got not_required cond=None None None",
+      "JD-V06 GROUP missing ['ANY(cert:AAT, cert:CIMA)', 'required']",
+      "JD-V06 GROUP missing ['ANY(edu, exp:relevant)', 'preferred']",
+      "JD-V07 priority skill 'Microsoft Outlook': wanted ['required'] {}; got ambiguous cond=None None None",
+      "JD-V07 priority skill 'Microsoft PowerPoint': wanted ['preferred'] {}; got ambiguous cond=None None None",
+      "JD-V07 condition cert 'driving licence': wanted ['required'] {'cond': 'If you work the evening shift'}; got required cond=None None None",
+      "JD-V07 MISSED lang 'Tamil' in 'We need someone who is organised and friendly. Customer service experience is a must. Microsoft Outlook is required and Microsoft PowerPoint is nice to have. If you work the evening shift, a driving licence is required. Tamil would be welcome. We are a family business founded in 1987 and we use Zendesk.'",
+      "JD-V08 level lang 'English': wanted ['required'] {'level': 'fluen'}; got required cond=None None None",
+      "JD-V08 condition lang 'French': wanted ['required'] {'cond': 'for the Canadian market only'}; got required cond=None None None",
+      "JD-V08 priority skill 'Customer Relationship Management': wanted ['preferred'] {}; got required cond=None None None",
+      "JD-V09 EXTRA education 'advanced level' unspecified",
+      "JD-V09 level skill 'AutoCAD': wanted ['unspecified'] {'level': 'advanced'}; got unspecified cond=None None None",
+      "JD-V10 EXTRA other 'One of the following:' required",
+      "JD-V10 priority skill 'Customer Service': wanted ['preferred'] {}; got required cond=None None None",
+      "JD-V10 GROUP missing ['ANY(Pharmacology, Medication Administration)', 'required']",
+      "CV-V01 LEVEL ['Terraform', 'proficient', 'listed']: None",
+      "CV-V01 LEVEL ['Linux', 'expert', 'listed']: ('listed', '')",
+      "CV-V01 LEVEL ['Go', 'learning', 'learning_only']: None",
+      "CV-V01 EDU missing ('bachelor', 'Electronics Engineering', 'Harrow Institute of Technology', 'completed')",
+      "CV-V01 EDU extra ('bachelor', '-', 'Electronics Engineering', 'completed')",
+      "CV-V01 CERT missing ('CKA', 'completed')",
+      "CV-V01 CERT extra ('CKA', 'unknown')",
+      "CV-V02 LEVEL ['Microsoft Excel', 'intermediate', 'listed']: ('unclassified_only', '')",
+      "CV-V02 LEVEL ['SQL', 'basic', 'listed']: ('unclassified_only', '')",
+      "CV-V02 EDU missing ('bachelor', 'Business Management', 'Southmere University', 'incomplete')",
+      "CV-V02 EDU extra ('bachelor', '-', 'Southmere University (did not complete)', 'incomplete')",
+      "CV-V03 LEVEL ['QuickBooks', 'good', 'listed']: ('listed', '')",
+      "CV-V03 LEVEL ['Xero', 'basic', 'listed']: ('listed', '')",
+      "CV-V03 CERT missing ('ACCA', 'in_progress')",
+      "CV-V03 CERT missing ('Certified Internal Auditor', 'expired')",
+      "CV-V03 CERT extra ('ACCA: 9 of 13 papers completed', 'unknown')",
+      "CV-V03 CERT extra ('Certified Internal Auditor', 'completed')",
+      "CV-V04 LEVEL ['Java', 'Advanced', 'listed']: ('demonstrated', '')",
+      "CV-V04 LEVEL ['Kotlin', 'Beginner', 'listed']: ('listed', '')",
+      "CV-V04 EDU missing ('master', 'Software Engineering', 'Northfield University', 'ongoing')",
+      "CV-V04 EDU extra ('master', '-', 'Northfield University', 'ongoing')",
+      "CV-V04 CERT missing ('Oracle Certified Professional', 'completed')"
+    ],
+    "1.1.0": []
+  }
+}

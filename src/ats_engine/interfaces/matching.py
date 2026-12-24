@@ -24,6 +24,8 @@ class MatchInput:
     # Source texts the evidence spans index into (None = spans cannot be checked).
     cv_text: str | None = None
     job_text: str | None = None
+    # ``cv_text`` with every excluded passage blanked, so that no rule reads a date in it.
+    usable_text: str | None = None
 
 
 class RequirementMatcher(EngineComponent):

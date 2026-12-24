@@ -1,0 +1,352 @@
+# Matching policy v1.4.0 (Phase 8, step 8.6): experience calculation.
+# Identical to v1.3.0 except for (1) the `experience_analysis` section at the end and (2) eight
+# occupation families for titles the table did not know. Roles are compared by title, alias and
+# family; the wording decides which types of experience count; the use of a skill is measured from
+# dates stated for it, never from the whole length of a job.
+#
+# Every value is a documented policy choice (docs/MATCHING.md, docs/EXPERIENCE_MATCHING_POLICY.md).
+# None was calibrated on real recruitment data. There are no weights, percentages or scores here.
+config_version: "1.4.0"
+description: "Rule-based requirement matching policy; uncalibrated."
+calibrated: false
+
+limits:
+  max_requirements: 400
+  timeout_seconds: 10.0
+
+# CV evidence status (Phase 3) -> match status, per kind of requirement.
+skills:
+  technical:            # technical skills, tools, domain knowledge
+    demonstrated: confirmed
+    certified: confirmed
+    listed: confirmed             # an explicit statement; its context is reported
+    education_or_training: partial
+    uncertain: partial            # "familiar with", "some exposure to"
+    learning_only: partial        # "currently learning": some evidence, not possession
+    third_party_only: insufficient_information    # about others: says nothing about the candidate
+    unclassified_only: insufficient_information   # mentioned, but not claimed
+    negated_only: not_evidenced
+  soft:
+    demonstrated: confirmed
+    certified: confirmed
+    listed: partial               # a claim, not a demonstrated behaviour
+    education_or_training: partial
+    uncertain: partial
+    learning_only: partial
+    third_party_only: insufficient_information    # about others: says nothing about the candidate
+    unclassified_only: insufficient_information   # mentioned, but not claimed
+    negated_only: not_evidenced
+  responsibility:       # skill named inside a job duty: the duty asks for practice
+    demonstrated: confirmed
+    certified: partial
+    listed: partial
+    education_or_training: partial
+    uncertain: partial
+    learning_only: partial
+    third_party_only: insufficient_information    # about others: says nothing about the candidate
+    unclassified_only: insufficient_information   # mentioned, but not claimed
+    negated_only: not_evidenced
+
+related_skills:
+  enabled: true
+  use_related: true
+  use_parent: true
+  use_child: true
+  supporting_evidence: [demonstrated, certified, listed, education_or_training]
+
+experience:
+  internships_count_toward_general: false
+  internship_inclusion_cues:
+    - including internship
+    - including internships
+    - inclusive of internships
+    - internships count
+    - internship experience counts
+    - internships included
+  part_time: count_with_note       # calendar time; hours are unknown, no FTE conversion
+  unspecified_type: count_with_note
+  contract_and_freelance: count
+  volunteer: exclude
+  explicit_cap_cues: ["no more than", "not more than", "maximum", "max ", "max.", "up to", "at most"]
+  role_associated_skill_duration: partial   # role length is never skill length
+
+seniority:
+  default_level: 3
+  levels:
+    intern: 0
+    trainee: 1
+    apprentice: 1
+    junior: 2
+    graduate: 2
+    assistant: 2
+    senior: 4
+    lead: 5
+    principal: 6
+    head: 7
+    director: 8
+
+# Fields of work only; a single duty ("patient care") is a skill, not an occupation.
+# Explicit occupation table: a JD role phrase and the CV title words of that family.
+occupations:
+  software_development:
+    requirement_terms: [software development, software engineering, software engineer, software developer, web development, backend development, full stack development, developer, programming]
+    title_terms: [software engineer, software developer, backend developer, frontend developer, full stack developer, web developer, mobile developer, programmer]
+  data_analytics:
+    requirement_terms: [data analysis, data analytics, data science, business intelligence, data engineering, data analyst, data scientist, data engineer]
+    title_terms: [data analyst, data scientist, data engineer, business intelligence analyst, bi analyst]
+  devops_infrastructure:
+    requirement_terms: [devops, cloud engineering, cloud infrastructure, site reliability, platform engineering, devops engineer, cloud engineer]
+    title_terms: [devops engineer, cloud engineer, site reliability engineer, platform engineer, systems administrator]
+  information_security:
+    requirement_terms: [information security, cybersecurity, cyber security, security operations, security analyst]
+    title_terms: [security analyst, cybersecurity engineer, soc analyst, information security officer]
+  accounting:
+    requirement_terms: [accounting, accountancy, finance and accounting, financial accounting, accountant]
+    title_terms: [accountant, accounts executive, accounts assistant, bookkeeper, auditor]
+  banking:
+    requirement_terms: [banking, retail banking, credit operations, banking operations, credit officer]
+    title_terms: [banking associate, credit officer, relationship officer, branch operations executive, bank teller]
+  marketing:
+    requirement_terms: [marketing, digital marketing, brand management, marketing executive]
+    title_terms: [digital marketing executive, marketing coordinator, content marketing specialist, brand executive, marketing executive]
+  human_resources:
+    requirement_terms: [human resources, hr, recruitment, talent acquisition, hr executive, people operations]
+    title_terms: [hr executive, human resources officer, talent acquisition specialist, hr generalist, recruiter]
+  nursing:
+    requirement_terms: [nursing, clinical nursing, registered nurse, nurse]
+    title_terms: [registered nurse, staff nurse, clinical nurse]
+  teaching:
+    requirement_terms: [teaching, classroom teaching, teacher, lecturing]
+    title_terms: [teacher, lecturer, tutor]
+  logistics:
+    requirement_terms: [logistics, supply chain, procurement, warehousing, logistics coordinator, warehouse operations]
+    title_terms: [logistics coordinator, supply chain executive, procurement officer, warehouse supervisor]
+  administration:
+    requirement_terms: [office administration, administration, administrative support, administrative assistant, secretarial work]
+    title_terms: [administrative assistant, office administrator, executive assistant, office coordinator]
+  customer_service:
+    requirement_terms: [customer service, customer support, client service, call centre agent]
+    title_terms: [customer service representative, customer support executive, call centre agent, client service officer]
+  hospitality:
+    requirement_terms: [hospitality, hotel operations, front office operations, food and beverage, hotel receptionist]
+    title_terms: [front office executive, guest relations officer, food and beverage supervisor, hotel receptionist]
+  engineering:
+    requirement_terms: [mechanical engineering, electrical engineering, maintenance engineering, production engineering, mechanical engineer, electrical engineer, maintenance engineer]
+    title_terms: [mechanical engineer, electrical engineer, maintenance engineer, production engineer]
+  # Added in 1.4.0: titles that no family named before.
+  quality_assurance:
+    requirement_terms: [quality assurance, software testing, test automation, qa engineer, qa engineering]
+    title_terms: [qa engineer, quality assurance engineer, qa analyst, qa tester, test engineer, software tester, test analyst, test automation engineer, automation tester]
+  sales:
+    requirement_terms: [sales, field sales, retail sales, inside sales, sales executive, business development]
+    title_terms: [sales executive, sales representative, sales associate, sales officer, sales assistant, sales manager, account executive, business development executive]
+  civil_engineering:
+    requirement_terms: [civil engineering, structural engineering, site engineering, construction engineering, civil engineer]
+    title_terms: [civil engineer, structural engineer, site engineer, geotechnical engineer, highway engineer]
+  project_management:
+    requirement_terms: [project management, project manager]
+    title_terms: [project manager, project coordinator, programme manager, program manager]
+  design:
+    requirement_terms: [graphic design, ui design, ux design, product design, graphic designer]
+    title_terms: [graphic designer, ui designer, ux designer, product designer, visual designer]
+  food_service:
+    requirement_terms: [food service, waiter, waitress, barista]
+    title_terms: [waiter, waitress, barista, chef, cook, kitchen assistant, bartender]
+  retail_service:
+    requirement_terms: [cashier, shop assistant, store assistant]
+    title_terms: [cashier, shop assistant, store assistant, retail assistant, stock clerk]
+  driving:
+    requirement_terms: [driving, delivery driver, truck driver]
+    title_terms: [driver, courier]
+
+education:
+  # Order for "at least" comparisons. "professional" and "other" are outside the order:
+  # a professional qualification is never converted into an academic level.
+  level_order: [school, vocational, certificate, diploma, higher_diploma, associate, bachelor, postgraduate_diploma, master, doctorate]
+  higher_level_satisfies: true
+  # Names read when the extractor gave no level. NVQ levels are kept at the broad type
+  # only; no academic equivalence is derived from an NVQ or professional qualification.
+  qualification_map:
+    gce ordinary level: school
+    gce o/l: school
+    gce advanced level: school
+    gce a/l: school
+    national certificate: certificate
+    nvq level 3: vocational
+    nvq level 4: vocational
+    nvq level 5: diploma
+    nvq level 6: higher_diploma
+    national diploma: diploma
+    higher national diploma: higher_diploma
+    hnd: higher_diploma
+    hnde: higher_diploma
+    bachelor of information technology: bachelor
+    bit: bachelor
+    bsc: bachelor
+    ba: bachelor
+    bba: bachelor
+    beng: bachelor
+    bcom: bachelor
+    llb: bachelor
+    postgraduate diploma: postgraduate_diploma
+    msc: master
+    ma: master
+    mba: master
+    meng: master
+    mphil: master
+    phd: doctorate
+  field_families:
+    computing: [computer science, software engineering, information technology, information systems, computer engineering, computing, cyber security, cybersecurity]
+    data_and_mathematics: [data science, statistics, mathematics, applied mathematics]
+    accounting_and_finance: [accounting, accounting and finance, finance, banking and finance, economics, commerce]
+    business: [business administration, business management, management, human resource management, human resources, secretarial studies, marketing, logistics and supply chain management, supply chain management, transport management]
+    engineering: [mechanical engineering, electrical engineering, mechatronics, civil engineering, engineering]
+    health: [nursing, nursing science, health sciences]
+    education: [education, early childhood education, english language]
+    hospitality: [hospitality management, hotel management, tourism management]
+    social_sciences: [psychology, mass communication]
+  implied_fields:
+    mba: business administration
+    bba: business administration
+    bit: information technology
+  generic_fields: [science, arts, technology, philosophy]
+  related_field_cues: [related field, related discipline, relevant field, similar field, related subject, relevant discipline]
+  equivalence_cues: [or equivalent, equivalent qualification]
+
+certifications:
+  status_policy:
+    completed: confirmed
+    expired: partial
+    in_progress: partial
+    training_course: related
+    workshop: related
+    participation: related
+    unknown: ambiguous
+  generic_words: [certification, certificate, certified, certifications, certificates, a, an, the, valid, current, active, professional, qualification, or, equivalent]
+
+languages:
+  level_order: [basic, limited_working, intermediate, upper_intermediate, professional_working, fluent, native]
+  level_terms:
+    a1: basic
+    a2: basic
+    b1: intermediate
+    b2: upper_intermediate
+    c1: fluent
+    c2: fluent
+    basic: basic
+    limited_working: limited_working
+    intermediate: intermediate
+    upper_intermediate: upper_intermediate
+    professional_working: professional_working
+    proficient: professional_working
+    fluent: fluent
+    bilingual: native
+    native: native
+  aliases:
+    sinhalese: sinhala
+    mandarin: chinese
+    farsi: persian
+    filipino: tagalog
+
+groups:
+  max_depth: 6
+
+stuffing:
+  max_occurrences_per_skill: 3
+  max_listed_skills_per_section: 40
+
+eligibility:
+  # A piece of evidence lies in an excluded region when at least this share of it is inside.
+  span_overlap: 0.5
+  hidden_text:
+    ineligible_kinds: [invisible, same_colour]   # render mode "invisible", DOCX "hidden", colour of the background
+    uncertain_kinds: [low_contrast, tiny]        # pale or very small: a reader may or may not see it
+    off_page: ineligible                          # completely outside the visible page
+    covered_by_shape: ineligible                  # an opaque filled shape drawn over the text
+    covered_by_picture: uncertain                 # a picture drawn over it may be transparent
+    tiny_font_size: 4.0                           # points; same value as the parser and compatibility 1.1.0
+    min_chars: 3
+  copied_job_description:
+    min_line_words: 3
+    min_long_line_words: 6
+    min_shared_share: 0.9
+    requirement_markers: [required, preferred, must have, must be, nice to have, is a plus, is an advantage,
+                          requirements, qualifications, we are looking, you will, the ideal candidate, desirable]
+    ownership_words: [i, my, we, our, built, led, ran, wrote, made, won, taught, drove, grew, oversaw, set,
+                      managed, developed, designed, implemented, created, delivered, maintained, worked, used,
+                      completed, prepared, handled, supported, trained, reduced, increased, improved, launched]
+  keyword_collections:
+    headings: [keywords, key words, keyword, tags, ats keywords, search terms, search keywords, keyword list]
+    min_run_skills: 4
+    exempt_sections: [skills, soft_skills, languages, certifications]
+  practical_cues: [experience with, experience in, experience using, experience of, hands-on, hands on,
+                   practical, worked with, working with, track record, proven experience]
+
+interpretation:
+  # Proficiency words in a requirement or next to a skill in the CV (1 basic ... 4 expert).
+  # "working knowledge" is knowledge: a skills list meets it. Words that only praise ("strong",
+  # "solid", "good", "proficient") count as intermediate.
+  levels:
+    basic: 1
+    beginner: 1
+    novice: 1
+    elementary: 1
+    introductory: 1
+    foundational: 1
+    entry-level: 1
+    familiar: 1
+    familiarity: 1
+    awareness: 1
+    working knowledge: 1
+    intermediate: 2
+    competent: 2
+    proficient: 2
+    good: 2
+    solid: 2
+    strong: 2
+    advanced: 3
+    in-depth: 3
+    deep: 3
+    highly proficient: 3
+    expert: 4
+    expert-level: 4
+    mastery: 4
+  cv_only_levels: [competent, proficient, good, solid, strong]   # "strong Python skills" asks for no level
+  stated_level_from: 3   # advanced and expert must be stated; intermediate may also be shown by use
+  validity_required: [valid, current, currently held, active, in date, in-date, up to date, up-to-date]
+  validity_stated: [valid until, valid till, valid through, valid to, expires, expiry, expiring, renewed,
+                    current, active, in date, in-date, recertified]
+  experience_cues: [experience, hands-on, hands on, practical, professional, commercial, production,
+                    track record, worked with, working with, years, year]
+
+experience_analysis:
+  # The same job in other words. Everything else in a family is related, never the same.
+  title_aliases:
+    - [software engineer, software developer]
+    - [full stack developer, full stack engineer, fullstack developer, fullstack engineer, full stack software engineer, full stack software developer, full stack web developer]
+    - [backend developer, backend engineer, back end developer, back end engineer, backend software engineer, backend software developer]
+    - [frontend developer, frontend engineer, front end developer, front end engineer, frontend software engineer]
+    - [devops engineer, dev ops engineer]
+    - [qa engineer, quality assurance engineer, software quality assurance engineer, software qa engineer, qa test engineer]
+    - [site reliability engineer, sre]
+    - [sales executive, sales exec]
+    - [registered nurse, rn]
+    - [hr executive, human resources executive]
+  field_titles:
+    web development: web developer
+    backend development: backend developer
+    frontend development: frontend developer
+    front end development: frontend developer
+    mobile development: mobile developer
+    full stack development: full stack developer
+    data engineering: data engineer
+    data science: data scientist
+    cloud engineering: cloud engineer
+  below_title: [assistant, trainee, apprentice, intern, student]
+  other_job_after_title: [assistant, trainee, apprentice, intern, recruiter, trainer, manager, "assistant's"]
+  # "relevant" and "hands-on" name no type of experience, so they are not here.
+  paid_cues: [professional, professionally, commercial, commercially, industry, industrial, paid, post-qualification, postgraduate work, post-graduate]
+  freelance_cues: [freelance, freelancing, self-employed]
+  volunteer_cues: [volunteer, volunteering, voluntary]
+  project_cues: [project experience, academic projects, academic project, personal projects, personal project, university projects, university project, coursework, including projects, projects count]
+  discrepancy_months: 6

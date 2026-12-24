@@ -178,10 +178,49 @@ Open items:
   [reviewer guide](docs/PILOT_REVIEWER_GUIDE.md), [first collection](docs/PILOT_DATA_COLLECTION_PLAN.md),
   [report](docs/PHASE8_2A_REPORT.md)): blank Excel workbooks and ZIP packages for reviewers A and B in
   `evaluation/review_kits/pilot_8_2a/`, `evaluation/tools/pilot.py`. No answers, no agreement, no engine change.
-* Next, not started: reviewers return the pilot; then the full kit is labelled and data collection begins
-  ([handover](docs/PHASE8_2_HANDOVER.md)).
+* Step 8.2B (human review of the pilot and the full kit) is postponed: no reviewer answers exist, and none are simulated.
+* Step 8.3 done: score manipulation protection and evidence eligibility ([report](docs/PHASE8_3_REPORT.md),
+  [rules](docs/EVIDENCE_ELIGIBILITY.md), [protection](docs/SCORE_MANIPULATION_PROTECTION.md),
+  [evaluation](docs/MANIPULATION_EVALUATION.md)). Matching policy 1.2.0 and scoring policy 2.3.0 (weights and formulas of
+  2.2.0) are active in `.env`: hidden text, copied job-description text and keyword collections earn nothing, text of unknown
+  visibility stays open, "experience with" needs more than a list and "professional" more than a project. Synthetic,
+  author-labelled regression sets only.
+* Step 8.4 done: evidence interpretation and requirement matching accuracy ([report](docs/PHASE8_4_REPORT.md),
+  [rules](docs/EVIDENCE_INTERPRETATION.md), [evaluation](docs/MATCHING_ACCURACY_EVALUATION.md)). Matching policy 1.3.0 and
+  scoring policy 2.4.0 (weights and formulas of 2.2.0) are active in `.env`: passive contact, other people's work, learning,
+  plans, stated levels, lapsed or planned certificates and indirect denials are read per sentence. The frozen synthetic test
+  split **missed every accuracy target** (accuracy 64.8%, confirmed precision 80.5%); kept as recorded.
+* Step 8.5 done: job description extraction accuracy and CV extraction corrections ([report](docs/PHASE8_5_REPORT.md),
+  [job rules](docs/JD_EXTRACTION_ACCURACY.md), [CV rules](docs/CV_EXTRACTION_CORRECTIONS.md),
+  [evaluation](docs/EXTRACTION_EVALUATION_V2.md)). Extraction configuration 1.1.0 is active in `.env`; matching, scoring,
+  weights and formulas are unchanged. On the frozen synthetic test split requirement F1 rose from 72.9% to 95.6%; the targets
+  for priority, conditions (recall 40%), groups, sections, education and certificates were **missed**.
+* Step 8.6 done: experience analysis ([report](docs/PHASE8_6_REPORT.md), [calculation](docs/EXPERIENCE_CALCULATION.md),
+  [policy](docs/EXPERIENCE_MATCHING_POLICY.md), [evaluation](docs/EXPERIENCE_EVALUATION.md)). Extraction 1.2.0, matching 1.4.0
+  and scoring 2.5.0 are active in `.env`; weights and formulas are unchanged. On the frozen synthetic test
+  split correct durations rose from 40.4% to 93.9% with no false confirmation; the targets for dates, all durations, exact roles
+  and skills were **missed**.
+* Next, not started: Step 8.7 ([handover](docs/PHASE8_7_HANDOVER.md)): layout and parser problems.
+* Step 8.7A, not started: the extraction problems left from step 8.5 (conditions first, then headings, paragraphs, compound
+  lists, grouping, education, certificates, position-based applicability ids).
+* Step 8.8, not started: scoring denominator, coverage and abstention.
+* Human review (8.2B) moves behind Phase 9.1 (see "Human validation and calibration").
 
-## Later: Evaluation and calibration
+## Phase 9.1: Resume Strength engine (proposed, not started)
+
+A third score next to ATS Compatibility and Job Match, never merged with them. The proposal, its provisional weights and
+its rules: [docs/RESUME_STRENGTH_ARCHITECTURE.md](docs/RESUME_STRENGTH_ARCHITECTURE.md).
+
+* 9.1A: definitions, rubric, category policy and labelled examples.
+* 9.1B: statement analysis (own contribution, results, vague and repeated wording).
+* 9.1C: language, clarity and completeness by career stage.
+* 9.1D: scoring policy, explanations, suggestions without invented content, API.
+* 9.1E: evaluation, fairness and robustness of all three scores; preparation for calibration.
+
+## Later: Human validation and calibration (after all three scoring engines exist)
+
+Moved here from Phase 8 in step 8.6, so that people review the finished set of scores once. The reviewer kits of steps
+8.1 and 8.2A stay unchanged and start this work ([8.2 handover](docs/PHASE8_2_HANDOVER.md)).
 
 * A labelled dataset with ≥2 annotators per item, split by source into
   validation and a held-out test set.
@@ -202,7 +241,7 @@ Open items:
 * API contract for the NestJS backend (OpenAPI), authentication, request size limits at
   the edge, concurrency and worker model, observability.
 
-## Phase 9: Packaging and deployment (after the engine is complete)
+## Phase 9.2 and later: Packaging and deployment (after the engine is complete)
 
 Deployment comes **after** the engine works end to end and is evaluated. Until then there is
 no Docker requirement, no Docker Compose, no VPS, Kubernetes or cloud deployment.

@@ -44,6 +44,7 @@ _FIELD_RE: Final = re.compile(r"\b(?:in|of)\s+(?P<f>[A-Z][\w&,/ ]+)")
 _PAREN_RE: Final = re.compile(r"\(([^)]{2,40})\)")
 _ADVANCED_RE: Final = re.compile(r"\badvanced[- ]levels?\b|\bA/L\b|\bA[- ]levels?\b", re.I)
 _ORDINARY_RE: Final = re.compile(r"\bordinary[- ]levels?\b|\bO/L\b|\bO[- ]levels?\b", re.I)
+_FIELD_IN_RE: Final = re.compile(r"\bin\s+([A-Za-z][A-Za-z &'-]*?)\s*(?:[,(\-\u2013\u2014|]|$)")
 _STRONG_LEVEL_RE: Final = re.compile(
     r"\b(?:excellent|strong|very good|good|high level|command of)\b", re.I
 )
@@ -179,7 +180,12 @@ class EducationMatcher(MatchComponent, RequirementMatcher):
             return rec.field_of_study
         toks = words(rec.qualification or "")
         implied = self.config.education.implied_fields
-        return next((f for name, f in implied.items() if contains_phrase(toks, words(name))), None)
+        found = next((f for name, f in implied.items() if contains_phrase(toks, words(name))), None)
+        if found is None and self.config.interpretation is not None:
+            # Policy 1.3.0: "Bachelor of Science in Accounting" names its field after "in".
+            m = _FIELD_IN_RE.search(rec.qualification or "")
+            found = m.group(1).strip() if m else None
+        return found
 
     def _field_met(self, field: str | None, wanted: list[str], related_ok: bool) -> bool | None:
         if not wanted:

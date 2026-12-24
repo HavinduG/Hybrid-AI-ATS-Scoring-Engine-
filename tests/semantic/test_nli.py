@@ -26,6 +26,7 @@ from evaluation.semantic.rerank import Limits
 
 from ats_engine.core.config import PROJECT_ROOT, get_settings
 from ats_engine.domain.matching import MatchStatus
+from tests.versions import HISTORICAL
 
 CACHE = get_settings().model_cache_dir  # read at import: tests clear ATS_* variables
 NAME = "nli-deberta-v3-small"
@@ -64,7 +65,11 @@ class FakeNli:
 
 @pytest.fixture(scope="module")
 def engine() -> Engine:
-    return Engine()
+    # The experiment of step 8 ran on the step 4.2 engine; its expectations belong to it.
+    with pytest.MonkeyPatch.context() as mp:
+        for field, version in HISTORICAL.items():
+            mp.setenv(f"ATS_{field.upper()}", version)
+        return Engine()
 
 
 def judge(

@@ -1,0 +1,421 @@
+@@ JD-T01 | software engineering | text
+Python Engineer (m/f/d) - Hamburg
+
+Our story
+=S company
+Lumen Freight digitises container bookings. We rely on Go services and a large MongoDB cluster.
+
+What you'll need
+=S requirements
+- 4+ years' professional experience with Python
+=> exp | Python | required | min=48 type=skill_specific depth=professional
+- Sound knowledge of FastAPI or Flask
+=> skill | FastAPI | required | depth=knowledge
+=> skill | Flask | required | depth=knowledge
+=G ANY(FastAPI, Flask) | required
+- PostgreSQL, Redis and Git
+=> skill | PostgreSQL | required
+=> skill | Redis | required
+=> skill | Git | required
+=G ALL(PostgreSQL, Redis, Git) | required
+- You don't have to know Java
+=> skill | Java | not_required
+
+What would impress us
+=S preferred
+- Some exposure to Rust
+=> skill | Rust | preferred | depth=familiarity
+- Over two years of Docker
+=> exp | Docker | preferred | min=24 type=skill_specific
+@@ JD-T02 | software engineering | pdf
+Embedded Software Developer
+Mandatory skills
+=S requirements
+- C or C++, and Linux
+=> skill | C | required
+=> skill | C++ | required
+=> skill | Linux | required
+=G ALL(ANY(C, C++), Linux) | required
+- Bachelor of Engineering in Electronics
+=> edu | bachelor | required | field=Electronics
+- At least 24 months in a software development role
+=> exp | role:software development | required | min=24
+- Assembly language is of no importance to us
+Advantages
+=S preferred
+- Familiar with PLC programming
+=> skill | PLC Programming | preferred | depth=familiarity
+- Python, provided that you join the tooling group
+=> skill | Python | preferred | cond=provided that you join the tooling group
+@@ JD-T03 | full-stack | text
+Full-stack developer wanted!
+
+You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.
+=> skill | JavaScript | unspecified
+=> skill | React | required
+=> skill | Node.js | unspecified
+=> skill | Python | unspecified
+=G ANY(Node.js, Python) | unspecified
+=> skill | Kubernetes | not_required
+=> skill | GraphQL | preferred
+=> exp | role:similar role | required | min=36
+@@ JD-T04 | full-stack | docx
+Senior Full Stack Developer
+Our tech stack
+=S company
+Ruby on Rails, Elasticsearch, Terraform
+Candidate requirements
+=S requirements
+- Experience in at least three of the following: Angular, Vue.js, Django, Laravel
+=> skill | Angular | required
+=> skill | Vue.js | required
+=> skill | Django | required
+=> skill | Laravel | required
+=G ANY3(Angular, Vue.js, Django, Laravel) | required
+- Excellent TypeScript and working knowledge of SQL
+=> skill | TypeScript | required
+=> skill | SQL | required | depth=knowledge
+- Seven years of web development
+=> exp | Web Development | required | min=84
+- A degree is not necessary
+=> edu | - | not_required
+Extras
+=S preferred
+- CI/CD would be a bonus
+=> skill | CI/CD | preferred
+@@ JD-T05 | devops/cloud | text
+### Platform Engineer
+
+**Requirements:**
+=S requirements
+* **Kubernetes** in production (2-4 years)
+=> exp | Kubernetes | required | min=24 max=48
+* Infrastructure as code with Terraform and either Ansible or Helm
+=> skill | Terraform | required
+=> skill | Ansible | required
+=> skill | Helm | required
+=G ALL(Terraform, ANY(Ansible, Helm)) | required
+* A valid CKA certification
+=> cert | CKA | required
+* On customer sites only: security clearance
+=> other | security clearance | required | cond=On customer sites only
+
+**Nice-to-haves:**
+=S preferred
+* Prometheus & Grafana
+=> skill | Prometheus | preferred
+=> skill | Grafana | preferred
+=G ALL(Prometheus, Grafana) | preferred
+* Minimum 12 months with Azure
+=> exp | Microsoft Azure | preferred | min=12
+
+**What's in it for you?**
+=S benefits
+* 28 days of leave and a Google Cloud training budget
+@@ JD-T06 | devops/cloud | pdf
+Site Reliability Engineer
+The opportunity
+=S summary
+You keep the trading platform available. The platform uses Kafka and Cassandra.
+Basic qualifications
+=S requirements
+- Six years or more of Linux administration
+=> exp | Linux | required | min=72
+- Bash and Python scripting
+=> skill | Bash | required
+=> skill | Python | required
+=G ALL(Bash, Python) | required
+- AWS certification, if assigned to the public cloud team
+=> cert | AWS | required | cond=if assigned to the public cloud team
+- Willingness to work in shifts
+=> other | Willingness to work in shifts | required
+Additional qualifications
+=S preferred
+- Experience with GitHub Actions or GitLab CI is valued
+=> skill | GitHub Actions | preferred
+=> skill | GitLab CI | preferred
+=G ANY(GitHub Actions, GitLab CI) | preferred
+- Jenkins is essential
+=> skill | Jenkins | required
+@@ JD-T07 | data analytics | text
+BI Analyst
+Skills & Experience
+=S skills
+Expert SQL is required
+=> skill | SQL | required | level=expert
+Power BI; Tableau not needed
+=> skill | Power BI | unspecified
+=> skill | Tableau | not_required
+Not less than two years of experience in financial analysis
+=> exp | Financial Analysis | unspecified | min=24 type=skill_specific
+Ideally some Python
+=> skill | Python | preferred
+Comfortable presenting to senior managers
+=> other | Comfortable presenting | unspecified
+Education
+Bachelor's degree in Mathematics or Computer Science
+=> edu | bachelor | unspecified | field=Mathematics
+What You'll Get
+=S benefits
+Hybrid work and Snowflake courses
+@@ JD-T08 | data analytics | docx
+Junior Data Scientist
+About the job
+=S summary
+A first job for graduates who enjoy numbers.
+You have
+=S skills
+- A completed master's degree in Statistics, or a bachelor's degree plus two years of experience
+=> edu | master | unspecified | field=Statistics
+- Basic knowledge of machine learning
+=> skill | Machine Learning | unspecified | level=basic
+- pandas and NumPy
+=> skill | pandas | unspecified
+=> skill | NumPy | unspecified
+=G ALL(pandas, NumPy) | unspecified
+- No prior work experience needed
+=> exp | none | not_required | type=none_required
+We would love it if you also have
+=S preferred
+- Experience with Apache Spark
+=> skill | Apache Spark | preferred
+- A minimum of six months with Airflow
+=> exp | Apache Airflow | preferred | min=6
+@@ JD-T09 | quality assurance | text
+Software Tester
+
+Must-haves
+=S requirements
+- QA background of 3 to 5 years
+=> exp | Quality Assurance | required | min=36 max=60
+- Selenium, JUnit or pytest
+=> skill | Selenium | required
+=> skill | JUnit | required
+=> skill | pytest | required
+=G ANY(Selenium, JUnit, pytest) | required
+- Good command of written English
+=> lang | English | required
+
+Could-haves
+=S preferred
+- ISTQB Foundation certificate
+=> cert | ISTQB Foundation | preferred
+- JavaScript for front-end projects
+=> skill | JavaScript | preferred | cond=for front-end projects
+
+Not needed
+- A computer science degree
+=> edu | - | not_required
+@@ JD-T10 | quality assurance | docx
+Quality Control Inspector
+Requirements and qualifications
+=S requirements
+- Two years' experience in quality control
+=> exp | Quality Control | required | min=24 type=skill_specific
+- National Diploma in Mechanical Engineering or equivalent experience
+=> edu | diploma | required | field=Mechanical Engineering
+=> exp | equivalent | required | type=general
+=G ANY(edu, exp:equivalent) | required
+- Six Sigma certification preferred
+=> cert | Six Sigma | preferred
+- Must be able to lift 15 kg
+=> other | Must be able to lift 15 kg | required
+- Lean manufacturing knowledge, depending on the plant
+=> skill | Lean Manufacturing | required | depth=knowledge cond=depending on the plant
+@@ JD-T11 | accounting | text
+Senior Accountant - Colombo
+
+Key Requirements:
+=S requirements
+1. Fully qualified ACCA or CIMA
+=> cert | ACCA | required
+=> cert | CIMA | required
+=G ANY(cert:ACCA, cert:CIMA) | required
+2. Minimum five (5) years of experience in financial reporting
+=> exp | Financial Reporting | required | min=60 type=skill_specific
+3. IFRS and taxation
+=> skill | IFRS | required
+=> skill | Taxation | required
+=G ALL(IFRS, Taxation) | required
+4. Excellent Excel; SAP preferred
+=> skill | Microsoft Excel | required
+=> skill | SAP | preferred
+5. Experience in auditing is an added advantage
+=> skill | Auditing | preferred
+6. No need for banking experience
+=> other | banking experience | not_required
+@@ JD-T12 | accounting | pdf
+Accounts Assistant
+Essential
+=S requirements
+- Bookkeeping experience of at least one year
+=> exp | Bookkeeping | required | min=12
+- QuickBooks, intermediate level
+=> skill | QuickBooks | required | level=intermediate
+- Accuracy and time management
+=> skill | Time Management | required
+Desirable
+=S preferred
+- Part-qualified AAT
+=> cert | AAT | preferred
+- Payroll, whenever the payroll clerk is on leave
+=> skill | Payroll | preferred | cond=whenever the payroll clerk is on leave
+Salary
+=S employment_details
+Up to 3 years fixed term, 28,000 a year
+@@ JD-T13 | administration | text
+Personal Assistant to the Director
+
+The successful candidate will have worked as a personal assistant for five years or longer, will be proficient in Microsoft Office and will handle calendar management with discretion. Shorthand is optional. Knowledge of Italian is desirable. Applicants who will support the Milan office must speak Italian fluently.
+=> exp | role:personal assistant | unspecified | min=60
+=> skill | Microsoft Office | unspecified
+=> skill | Calendar Management | unspecified
+=> other | Shorthand | optional
+=> lang | Italian | preferred
+=> lang | Italian | required | cond=Applicants who will support the Milan office
+@@ JD-T14 | administration | docx
+Records Clerk
+Job requirements
+=S requirements
+- Data entry and records management
+=> skill | Data Entry | required
+=> skill | Records Management | required
+=G ALL(Data Entry, Records Management) | required
+- Typing speed of 50 words per minute
+=> other | Typing speed | required
+- Basic Excel, Word and Outlook
+=> skill | Microsoft Excel | required | level=basic
+=> skill | Microsoft Word | required
+=> skill | Microsoft Outlook | required
+=G ALL(Microsoft Excel, Microsoft Word, Microsoft Outlook) | required
+Would be nice
+=S preferred
+- One year or less of SAP
+=> exp | SAP | preferred | max=12
+Our promise
+=S company
+We train every clerk in GDPR and Zendesk.
+@@ JD-T15 | sales | text
+Field Sales Representative
+
+Essential Skills:
+=S requirements
+• 2+ years in B2B sales
+=> exp | role:B2B sales | required | min=24
+• Salesforce or HubSpot experience
+=> skill | Salesforce | required
+=> skill | HubSpot | required
+=G ANY(Salesforce, HubSpot) | required
+• Full driving licence (mandatory)
+=> cert | driving licence | required
+• German, should you cover the Swiss region
+=> lang | German | required | cond=should you cover the Swiss region
+Desirable Skills:
+=S preferred
+• At least one of negotiation, presentation skills and lead generation
+=> skill | Negotiation | preferred
+=> skill | Presentation Skills | preferred
+=> skill | Lead Generation | preferred
+=G ANY(Negotiation, Presentation Skills, Lead Generation) | preferred
+• A business degree is helpful but not compulsory
+=> edu | - | preferred
+@@ JD-T16 | sales | pdf
+Key Account Manager
+Skills required
+=S requirements
+- Account management for a minimum of four years
+=> exp | Account Management | required | min=48
+- Leadership and communication skills
+=> skill | Leadership | required
+=> skill | Communication | required
+=G ALL(Leadership, Communication) | required
+- Market research is not something we expect
+=> skill | Market Research | not_required
+Preferred experience
+=S preferred
+- Google Ads
+=> skill | Google Ads | preferred
+- Familiarity with CRM systems such as Salesforce
+=> skill | Customer Relationship Management | preferred | depth=familiarity
+=> skill | Salesforce | preferred
+Benefits package
+=S benefits
+- Company car and Spanish lessons
+@@ JD-T17 | civil engineering | text
+Project Engineer (Roads)
+
+Minimum requirements
+=S requirements
+- BSc in Civil Engineering
+=> edu | bachelor | required | field=Civil Engineering
+- Between 5 and 8 years' experience in project management
+=> exp | Project Management | required | min=60 max=96 type=skill_specific
+- AutoCAD and structural analysis
+=> skill | AutoCAD | required
+=> skill | Structural Analysis | required
+=G ALL(AutoCAD, Structural Analysis) | required
+- Current Health and Safety certificate
+=> cert | Health and Safety | required
+- A PMP certification is a strong plus
+=> cert | PMP | preferred
+- Willing to relocate if the northern project is awarded
+=> other | Willing to relocate | required | cond=if the northern project is awarded
+@@ JD-T18 | civil engineering | docx
+Draughtsperson
+Skills
+=S skills
+- Highly skilled in AutoCAD, with SolidWorks as a welcome extra
+=> skill | AutoCAD | unspecified
+=> skill | SolidWorks | preferred
+- NVQ or Higher National Diploma in Construction
+=> edu | vocational | unspecified | field=Construction
+- Has produced site drawings for three years
+=> exp | role:site drawings | unspecified | min=36
+- HVAC knowledge isn't expected
+=> skill | HVAC | not_required
+Terms
+=S employment_details
+Permanent, 40 hours
+@@ JD-T19 | healthcare | text
+Staff Nurse - Night Shift
+
+ESSENTIAL REQUIREMENTS
+=S requirements
+- Diploma in Nursing
+=> edu | diploma | required | field=Nursing
+- Valid nursing licence
+=> cert | nursing licence | required
+- Two years post-qualification experience
+=> exp | role:post-qualification | required | min=24 type=general
+- Triage and vital signs monitoring
+=> skill | Triage | required
+=> skill | Vital Signs Monitoring | required
+=G ALL(Triage, Vital Signs Monitoring) | required
+- Phlebotomy is only needed in the outpatient clinic
+=> skill | Phlebotomy | required | cond=only needed in the outpatient clinic
+
+DESIRABLE
+=S preferred
+- Ability to speak Tamil and Sinhala
+=> lang | Tamil | preferred
+=> lang | Sinhala | preferred
+@@ JD-T20 | healthcare | pdf
+Clinic Coordinator
+Key responsibilities
+=S responsibilities
+- Plan staff rotas for three clinics
+=> resp | - | unspecified
+- Answer patient complaints
+=> resp | - | unspecified
+Experience and qualifications
+=S skills
+- Three to four years of experience as a clinic coordinator
+=> exp | role:clinic coordinator | unspecified | min=36 max=48 type=role_specific
+- Electronic health records experience is mandatory
+=> skill | Electronic Health Records | required
+- Neither Excel nor PowerPoint is required
+=> skill | Microsoft Excel | not_required
+=> skill | Microsoft PowerPoint | not_required
+- Fluent in English, with conversational Tamil an asset
+=> lang | English | unspecified | level=fluent
+=> lang | Tamil | preferred

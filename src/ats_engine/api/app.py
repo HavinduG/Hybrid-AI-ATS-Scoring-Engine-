@@ -47,6 +47,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 "scoring_config_version": scoring_policy.config_version,
                 "matching_config_version": settings.matching_config_version,
                 "compatibility_config_version": settings.compatibility_config_version,
+                "extraction_config_version": settings.extraction_config_version,
             },
         )
         yield

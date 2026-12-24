@@ -15,6 +15,13 @@ generator, specs and runner, and uses taxonomy 1.1.0.
 ``--profile phase7_3`` (job match score) adds matching policies, matching data sets and its tool.
 ``--profile phase7_4`` (scoring API) adds the semantic configuration, the API examples and the measuring tool.
 ``--profile phase7_5`` (final verification) adds the verification cases and tools.
+``--profile phase8_3`` (evidence eligibility) adds the manipulation cases, their document
+builder and the evaluation tool.
+``--profile phase8_4`` (evidence interpretation) adds the interpretation cases, their evaluation
+tool and the interpretation tests.
+``--profile phase8_5`` (extraction accuracy) adds all extraction configurations, extraction_v2,
+its two evaluation tools and the tests of the corrected reading.
+``--profile phase8_6`` (experience calculation) adds experience_v1, its tools and its tests.
 
 Usage::
 
@@ -110,6 +117,37 @@ PHASE7_5_TOOLS = (
     "evaluation/tools/run_scoring_verification.py",
     "evaluation/tools/scoring_verification_cases.py",
 )
+PHASE8_3_TOOLS = (
+    *PHASE7_5_TOOLS,
+    "evaluation/tools/manipulation_cases.py",
+    "evaluation/tools/run_manipulation_evaluation.py",
+    "tests/eligibility/documents.py",
+)
+PHASE8_4_TOOLS = (
+    *PHASE8_3_TOOLS,
+    "evaluation/tools/interpretation_cases.py",
+    "evaluation/tools/run_interpretation_evaluation.py",
+    "tests/interpretation/conftest.py",
+    "tests/interpretation/test_interpretation.py",
+    "tests/interpretation/test_api.py",
+)
+PHASE8_5_TOOLS = (
+    *PHASE8_4_TOOLS,
+    "evaluation/tools/run_extraction_v2.py",
+    "evaluation/tools/run_extraction_end_to_end.py",
+    "tests/extraction/test_statements.py",
+    "tests/extraction/test_cv_corrections.py",
+)
+PHASE8_5_DATASETS = ("evaluation/datasets/extraction_v1", "evaluation/datasets/extraction_v2")
+PHASE8_6_TOOLS = (
+    *PHASE8_5_TOOLS,
+    "evaluation/tools/run_experience_evaluation.py",
+    "evaluation/tools/run_extraction_fairness.py",
+    "evaluation/tools/run_step86_benchmarks.py",
+    "tests/experience/test_experience.py",
+    "tests/versions.py",
+)
+PHASE8_6_DATASETS = (*PHASE8_5_DATASETS, "evaluation/datasets/experience_v1")
 PHASE3_PACKAGES = ("spacy", "en_core_web_sm")
 EXTRACTION_CONFIG = "1.0.0"
 MATCHING_CONFIG = "1.0.0"
@@ -122,6 +160,10 @@ TAXONOMY_VERSIONS = {
     "phase7_3": "1.1.0",
     "phase7_4": "1.1.0",
     "phase7_5": "1.1.0",
+    "phase8_3": "1.1.0",
+    "phase8_4": "1.1.0",
+    "phase8_5": "1.1.0",
+    "phase8_6": "1.1.0",
 }
 
 
@@ -171,19 +213,36 @@ def snapshot(config_version: str, profile: str = "parsing") -> dict[str, str]:
         files += [ROOT / t for t in PHASE7_2_TOOLS]
         for dataset in (PHASE6_DATASET, PHASE6_1_DATASET):
             files += sorted(p for p in (ROOT / dataset).rglob("*") if p.is_file())
-    if profile in {"phase7_3", "phase7_4", "phase7_5"}:
+    if profile in {
+        "phase7_3",
+        "phase7_4",
+        "phase7_5",
+        "phase8_3",
+        "phase8_4",
+        "phase8_5",
+        "phase8_6",
+    }:
         folders = ("compatibility", "matching", "scoring")
-        if profile in {"phase7_4", "phase7_5"}:
+        if profile in {"phase7_4", "phase7_5", "phase8_3", "phase8_4", "phase8_5", "phase8_6"}:
             folders += ("semantic",)
-            files += [
-                ROOT / t for t in (PHASE7_5_TOOLS if profile == "phase7_5" else PHASE7_4_TOOLS)
-            ]
+            tools = {
+                "phase7_5": PHASE7_5_TOOLS,
+                "phase8_3": PHASE8_3_TOOLS,
+                "phase8_4": PHASE8_4_TOOLS,
+                "phase8_5": PHASE8_5_TOOLS,
+                "phase8_6": PHASE8_6_TOOLS,
+            }
+            files += [ROOT / t for t in tools.get(profile, PHASE7_4_TOOLS)]
             files += sorted(p for p in (ROOT / "examples" / "scoring").rglob("*") if p.is_file())
         else:
             files += [ROOT / t for t in PHASE7_3_TOOLS]
+        datasets = PHASE7_3_DATASETS
+        if profile in {"phase8_5", "phase8_6"}:
+            folders += ("extraction",)
+            datasets += PHASE8_5_DATASETS if profile == "phase8_5" else PHASE8_6_DATASETS
         for folder in folders:
             files += sorted((ROOT / "config" / folder).glob("v*.yaml"))
-        for dataset in PHASE7_3_DATASETS:
+        for dataset in datasets:
             files += sorted(p for p in (ROOT / dataset).rglob("*") if p.is_file())
     return {p.relative_to(ROOT).as_posix(): _sha(p) for p in files}
 
@@ -205,6 +264,10 @@ def main() -> None:
             "phase7_3",
             "phase7_4",
             "phase7_5",
+            "phase8_3",
+            "phase8_4",
+            "phase8_5",
+            "phase8_6",
         ),
         default="parsing",
     )

@@ -1,0 +1,4913 @@
+{
+ "dataset": "experience_v1/test",
+ "extraction": "1.2.0",
+ "matching": "1.4.0",
+ "scoring": "2.5.0",
+ "reference_records": false,
+ "labels": "synthetic; written by an AI assistant; not reviewed by a human",
+ "metrics": {
+  "constraints": {
+   "value": 100.0,
+   "correct": 99,
+   "n": 99,
+   "ci95": [
+    96.3,
+    100.0
+   ]
+  },
+  "dates": {
+   "value": 100.0,
+   "correct": 30,
+   "n": 30,
+   "ci95": [
+    88.6,
+    100.0
+   ]
+  },
+  "duration_all": {
+   "value": 99.0,
+   "correct": 98,
+   "n": 99,
+   "ci95": [
+    94.5,
+    99.8
+   ]
+  },
+  "duration_domain": {
+   "value": 100.0,
+   "correct": 7,
+   "n": 7,
+   "ci95": [
+    64.6,
+    100.0
+   ]
+  },
+  "duration_general": {
+   "value": 100.0,
+   "correct": 14,
+   "n": 14,
+   "ci95": [
+    78.5,
+    100.0
+   ]
+  },
+  "duration_role": {
+   "value": 100.0,
+   "correct": 38,
+   "n": 38,
+   "ci95": [
+    90.8,
+    100.0
+   ]
+  },
+  "duration_skill": {
+   "value": 97.1,
+   "correct": 34,
+   "n": 35,
+   "ci95": [
+    85.5,
+    99.5
+   ]
+  },
+  "duration_type": {
+   "value": 100.0,
+   "correct": 5,
+   "n": 5,
+   "ci95": [
+    56.6,
+    100.0
+   ]
+  },
+  "evidence": {
+   "value": 100.0,
+   "correct": 277,
+   "n": 277,
+   "ci95": [
+    98.6,
+    100.0
+   ]
+  },
+  "provenance": {
+   "value": 100.0,
+   "correct": 96,
+   "n": 96,
+   "ci95": [
+    96.2,
+    100.0
+   ]
+  },
+  "records": {
+   "value": 100.0,
+   "correct": 45,
+   "n": 45,
+   "ci95": [
+    92.1,
+    100.0
+   ],
+   "extra": 0,
+   "precision": 100.0
+  },
+  "stated": {
+   "value": 100.0,
+   "correct": 6,
+   "n": 6,
+   "ci95": [
+    61.0,
+    100.0
+   ]
+  },
+  "status": {
+   "value": 97.0,
+   "correct": 96,
+   "n": 99,
+   "ci95": [
+    91.5,
+    99.0
+   ]
+  },
+  "types": {
+   "value": 100.0,
+   "correct": 45,
+   "n": 45,
+   "ci95": [
+    92.1,
+    100.0
+   ]
+  },
+  "confirmed": {
+   "precision": 100.0,
+   "recall": 98.0,
+   "f1": 99.0,
+   "false_confirmations": 0,
+   "false_downgrades": 1,
+   "unresolved": 13,
+   "n": 99
+  },
+  "exact_periods": {
+   "mean_absolute_error_months": 0.0,
+   "overestimated": 0,
+   "underestimated": 0,
+   "n": 66
+  },
+  "scores": {
+   "with_value": 20,
+   "cases": 30,
+   "mean_value": 64.8,
+   "mean_coverage": 0.594
+  }
+ },
+ "rows": [
+  {
+   "id": "T01",
+   "text": "1 year of professional Python experience",
+   "scope": "skill",
+   "tags": [
+    "graduate",
+    "internship",
+    "academic_project"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T01",
+   "text": "Three months of internship experience",
+   "scope": "type",
+   "tags": [
+    "graduate",
+    "internship",
+    "academic_project"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    3,
+    3
+   ],
+   "expected_months": [
+    3,
+    3
+   ]
+  },
+  {
+   "id": "T01",
+   "text": "At least 6 months of React experience",
+   "scope": "skill",
+   "tags": [
+    "graduate",
+    "internship",
+    "academic_project"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T01",
+   "text": "2 years of work experience",
+   "scope": "general",
+   "tags": [
+    "graduate",
+    "internship",
+    "academic_project"
+   ],
+   "status": "not_evidenced",
+   "expected": "not_evidenced",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 0.5,
+    "status": "incomplete",
+    "bounds": [
+     25.0,
+     75.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 12,
+       "evidenced_months": null,
+       "reason": "Open: Python is used in roles spanning 3 month(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "1 year of professional Python experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 189,
+          "end": 195
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "proj-001",
+         "span": {
+          "start": 342,
+          "end": 348
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 359,
+          "end": 365
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 3,
+       "evidenced_months": 3,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 98,
+          "end": 165
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 6,
+       "evidenced_months": null,
+       "reason": "Open: React is used only in work that does not count as such experience.",
+       "open_requirements": [
+        "req-004"
+       ],
+       "requirement_texts": [
+        "At least 6 months of React experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "proj-001",
+         "span": {
+          "start": 321,
+          "end": 326
+         }
+        },
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 367,
+          "end": 372
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-006",
+       "state": "unsatisfied",
+       "match_status": "not_evidenced",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 0,
+       "reason": "No relevant documented experience was found; required: 2 year(s).",
+       "open_requirements": [
+        "req-006"
+       ],
+       "requirement_texts": [
+        "2 years of work experience"
+       ],
+       "evidence": []
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T02",
+   "text": "A minimum of 30 months of experience as a Civil Engineer",
+   "scope": "role",
+   "tags": [
+    "junior",
+    "civil_engineer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    34,
+    34
+   ],
+   "expected_months": [
+    34,
+    34
+   ]
+  },
+  {
+   "id": "T02",
+   "text": "At least five years of experience",
+   "scope": "general",
+   "tags": [
+    "junior",
+    "civil_engineer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "T02",
+   "text": "5 years of experience as a Civil Engineer",
+   "scope": "role",
+   "tags": [
+    "junior",
+    "civil_engineer"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    34,
+    34
+   ],
+   "expected_months": [
+    34,
+    34
+   ]
+  },
+  {
+   "id": "T02",
+   "text": "3+ years of AutoCAD",
+   "scope": "skill",
+   "tags": [
+    "junior",
+    "civil_engineer"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.3333333333333333,
+    "status": "insufficient_information",
+    "bounds": [
+     33.33333333333333,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-002",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 60,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 32,
+          "end": 92
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 151,
+          "end": 215
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 34,
+       "reason": "Open, without a comparable quantity: Documented experience in the requested role is 2 year(s) 10 month(s); required: 5 year(s). Roles with another title in the same field may add to it.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "5 years of experience as a Civil Engineer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 32,
+          "end": 92
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": null,
+       "reason": "Open: AutoCAD is used in roles spanning 2 year(s) 10 month(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-004"
+       ],
+       "requirement_texts": [
+        "3+ years of AutoCAD"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 141,
+          "end": 148
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T03",
+   "text": "Five years of experience as a QA Engineer",
+   "scope": "role",
+   "tags": [
+    "mid",
+    "qa_engineer",
+    "alias"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "T03",
+   "text": "At least 3 years of Selenium experience",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "qa_engineer",
+    "alias"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    35,
+    35
+   ],
+   "expected_months": [
+    35,
+    35
+   ]
+  },
+  {
+   "id": "T03",
+   "text": "2 years of Selenium",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "qa_engineer",
+    "alias"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    35,
+    35
+   ],
+   "expected_months": [
+    35,
+    35
+   ]
+  },
+  {
+   "id": "T03",
+   "text": "7 years of quality assurance experience",
+   "scope": "domain",
+   "tags": [
+    "mid",
+    "qa_engineer",
+    "alias"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    85,
+    85
+   ],
+   "expected_months": [
+    85,
+    85
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     50.0,
+     50.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-002",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 35,
+       "reason": "35 of 36 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "At least 3 years of Selenium experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 145,
+          "end": 153
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-006",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 84,
+       "evidenced_months": 85,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-006",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 32,
+          "end": 111
+         }
+        },
+        {
+         "source_id": "req-006",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 227,
+          "end": 278
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T04",
+   "text": "At least 8 years of experience as an Accountant",
+   "scope": "role",
+   "tags": [
+    "senior",
+    "overlap",
+    "simultaneous"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    106,
+    106
+   ],
+   "expected_months": [
+    106,
+    106
+   ]
+  },
+  {
+   "id": "T04",
+   "text": "10 years of accounting experience",
+   "scope": "domain",
+   "tags": [
+    "senior",
+    "overlap",
+    "simultaneous"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    106,
+    106
+   ],
+   "expected_months": [
+    106,
+    106
+   ]
+  },
+  {
+   "id": "T04",
+   "text": "5 years of experience as a Senior Accountant",
+   "scope": "role",
+   "tags": [
+    "senior",
+    "overlap",
+    "simultaneous"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "T04",
+   "text": "No more than ten years of experience",
+   "scope": "general",
+   "tags": [
+    "senior",
+    "overlap",
+    "simultaneous"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    106,
+    106
+   ],
+   "expected_months": [
+    106,
+    106
+   ],
+   "score": {
+    "value": 75.0,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     75.0,
+     75.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 96,
+       "evidenced_months": 106,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 38,
+          "end": 95
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 147,
+          "end": 214
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 249,
+          "end": 297
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 120,
+       "evidenced_months": 106,
+       "reason": "106 of 120 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "10 years of accounting experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 38,
+          "end": 95
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 147,
+          "end": 214
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 249,
+          "end": 297
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 60,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 38,
+          "end": 95
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": null,
+       "evidenced_months": 106,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 38,
+          "end": 95
+         }
+        },
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 147,
+          "end": 214
+         }
+        },
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 249,
+          "end": 297
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T05",
+   "text": "3 years of Terraform experience",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "devops_engineer",
+    "skill_start"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ]
+  },
+  {
+   "id": "T05",
+   "text": "5+ years of Terraform",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "devops_engineer",
+    "skill_start"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ]
+  },
+  {
+   "id": "T05",
+   "text": "4 years of experience with Jenkins",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "devops_engineer",
+    "skill_start"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    72,
+    72
+   ],
+   "expected_months": [
+    72,
+    72
+   ]
+  },
+  {
+   "id": "T05",
+   "text": "3 years of Kubernetes",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "devops_engineer",
+    "skill_start"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T05",
+   "text": "6 years in a DevOps Engineer role",
+   "scope": "role",
+   "tags": [
+    "mid",
+    "devops_engineer",
+    "skill_start"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    72,
+    72
+   ],
+   "expected_months": [
+    72,
+    72
+   ],
+   "score": {
+    "value": 66.66666666666667,
+    "coverage": 0.75,
+    "status": "incomplete",
+    "bounds": [
+     50.0,
+     75.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-003",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 36,
+       "reason": "36 of 60 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "5+ years of Terraform"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 137,
+          "end": 146
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 72,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 199,
+          "end": 206
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-007",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": null,
+       "reason": "Open: Kubernetes is used in roles spanning 6 year(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-007"
+       ],
+       "requirement_texts": [
+        "3 years of Kubernetes"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-007",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 252,
+          "end": 262
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-009",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": 72,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-009",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 62,
+          "end": 119
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T06",
+   "text": "At least 5 years of experience as a Data Analyst",
+   "scope": "role",
+   "tags": [
+    "career_changer",
+    "data_analyst",
+    "unrelated"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    26,
+    26
+   ],
+   "expected_months": [
+    26,
+    26
+   ]
+  },
+  {
+   "id": "T06",
+   "text": "Two years as a Data Analyst",
+   "scope": "role",
+   "tags": [
+    "career_changer",
+    "data_analyst",
+    "unrelated"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    26,
+    26
+   ],
+   "expected_months": [
+    26,
+    26
+   ]
+  },
+  {
+   "id": "T06",
+   "text": "10 years of work experience",
+   "scope": "general",
+   "tags": [
+    "career_changer",
+    "data_analyst",
+    "unrelated"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    147,
+    147
+   ],
+   "expected_months": [
+    147,
+    147
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     50.0,
+     50.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 26,
+       "reason": "26 of 60 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "At least 5 years of experience as a Data Analyst"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 28,
+          "end": 78
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 120,
+       "evidenced_months": 147,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 28,
+          "end": 78
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 116,
+          "end": 156
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T07",
+   "text": "3 years of freelance experience",
+   "scope": "type",
+   "tags": [
+    "freelancer",
+    "year_only"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    38,
+    60
+   ],
+   "expected_months": [
+    38,
+    60
+   ]
+  },
+  {
+   "id": "T07",
+   "text": "7 years of experience as a Web Developer",
+   "scope": "role",
+   "tags": [
+    "freelancer",
+    "year_only"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    68,
+    90
+   ],
+   "expected_months": [
+    68,
+    90
+   ]
+  },
+  {
+   "id": "T07",
+   "text": "Minimum 6 years of commercial experience",
+   "scope": "general",
+   "tags": [
+    "freelancer",
+    "year_only"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    68,
+    90
+   ],
+   "expected_months": [
+    68,
+    90
+   ]
+  },
+  {
+   "id": "T07",
+   "text": "2 years of professional PHP experience",
+   "scope": "skill",
+   "tags": [
+    "freelancer",
+    "year_only"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.25,
+    "status": "insufficient_information",
+    "bounds": [
+     25.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 38,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 28,
+          "end": 63
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unresolved",
+       "match_status": "ambiguous",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 84,
+       "evidenced_months": 68,
+       "reason": "Open: Documented experience may reach 7 year(s), but the dates are not precise enough to decide.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "7 years of experience as a Web Developer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 28,
+          "end": 63
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 123,
+          "end": 173
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "ambiguous",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": 68,
+       "reason": "Open: Documented experience may reach 6 year(s), but the dates are not precise enough to decide.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "Minimum 6 years of commercial experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 28,
+          "end": 63
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 123,
+          "end": 173
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: PHP is used in roles spanning 5 year(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-004"
+       ],
+       "requirement_texts": [
+        "2 years of professional PHP experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 87,
+          "end": 90
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T08",
+   "text": "At least 6 years of Java",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "conflict"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T08",
+   "text": "3 years of Java experience",
+   "scope": "skill",
+   "tags": [
+    "mid",
+    "conflict"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T08",
+   "text": "Over 3 years of experience as a Backend Developer",
+   "scope": "role",
+   "tags": [
+    "mid",
+    "conflict"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    40,
+    40
+   ],
+   "expected_months": [
+    40,
+    40
+   ],
+   "score": {
+    "value": 100.0,
+    "coverage": 0.5,
+    "status": "incomplete",
+    "bounds": [
+     50.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unresolved",
+       "match_status": "ambiguous",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": null,
+       "reason": "Open: The CV states 8 year(s) with Java, its dated records allow at most 3 year(s) 4 month(s); the two need clarification (required: 6 year(s)).",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "At least 6 years of Java"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 131,
+          "end": 135
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 37,
+          "end": 41
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 40,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 55,
+          "end": 104
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T09",
+   "text": "At least three years of experience as a Sales Executive",
+   "scope": "role",
+   "tags": [
+    "boundary",
+    "sales_executive"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    35,
+    35
+   ],
+   "expected_months": [
+    35,
+    35
+   ]
+  },
+  {
+   "id": "T09",
+   "text": "35 months of sales experience",
+   "scope": "domain",
+   "tags": [
+    "boundary",
+    "sales_executive"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    35,
+    35
+   ],
+   "expected_months": [
+    35,
+    35
+   ]
+  },
+  {
+   "id": "T09",
+   "text": "Between two and five years of experience as a Sales Executive",
+   "scope": "role",
+   "tags": [
+    "boundary",
+    "sales_executive"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    35,
+    35
+   ],
+   "expected_months": [
+    35,
+    35
+   ]
+  },
+  {
+   "id": "T09",
+   "text": "Up to two years of sales experience",
+   "scope": "domain",
+   "tags": [
+    "boundary",
+    "sales_executive"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    35,
+    35
+   ],
+   "expected_months": [
+    35,
+    35
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     50.0,
+     50.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 35,
+       "reason": "35 of 36 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "At least three years of experience as a Sales Executive"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 82
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 35,
+       "evidenced_months": 35,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 82
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 35,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 82
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": null,
+       "evidenced_months": 35,
+       "reason": "Not met: Documented experience (2 year(s) 11 month(s)) exceeds the explicitly stated maximum of 2 year(s).",
+       "open_requirements": [
+        "req-004"
+       ],
+       "requirement_texts": [
+        "Up to two years of sales experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 82
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T10",
+   "text": "Minimum of 36 months as a Cloud Engineer",
+   "scope": "role",
+   "tags": [
+    "boundary",
+    "exact_36"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ]
+  },
+  {
+   "id": "T10",
+   "text": "37 months of experience",
+   "scope": "general",
+   "tags": [
+    "boundary",
+    "exact_36"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ]
+  },
+  {
+   "id": "T10",
+   "text": "Three or more years of experience",
+   "scope": "general",
+   "tags": [
+    "boundary",
+    "exact_36"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ]
+  },
+  {
+   "id": "T10",
+   "text": "No more than three years of experience",
+   "scope": "general",
+   "tags": [
+    "boundary",
+    "exact_36"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ]
+  },
+  {
+   "id": "T10",
+   "text": "Six months of experience as a Cloud Engineer",
+   "scope": "role",
+   "tags": [
+    "boundary",
+    "exact_36"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ],
+   "score": {
+    "value": 66.66666666666666,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     66.66666666666666,
+     66.66666666666666
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 36,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 91
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 37,
+       "evidenced_months": 36,
+       "reason": "36 of 37 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "37 months of experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 91
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": null,
+       "evidenced_months": 36,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 91
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T11",
+   "text": "2 years of experience as an Accountant",
+   "scope": "role",
+   "tags": [
+    "undated"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    24,
+    24
+   ],
+   "expected_months": [
+    24,
+    24
+   ]
+  },
+  {
+   "id": "T11",
+   "text": "5 years of experience as an Accountant",
+   "scope": "role",
+   "tags": [
+    "undated"
+   ],
+   "status": "insufficient_information",
+   "expected": "insufficient_information",
+   "months": [
+    24,
+    24
+   ],
+   "expected_months": [
+    24,
+    24
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.0,
+    "status": "insufficient_information",
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-002",
+       "state": "unresolved",
+       "match_status": "insufficient_information",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 24,
+       "reason": "Open: 1 role(s) have no usable dates, so 5 year(s) cannot be checked.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "5 years of experience as an Accountant"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 55
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 84,
+          "end": 132
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T12",
+   "text": "4 years of experience as a Full-Stack Developer",
+   "scope": "role",
+   "tags": [
+    "duplicate",
+    "reversed"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    42,
+    42
+   ],
+   "expected_months": [
+    42,
+    42
+   ]
+  },
+  {
+   "id": "T12",
+   "text": "3 years as a Full-Stack Developer",
+   "scope": "role",
+   "tags": [
+    "duplicate",
+    "reversed"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    42,
+    42
+   ],
+   "expected_months": [
+    42,
+    42
+   ]
+  },
+  {
+   "id": "T12",
+   "text": "Six years of experience",
+   "scope": "general",
+   "tags": [
+    "duplicate",
+    "reversed"
+   ],
+   "status": "insufficient_information",
+   "expected": "insufficient_information",
+   "months": [
+    42,
+    42
+   ],
+   "expected_months": [
+    42,
+    42
+   ],
+   "score": {
+    "value": 0.0,
+    "coverage": 0.5,
+    "status": "incomplete",
+    "bounds": [
+     0.0,
+     50.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 42,
+       "reason": "42 of 48 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "4 years of experience as a Full-Stack Developer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 25,
+          "end": 83
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "insufficient_information",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": 42,
+       "reason": "Open: 1 role(s) have no usable dates, so 6 year(s) cannot be checked.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "Six years of experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 25,
+          "end": 83
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 199,
+          "end": 253
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T13",
+   "text": "At least 2 years of experience as a Data Analyst",
+   "scope": "role",
+   "tags": [
+    "future"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    22,
+    22
+   ],
+   "expected_months": [
+    22,
+    22
+   ]
+  },
+  {
+   "id": "T13",
+   "text": "20 months of experience as a Data Analyst",
+   "scope": "role",
+   "tags": [
+    "future"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    22,
+    22
+   ],
+   "expected_months": [
+    22,
+    22
+   ],
+   "score": {
+    "value": 0.0,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     0.0,
+     0.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 22,
+       "reason": "22 of 24 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "At least 2 years of experience as a Data Analyst"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 106,
+          "end": 155
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T14",
+   "text": "8 years of teaching experience",
+   "scope": "domain",
+   "tags": [
+    "volunteer",
+    "career_gap"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    105,
+    105
+   ],
+   "expected_months": [
+    105,
+    105
+   ]
+  },
+  {
+   "id": "T14",
+   "text": "10 years of experience as a Teacher",
+   "scope": "role",
+   "tags": [
+    "volunteer",
+    "career_gap"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    105,
+    105
+   ],
+   "expected_months": [
+    105,
+    105
+   ]
+  },
+  {
+   "id": "T14",
+   "text": "2 years of volunteering experience",
+   "scope": "type",
+   "tags": [
+    "volunteer",
+    "career_gap"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    36,
+    36
+   ],
+   "expected_months": [
+    36,
+    36
+   ],
+   "score": {
+    "value": 66.66666666666666,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     66.66666666666666,
+     66.66666666666666
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 96,
+       "evidenced_months": 105,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 26,
+          "end": 79
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 126,
+          "end": 170
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 120,
+       "evidenced_months": 105,
+       "reason": "105 of 120 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "10 years of experience as a Teacher"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 26,
+          "end": 79
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 126,
+          "end": 170
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 36,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 210,
+          "end": 263
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T15",
+   "text": "3 years of Python",
+   "scope": "skill",
+   "tags": [
+    "skill_list_only"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T15",
+   "text": "2 years of Go",
+   "scope": "skill",
+   "tags": [
+    "skill_list_only"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T15",
+   "text": "At least five years of Docker",
+   "scope": "skill",
+   "tags": [
+    "skill_list_only"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    62,
+    62
+   ],
+   "expected_months": [
+    62,
+    62
+   ]
+  },
+  {
+   "id": "T15",
+   "text": "2 years of Java experience",
+   "scope": "skill",
+   "tags": [
+    "skill_list_only"
+   ],
+   "status": "insufficient_information",
+   "expected": "confirmed",
+   "months": [
+    null,
+    null
+   ],
+   "expected_months": [
+    26,
+    48
+   ]
+  },
+  {
+   "id": "T15",
+   "text": "Ten years of experience as a Software Engineer",
+   "scope": "role",
+   "tags": [
+    "skill_list_only"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    126,
+    126
+   ],
+   "expected_months": [
+    126,
+    126
+   ],
+   "score": {
+    "value": 100.0,
+    "coverage": 0.6,
+    "status": "incomplete",
+    "bounds": [
+     60.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 48,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 22,
+          "end": 28
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: Go is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "2 years of Go"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 40,
+          "end": 42
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 62,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 44,
+          "end": 50
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-007",
+       "state": "unresolved",
+       "match_status": "insufficient_information",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: Java is mentioned, but the text does not say that the candidate has or used it.",
+       "open_requirements": [
+        "req-007"
+       ],
+       "requirement_texts": [
+        "2 years of Java experience"
+       ],
+       "evidence": []
+      },
+      {
+       "unit_id": "req-009",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 120,
+       "evidenced_months": 126,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-009",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 100,
+          "end": 153
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T16",
+   "text": "3 years of Kotlin experience",
+   "scope": "skill",
+   "tags": [
+    "ownership"
+   ],
+   "status": "insufficient_information",
+   "expected": "insufficient_information",
+   "months": [
+    null,
+    null
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T16",
+   "text": "4 years of Tableau experience",
+   "scope": "skill",
+   "tags": [
+    "ownership"
+   ],
+   "status": "partial",
+   "expected": "insufficient_information",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T16",
+   "text": "2 years of Python experience",
+   "scope": "skill",
+   "tags": [
+    "ownership"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.0,
+    "status": "insufficient_information",
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unresolved",
+       "match_status": "insufficient_information",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": null,
+       "reason": "Open: Kotlin is attributed to other people, not the candidate.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "3 years of Kotlin experience"
+       ],
+       "evidence": []
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": null,
+       "reason": "Open: Tableau is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "4 years of Tableau experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 165,
+          "end": 172
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: Python is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-005"
+       ],
+       "requirement_texts": [
+        "2 years of Python experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 212,
+          "end": 218
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T17",
+   "text": "4 years of experience as a Backend Developer",
+   "scope": "role",
+   "tags": [
+    "related_title",
+    "backend_developer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    51,
+    51
+   ],
+   "expected_months": [
+    51,
+    51
+   ]
+  },
+  {
+   "id": "T17",
+   "text": "6 years of experience as a Backend Developer",
+   "scope": "role",
+   "tags": [
+    "related_title",
+    "backend_developer"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    51,
+    51
+   ],
+   "expected_months": [
+    51,
+    51
+   ]
+  },
+  {
+   "id": "T17",
+   "text": "8 years of software development experience",
+   "scope": "domain",
+   "tags": [
+    "related_title",
+    "backend_developer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    99,
+    99
+   ],
+   "expected_months": [
+    99,
+    99
+   ]
+  },
+  {
+   "id": "T17",
+   "text": "4 years of Go experience",
+   "scope": "skill",
+   "tags": [
+    "related_title",
+    "backend_developer"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    51,
+    51
+   ],
+   "expected_months": [
+    51,
+    51
+   ],
+   "score": {
+    "value": 100.0,
+    "coverage": 0.6666666666666666,
+    "status": "incomplete",
+    "bounds": [
+     66.66666666666666,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-002",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": 51,
+       "reason": "Open, without a comparable quantity: Documented experience in the requested role is 4 year(s) 3 month(s); required: 6 year(s). Roles with another title in the same field may add to it.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "6 years of experience as a Backend Developer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 33,
+          "end": 89
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 96,
+       "evidenced_months": 99,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 33,
+          "end": 89
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 130,
+          "end": 185
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 51,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 116,
+          "end": 118
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T18",
+   "text": "At least 5 years as a Senior DevOps Engineer",
+   "scope": "role",
+   "tags": [
+    "seniority"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    42,
+    42
+   ],
+   "expected_months": [
+    42,
+    42
+   ]
+  },
+  {
+   "id": "T18",
+   "text": "3 years of experience as a Senior DevOps Engineer",
+   "scope": "role",
+   "tags": [
+    "seniority"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    42,
+    42
+   ],
+   "expected_months": [
+    42,
+    42
+   ]
+  },
+  {
+   "id": "T18",
+   "text": "8 years as a DevOps Engineer",
+   "scope": "role",
+   "tags": [
+    "seniority"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    102,
+    102
+   ],
+   "expected_months": [
+    102,
+    102
+   ],
+   "score": {
+    "value": 66.66666666666666,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     66.66666666666666,
+     66.66666666666666
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 42,
+       "reason": "42 of 60 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "At least 5 years as a Senior DevOps Engineer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 141,
+          "end": 196
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 42,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 141,
+          "end": 196
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 96,
+       "evidenced_months": 102,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 85
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 86,
+          "end": 140
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 141,
+          "end": 196
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T19",
+   "text": "3 years of experience as a Data Analyst",
+   "scope": "role",
+   "tags": [
+    "contract",
+    "concurrent"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    33,
+    33
+   ],
+   "expected_months": [
+    33,
+    33
+   ]
+  },
+  {
+   "id": "T19",
+   "text": "33 months of professional experience",
+   "scope": "general",
+   "tags": [
+    "contract",
+    "concurrent"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    33,
+    33
+   ],
+   "expected_months": [
+    33,
+    33
+   ]
+  },
+  {
+   "id": "T19",
+   "text": "1 year of freelance experience",
+   "scope": "type",
+   "tags": [
+    "contract",
+    "concurrent"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    12,
+    12
+   ],
+   "expected_months": [
+    12,
+    12
+   ],
+   "score": {
+    "value": 66.66666666666666,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     66.66666666666666,
+     66.66666666666666
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 33,
+       "reason": "33 of 36 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "3 years of experience as a Data Analyst"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 26,
+          "end": 90
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 119,
+          "end": 162
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 201,
+          "end": 260
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 33,
+       "evidenced_months": 33,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 26,
+          "end": 90
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 119,
+          "end": 162
+         }
+        },
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-003",
+         "span": {
+          "start": 201,
+          "end": 260
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 12,
+       "evidenced_months": 12,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 119,
+          "end": 162
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T20",
+   "text": "3 years of experience as a QA Engineer",
+   "scope": "role",
+   "tags": [
+    "open_end"
+   ],
+   "status": "insufficient_information",
+   "expected": "insufficient_information",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.0,
+    "status": "insufficient_information",
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unresolved",
+       "match_status": "insufficient_information",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 0,
+       "reason": "Open: 1 role(s) have no usable dates, so 3 year(s) cannot be checked.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "3 years of experience as a QA Engineer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 65
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T21",
+   "text": "2 years of Rust",
+   "scope": "skill",
+   "tags": [
+    "personal_project"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    24,
+    24
+   ],
+   "expected_months": [
+    24,
+    24
+   ]
+  },
+  {
+   "id": "T21",
+   "text": "2 years of commercial Rust experience",
+   "scope": "skill",
+   "tags": [
+    "personal_project"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T21",
+   "text": "1 year of Django",
+   "scope": "skill",
+   "tags": [
+    "personal_project"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.0,
+    "status": "insufficient_information",
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: Rust is used only in work that does not count as such experience.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "2 years of commercial Rust experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "proj-001",
+         "span": {
+          "start": 97,
+          "end": 101
+         }
+        },
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 168,
+          "end": 172
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 12,
+       "evidenced_months": null,
+       "reason": "Open: Django is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-005"
+       ],
+       "requirement_texts": [
+        "1 year of Django"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "proj-002",
+         "span": {
+          "start": 152,
+          "end": 158
+         }
+        },
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 174,
+          "end": 180
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T22",
+   "text": "3 years of Kotlin",
+   "scope": "skill",
+   "tags": [
+    "switch",
+    "skill_dates"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    42,
+    42
+   ],
+   "expected_months": [
+    42,
+    42
+   ]
+  },
+  {
+   "id": "T22",
+   "text": "4 years of Kotlin",
+   "scope": "skill",
+   "tags": [
+    "switch",
+    "skill_dates"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    42,
+    42
+   ],
+   "expected_months": [
+    42,
+    42
+   ]
+  },
+  {
+   "id": "T22",
+   "text": "3 years of Java",
+   "scope": "skill",
+   "tags": [
+    "switch",
+    "skill_dates"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T22",
+   "text": "3 years of Angular",
+   "scope": "skill",
+   "tags": [
+    "switch",
+    "skill_dates"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    2,
+    24
+   ],
+   "expected_months": [
+    2,
+    24
+   ]
+  },
+  {
+   "id": "T22",
+   "text": "2 years of PostgreSQL experience",
+   "scope": "skill",
+   "tags": [
+    "switch",
+    "skill_dates"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T22",
+   "text": "2 years of Redis",
+   "scope": "skill",
+   "tags": [
+    "switch",
+    "skill_dates"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    1,
+    12
+   ],
+   "expected_months": [
+    1,
+    12
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.4,
+    "status": "insufficient_information",
+    "bounds": [
+     0.0,
+     60.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": null,
+       "reason": "Open: Dated use of Kotlin covers 3 year(s) 6 month(s); required: 4 year(s). Kotlin is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "4 years of Kotlin"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 117,
+          "end": 123
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 0,
+       "reason": "0 of 36 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-005"
+       ],
+       "requirement_texts": [
+        "3 years of Java"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 92,
+          "end": 96
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-007",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 2,
+       "reason": "2 of 36 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-007"
+       ],
+       "requirement_texts": [
+        "3 years of Angular"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-007",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 150,
+          "end": 157
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-009",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: PostgreSQL is used in roles spanning 6 year(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-009"
+       ],
+       "requirement_texts": [
+        "2 years of PostgreSQL experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-009",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 194,
+          "end": 204
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-011",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": null,
+       "reason": "Open: Dated use of Redis covers 1 month(s); required: 2 year(s). Redis is present, but no duration is stated for the rest.",
+       "open_requirements": [
+        "req-011"
+       ],
+       "requirement_texts": [
+        "2 years of Redis"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-011",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 231,
+          "end": 236
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T23",
+   "text": "10 years of experience as an Accountant",
+   "scope": "role",
+   "tags": [
+    "stated_total"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ]
+  },
+  {
+   "id": "T23",
+   "text": "5 years of experience as an Accountant",
+   "scope": "role",
+   "tags": [
+    "stated_total"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    60,
+    60
+   ],
+   "expected_months": [
+    60,
+    60
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.0,
+    "status": "insufficient_information",
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unresolved",
+       "match_status": "ambiguous",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 120,
+       "evidenced_months": 60,
+       "reason": "Open: Documented experience is 5 year(s); required: 10 year(s). But the CV states 12 year(s), its dated records allow at most 5 year(s); the two need clarification.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "10 years of experience as an Accountant"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 95,
+          "end": 140
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T24",
+   "text": "3 years of experience as a Civil Engineer",
+   "scope": "role",
+   "tags": [
+    "year_only",
+    "crossing"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    26,
+    48
+   ],
+   "expected_months": [
+    26,
+    48
+   ]
+  },
+  {
+   "id": "T24",
+   "text": "2 years of experience as a Civil Engineer",
+   "scope": "role",
+   "tags": [
+    "year_only",
+    "crossing"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    26,
+    48
+   ],
+   "expected_months": [
+    26,
+    48
+   ]
+  },
+  {
+   "id": "T24",
+   "text": "Five years as a Civil Engineer",
+   "scope": "role",
+   "tags": [
+    "year_only",
+    "crossing"
+   ],
+   "status": "insufficient_information",
+   "expected": "partial",
+   "months": [
+    26,
+    48
+   ],
+   "expected_months": [
+    26,
+    48
+   ]
+  },
+  {
+   "id": "T24",
+   "text": "No more than 3 years of experience",
+   "scope": "general",
+   "tags": [
+    "year_only",
+    "crossing"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    26,
+    48
+   ],
+   "expected_months": [
+    26,
+    48
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.0,
+    "status": "insufficient_information",
+    "bounds": [
+     0.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "insufficient_information",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 26,
+       "reason": "Open: Part of the CV could not be read, so this cannot be decided.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "Five years as a Civil Engineer"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 25,
+          "end": 69
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "unresolved",
+       "match_status": "ambiguous",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": null,
+       "evidenced_months": 26,
+       "reason": "Open: Documented experience is between 2 year(s) 2 month(s) and 4 year(s); it may exceed 3 year(s).",
+       "open_requirements": [
+        "req-004"
+       ],
+       "requirement_texts": [
+        "No more than 3 years of experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 25,
+          "end": 69
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T25",
+   "text": "3 years of Scala experience in production data pipelines",
+   "scope": "skill",
+   "tags": [
+    "hidden_copy"
+   ],
+   "status": "not_evidenced",
+   "expected": "not_evidenced",
+   "months": [
+    null,
+    null
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T25",
+   "text": "5 years of experience as a Data Engineer",
+   "scope": "role",
+   "tags": [
+    "hidden_copy"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    66,
+    66
+   ],
+   "expected_months": [
+    66,
+    66
+   ],
+   "score": {
+    "value": 50.0,
+    "coverage": 1.0,
+    "status": "incomplete",
+    "bounds": null,
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "unsatisfied",
+       "match_status": "not_evidenced",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": null,
+       "reason": "Nothing that counts as evidence shows this. Text that mentions it was not counted: The line repeats the job description word for word and says nothing of the candidate's own.",
+       "open_requirements": [
+        "req-001"
+       ],
+       "requirement_texts": [
+        "3 years of Scala experience"
+       ],
+       "evidence": []
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 66,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 70
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T26",
+   "text": "4 years of Python",
+   "scope": "skill",
+   "tags": [
+    "title_names_skill"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    48,
+    48
+   ],
+   "expected_months": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "T26",
+   "text": "4 years of Flask",
+   "scope": "skill",
+   "tags": [
+    "title_names_skill"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T26",
+   "text": "More than 4 years of experience",
+   "scope": "general",
+   "tags": [
+    "title_names_skill"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    48,
+    48
+   ],
+   "expected_months": [
+    48,
+    48
+   ],
+   "score": {
+    "value": null,
+    "coverage": 0.3333333333333333,
+    "status": "insufficient_information",
+    "bounds": [
+     33.33333333333333,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 48,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 115,
+          "end": 121
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 26,
+          "end": 32
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": null,
+       "reason": "Open: Flask is used in roles spanning 4 year(s), but the CV does not state how long the skill itself was used.",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "4 years of Flask"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 126,
+          "end": 131
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 48,
+       "reason": "Open, without a comparable quantity: Documented experience is 4 year(s); required: 4 year(s) 1 month(s).",
+       "open_requirements": [
+        "req-005"
+       ],
+       "requirement_texts": [
+        "More than 4 years of experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 26,
+          "end": 86
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T27",
+   "text": "5 years of experience as a Radiographer",
+   "scope": "role",
+   "tags": [
+    "healthcare",
+    "unlisted_titles"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    112,
+    112
+   ],
+   "expected_months": [
+    112,
+    112
+   ]
+  },
+  {
+   "id": "T27",
+   "text": "Three years as a Receptionist",
+   "scope": "role",
+   "tags": [
+    "healthcare",
+    "unlisted_titles"
+   ],
+   "status": "ambiguous",
+   "expected": "ambiguous",
+   "months": [
+    26,
+    26
+   ],
+   "expected_months": [
+    26,
+    26
+   ],
+   "score": {
+    "value": 100.0,
+    "coverage": 0.5,
+    "status": "incomplete",
+    "bounds": [
+     50.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 60,
+       "evidenced_months": 112,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 29,
+          "end": 81
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unresolved",
+       "match_status": "ambiguous",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 36,
+       "evidenced_months": 26,
+       "reason": "Open: Documented experience may reach 3 year(s), but it is not known whether some roles belong to the requested occupation.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "Three years as a Receptionist"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": 1,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 112,
+          "end": 165
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T28",
+   "text": "2 years of experience including internships",
+   "scope": "general",
+   "tags": [
+    "internship",
+    "inclusion"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    30,
+    30
+   ],
+   "expected_months": [
+    30,
+    30
+   ]
+  },
+  {
+   "id": "T28",
+   "text": "2 years of professional experience",
+   "scope": "general",
+   "tags": [
+    "internship",
+    "inclusion"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    18,
+    18
+   ],
+   "expected_months": [
+    18,
+    18
+   ]
+  },
+  {
+   "id": "T28",
+   "text": "At least 6 months of internship experience",
+   "scope": "type",
+   "tags": [
+    "internship",
+    "inclusion"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    12,
+    12
+   ],
+   "expected_months": [
+    12,
+    12
+   ],
+   "score": {
+    "value": 66.66666666666666,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     66.66666666666666,
+     66.66666666666666
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 30,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 80
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 111,
+          "end": 159
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 18,
+       "reason": "18 of 24 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "2 years of professional experience"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 111,
+          "end": 159
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 6,
+       "evidenced_months": 12,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 80
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T29",
+   "text": "6 years of sales experience",
+   "scope": "domain",
+   "tags": [
+    "adjacent",
+    "promotion"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    72,
+    72
+   ],
+   "expected_months": [
+    72,
+    72
+   ]
+  },
+  {
+   "id": "T29",
+   "text": "4 years of experience as a Sales Executive",
+   "scope": "role",
+   "tags": [
+    "adjacent",
+    "promotion"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    30,
+    30
+   ],
+   "expected_months": [
+    30,
+    30
+   ],
+   "score": {
+    "value": 100.0,
+    "coverage": 0.5,
+    "status": "incomplete",
+    "bounds": [
+     50.0,
+     100.0
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 72,
+       "evidenced_months": 72,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 82
+         }
+        },
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-002",
+         "span": {
+          "start": 116,
+          "end": 172
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-002",
+       "state": "unresolved",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 30,
+       "reason": "Open, without a comparable quantity: Documented experience in the requested role is 2 year(s) 6 month(s); required: 4 year(s). Roles with another title in the same field may add to it.",
+       "open_requirements": [
+        "req-002"
+       ],
+       "requirement_texts": [
+        "4 years of experience as a Sales Executive"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-002",
+         "page_number": null,
+         "block_id": null,
+         "record_id": "emp-001",
+         "span": {
+          "start": 24,
+          "end": 82
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  },
+  {
+   "id": "T30",
+   "text": "2 to 4 years of React",
+   "scope": "skill",
+   "tags": [
+    "range_and_cap",
+    "skill"
+   ],
+   "status": "confirmed",
+   "expected": "confirmed",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T30",
+   "text": "No more than 5 years of Python",
+   "scope": "skill",
+   "tags": [
+    "range_and_cap",
+    "skill"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "T30",
+   "text": "4+ years of React",
+   "scope": "skill",
+   "tags": [
+    "range_and_cap",
+    "skill"
+   ],
+   "status": "partial",
+   "expected": "partial",
+   "months": [
+    0,
+    0
+   ],
+   "expected_months": [
+    0,
+    0
+   ],
+   "score": {
+    "value": 71.42857142857143,
+    "coverage": 1.0,
+    "status": "computed",
+    "bounds": [
+     71.42857142857143,
+     71.42857142857143
+    ],
+    "mandatory": {
+     "requirements": [
+      {
+       "unit_id": "req-001",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 24,
+       "evidenced_months": 36,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-001",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 18,
+          "end": 23
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-003",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": null,
+       "evidenced_months": 72,
+       "reason": "Not met: 6 year(s) with Python exceeds the stated maximum of 5 year(s).",
+       "open_requirements": [
+        "req-003"
+       ],
+       "requirement_texts": [
+        "No more than 5 years of Python"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-003",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 35,
+          "end": 41
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-004",
+       "state": "confirmed",
+       "match_status": "confirmed",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": null,
+       "evidenced_months": null,
+       "reason": "Confirmed by the matching engine, with evidence.",
+       "open_requirements": [],
+       "requirement_texts": [],
+       "evidence": [
+        {
+         "source_id": "req-004",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 35,
+          "end": 41
+         }
+        }
+       ]
+      },
+      {
+       "unit_id": "req-005",
+       "state": "unsatisfied",
+       "match_status": "partial",
+       "contradicted": false,
+       "conditional": false,
+       "required_months": 48,
+       "evidenced_months": 36,
+       "reason": "36 of 48 months are documented. The minimum is not met.",
+       "open_requirements": [
+        "req-005"
+       ],
+       "requirement_texts": [
+        "4+ years of React"
+       ],
+       "evidence": [
+        {
+         "source_id": "req-005",
+         "page_number": null,
+         "block_id": null,
+         "record_id": null,
+         "span": {
+          "start": 18,
+          "end": 23
+         }
+        }
+       ]
+      }
+     ],
+     "note": "Information for a reader. It is no cap, no gate and no hiring decision."
+    }
+   }
+  }
+ ],
+ "errors": [
+  "duration_skill: T15 '2 years of Java experience': None..None for 26..48",
+  "status: T15 '2 years of Java experience': insufficient_information for confirmed [['MAT-SK-006']]",
+  "status: T16 '4 years of Tableau experience': partial for insufficient_information [['MAT-EX-021']]",
+  "status: T24 'Five years as a Civil Engineer': insufficient_information for partial [['MAT-EX-010', 'MAT-UN-001']]"
+ ]
+}

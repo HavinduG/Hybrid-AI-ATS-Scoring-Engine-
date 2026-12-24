@@ -25,7 +25,7 @@ Everything is `multipart/form-data`. There are no query parameters.
 | `job_title` | job-match, analyze | Optional, at most 200 characters |
 | `reference_date` | all | `YYYY-MM-DD`, the date for "present" and durations; default today |
 | `semantic` | job-match, analyze | `off` (default) or `advisory` |
-| `applicability` | job-match, analyze | Optional JSON object: requirement id to `true`/`false`, whether a condition such as "if required by the client" applies. At most 400 entries; every id must exist in the job description |
+| `applicability` | job-match, analyze | Optional JSON object: requirement id to `true`/`false`, whether a condition such as "if required by the client" applies. At most 400 entries; every id must exist in the job description and, with extraction 1.1.0, belong to a requirement with a condition. Get the ids from `POST /api/v1/jobs/extract` with the same text (`applicability: unresolved`) and read them again after any change |
 
 Any other field or any query parameter is refused with 422. Clients cannot send scores, statuses, evidence, file paths,
 model names or configuration versions: the server uses its own.

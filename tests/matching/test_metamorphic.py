@@ -67,8 +67,10 @@ def test_employer_and_institution_prestige_have_no_effect(analyze: Analyze) -> N
     assert decisions(analyze(body, JOB)) == decisions(analyze(other, JOB))
 
 
-def test_or_order_is_irrelevant(analyze: Analyze) -> None:
-    for line in ("MySQL or PostgreSQL", "PostgreSQL or MySQL"):
-        report = analyze(SKILLS, f"- Experience with {line}.")
-        assert report.group_matches[0].status is MatchStatus.CONFIRMED
-        assert skill(report, "skill:mysql").status is MatchStatus.RELATED
+def test_or_order_is_irrelevant(analyze_historical: Analyze, analyze_active: Analyze) -> None:
+    # From policy 1.2.0 a list entry meets "knowledge of", not "experience with".
+    for run, ask in ((analyze_historical, "Experience with"), (analyze_active, "Knowledge of")):
+        for line in ("MySQL or PostgreSQL", "PostgreSQL or MySQL"):
+            report = run(SKILLS, f"- {ask} {line}.")
+            assert report.group_matches[0].status is MatchStatus.CONFIRMED
+            assert skill(report, "skill:mysql").status is MatchStatus.RELATED

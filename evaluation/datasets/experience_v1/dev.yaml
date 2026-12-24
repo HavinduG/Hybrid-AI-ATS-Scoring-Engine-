@@ -1,0 +1,246 @@
+# experience_v1, development split: read and tuned against. See README.md.
+dates:
+  - ["Jan 2021 – Dec 2023", "2021-01", "2023-12"]
+  - ["January 2021 – Present", "2021-01", now]
+  - ["2020–2023", "2020", "2023"]
+  - ["01/2022 – 06/2024", "2022-01", "2024-06"]
+  - ["2021 to Current", "2021", now]
+  - ["Since March 2022", "2022-03", now]
+  - ["15 March 2021 - 3 June 2023", "2021-03-15", "2023-06-03"]
+  - ["March 15, 2021 to June 3, 2023", "2021-03-15", "2023-06-03"]
+  - ["2021-03-15 – 2023-06-01", "2021-03-15", "2023-06-01"]
+  - ["Mar-2021 – Jun-2023", "2021-03", "2023-06"]
+  - ["03/21 - 06/23", "2021-03", "2023-06"]
+  - ["Jan – Jun 2021", "2021-01", "2021-06"]
+  - ["Jan 2021 –", "2021-01", null]
+  - ["Q1 2021 – Q3 2022", "2021", "2022"]
+  - ["Dec 2023 – Jan 2021", "2023-12", "2021-01"]
+  - ["1st March 2021 – 30th June 2022", "2021-03-01", "2022-06-30"]
+cases:
+  - id: D01
+    tags: [skill_start]
+    format: text
+    cv: |
+      Sam Example
+
+      Experience
+      Software Engineer, Finch Ltd
+      Jan 2020 - Dec 2025
+      - Started using React in 2023.
+      - Built APIs in Python from March 2021 to June 2023.
+      - Maintained the Java services throughout.
+      - Built the reports in SQL.
+    work: ["employment 2020-01..2025-12"]
+    ask:
+      - {text: "2+ years of React", scope: skill, need: [24, null], counts: ["2023..2025-12"], status: confirmed}
+      - {text: "3 years of React experience", scope: skill, need: [36, null], counts: ["2023..2025-12"], status: ambiguous}
+      - {text: "5 years of React experience", scope: skill, need: [60, null], counts: ["2023..2025-12"], status: partial}
+      - {text: "2 years of Python", scope: skill, need: [24, null], counts: ["2021-03..2023-06"], status: confirmed}
+      - {text: "5 years of Java experience", scope: skill, need: [60, null], counts: ["2020-01..2025-12"], status: confirmed}
+      - {text: "2 years of SQL", scope: skill, need: [24, null], counts: [], may: ["2020-01..2025-12"], status: partial}
+  - id: D02
+    tags: [overlap]
+    format: pdf
+    cv: |
+      Rita Example
+
+      Experience
+      Backend Developer, Oak Ltd
+      Jan 2020 - Dec 2022
+      - Built payment services.
+      Backend Developer, Elm Ltd
+      Jan 2022 - Dec 2023
+      - Built ledgers.
+    work: ["employment 2020-01..2022-12", "employment 2022-01..2023-12"]
+    ask:
+      - {text: "4 years of experience as a Backend Developer", scope: role, need: [48, null], counts: ["2020-01..2023-12"], status: confirmed}
+      - {text: "5 years of experience as a Backend Developer", scope: role, need: [60, null], counts: ["2020-01..2023-12"], status: partial}
+  - id: D03
+    tags: [exact_title]
+    format: docx
+    cv: |
+      Theo Example
+
+      Experience
+      Civil Engineer, Bridgepoint Ltd
+      Jan 2016 - Present
+      - Designed culverts.
+    work: ["employment 2016-01..now"]
+    ask:
+      - {text: "Ten years of experience as a Civil Engineer", scope: role, need: [120, null], counts: ["2016-01..now"], status: confirmed}
+      - {text: "5 years of experience as a Structural Engineer", scope: role, need: [60, null], counts: [], may: ["2016-01..now"], status: partial}
+      - {text: "3 years of civil engineering experience", scope: domain, need: [36, null], counts: ["2016-01..now"], status: confirmed}
+  - id: D04
+    tags: [qa_engineer, sales_executive]
+    format: text
+    cv: |
+      Una Example
+
+      Experience
+      QA Engineer, Reed Ltd
+      Mar 2021 - Present
+      - Tested releases.
+      Sales Executive, Reed Ltd
+      Mar 2015 - Feb 2021
+      - Sold licences.
+    work: ["employment 2021-03..now", "employment 2015-03..2021-02"]
+    ask:
+      - {text: "5 years in a QA Engineer role", scope: role, need: [60, null], counts: ["2021-03..now"], status: confirmed}
+      - {text: "6 years of experience as a Sales Executive", scope: role, need: [72, null], counts: ["2015-03..2021-02"], status: confirmed}
+      - {text: "8 years of experience as a QA Engineer", scope: role, need: [96, null], counts: ["2021-03..now"], status: partial}
+  - id: D05
+    tags: [aliases]
+    format: text
+    cv: |
+      Vera Example
+
+      Experience
+      Software Developer, Ash Ltd
+      Jan 2021 - Dec 2024
+      - Wrote tools.
+      Fullstack Engineer, Ash Ltd
+      Jan 2025 - Present
+      - Built the portal.
+    work: ["employment 2021-01..2024-12", "employment 2025-01..now"]
+    ask:
+      - {text: "4 years of experience as a Software Engineer", scope: role, need: [48, null], counts: ["2021-01..2024-12"], may: ["2025-01..now"], status: confirmed}
+      - {text: "1 year as a Full-Stack Developer", scope: role, need: [12, null], counts: ["2025-01..now"], may: ["2021-01..2024-12"], status: confirmed}
+      - {text: "3 years as a Full-Stack Developer", scope: role, need: [36, null], counts: ["2025-01..now"], may: ["2021-01..2024-12"], status: partial}
+  - id: D06
+    tags: [types]
+    format: text
+    cv: |
+      Wim Example
+
+      Experience
+      Software Engineering Intern, Finch Ltd
+      Jan 2024 - Jun 2024
+      - Wrote Python.
+      Freelance Web Developer
+      Mar 2021 - Dec 2023
+      - Built sites in React.
+      Junior Developer (part-time), Oak Ltd
+      Jan 2018 - Dec 2018
+      - Fixed bugs.
+
+      Volunteering
+      Volunteer Developer, Food Bank
+      Jan 2019 - Dec 2020
+      - Built a site.
+    work: ["internship 2024-01..2024-06", "freelance 2021-03..2023-12", "part_time 2018-01..2018-12", "volunteer 2019-01..2020-12"]
+    ask:
+      - {text: "2 years of experience", scope: general, need: [24, null], counts: ["2021-03..2023-12", "2018-01..2018-12"], status: confirmed}
+      - {text: "Six months of internship experience", scope: type, need: [6, null], counts: ["2024-01..2024-06"], status: confirmed}
+      - {text: "1 year of freelance experience", scope: type, need: [12, null], counts: ["2021-03..2023-12"], status: confirmed}
+      - {text: "2 years of web development experience", scope: domain, need: [24, null], counts: ["2021-03..2023-12"], may: open, status: confirmed}
+      - {text: "5 years of professional experience", scope: general, need: [60, null], counts: ["2021-03..2023-12", "2018-01..2018-12"], status: partial}
+  - id: D07
+    tags: [projects]
+    format: docx
+    cv: |
+      Xia Example
+
+      Projects
+      Shop app (university project)
+      Jan 2024 - Jun 2024
+      - Built the front end in React.
+      Weather station (personal project)
+      Jan 2025 - Dec 2025
+      - Wrote the firmware in C++.
+    work: ["academic_project 2024-01..2024-06", "personal_project 2025-01..2025-12"]
+    ask:
+      - {text: "3 months of React", scope: skill, need: [3, null], counts: [], may: ["2024-01..2024-06"], status: partial}
+      - {text: "1 year of C++", scope: skill, need: [12, null], counts: ["2025-01..2025-12"], status: confirmed}
+      - {text: "1 year of professional C++ experience", scope: skill, need: [12, null], counts: [], may: [], status: partial}
+      - {text: "6 months of experience, including projects", scope: general, need: [6, null], counts: ["2024-01..2024-06", "2025-01..2025-12"], status: confirmed}
+  - id: D08
+    tags: [conflict]
+    format: text
+    cv: |
+      Yan Example
+
+      Summary
+      Five years of Python.
+
+      Experience
+      Data Engineer, Finch Ltd
+      Jan 2024 - Dec 2025
+      - Built pipelines in Python.
+    work: ["employment 2024-01..2025-12"]
+    ask:
+      - {text: "4 years of Python", scope: skill, need: [48, null], stated: 60, counts: [], may: ["2024-01..2025-12"], status: ambiguous}
+      - {text: "1 year of Python", scope: skill, need: [12, null], stated: 60, counts: [], may: ["2024-01..2025-12"], status: confirmed}
+  - id: D09
+    tags: [boundary]
+    format: text
+    cv: |
+      Zoe Example
+
+      Experience
+      Accountant, Finch Ltd
+      Jan 2020 - Dec 2022
+      - Prepared accounts.
+    work: ["employment 2020-01..2022-12"]
+    ask:
+      - {text: "A minimum of 36 months of accounting experience", scope: domain, need: [36, null], counts: ["2020-01..2022-12"], status: confirmed}
+      - {text: "Three or more years as an accountant", scope: role, need: [36, null], counts: ["2020-01..2022-12"], status: confirmed}
+      - {text: "At least 37 months as an accountant", scope: role, need: [37, null], counts: ["2020-01..2022-12"], status: partial}
+      - {text: "Between two and five years of experience", scope: general, need: [24, 60], counts: ["2020-01..2022-12"], status: confirmed}
+      - {text: "Up to three years of experience", scope: general, need: [null, 36], counts: ["2020-01..2022-12"], status: confirmed}
+      - {text: "No more than two years of experience", scope: general, need: [null, 24], counts: ["2020-01..2022-12"], status: partial}
+      - {text: "More than 3 years of experience", scope: general, need: [37, null], counts: ["2020-01..2022-12"], status: partial}
+      - {text: "Minimum 35 months of experience", scope: general, need: [35, null], counts: ["2020-01..2022-12"], status: confirmed}
+  - id: D10
+    tags: [bad_dates]
+    format: text
+    cv: |
+      Abe Example
+
+      Experience
+      Data Analyst, Birch Ltd
+      Jan 2027 - Dec 2028
+      - Will report.
+      Data Analyst, Birch Ltd
+      Dec 2023 - Jan 2021
+      - Reported.
+      Data Analyst, Pine Ltd
+      Jan 2024 - Dec 2025
+      - Reported.
+      Data Analyst, Pine Ltd
+      Jan 2024 - Dec 2025
+      - Reported again.
+    work: ["employment 2024-01..2025-12"]
+    ask:
+      - {text: "2 years of experience as a Data Analyst", scope: role, need: [24, null], counts: ["2024-01..2025-12"], may: open, status: confirmed}
+      - {text: "4 years of experience as a Data Analyst", scope: role, need: [48, null], counts: ["2024-01..2025-12"], may: open, status: insufficient_information}
+  - id: D11
+    tags: [ownership]
+    format: text
+    cv: |
+      Bea Example
+
+      Experience
+      Office Manager, Birch Ltd
+      Jan 2018 - Dec 2024
+      - Worked with a team that has used Kubernetes since 2019.
+      - Never used Java.
+      - Learning Go since 2023.
+    work: ["employment 2018-01..2024-12"]
+    ask:
+      - {text: "3 years of Kubernetes experience", scope: skill, need: [36, null], counts: [], may: [], status: insufficient_information}
+      - {text: "3 years of Java", scope: skill, need: [36, null], counts: [], may: [], status: not_evidenced}
+      - {text: "1 year of Go experience", scope: skill, need: [12, null], counts: [], may: [], status: partial}
+  - id: D12
+    tags: [lists]
+    format: text
+    cv: |
+      Cal Example
+
+      Skills
+      Python (2019 - 2021), Java, SQL (3 years), Docker (since January 2024)
+    work: []
+    ask:
+      - {text: "1 year of Python", scope: skill, need: [12, null], counts: ["2019..2021"], status: confirmed}
+      - {text: "1 year of Java", scope: skill, need: [12, null], counts: [], may: open, status: partial}
+      - {text: "3 years of SQL", scope: skill, need: [36, null], stated: 36, counts: [], may: open, status: confirmed}
+      - {text: "4 years of Docker", scope: skill, need: [48, null], counts: ["2024-01..now"], status: partial}

@@ -1,0 +1,392 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.1"
+  },
+  "runs": 10,
+  "unit": "milliseconds",
+  "1.0.0": {
+    "small_cv_3_req": {
+      "requirements": 3,
+      "full_request": {
+        "n": 10,
+        "median": 1415.16,
+        "p95": 1556.63,
+        "max": 1564.52,
+        "first": 1581.73
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1287.09,
+        "p95": 1401.58,
+        "max": 1514.03,
+        "first": 1319.25
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 0.96,
+        "p95": 2.75,
+        "max": 2.77,
+        "first": 0.95
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 6.56,
+        "p95": 15.19,
+        "max": 18.68,
+        "first": 5.34
+      },
+      "matching": {
+        "n": 10,
+        "median": 1.76,
+        "p95": 4.14,
+        "max": 4.34,
+        "first": 1.59
+      }
+    },
+    "medium_cv_10_req": {
+      "requirements": 10,
+      "full_request": {
+        "n": 10,
+        "median": 1555.66,
+        "p95": 1583.9,
+        "max": 1650.68,
+        "first": 1642.34
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1312.07,
+        "p95": 1417.09,
+        "max": 1469.24,
+        "first": 1291.96
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 1.71,
+        "p95": 2.64,
+        "max": 4.43,
+        "first": 3.31
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 12.66,
+        "p95": 13.77,
+        "max": 14.86,
+        "first": 15.81
+      },
+      "matching": {
+        "n": 10,
+        "median": 4.34,
+        "p95": 4.47,
+        "max": 4.51,
+        "first": 6.6
+      }
+    },
+    "large_cv_25_req": {
+      "requirements": 25,
+      "full_request": {
+        "n": 10,
+        "median": 1956.06,
+        "p95": 2092.32,
+        "max": 2115.63,
+        "first": 1768.85
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1680.19,
+        "p95": 1802.73,
+        "max": 1828.27,
+        "first": 1569.61
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 5.11,
+        "p95": 13.11,
+        "max": 13.46,
+        "first": 3.41
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 40.05,
+        "p95": 66.81,
+        "max": 72.34,
+        "first": 25.92
+      },
+      "matching": {
+        "n": 10,
+        "median": 10.6,
+        "p95": 18.6,
+        "max": 21.56,
+        "first": 10.7
+      }
+    },
+    "large_cv_3_req": {
+      "requirements": 3,
+      "full_request": {
+        "n": 10,
+        "median": 1862.05,
+        "p95": 1956.9,
+        "max": 1994.05,
+        "first": 1934.49
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1535.46,
+        "p95": 1750.03,
+        "max": 1750.83,
+        "first": 1669.48
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 0.75,
+        "p95": 1.1,
+        "max": 1.54,
+        "first": 1.01
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 24.6,
+        "p95": 40.08,
+        "max": 42.76,
+        "first": 29.07
+      },
+      "matching": {
+        "n": 10,
+        "median": 2.26,
+        "p95": 2.52,
+        "max": 2.57,
+        "first": 2.5
+      }
+    },
+    "small_cv_25_req": {
+      "requirements": 25,
+      "full_request": {
+        "n": 10,
+        "median": 1505.53,
+        "p95": 1573.33,
+        "max": 1607.9,
+        "first": 1302.74
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1232.13,
+        "p95": 1274.35,
+        "max": 1412.68,
+        "first": 1224.46
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 4.26,
+        "p95": 7.79,
+        "max": 8.84,
+        "first": 6.49
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 5.69,
+        "p95": 11.98,
+        "max": 13.17,
+        "first": 6.59
+      },
+      "matching": {
+        "n": 10,
+        "median": 4.77,
+        "p95": 8.19,
+        "max": 8.95,
+        "first": 8.13
+      }
+    }
+  },
+  "1.1.0": {
+    "small_cv_3_req": {
+      "requirements": 3,
+      "full_request": {
+        "n": 10,
+        "median": 1497.99,
+        "p95": 1554.34,
+        "max": 1670.95,
+        "first": 1584.37
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1222.46,
+        "p95": 1296.4,
+        "max": 1328.95,
+        "first": 1193.12
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 3.62,
+        "p95": 4.68,
+        "max": 5.27,
+        "first": 1.52
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 13.41,
+        "p95": 19.23,
+        "max": 19.96,
+        "first": 6.0
+      },
+      "matching": {
+        "n": 10,
+        "median": 3.0,
+        "p95": 4.26,
+        "max": 4.67,
+        "first": 1.83
+      }
+    },
+    "medium_cv_10_req": {
+      "requirements": 10,
+      "full_request": {
+        "n": 10,
+        "median": 1551.16,
+        "p95": 1619.85,
+        "max": 1685.1,
+        "first": 1599.02
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1286.14,
+        "p95": 1444.97,
+        "max": 1546.84,
+        "first": 1334.92
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 2.69,
+        "p95": 9.45,
+        "max": 10.86,
+        "first": 2.8
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 12.92,
+        "p95": 31.97,
+        "max": 33.93,
+        "first": 12.95
+      },
+      "matching": {
+        "n": 10,
+        "median": 4.27,
+        "p95": 5.96,
+        "max": 6.37,
+        "first": 4.32
+      }
+    },
+    "large_cv_25_req": {
+      "requirements": 25,
+      "full_request": {
+        "n": 10,
+        "median": 1929.63,
+        "p95": 2103.88,
+        "max": 2155.7,
+        "first": 1912.02
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1635.54,
+        "p95": 1712.18,
+        "max": 1747.38,
+        "first": 1766.73
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 6.23,
+        "p95": 9.02,
+        "max": 16.62,
+        "first": 8.38
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 27.24,
+        "p95": 42.86,
+        "max": 64.95,
+        "first": 34.34
+      },
+      "matching": {
+        "n": 10,
+        "median": 10.71,
+        "p95": 11.51,
+        "max": 16.04,
+        "first": 10.96
+      }
+    },
+    "large_cv_3_req": {
+      "requirements": 3,
+      "full_request": {
+        "n": 10,
+        "median": 1964.76,
+        "p95": 2252.8,
+        "max": 2343.28,
+        "first": 1979.66
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1687.46,
+        "p95": 1935.25,
+        "max": 3279.45,
+        "first": 1561.87
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 2.55,
+        "p95": 3.35,
+        "max": 4.72,
+        "first": 1.83
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 39.62,
+        "p95": 54.93,
+        "max": 73.1,
+        "first": 29.94
+      },
+      "matching": {
+        "n": 10,
+        "median": 2.57,
+        "p95": 4.35,
+        "max": 5.9,
+        "first": 2.56
+      }
+    },
+    "small_cv_25_req": {
+      "requirements": 25,
+      "full_request": {
+        "n": 10,
+        "median": 1683.92,
+        "p95": 2262.24,
+        "max": 2434.34,
+        "first": 1680.49
+      },
+      "parsing": {
+        "n": 10,
+        "median": 1494.84,
+        "p95": 1670.38,
+        "max": 1777.43,
+        "first": 1408.37
+      },
+      "job_extraction": {
+        "n": 10,
+        "median": 9.03,
+        "p95": 16.36,
+        "max": 19.52,
+        "first": 11.76
+      },
+      "cv_extraction": {
+        "n": 10,
+        "median": 7.42,
+        "p95": 12.7,
+        "max": 13.25,
+        "first": 8.07
+      },
+      "matching": {
+        "n": 10,
+        "median": 5.41,
+        "p95": 7.59,
+        "max": 8.14,
+        "first": 5.99
+      }
+    }
+  }
+}

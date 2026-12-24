@@ -41,6 +41,7 @@ from ats_engine.domain.cv import (
     SkillExperienceStatement,
     SkillOccurrence,
 )
+from ats_engine.domain.evidence import TextSpan
 from ats_engine.domain.extraction import (
     DurationPrecision,
     ExperienceDuration,
@@ -48,6 +49,7 @@ from ats_engine.domain.extraction import (
     ExtractionWarning,
 )
 from ats_engine.extraction.config import ExtractionConfig
+from ats_engine.extraction.cv_corrections import StatedLevel, level_follows, stated_level
 from ats_engine.extraction.sections import section_for
 from ats_engine.extraction.statements import activity_denied, claims, line_tokens, read
 from ats_engine.extraction.taxonomy import AliasKind, IndexedAlias, Taxonomy
@@ -228,6 +230,7 @@ C = SkillContext
 _FREE_TEXT: Final = frozenset(
     {C.SKILL_LIST, C.SUMMARY_CLAIM, C.WORK_EXPERIENCE, C.PROJECT, C.OTHER}
 )
+_LEVEL_COUNTS: Final = _FREE_TEXT | {C.UNCERTAIN, C.UNCLASSIFIED}
 _SAYS_USED: Final = frozenset({MentionQualifier.HISTORICAL, MentionQualifier.PERSONAL})
 
 
@@ -337,6 +340,7 @@ class SkillExtractor:
     def __init__(self, taxonomy: Taxonomy, config: ExtractionConfig) -> None:
         self.taxonomy = taxonomy
         self.config = config
+        self.corrected = config.corrections is not None and config.corrections.cv_records
         self._fuzzy_index: dict[str, list[IndexedAlias]] | None = None
 
     # ------------------------------------------------------------------ matching
@@ -713,6 +717,14 @@ class SkillExtractor:
                 years = in_years(yb.group("n"), yb.group("u"))
         return level, years
 
+    @staticmethod
+    def _stated_level(text: ExtractionText, mention: RawMention) -> StatedLevel | None:
+        line, lines = mention.line, text.lines
+        following = lines[line.index + 1] if line.index + 1 < len(lines) else None
+        below = (following.start, following.end) if following else None
+        at = (mention.start, mention.end)
+        return stated_level(text.text, (line.start, line.end), at, below)
+
     # ------------------------------------------------------------------ extraction
     def extract(
         self,
@@ -735,6 +747,17 @@ class SkillExtractor:
             mentions += self._fuzzy_line(line, mentions)
             kept = self.filter_ambiguous(mentions, stype)
             label_end = _label_end(line, stype)
+            if self.corrected and label_end > line.start:
+                # "Jira: elementary level" and "Docker: used daily" name a skill, not a category.
+                label = line.text[: label_end - line.start]
+                named = any(
+                    not label[: m.start - line.start].strip(" *-\u2022")
+                    and not label[m.end - line.start :].strip(" :")
+                    for m in kept
+                )
+                rest = text.text[label_end : line.end]
+                if named and (level_follows(rest) or not any(m.start >= label_end for m in kept)):
+                    label_end = line.start
             kept = [m for m in kept if m.start >= label_end]
             activity = [m for m in self.match_line(line, cues=True)
                         if not any(m.start < k.end and k.start < m.end for k in kept)]  # fmt: skip
@@ -799,6 +822,13 @@ class SkillExtractor:
                 ):
                     continue  # "learned how they led a team": not the candidate's activity
                 level, years = self._proficiency(text, m)
+                stated = self._stated_level(text, m) if self.corrected else None
+                if self.corrected and not (level and level[:1].isdigit()):
+                    level = stated.text if stated and stated.in_entry else None
+                if stated and stated.context and said is None and context in _FREE_TEXT:
+                    context, cue_text = stated.context, stated.text
+                    if context is C.UNCERTAIN:
+                        qualifier = qualifier or MentionQualifier.BASIC
                 if (
                     context in _FREE_TEXT
                     and cue_text is None
@@ -809,6 +839,8 @@ class SkillExtractor:
                     and not claimed[context not in {C.SUMMARY_CLAIM, C.OTHER}]
                 ):
                     context = C.UNCLASSIFIED
+                if stated and level is None and context in _LEVEL_COUNTS:
+                    level = stated.text  # in a sentence: recorded, but it claims nothing by itself
                 status = (
                     ExtractionStatus.AMBIGUOUS
                     if m.alias is not None and m.alias.alias.ambiguous
@@ -831,6 +863,9 @@ class SkillExtractor:
                     section_type=stype or CVSectionType.UNCLASSIFIED,
                     record_id=record.record_id if record else None,
                     proficiency_text=level,
+                    proficiency_span=TextSpan(start=stated.start, end=stated.end)
+                    if stated and level == stated.text
+                    else None,
                     evidence=evidence,
                 )
                 occurrences[m.skill_id].append((occ, years, line.index))
@@ -868,39 +903,8 @@ class SkillExtractor:
         records: list[RecordSpan],
     ) -> SkillEntity:
         rec = self.taxonomy.records[skill_id]
-        contexts = {o.context for o, _, _ in occs}
-        positive_ctx = contexts & {
-            SkillContext.WORK_EXPERIENCE, SkillContext.PROJECT, SkillContext.DEMONSTRATED_ACTIVITY,
-            SkillContext.CERTIFICATION, SkillContext.EDUCATION, SkillContext.TRAINING,
-            SkillContext.SKILL_LIST, SkillContext.SUMMARY_CLAIM, SkillContext.SELF_REPORTED_CLAIM,
-            SkillContext.OTHER,
-        }  # fmt: skip
         S, C = SkillEvidenceStatus, SkillContext
-        # "No AWS certification" says nothing against knowing AWS.
-        denied = any(
-            o.context is C.NEGATED and o.qualifier is not MentionQualifier.CREDENTIAL_DENIED
-            for o, _, _ in occs
-        )
-        if denied and positive_ctx:
-            status = S.CONFLICTING
-        elif contexts & {C.WORK_EXPERIENCE, C.PROJECT, C.DEMONSTRATED_ACTIVITY}:
-            status = S.DEMONSTRATED
-        elif C.CERTIFICATION in contexts:
-            status = S.CERTIFIED
-        elif contexts & {C.EDUCATION, C.TRAINING}:
-            status = S.EDUCATION_OR_TRAINING
-        elif contexts & {C.SKILL_LIST, C.SUMMARY_CLAIM, C.SELF_REPORTED_CLAIM, C.OTHER}:
-            status = S.LISTED
-        elif C.UNCERTAIN in contexts:
-            status = S.UNCERTAIN
-        elif C.THIRD_PARTY in contexts:
-            status = S.THIRD_PARTY_ONLY
-        elif C.LEARNING in contexts:
-            status = S.LEARNING_ONLY
-        elif not denied and C.UNCLASSIFIED in contexts:
-            status = S.UNCLASSIFIED_ONLY
-        else:
-            status = S.NEGATED_ONLY
+        status = skill_evidence_status([o for o, _, _ in occs])
         distinct = {(o.context, o.section_type, o.record_id) for o, _, _ in occs}
         levels = sorted({o.proficiency_text for o, _, _ in occs if o.proficiency_text})
         years = [
@@ -956,6 +960,40 @@ class SkillExtractor:
             else ExtractionStatus.CLEAR,
             notes=notes,
         )
+
+
+def skill_evidence_status(occurrences: list[SkillOccurrence]) -> SkillEvidenceStatus:
+    """The strongest evidence over all mentions of one skill (shared with evidence eligibility)."""
+    S, C = SkillEvidenceStatus, SkillContext
+    contexts = {o.context for o in occurrences}
+    positive_ctx = contexts & {
+        C.WORK_EXPERIENCE, C.PROJECT, C.DEMONSTRATED_ACTIVITY, C.CERTIFICATION, C.EDUCATION,
+        C.TRAINING, C.SKILL_LIST, C.SUMMARY_CLAIM, C.SELF_REPORTED_CLAIM, C.OTHER,
+    }  # fmt: skip
+    # "No AWS certification" says nothing against knowing AWS.
+    denied = any(
+        o.context is C.NEGATED and o.qualifier is not MentionQualifier.CREDENTIAL_DENIED
+        for o in occurrences
+    )
+    if denied and positive_ctx:
+        return S.CONFLICTING
+    if contexts & {C.WORK_EXPERIENCE, C.PROJECT, C.DEMONSTRATED_ACTIVITY}:
+        return S.DEMONSTRATED
+    if C.CERTIFICATION in contexts:
+        return S.CERTIFIED
+    if contexts & {C.EDUCATION, C.TRAINING}:
+        return S.EDUCATION_OR_TRAINING
+    if contexts & {C.SKILL_LIST, C.SUMMARY_CLAIM, C.SELF_REPORTED_CLAIM, C.OTHER}:
+        return S.LISTED
+    if C.UNCERTAIN in contexts:
+        return S.UNCERTAIN
+    if C.THIRD_PARTY in contexts:
+        return S.THIRD_PARTY_ONLY
+    if C.LEARNING in contexts:
+        return S.LEARNING_ONLY
+    if not denied and C.UNCLASSIFIED in contexts:
+        return S.UNCLASSIFIED_ONLY
+    return S.NEGATED_ONLY
 
 
 _COMPANY_SUFFIXES: Final = frozenset({"plc", "ltd", "llc", "inc", "gmbh", "llp", "pvt"})

@@ -1,0 +1,592 @@
+# experience_v1, test split. Written before the engine of step 8.6 was run; see README.md.
+dates:
+  - ["June 2019 – March 2022", "2019-06", "2022-03"]
+  - ["Oct 2021 - Present", "2021-10", now]
+  - ["2016–2019", "2016", "2019"]
+  - ["09/2020 – 02/2023", "2020-09", "2023-02"]
+  - ["2018 to Current", "2018", now]
+  - ["Since November 2024", "2024-11", now]
+  - ["4 May 2020 - 18 September 2021", "2020-05-04", "2021-09-18"]
+  - ["August 1, 2017 to December 31, 2019", "2017-08-01", "2019-12-31"]
+  - ["2021-02-01 – 2023-07-31", "2021-02-01", "2023-07-31"]
+  - ["from April 2018 to July 2020", "2018-04", "2020-07"]
+  - ["Nov-2019 – Apr-2022", "2019-11", "2022-04"]
+  - ["05/19 - 08/22", "2019-05", "2022-08"]
+  - ["Feb – Aug 2023", "2023-02", "2023-08"]
+  - ["December 2025 –", "2025-12", null]
+  - ["July '18 – May '20", "2018-07", "2020-05"]
+  - ["2022 – now", "2022", now]
+  - ["Sept 2020 until Jan 2021", "2020-09", "2021-01"]
+  - ["2012-14", "2012", "2014"]
+  - ["1st June 2023 to date", "2023-06-01", now]
+  - ["Mar. 2015 – Jun. 2018", "2015-03", "2018-06"]
+  - ["2019.04 - 2021.10", "2019-04", "2021-10"]
+  - ["Q2 2020 – Q4 2021", "2020", "2021"]
+  - ["May 2022 – Feb 2020", "2022-05", "2020-02"]
+  - ["2009 – 2013", "2009", "2013"]
+  - ["January 2024 through March 2025", "2024-01", "2025-03"]
+  - ["Oct 2014 — Nov 2016", "2014-10", "2016-11"]
+  - ["11/2025 – Present", "2025-11", now]
+  - ["20 January 2022 – Present", "2022-01-20", now]
+  - ["2020 - 2020", "2020", "2020"]
+  - ["Summer 2019 – Winter 2020", "2019", "2020"]
+cases:
+  - id: T01
+    tags: [graduate, internship, academic_project]
+    format: pdf
+    cv: |
+      Nadia Perera
+
+      Education
+      BSc Computer Science, University of Kelmsford, 2022 - 2026
+
+      Internships
+      Software Engineering Intern, Brightloom Ltd
+      June 2025 - August 2025
+      - Wrote unit tests in Python for the billing module.
+
+      Projects
+      Timetable planner (final year project)
+      October 2025 - May 2026
+      - Built the web client in React and the API in Python.
+
+      Skills
+      Python, React, SQL
+    work: ["internship 2025-06..2025-08", "academic_project 2025-10..2026-05"]
+    ask:
+      - {text: "1 year of professional Python experience", scope: skill, need: [12, null], counts: [], may: [], status: partial}
+      - {text: "Three months of internship experience", scope: type, need: [3, null], counts: ["2025-06..2025-08"], status: confirmed}
+      - {text: "At least 6 months of React experience", scope: skill, need: [6, null], counts: [], may: ["2025-10..2026-05"], status: partial}
+      - {text: "2 years of work experience", scope: general, need: [24, null], counts: [], status: not_evidenced}
+  - id: T02
+    tags: [junior, civil_engineer]
+    format: docx
+    cv: |
+      Oliver Stance
+
+      Work Experience
+      Civil Engineer | Harrow Bridgeworks Ltd | Sep 2023 - Present
+      - Designed drainage for two housing estates in AutoCAD.
+      Assistant Civil Engineer | Tarn Consulting | Jul 2021 - Aug 2023
+      - Checked setting-out drawings on site.
+
+      Education
+      BEng Civil Engineering, 2018 - 2021
+    work: ["employment 2023-09..now", "employment 2021-07..2023-08"]
+    ask:
+      - {text: "A minimum of 30 months of experience as a Civil Engineer", scope: role, need: [30, null], counts: ["2023-09..now"], status: confirmed}
+      - {text: "At least five years of experience", scope: general, need: [60, null], counts: ["2021-07..now"], status: confirmed}
+      - {text: "5 years of experience as a Civil Engineer", scope: role, need: [60, null], counts: ["2023-09..now"], may: ["2021-07..2023-08"], status: partial}
+      - {text: "3+ years of AutoCAD", scope: skill, need: [36, null], counts: [], may: ["2023-09..now"], status: partial}
+  - id: T03
+    tags: [mid, qa_engineer, alias]
+    format: text
+    cv: |
+      Leila Osman
+
+      Employment History
+      Quality Assurance Engineer
+      Coppergate Software Ltd
+      February 2020 - January 2025
+      - Automated regression suites in Selenium from March 2022 to January 2025.
+      - Wrote test plans for the mobile app.
+
+      Test Analyst
+      Fennel Systems Ltd
+      Jan 2018 - Jan 2020
+      - Ran manual test cycles.
+    work: ["employment 2020-02..2025-01", "employment 2018-01..2020-01"]
+    ask:
+      - {text: "Five years of experience as a QA Engineer", scope: role, need: [60, null], counts: ["2020-02..2025-01"], status: confirmed}
+      - {text: "At least 3 years of Selenium experience", scope: skill, need: [36, null], counts: ["2022-03..2025-01"], status: partial}
+      - {text: "2 years of Selenium", scope: skill, need: [24, null], counts: ["2022-03..2025-01"], status: confirmed}
+      - {text: "7 years of quality assurance experience", scope: domain, need: [84, null], counts: ["2018-01..2025-01"], status: confirmed}
+  - id: T04
+    tags: [senior, overlap, simultaneous]
+    format: pdf
+    cv: |
+      Henrik Dahl
+
+      Professional Experience
+      Senior Accountant, Moorland Audit LLP
+      Jan 2019 - Dec 2023
+      - Prepared consolidated accounts for six clients.
+      Accountant (part-time), Riverside Housing Trust
+      Jan 2021 - Dec 2024
+      - Kept the ledgers of the trust.
+      Accountant, Bexley Foods Ltd
+      Mar 2016 - Dec 2018
+      - Prepared monthly accounts.
+    work: ["employment 2019-01..2023-12", "part_time 2021-01..2024-12", "employment 2016-03..2018-12"]
+    ask:
+      - {text: "At least 8 years of experience as an Accountant", scope: role, need: [96, null], counts: ["2016-03..2024-12"], status: confirmed}
+      - {text: "10 years of accounting experience", scope: domain, need: [120, null], counts: ["2016-03..2024-12"], status: partial}
+      - {text: "5 years of experience as a Senior Accountant", scope: role, need: [60, null], counts: ["2019-01..2023-12"], status: confirmed}
+      - {text: "No more than ten years of experience", scope: general, need: [null, 120], counts: ["2016-03..2024-12"], status: confirmed}
+  - id: T05
+    tags: [mid, devops_engineer, skill_start]
+    format: docx
+    cv: |
+      Tomasz Wilk
+
+      Summary
+      Infrastructure specialist.
+
+      Experience
+      DevOps Engineer, Larkfield Cloud Ltd
+      Jan 2020 - Dec 2025
+      - Started using Terraform in January 2023 to describe the network.
+      - Ran the Jenkins servers throughout.
+      - Moved the services to Kubernetes.
+    work: ["employment 2020-01..2025-12"]
+    ask:
+      - {text: "3 years of Terraform experience", scope: skill, need: [36, null], counts: ["2023-01..2025-12"], status: confirmed}
+      - {text: "5+ years of Terraform", scope: skill, need: [60, null], counts: ["2023-01..2025-12"], status: partial}
+      - {text: "4 years of experience with Jenkins", scope: skill, need: [48, null], counts: ["2020-01..2025-12"], status: confirmed}
+      - {text: "3 years of Kubernetes", scope: skill, need: [36, null], counts: [], may: ["2020-01..2025-12"], status: partial}
+      - {text: "6 years in a DevOps Engineer role", scope: role, need: [72, null], counts: ["2020-01..2025-12"], status: confirmed}
+  - id: T06
+    tags: [career_changer, data_analyst, unrelated]
+    format: text
+    cv: |
+      Grace Adeyemi
+
+      Work History
+      Data Analyst, Osprey Retail Ltd
+      May 2024 - Present
+      - Built sales dashboards in Tableau.
+      Chef, The Copper Pot
+      Apr 2014 - Apr 2024
+      - Ran the evening kitchen.
+    work: ["employment 2024-05..now", "employment 2014-04..2024-04"]
+    ask:
+      - {text: "At least 5 years of experience as a Data Analyst", scope: role, need: [60, null], counts: ["2024-05..now"], status: partial}
+      - {text: "Two years as a Data Analyst", scope: role, need: [24, null], counts: ["2024-05..now"], status: confirmed}
+      - {text: "10 years of work experience", scope: general, need: [120, null], counts: ["2014-04..now"], status: confirmed}
+  - id: T07
+    tags: [freelancer, year_only]
+    format: pdf
+    cv: |
+      Ines Marchetti
+
+      Experience
+      Freelance Web Developer
+      2019 - 2023
+      - Built shop sites in PHP and React for small businesses.
+      Web Developer, Alder Studio Ltd
+      Jan 2024 - Present
+      - Built landing pages.
+    work: ["freelance 2019..2023", "employment 2024-01..now"]
+    ask:
+      - {text: "3 years of freelance experience", scope: type, need: [36, null], counts: ["2019..2023"], status: confirmed}
+      - {text: "7 years of experience as a Web Developer", scope: role, need: [84, null], counts: ["2019..2023", "2024-01..now"], status: ambiguous}
+      - {text: "Minimum 6 years of commercial experience", scope: general, need: [72, null], counts: ["2019..2023", "2024-01..now"], status: ambiguous}
+      - {text: "2 years of professional PHP experience", scope: skill, need: [24, null], counts: [], may: ["2019..2023"], status: partial}
+  - id: T08
+    tags: [mid, conflict]
+    format: text
+    cv: |
+      Rohan Mistry
+
+      Profile
+      Eight years of Java.
+
+      Experience
+      Backend Developer, Quillon Ltd
+      Mar 2023 - Present
+      - Built order services in Java.
+      Education
+      BSc Mathematics, 2010 - 2013
+    work: ["employment 2023-03..now"]
+    ask:
+      - {text: "At least 6 years of Java", scope: skill, need: [72, null], stated: 96, counts: [], may: ["2023-03..now"], status: ambiguous}
+      - {text: "3 years of Java experience", scope: skill, need: [36, null], stated: 96, counts: [], may: ["2023-03..now"], status: confirmed}
+      - {text: "Over 3 years of experience as a Backend Developer", scope: role, need: [37, null], counts: ["2023-03..now"], status: confirmed}
+  - id: T09
+    tags: [boundary, sales_executive]
+    format: docx
+    cv: |
+      Priya Nair
+
+      Experience
+      Sales Executive - Lindale Motors Ltd
+      July 2021 - May 2024
+      - Sold vans to trade customers.
+    work: ["employment 2021-07..2024-05"]
+    ask:
+      - {text: "At least three years of experience as a Sales Executive", scope: role, need: [36, null], counts: ["2021-07..2024-05"], status: partial}
+      - {text: "35 months of sales experience", scope: domain, need: [35, null], counts: ["2021-07..2024-05"], status: confirmed}
+      - {text: "Between two and five years of experience as a Sales Executive", scope: role, need: [24, 60], counts: ["2021-07..2024-05"], status: confirmed}
+      - {text: "Up to two years of sales experience", scope: domain, need: [null, 24], counts: ["2021-07..2024-05"], status: partial}
+  - id: T10
+    tags: [boundary, exact_36]
+    format: text
+    cv: |
+      Mina Farouk
+
+      Experience
+      Cloud Engineer, Brackwater Systems Ltd
+      1 April 2022 - 31 March 2025
+      - Looked after the hosting accounts.
+    work: ["employment 2022-04..2025-03"]
+    ask:
+      - {text: "Minimum of 36 months as a Cloud Engineer", scope: role, need: [36, null], counts: ["2022-04..2025-03"], status: confirmed}
+      - {text: "37 months of experience", scope: general, need: [37, null], counts: ["2022-04..2025-03"], status: partial}
+      - {text: "Three or more years of experience", scope: general, need: [36, null], counts: ["2022-04..2025-03"], status: confirmed}
+      - {text: "No more than three years of experience", scope: general, need: [null, 36], counts: ["2022-04..2025-03"], status: confirmed}
+      - {text: "Six months of experience as a Cloud Engineer", scope: role, need: [6, null], counts: ["2022-04..2025-03"], status: confirmed}
+  - id: T11
+    tags: [undated]
+    format: text
+    cv: |
+      Karl Jensen
+
+      Experience
+      Accountant, Norvik Shipping Ltd
+      - Kept the purchase ledger.
+      Accountant, Fjell Energy Ltd
+      Feb 2022 - Jan 2024
+      - Prepared VAT returns.
+    work: ["employment 2022-02..2024-01"]
+    ask:
+      - {text: "2 years of experience as an Accountant", scope: role, need: [24, null], counts: ["2022-02..2024-01"], may: open, status: confirmed}
+      - {text: "5 years of experience as an Accountant", scope: role, need: [60, null], counts: ["2022-02..2024-01"], may: open, status: insufficient_information}
+  - id: T12
+    tags: [duplicate, reversed]
+    format: pdf
+    cv: |
+      Yusuf Demir
+
+      Experience
+      Full Stack Engineer, Pinewell Apps Ltd
+      Jan 2021 - Jun 2024
+      - Built the booking platform.
+      Full Stack Engineer, Pinewell Apps Ltd
+      Jan 2021 - Jun 2024
+      - Mentored two juniors.
+      Backend Developer, Corvid Data Ltd
+      Dec 2020 - Mar 2018
+      - Maintained import jobs.
+    work: ["employment 2021-01..2024-06"]
+    ask:
+      - {text: "4 years of experience as a Full-Stack Developer", scope: role, need: [48, null], counts: ["2021-01..2024-06"], status: partial}
+      - {text: "3 years as a Full-Stack Developer", scope: role, need: [36, null], counts: ["2021-01..2024-06"], status: confirmed}
+      - {text: "Six years of experience", scope: general, need: [72, null], counts: ["2021-01..2024-06"], may: open, status: insufficient_information}
+  - id: T13
+    tags: [future]
+    format: text
+    cv: |
+      Elena Rossi
+
+      Experience
+      Data Analyst, Tidewater Foods Ltd
+      Sep 2026 - Dec 2027
+      - Will build stock reports.
+      Data Analyst, Kestrel Bank plc
+      Sep 2024 - Present
+      - Builds risk reports in SQL.
+    work: ["employment 2024-09..now"]
+    ask:
+      - {text: "At least 2 years of experience as a Data Analyst", scope: role, need: [24, null], counts: ["2024-09..now"], status: partial}
+      - {text: "20 months of experience as a Data Analyst", scope: role, need: [20, null], counts: ["2024-09..now"], status: confirmed}
+  - id: T14
+    tags: [volunteer, career_gap]
+    format: docx
+    cv: |
+      Amara Okafor
+
+      Experience
+      Teacher, Hillside Primary School
+      Sep 2012 - Jul 2016
+      - Taught mathematics to years five and six.
+      Teacher, Oakbank Academy
+      Sep 2021 - Present
+      - Teaches mathematics.
+
+      Volunteering
+      Volunteer Tutor, Reading Matters
+      Jan 2018 - Dec 2020
+      - Read with children twice a week.
+    work: ["employment 2012-09..2016-07", "employment 2021-09..now", "volunteer 2018-01..2020-12"]
+    ask:
+      - {text: "8 years of teaching experience", scope: domain, need: [96, null], counts: ["2012-09..2016-07", "2021-09..now"], status: confirmed}
+      - {text: "10 years of experience as a Teacher", scope: role, need: [120, null], counts: ["2012-09..2016-07", "2021-09..now"], status: partial}
+      - {text: "2 years of volunteering experience", scope: type, need: [24, null], counts: ["2018-01..2020-12"], status: confirmed}
+  - id: T15
+    tags: [skill_list_only]
+    format: text
+    cv: |
+      Dana Whitlock
+
+      Skills
+      Python (4 years), Go, Docker (since May 2021), Java (2016 - 2019)
+
+      Experience
+      Software Developer, Umbra Labs Ltd
+      Jan 2016 - Present
+      - Wrote tooling.
+    work: ["employment 2016-01..now"]
+    ask:
+      - {text: "3 years of Python", scope: skill, need: [36, null], stated: 48, counts: [], may: open, status: confirmed}
+      - {text: "2 years of Go", scope: skill, need: [24, null], counts: [], may: open, status: partial}
+      - {text: "At least five years of Docker", scope: skill, need: [60, null], counts: ["2021-05..now"], status: confirmed}
+      - {text: "2 years of Java experience", scope: skill, need: [24, null], counts: ["2016..2019"], status: confirmed}
+      - {text: "Ten years of experience as a Software Engineer", scope: role, need: [120, null], counts: ["2016-01..now"], status: confirmed}
+  - id: T16
+    tags: [ownership]
+    format: text
+    cv: |
+      Felix Brandt
+
+      Experience
+      Project Coordinator, Stonewick Ltd
+      Jan 2020 - Dec 2024
+      - Coordinated a team that had used Kotlin since 2015.
+      - Received weekly reports from Tableau since January 2020.
+      - Started learning Python in 2022.
+    work: ["employment 2020-01..2024-12"]
+    ask:
+      - {text: "3 years of Kotlin experience", scope: skill, need: [36, null], counts: [], may: [], status: insufficient_information}
+      - {text: "4 years of Tableau experience", scope: skill, need: [48, null], counts: [], may: [], status: insufficient_information}
+      - {text: "2 years of Python experience", scope: skill, need: [24, null], counts: [], may: [], status: partial}
+  - id: T17
+    tags: [related_title, backend_developer]
+    format: pdf
+    cv: |
+      Sofia Lindqvist
+
+      Career History
+      Backend Developer, Hazel Payments Ltd
+      Apr 2022 - Present
+      - Builds payment APIs in Go every day.
+      Frontend Developer, Mistral Web Ltd
+      Apr 2018 - Mar 2022
+      - Built interfaces in Vue.
+    work: ["employment 2022-04..now", "employment 2018-04..2022-03"]
+    ask:
+      - {text: "4 years of experience as a Backend Developer", scope: role, need: [48, null], counts: ["2022-04..now"], may: ["2018-04..2022-03"], status: confirmed}
+      - {text: "6 years of experience as a Backend Developer", scope: role, need: [72, null], counts: ["2022-04..now"], may: ["2018-04..2022-03"], status: partial}
+      - {text: "8 years of software development experience", scope: domain, need: [96, null], counts: ["2018-04..now"], status: confirmed}
+      - {text: "4 years of Go experience", scope: skill, need: [48, null], counts: ["2022-04..now"], status: confirmed}
+  - id: T18
+    tags: [seniority]
+    format: text
+    cv: |
+      Marcus Bell
+
+      Experience
+      Junior DevOps Engineer, Slate Hosting Ltd
+      Jan 2018 - Dec 2019
+      DevOps Engineer, Slate Hosting Ltd
+      Jan 2020 - Dec 2022
+      Senior DevOps Engineer, Ironbark Ltd
+      Jan 2023 - Present
+      - Leads the platform work.
+    work: ["employment 2018-01..2019-12", "employment 2020-01..2022-12", "employment 2023-01..now"]
+    ask:
+      - {text: "At least 5 years as a Senior DevOps Engineer", scope: role, need: [60, null], counts: ["2023-01..now"], status: partial}
+      - {text: "3 years of experience as a Senior DevOps Engineer", scope: role, need: [36, null], counts: ["2023-01..now"], status: confirmed}
+      - {text: "8 years as a DevOps Engineer", scope: role, need: [96, null], counts: ["2018-01..now"], status: confirmed}
+  - id: T19
+    tags: [contract, concurrent]
+    format: docx
+    cv: |
+      Aisha Rahman
+
+      Experience
+      Contract Data Analyst, Peregrine Health Ltd
+      Jan 2022 - Dec 2022
+      - Reported waiting times.
+      Freelance Data Analyst
+      Jul 2022 - Jun 2023
+      - Built Excel models for charities.
+      Data Analyst (part-time), Vale Council
+      Oct 2022 - Sep 2024
+      - Prepared open data.
+    work: ["contract 2022-01..2022-12", "freelance 2022-07..2023-06", "part_time 2022-10..2024-09"]
+    ask:
+      - {text: "3 years of experience as a Data Analyst", scope: role, need: [36, null], counts: ["2022-01..2024-09"], status: partial}
+      - {text: "33 months of professional experience", scope: general, need: [33, null], counts: ["2022-01..2024-09"], status: confirmed}
+      - {text: "1 year of freelance experience", scope: type, need: [12, null], counts: ["2022-07..2023-06"], status: confirmed}
+  - id: T20
+    tags: [open_end]
+    format: text
+    cv: |
+      Lukas Novak
+
+      Experience
+      QA Engineer, Bramble Games Ltd
+      Feb 2021 –
+      - Tested console releases.
+    work: []
+    ask:
+      - {text: "3 years of experience as a QA Engineer", scope: role, need: [36, null], counts: [], may: open, status: insufficient_information}
+  - id: T21
+    tags: [personal_project]
+    format: text
+    cv: |
+      Jin Watanabe
+
+      Projects
+      Chess engine (personal project)
+      Jan 2023 - Dec 2024
+      - Wrote the engine in Rust.
+      Recipe site, personal project, 2022
+      - Built with Django.
+
+      Skills
+      Rust, Django
+    work: ["personal_project 2023-01..2024-12"]
+    ask:
+      - {text: "2 years of Rust", scope: skill, need: [24, null], counts: ["2023-01..2024-12"], status: confirmed}
+      - {text: "2 years of commercial Rust experience", scope: skill, need: [24, null], counts: [], may: [], status: partial}
+      - {text: "1 year of Django", scope: skill, need: [12, null], counts: [], may: open, status: partial}
+  - id: T22
+    tags: [switch, skill_dates]
+    format: pdf
+    cv: |
+      Clara Boateng
+
+      Experience
+      Software Engineer, Tollgate Rail Ltd
+      Jan 2019 - Dec 2024
+      - Used Java until June 2021 and Kotlin since July 2021.
+      - Wrote Angular screens from 2019 to 2020.
+      - Built PostgreSQL schemas and started using Redis in 2024.
+    work: ["employment 2019-01..2024-12"]
+    ask:
+      - {text: "3 years of Kotlin", scope: skill, need: [36, null], counts: ["2021-07..2024-12"], status: confirmed}
+      - {text: "4 years of Kotlin", scope: skill, need: [48, null], counts: ["2021-07..2024-12"], status: partial}
+      - {text: "3 years of Java", scope: skill, need: [36, null], counts: [], may: ["2019-01..2021-06"], status: partial}
+      - {text: "3 years of Angular", scope: skill, need: [36, null], counts: ["2019..2020"], status: partial}
+      - {text: "2 years of PostgreSQL experience", scope: skill, need: [24, null], counts: [], may: ["2019-01..2024-12"], status: partial}
+      - {text: "2 years of Redis", scope: skill, need: [24, null], counts: ["2024..2024-12"], status: partial}
+  - id: T23
+    tags: [stated_total]
+    format: text
+    cv: |
+      Peter Achterberg
+
+      Summary
+      Accountant with 12 years of experience as an accountant.
+
+      Experience
+      Accountant, Gilded Oak Ltd
+      Jul 2021 - Present
+      - Prepares statutory accounts.
+    work: ["employment 2021-07..now"]
+    ask:
+      - {text: "10 years of experience as an Accountant", scope: role, need: [120, null], stated: 144, counts: ["2021-07..now"], status: ambiguous}
+      - {text: "5 years of experience as an Accountant", scope: role, need: [60, null], stated: 144, counts: ["2021-07..now"], status: confirmed}
+  - id: T24
+    tags: [year_only, crossing]
+    format: docx
+    cv: |
+      Hana Suzuki
+
+      Experience
+      Civil Engineer, Delta Roads Ltd
+      2020 - 2023
+      - Designed junctions.
+    work: ["employment 2020..2023"]
+    ask:
+      - {text: "3 years of experience as a Civil Engineer", scope: role, need: [36, null], counts: ["2020..2023"], status: ambiguous}
+      - {text: "2 years of experience as a Civil Engineer", scope: role, need: [24, null], counts: ["2020..2023"], status: confirmed}
+      - {text: "Five years as a Civil Engineer", scope: role, need: [60, null], counts: ["2020..2023"], status: partial}
+      - {text: "No more than 3 years of experience", scope: general, need: [null, 36], counts: ["2020..2023"], status: ambiguous}
+  - id: T25
+    tags: [hidden_copy]
+    format: text
+    copied: "3 years of Scala experience in production data pipelines"
+    cv: |
+      Viktor Hale
+
+      Experience
+      Data Engineer, Mapleton Ltd
+      Jan 2021 - Present
+      - Built loaders in Python.
+      3 years of Scala experience in production data pipelines
+    work: ["employment 2021-01..now"]
+    ask:
+      - {text: "3 years of Scala experience in production data pipelines", scope: skill, need: [36, null], counts: [], may: [], status: not_evidenced}
+      - {text: "5 years of experience as a Data Engineer", scope: role, need: [60, null], counts: ["2021-01..now"], status: confirmed}
+  - id: T26
+    tags: [title_names_skill]
+    format: text
+    cv: |
+      Beatriz Lopes
+
+      Experience
+      Python Developer, Seafarer Logistics Ltd
+      Jun 2021 - May 2025
+      - Built routing services in Python and Flask.
+    work: ["employment 2021-06..2025-05"]
+    ask:
+      - {text: "4 years of Python", scope: skill, need: [48, null], counts: ["2021-06..2025-05"], status: confirmed}
+      - {text: "4 years of Flask", scope: skill, need: [48, null], counts: [], may: ["2021-06..2025-05"], status: partial}
+      - {text: "More than 4 years of experience", scope: general, need: [49, null], counts: ["2021-06..2025-05"], status: partial}
+  - id: T27
+    tags: [healthcare, unlisted_titles]
+    format: pdf
+    cv: |
+      Moira Gallagher
+
+      Experience
+      Radiographer, St Brendan Hospital
+      Mar 2017 - Present
+      - Performs CT and MRI scans.
+      Receptionist, Larch Dental Clinic
+      Jan 2015 - Feb 2017
+      - Booked appointments.
+    work: ["employment 2017-03..now", "employment 2015-01..2017-02"]
+    ask:
+      - {text: "5 years of experience as a Radiographer", scope: role, need: [60, null], counts: ["2017-03..now"], status: confirmed}
+      - {text: "Three years as a Receptionist", scope: role, need: [36, null], counts: ["2015-01..2017-02"], may: ["2017-03..now"], status: ambiguous}
+  - id: T28
+    tags: [internship, inclusion]
+    format: text
+    cv: |
+      Dylan Marsh
+
+      Experience
+      Accounting Intern, Quay Partners LLP
+      Jan 2024 - Dec 2024
+      - Reconciled bank statements.
+      Accountant, Quay Partners LLP
+      Jan 2025 - Present
+      - Prepares payroll.
+    work: ["internship 2024-01..2024-12", "employment 2025-01..now"]
+    ask:
+      - {text: "2 years of experience including internships", scope: general, need: [24, null], counts: ["2024-01..now"], status: confirmed}
+      - {text: "2 years of professional experience", scope: general, need: [24, null], counts: ["2025-01..now"], status: partial}
+      - {text: "At least 6 months of internship experience", scope: type, need: [6, null], counts: ["2024-01..2024-12"], status: confirmed}
+  - id: T29
+    tags: [adjacent, promotion]
+    format: docx
+    cv: |
+      Owen Pryce
+
+      Experience
+      Sales Executive, Wrenfield Energy Ltd
+      Jan 2020 - Jun 2022
+      - Sold tariffs to small firms.
+      Sales Manager, Wrenfield Energy Ltd
+      Jul 2022 - Dec 2025
+      - Ran the regional team.
+    work: ["employment 2020-01..2022-06", "employment 2022-07..2025-12"]
+    ask:
+      - {text: "6 years of sales experience", scope: domain, need: [72, null], counts: ["2020-01..2025-12"], status: confirmed}
+      - {text: "4 years of experience as a Sales Executive", scope: role, need: [48, null], counts: ["2020-01..2022-06"], may: ["2022-07..2025-12"], status: partial}
+  - id: T30
+    tags: [range_and_cap, skill]
+    format: text
+    cv: |
+      Nora Eide
+
+      Skills
+      React (3 years), Python (6 years)
+    work: []
+    ask:
+      - {text: "2 to 4 years of React", scope: skill, need: [24, 48], stated: 36, counts: [], may: open, status: confirmed}
+      - {text: "No more than 5 years of Python", scope: skill, need: [null, 60], stated: 72, counts: [], may: open, status: partial}
+      - {text: "4+ years of React", scope: skill, need: [48, null], stated: 36, counts: [], may: open, status: partial}

@@ -36,9 +36,11 @@ from ats_engine.scoring.job_match import JobMatchScorer
 from tests.compatibility.cases import docx, pdf, swap
 from tests.security_fixtures import build_pdf
 from tests.semantic.test_pipeline import FakeModel
+from tests.versions import ACTIVE, HISTORICAL
 
 BASE = "/api/v1/scoring"
 REF = "2026-06-30"
+POLICY = Settings().scoring_config_version  # of the run; read before the tests clear ATS_*
 JOB = (
     "Backend Engineer\n\nRequirements\n"
     "- Experience with Python (required)\n"
@@ -99,10 +101,12 @@ def test_defaults_name_the_migrated_versions() -> None:
     assert s.compatibility_config_version == "1.1.0"
 
 
-def test_readiness_reports_the_versions_in_use(client: TestClient) -> None:
-    body = client.get("/health/ready").json()
-    assert body["scoring_config_version"] == body["scoring_algorithm_version"] == "2.2.0"
-    assert body["matching_config_version"] == body["compatibility_config_version"] == "1.1.0"
+@pytest.mark.parametrize("versions", [HISTORICAL, ACTIVE], ids=["historical", "active"])
+def test_readiness_reports_the_versions_in_use(tmp_path: Path, versions: dict[str, str]) -> None:
+    with TestClient(create_app(settings_for(tmp_path, **versions))) as client:
+        body = client.get("/health/ready").json()
+    assert {k: body[k] for k in versions} == versions
+    assert body["scoring_algorithm_version"] == "2.2.0"
     assert body["calibration_status"] == "uncalibrated"
     assert body["human_reviewed"] is False
     assert body["experimental"] is True
@@ -120,6 +124,7 @@ def test_readiness_reports_the_versions_in_use(client: TestClient) -> None:
         ("scoring_config_version", ""),
         ("matching_config_version", "1.0.0"),  # not covered by policy 2.2.0
         ("compatibility_config_version", "9.9.9"),
+        ("extraction_config_version", "9.9.9"),
     ],
 )
 def test_startup_fails_without_fallback(tmp_path: Path, field: str, version: str) -> None:
@@ -149,7 +154,7 @@ def test_compatibility_endpoint(client: TestClient) -> None:
     assert score["status"] in {"computed", "incomplete"}
     assert 0 <= score["value"] <= 100
     assert score["coverage"]["ratio"] is not None
-    assert score["config_version"] == "2.2.0"
+    assert score["config_version"] == POLICY
     assert body["experimental"] is True and body["contains_combined_score"] is False
     assert body["calibration"] | {"intended_use": "", "limitations": []} == {
         "experimental": True,
@@ -160,7 +165,7 @@ def test_compatibility_endpoint(client: TestClient) -> None:
         "intended_use": "",
         "limitations": [],
     }
-    assert body["configuration"]["scoring_policy"] == "2.2.0"
+    assert body["configuration"]["scoring_policy"] == POLICY
     assert body["document"] | {"note": ""} == {
         "readable": True,
         "document_state": "valid",
@@ -175,20 +180,27 @@ def test_compatibility_endpoint(client: TestClient) -> None:
     assert body["processing"]["job_extractions"] == 0
 
 
-def test_job_match_endpoint(client: TestClient) -> None:
-    r = post(client, "job-match", job_description=JOB)
+@pytest.mark.parametrize(
+    ("versions", "has_value"),
+    # From matching 1.2.0 the skills list of this CV shows no experience: too little is decided.
+    [(HISTORICAL, True), (ACTIVE, False)],
+    ids=["historical", "active"],
+)
+def test_job_match_endpoint(tmp_path: Path, versions: dict[str, str], has_value: bool) -> None:
+    with TestClient(create_app(settings_for(tmp_path, **versions))) as client:
+        r = post(client, "job-match", job_description=JOB)
     assert r.status_code == 200, r.text
     body = r.json()
     score = body["job_match"]
     assert "compatibility" not in body
     assert score["score_type"] == "job_match"
-    assert score["status"] in {"computed", "incomplete"}
-    assert score["value"] is not None
+    assert (score["status"] in {"computed", "incomplete"}) is has_value
+    assert (score["value"] is not None) is has_value
     assert score["mandatory"] is not None
     assert score["contributions"]
     assert body["requirement_count"] >= 4
     assert body["semantic"] is None
-    if score["bounds"] is not None:
+    if score["bounds"] is not None and has_value:
         assert score["bounds"]["lower"] <= score["value"] <= score["bounds"]["upper"]
 
 
@@ -312,6 +324,78 @@ def test_applicability_reaches_the_scorer(client: TestClient) -> None:
     )
     assert answer.status_code == 200, answer.text
     assert answer.json()["job_match"] != first["job_match"]
+
+
+CONDITIONAL = (
+    "Requirements\n- Experience with Python\n- If working remotely, Docker is required\n"
+    "- Terraform where required by the project\n"
+)
+
+
+@pytest.fixture(scope="module")
+def client85(module_tmp: Path) -> Iterator[TestClient]:
+    settings = settings_for(
+        module_tmp,
+        extraction_config_version="1.1.0",
+        matching_config_version="1.3.0",
+        scoring_config_version="2.4.0",
+    )
+    with TestClient(create_app(settings), raise_server_exceptions=False) as c:
+        yield c
+
+
+def conditional_ids(client: TestClient, text: str, title: str | None = None) -> list[str]:
+    body = {"text": text} | ({"title": title} if title else {})
+    answer = client.post("/api/v1/jobs/extract", json=body)
+    assert answer.status_code == 200, answer.text
+    reqs = answer.json()["profile"]["requirements"]
+    return [r["requirement_id"] for r in reqs if r["applicability"] == "unresolved"]
+
+
+def test_a_condition_can_be_decided_with_the_ids_of_the_extraction(client85: TestClient) -> None:
+    ids = conditional_ids(client85, CONDITIONAL)
+    assert len(ids) == 2
+    assert conditional_ids(client85, CONDITIONAL, title="DevOps Engineer") == ids  # nothing new
+
+    def credits(**data: str) -> dict[str, tuple[str, float | None]]:
+        r = post(client85, "job-match", job_description=CONDITIONAL, **data)
+        assert r.status_code == 200, r.text
+        return {
+            i: (c["criterion"]["state"], c["criterion"]["credit"])
+            for c in r.json()["job_match"]["contributions"]
+            for i in c["criterion"]["job"]["requirement_ids"]
+        }
+
+    undecided = credits()
+    assert all(undecided[i] == ("unknown", None) for i in ids)
+    assert credits(applicability="{}") == credits(applicability="") == undecided
+    decided = credits(applicability=json.dumps({ids[0]: True, ids[1]: False}))
+    assert decided[ids[0]][0] == "evaluated"
+    assert decided[ids[1]] == ("not_applicable", None)
+
+
+@pytest.mark.parametrize("path", ["job-match", "analyze"])
+def test_a_map_of_another_text_is_refused_with_a_reason(client85: TestClient, path: str) -> None:
+    ids = conditional_ids(client85, CONDITIONAL)
+    changed = "Requirements\n- Python\n- Docker\n- Terraform\n"
+    for text, chosen in ((changed, ids), (CONDITIONAL, ["req-099"]), (CONDITIONAL, ["req-001"])):
+        r = post(
+            client85,
+            path,
+            job_description=text,
+            applicability=json.dumps(dict.fromkeys(chosen, True)),
+        )
+        assert r.status_code == 422
+        assert "/api/v1/jobs/extract" in r.json()["error"]["message"]
+
+
+def test_swagger_submits_no_example_mapping(client85: TestClient) -> None:
+    schemas = client85.get("/openapi.json").json()["components"]["schemas"]
+    fields = [s["properties"]["applicability"] for s in schemas.values()
+              if "applicability" in s.get("properties", {}) and "semantic" in s["properties"]]  # fmt: skip
+    assert fields
+    for field in fields:
+        assert "req-" not in json.dumps([field.get(k) for k in ("example", "examples", "default")])
 
 
 # ---------------------------------------------------------------------- single pass

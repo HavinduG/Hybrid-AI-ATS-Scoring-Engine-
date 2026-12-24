@@ -40,7 +40,11 @@ class JobExtractionRequest(BaseModel):
         "text, and returns requirements with category, priority (required / preferred / "
         "optional / unspecified / ambiguous, with the basis), experience constraints, logical "
         "groups (all-of / any-of / minimum count / alternative qualification) and evidence "
-        "offsets into the original text.\n\n**No matching or scoring is performed.**"
+        "offsets into the original text.\n\nA requirement with a `condition` has `applicability: "
+        "unresolved`. Its `requirement_id` is what the `applicability` field of the scoring "
+        "endpoints expects; ids count the requirements of exactly this text. `completeness` lists "
+        "the statements that were not, or only partly, understood.\n\n"
+        "**No matching or scoring is performed.**"
     ),
     responses={
         413: {

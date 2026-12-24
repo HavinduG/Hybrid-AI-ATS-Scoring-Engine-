@@ -1,0 +1,29 @@
+{
+ "endpoint": "POST /api/v1/scoring/analyze, localhost, parser in its own process, no model",
+ "results": {
+  "2 jobs": {
+   "8.5": {
+    "n": 8,
+    "median_ms": 1985,
+    "max_ms": 5134
+   },
+   "8.6": {
+    "n": 8,
+    "median_ms": 2128,
+    "max_ms": 5674
+   }
+  },
+  "8 jobs": {
+   "8.5": {
+    "n": 8,
+    "median_ms": 2118,
+    "max_ms": 3627
+   },
+   "8.6": {
+    "n": 8,
+    "median_ms": 2042,
+    "max_ms": 2816
+   }
+  }
+ }
+}

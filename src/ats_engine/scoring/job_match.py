@@ -11,7 +11,7 @@ Description and examples: docs/JOB_MATCH_SCORING.md.
 from __future__ import annotations
 
 import re
-from collections.abc import Callable, Iterable, Mapping, Sequence
+from collections.abc import Callable, Container, Iterable, Mapping, Sequence
 from dataclasses import dataclass, field, replace
 from typing import Final
 
@@ -219,6 +219,7 @@ class _Evaluator:
             and report.metadata.cv_extraction_status != ExtractionStatus.UNAVAILABLE.value
         )
         self.conditions = [re.compile(p, re.I) for p in self.scoring.condition_patterns]
+        self.read_clauses = {r.clause_text for r in self.requirements.values() if r.condition}
         self.dated = {
             (r.section_id, r.clause_text)
             for r in self.requirements.values()
@@ -284,9 +285,7 @@ class _Evaluator:
         """The statement, if it has a visible condition that nobody has decided."""
         if self.known.get(req.requirement_id):
             return None
-        if req.condition or any(p.search(req.clause_text) for p in self.conditions):
-            return req.condition or req.clause_text
-        return None
+        return stated_condition(req, self.conditions, self.read_clauses)
 
     # ------------------------------------------------------------------ one requirement
     def _requirement(
@@ -662,11 +661,40 @@ def _prerequisites(
     ]
 
 
+def stated_condition(
+    req: JobRequirement, patterns: Iterable[re.Pattern[str]], read: Container[str] = ()
+) -> str | None:
+    """The condition the extraction read, else the statement if its wording shows one.
+
+    ``read``: statements whose condition was read. There it belongs to the requirements that carry
+    it: in "SQL, and Docker where required" SQL has none.
+    """
+    if req.condition:
+        return req.condition
+    if req.clause_text not in read and any(p.search(req.clause_text) for p in patterns):
+        return req.clause_text
+    return None
+
+
+def conditional_requirements(job: JobExtractionResult, policy: JobMatchPolicy) -> set[str]:
+    """Ids of the requirements whose applicability somebody can decide."""
+    patterns = [
+        re.compile(p, re.I) for p in (policy.scoring.condition_patterns if policy.scoring else ())
+    ]
+    needs = job.profile.requirements
+    read = {r.clause_text for r in needs if r.condition}
+    return {r.requirement_id for r in needs if stated_condition(r, patterns, read)}
+
+
 def _gaps(job: JobExtractionResult, units: Iterable[JobUnit]) -> list[str]:
     """Reasons to expect requirements that nobody sees. They withhold the bounds."""
     out = []
     if job.status is ExtractionStatus.PARTIAL:
         out.append("The job description has no headings. Requirements may have been missed.")
+    if job.completeness and (
+        left := job.completeness.not_evaluated + job.completeness.partially_extracted
+    ):
+        out.append(f"{left} statement(s) of the job description were not fully read.")
     unclear = sum(
         u.applies and isinstance(u.key, Leaf) and u.key.kind == RequirementCategory.OTHER.value
         for u in units

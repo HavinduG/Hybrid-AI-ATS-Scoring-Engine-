@@ -1,0 +1,145 @@
+# experience_v1, validation split: compared after changes on dev; not held out. See README.md.
+dates:
+  - ["Aug 2018 - Sep 2020", "2018-08", "2020-09"]
+  - ["2017 - Present", "2017", now]
+  - ["7 July 2019 – 9 Jan 2022", "2019-07-07", "2022-01-09"]
+  - ["Since 2020", "2020", now]
+  - ["10/2018 to 12/2021", "2018-10", "2021-12"]
+  - ["Oct – Dec 2024", "2024-10", "2024-12"]
+  - ["Feb-2020 to Mar-2021", "2020-02", "2021-03"]
+  - ["04/18 – 02/20", "2018-04", "2020-02"]
+  - ["April 2024 – ", "2024-04", null]
+  - ["2005-2008", "2005", "2008"]
+  - ["November 3, 2020 – Present", "2020-11-03", now]
+  - ["Spring 2021 – Autumn 2022", "2021", "2022"]
+cases:
+  - id: V01
+    tags: [mid, cloud_engineer]
+    format: pdf
+    cv: |
+      Dara Example
+
+      Work Experience
+      Senior Cloud Engineer | Tideline Ltd | Aug 2022 - Present
+      - Runs the AWS accounts day-to-day.
+      - Adopted Terraform in August 2024.
+      Cloud Engineer | Tideline Ltd | Feb 2019 - Jul 2022
+      - Migrated servers to Azure.
+    work: ["employment 2022-08..now", "employment 2019-02..2022-07"]
+    ask:
+      - {text: "7 years of experience as a Cloud Engineer", scope: role, need: [84, null], counts: ["2019-02..now"], status: confirmed}
+      - {text: "3 years of AWS experience", scope: skill, need: [36, null], counts: ["2022-08..now"], status: confirmed}
+      - {text: "2 years of Terraform", scope: skill, need: [24, null], counts: ["2024-08..now"], status: partial}
+      - {text: "3 years of Azure", scope: skill, need: [36, null], counts: [], may: ["2019-02..2022-07"], status: partial}
+      - {text: "4 years as a Senior Cloud Engineer", scope: role, need: [48, null], counts: ["2022-08..now"], status: partial}
+  - id: V02
+    tags: [career_changer]
+    format: docx
+    cv: |
+      Eli Example
+
+      Experience
+      Accountant, Rowan LLP
+      Oct 2023 - Present
+      - Prepares tax returns.
+      Waiter, Harbour Grill
+      Jan 2010 - Sep 2023
+      - Served tables.
+    work: ["employment 2023-10..now", "employment 2010-01..2023-09"]
+    ask:
+      - {text: "3+ years of experience as an Accountant", scope: role, need: [36, null], counts: ["2023-10..now"], status: partial}
+      - {text: "2 years of accounting experience", scope: domain, need: [24, null], counts: ["2023-10..now"], status: confirmed}
+  - id: V03
+    tags: [graduate]
+    format: text
+    cv: |
+      Fay Example
+
+      Education
+      BSc Software Engineering, 2021 - 2025
+
+      Skills
+      Python (3 years), Java
+
+      Experience
+      Software Engineer, Larch Ltd
+      Sep 2025 - Present
+      - Builds tools in Python.
+    work: ["employment 2025-09..now"]
+    ask:
+      - {text: "2 years of Python", scope: skill, need: [24, null], stated: 36, counts: [], may: ["2025-09..now"], status: confirmed}
+      - {text: "2 years of experience", scope: general, need: [24, null], counts: ["2025-09..now"], status: partial}
+      - {text: "1 year of Java", scope: skill, need: [12, null], counts: [], may: open, status: partial}
+  - id: V04
+    tags: [concurrent, freelance]
+    format: text
+    cv: |
+      Gus Example
+
+      Experience
+      Data Analyst, Alder Ltd
+      Jan 2021 - Dec 2023
+      - Reported sales.
+      Freelance Data Analyst
+      Jan 2020 - Dec 2024
+      - Reported for charities.
+      Self-employed Bookkeeper
+      Jan 2022 - Dec 2022
+      - Kept books.
+    work: ["employment 2021-01..2023-12", "freelance 2020-01..2024-12", "freelance 2022-01..2022-12"]
+    ask:
+      - {text: "5 years of experience as a Data Analyst", scope: role, need: [60, null], counts: ["2020-01..2024-12"], status: confirmed}
+      - {text: "6 years of professional experience", scope: general, need: [72, null], counts: ["2020-01..2024-12"], status: partial}
+      - {text: "4 years of freelance experience", scope: type, need: [48, null], counts: ["2020-01..2024-12"], status: confirmed}
+  - id: V05
+    tags: [switch]
+    format: text
+    cv: |
+      Hal Example
+
+      Experience
+      Developer, Alder Ltd
+      Jan 2018 - Dec 2024
+      - Switched from Java to Kotlin in January 2022.
+      - Used PHP between 2018 and 2020.
+      - Since March 2023, writes Python and Go.
+      - Used Docker, Redis and Kafka since June 2021.
+    work: ["employment 2018-01..2024-12"]
+    ask:
+      - {text: "3 years of Kotlin", scope: skill, need: [36, null], counts: ["2022-01..2024-12"], status: confirmed}
+      - {text: "1 year of PHP", scope: skill, need: [12, null], counts: ["2018..2020"], status: confirmed}
+      - {text: "2 years of Go", scope: skill, need: [24, null], counts: ["2023-03..2024-12"], status: partial}
+      - {text: "3 years of Redis", scope: skill, need: [36, null], counts: ["2021-06..2024-12"], status: confirmed}
+      - {text: "3 years of Java", scope: skill, need: [36, null], counts: [], may: ["2018-01..2024-12"], status: partial}
+  - id: V06
+    tags: [stated_total]
+    format: pdf
+    cv: |
+      Ida Example
+
+      Summary
+      Over 15 years of professional experience.
+
+      Experience
+      Sales Executive, Birch Ltd
+      Jan 2020 - Present
+      - Sells software.
+    work: ["employment 2020-01..now"]
+    ask:
+      - {text: "12 years of experience", scope: general, need: [144, null], stated: 180, counts: ["2020-01..now"], status: ambiguous}
+      - {text: "20 years of experience", scope: general, need: [240, null], stated: 180, counts: ["2020-01..now"], status: partial}
+      - {text: "6 years of sales experience", scope: domain, need: [72, null], counts: ["2020-01..now"], status: confirmed}
+  - id: V07
+    tags: [related]
+    format: docx
+    cv: |
+      Jo Example
+
+      Experience
+      Assistant Accountant, Fir Ltd
+      Jan 2022 - Dec 2025
+      - Matched invoices.
+    work: ["employment 2022-01..2025-12"]
+    ask:
+      - {text: "3 years of experience as an Accountant", scope: role, need: [36, null], counts: [], may: ["2022-01..2025-12"], status: partial}
+      - {text: "3 years of accounting experience", scope: domain, need: [36, null], counts: ["2022-01..2025-12"], status: confirmed}

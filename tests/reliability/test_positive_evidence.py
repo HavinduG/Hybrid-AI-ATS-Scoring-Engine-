@@ -48,10 +48,18 @@ def match(service: MatchingService, cv: str, job: str, skill: str) -> Requiremen
         "Projects\nStock tracker\n• Built with Python and SQL.",
     ],
 )
-def test_a_claim_or_shown_use_confirms(service: MatchingService, cv: str) -> None:
-    m = match(service, cv, "Experience with Python.", "python")
+def test_a_claim_or_shown_use_confirms(
+    historical_service: MatchingService, active_service: MatchingService, cv: str
+) -> None:
+    m = match(historical_service, cv, "Experience with Python.", "python")
     assert m.status is S.CONFIRMED
     assert m.cv_evidence
+    # From policy 1.2.0 a claim shows knowledge, and only described use shows experience.
+    m = match(active_service, cv, "Knowledge of Python.", "python")
+    assert m.status is S.CONFIRMED
+    assert m.cv_evidence
+    m = match(active_service, cv, "Experience with Python.", "python")
+    assert m.status is (S.CONFIRMED if cv.startswith((JOB, "Projects")) else S.PARTIAL)
 
 
 @pytest.mark.parametrize(

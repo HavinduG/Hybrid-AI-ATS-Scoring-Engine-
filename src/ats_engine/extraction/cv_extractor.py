@@ -214,11 +214,15 @@ class CVExtractor:
                 )
             )
             secs = headless.infer_headless_sections(text, secs)
-        emp_spans = employment.EmploymentExtractor(ref).extract(text, secs, deadline)
+        fixes = self.config.corrections
+        emp_spans = employment.EmploymentExtractor(
+            ref, fixes is not None and fixes.experience
+        ).extract(text, secs, deadline)
         lap("employment")
-        edu_spans = education.EducationExtractor(ref).extract(text, secs, deadline)
+        fixed = fixes is not None and fixes.cv_records
+        edu_spans = education.EducationExtractor(ref, fixed).extract(text, secs, deadline)
         lap("education")
-        cert_spans = certifications.CertificationExtractor(ref).extract(text, secs, deadline)
+        cert_spans = certifications.CertificationExtractor(ref, fixed).extract(text, secs, deadline)
         lap("certifications")
         proj_spans = projects.ProjectExtractor().extract(text, secs, deadline)
         lap("projects")

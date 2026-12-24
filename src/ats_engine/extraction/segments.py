@@ -492,12 +492,33 @@ def has_header_signal(line: Line) -> bool:
     )
 
 
-def group_entries(lines: list[Line]) -> list[Entry]:
-    """Group lines into header + body entries."""
+def _next_job(header: list[Line], line: Line, following: Line | None) -> bool:
+    """Title, dates, title, dates: ``line`` begins another job although no duties came between.
+
+    ``Employer, title, dates`` and a line below the dates (a place, an employer) stay together.
+    """
+
+    def dated(ln: Line) -> bool:
+        return any(m.is_range or m.range.is_current for m in find_dates(ln.text))
+
+    return (
+        not dated(header[0])
+        and dated(header[-1])
+        and not dated(line)
+        and following is not None
+        and not _is_body(following)
+        and dated(following)
+        and title_score(line.text) >= 1
+        and title_score(following.text) < 1
+    )
+
+
+def group_entries(lines: list[Line], *, repeats: bool = False) -> list[Entry]:
+    """Group lines into header + body entries. ``repeats``: also split jobs without duties."""
     entries: list[Entry] = []
     cur: Entry | None = None
     prev_end: int | None = None
-    for line in lines:
+    for n, line in enumerate(lines):
         # blank lines are not in ``lines``: detect them from the offsets
         gap = prev_end is not None and line.start - prev_end > 1
         prev_end = line.end
@@ -517,6 +538,10 @@ def group_entries(lines: list[Line]) -> list[Entry]:
             or (gap and any(_CONTACT_LINE_RE.search(h.text) for h in cur.header))
             or bool(cur.body)
             or len(cur.header) >= 3
+            or (
+                repeats
+                and _next_job(cur.header, line, lines[n + 1] if n + 1 < len(lines) else None)
+            )
             or (
                 dated
                 and any(

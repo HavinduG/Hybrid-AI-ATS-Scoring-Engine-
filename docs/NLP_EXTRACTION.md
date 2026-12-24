@@ -86,6 +86,8 @@ Both endpoints use the existing error envelope and run under a concurrency semap
 ## Configuration
 
 * Extraction configuration: `config/extraction/v1.0.0.yaml`. It is immutable once released; add a new version file to change values. Its thresholds were set on the development split. Note that its header comment names that split's folder `development`, but the folder is actually `dev`. The file is frozen as is.
+* Configuration 1.2.0 (step 8.6, active in `.env`) adds date forms and the length of an internship ([experience calculation](EXPERIENCE_CALCULATION.md)).
+* Configuration 1.1.0 (step 8.5) adds `corrections`: [job descriptions](JD_EXTRACTION_ACCURACY.md) and [CV wording](CV_EXTRACTION_CORRECTIONS.md). 1.0.0 reproduces the older results exactly.
 * Taxonomy: `data/taxonomy/curated/1.1.0` (1.0.0 until Phase 4).
 * Settings: `ATS_EXTRACTION_CONFIG_VERSION`, `ATS_TAXONOMY_VERSION`, `ATS_TAXONOMY_EXTRA_SOURCES`, `ATS_MAX_CONCURRENT_EXTRACTIONS` (see `.env.example`).
 

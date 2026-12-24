@@ -1,0 +1,855 @@
+{
+  "split": "test",
+  "labels": "synthetic, written by the author of the rules, not independently reviewed",
+  "data_sha256": {
+    "test_jobs.txt": "109c499aabb517ab97f651e0d947aad9ee080b2944430e2279de20fca7d8fafc",
+    "test_cvs.txt": "c3c50787b614c0582c1c01e833f2e531acdfb7a1616953ad678c9cb85e04fc57"
+  },
+  "job_descriptions": 20,
+  "cvs": 10,
+  "systems": {
+    "1.0.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 97,
+          "false_positives": 21,
+          "false_negatives": 51,
+          "precision": {
+            "correct": 97,
+            "n": 118,
+            "rate": 0.822,
+            "wilson_95": [
+              0.7432,
+              0.8806
+            ]
+          },
+          "recall": {
+            "correct": 97,
+            "n": 148,
+            "rate": 0.6554,
+            "wilson_95": [
+              0.5758,
+              0.7272
+            ]
+          },
+          "f1": 0.7293,
+          "f1_interval_95": [
+            0.6226,
+            0.8172
+          ]
+        },
+        "groups": {
+          "true_positives": 10,
+          "false_positives": 3,
+          "false_negatives": 11,
+          "precision": {
+            "correct": 10,
+            "n": 13,
+            "rate": 0.7692,
+            "wilson_95": [
+              0.4974,
+              0.9182
+            ]
+          },
+          "recall": {
+            "correct": 10,
+            "n": 21,
+            "rate": 0.4762,
+            "wilson_95": [
+              0.2834,
+              0.6763
+            ]
+          },
+          "f1": 0.5882,
+          "f1_interval_95": [
+            0.3571,
+            0.7879
+          ]
+        },
+        "sections": {
+          "true_positives": 25,
+          "false_positives": 0,
+          "false_negatives": 16,
+          "precision": {
+            "correct": 25,
+            "n": 25,
+            "rate": 1.0,
+            "wilson_95": [
+              0.8668,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 25,
+            "n": 41,
+            "rate": 0.6098,
+            "wilson_95": [
+              0.4573,
+              0.7434
+            ]
+          },
+          "f1": 0.7576,
+          "f1_interval_95": [
+            0.6207,
+            0.8852
+          ]
+        },
+        "conditionals": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 10,
+          "precision": {
+            "correct": 0,
+            "n": 0,
+            "rate": null
+          },
+          "recall": {
+            "correct": 0,
+            "n": 10,
+            "rate": 0.0,
+            "wilson_95": [
+              0.0,
+              0.2775
+            ]
+          },
+          "f1": 0.0,
+          "f1_interval_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 67,
+          "n": 148,
+          "rate": 0.4527,
+          "wilson_95": [
+            0.3747,
+            0.5331
+          ]
+        },
+        "stated_lengths": {
+          "correct": 7,
+          "n": 7,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6457,
+            1.0
+          ]
+        },
+        "kind_of_knowledge_asked": {
+          "correct": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.5615
+          ]
+        },
+        "requested_level": {
+          "correct": 0,
+          "n": 5,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.4345
+          ]
+        },
+        "missed_requirements_reported_as_unresolved": {
+          "correct": 0,
+          "n": 51,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.07
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 135,
+          "n": 135,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9723,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 59,
+          "n": 59,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9389,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 79,
+          "n": 97,
+          "rate": 0.8144,
+          "wilson_95": [
+            0.7256,
+            0.8793
+          ],
+          "macro_f1": 0.7723,
+          "macro_f1_interval_95": [
+            0.647,
+            0.8744
+          ],
+          "confusion": {
+            "not_required -> not_required": 5,
+            "not_required -> required": 3,
+            "preferred -> preferred": 16,
+            "preferred -> required": 5,
+            "preferred -> unspecified": 1,
+            "required -> required": 48,
+            "required -> unspecified": 5,
+            "unspecified -> preferred": 3,
+            "unspecified -> required": 1,
+            "unspecified -> unspecified": 10
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 0.8,
+          "administration": 0.6923,
+          "civil engineering": 0.8333,
+          "data analytics": 0.6923,
+          "devops/cloud": 0.6923,
+          "full-stack": 0.7692,
+          "healthcare": 0.9375,
+          "quality assurance": 0.7857,
+          "sales": 0.75,
+          "software engineering": 0.0
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 8,
+          "false_positives": 7,
+          "false_negatives": 7,
+          "precision": {
+            "correct": 8,
+            "n": 15,
+            "rate": 0.5333,
+            "wilson_95": [
+              0.3012,
+              0.7519
+            ]
+          },
+          "recall": {
+            "correct": 8,
+            "n": 15,
+            "rate": 0.5333,
+            "wilson_95": [
+              0.3012,
+              0.7519
+            ]
+          },
+          "f1": 0.5333,
+          "f1_interval_95": [
+            0.3077,
+            0.75
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 5,
+          "false_positives": 3,
+          "false_negatives": 8,
+          "precision": {
+            "correct": 5,
+            "n": 8,
+            "rate": 0.625,
+            "wilson_95": [
+              0.3057,
+              0.8632
+            ]
+          },
+          "recall": {
+            "correct": 5,
+            "n": 13,
+            "rate": 0.3846,
+            "wilson_95": [
+              0.1771,
+              0.6448
+            ]
+          },
+          "f1": 0.4762,
+          "f1_interval_95": [
+            0.1667,
+            0.7059
+          ]
+        },
+        "cv_skill_levels": {
+          "correct": 7,
+          "n": 27,
+          "rate": 0.2593,
+          "wilson_95": [
+            0.1317,
+            0.4468
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 89,
+          "n": 89,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9586,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {}
+      },
+      "repeatability": {
+        "correct": 30,
+        "n": 30,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8865,
+          1.0
+        ]
+      }
+    },
+    "1.1.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 141,
+          "false_positives": 6,
+          "false_negatives": 7,
+          "precision": {
+            "correct": 141,
+            "n": 147,
+            "rate": 0.9592,
+            "wilson_95": [
+              0.9138,
+              0.9812
+            ]
+          },
+          "recall": {
+            "correct": 141,
+            "n": 148,
+            "rate": 0.9527,
+            "wilson_95": [
+              0.9056,
+              0.9769
+            ]
+          },
+          "f1": 0.9559,
+          "f1_interval_95": [
+            0.9189,
+            0.986
+          ]
+        },
+        "groups": {
+          "true_positives": 19,
+          "false_positives": 1,
+          "false_negatives": 2,
+          "precision": {
+            "correct": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95": [
+              0.7639,
+              0.9911
+            ]
+          },
+          "recall": {
+            "correct": 19,
+            "n": 21,
+            "rate": 0.9048,
+            "wilson_95": [
+              0.7109,
+              0.9735
+            ]
+          },
+          "f1": 0.9268,
+          "f1_interval_95": [
+            0.8333,
+            1.0
+          ]
+        },
+        "sections": {
+          "true_positives": 34,
+          "false_positives": 7,
+          "false_negatives": 7,
+          "precision": {
+            "correct": 34,
+            "n": 41,
+            "rate": 0.8293,
+            "wilson_95": [
+              0.6874,
+              0.9147
+            ]
+          },
+          "recall": {
+            "correct": 34,
+            "n": 41,
+            "rate": 0.8293,
+            "wilson_95": [
+              0.6874,
+              0.9147
+            ]
+          },
+          "f1": 0.8293,
+          "f1_interval_95": [
+            0.7297,
+            0.9367
+          ]
+        },
+        "conditionals": {
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 6,
+          "precision": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 4,
+            "n": 10,
+            "rate": 0.4,
+            "wilson_95": [
+              0.1682,
+              0.6873
+            ]
+          },
+          "f1": 0.5714,
+          "f1_interval_95": [
+            0.2,
+            0.8571
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 124,
+          "n": 148,
+          "rate": 0.8378,
+          "wilson_95": [
+            0.77,
+            0.8885
+          ]
+        },
+        "stated_lengths": {
+          "correct": 22,
+          "n": 22,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8513,
+            1.0
+          ]
+        },
+        "kind_of_knowledge_asked": {
+          "correct": 7,
+          "n": 7,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6457,
+            1.0
+          ]
+        },
+        "requested_level": {
+          "correct": 5,
+          "n": 5,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5655,
+            1.0
+          ]
+        },
+        "missed_requirements_reported_as_unresolved": {
+          "correct": 7,
+          "n": 7,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6457,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 189,
+          "n": 189,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9801,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 80,
+          "n": 80,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9542,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 129,
+          "n": 141,
+          "rate": 0.9149,
+          "wilson_95": [
+            0.8571,
+            0.9506
+          ],
+          "macro_f1": 0.8825,
+          "macro_f1_interval_95": [
+            0.7984,
+            0.9287
+          ],
+          "confusion": {
+            "not_required -> not_required": 10,
+            "not_required -> required": 1,
+            "preferred -> preferred": 26,
+            "preferred -> required": 1,
+            "preferred -> unspecified": 6,
+            "required -> required": 78,
+            "unspecified -> preferred": 2,
+            "unspecified -> required": 2,
+            "unspecified -> unspecified": 15
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 0.9655,
+          "administration": 0.88,
+          "civil engineering": 1.0,
+          "data analytics": 0.9032,
+          "devops/cloud": 1.0,
+          "full-stack": 0.8571,
+          "healthcare": 1.0,
+          "quality assurance": 1.0,
+          "sales": 1.0,
+          "software engineering": 0.9375
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 13,
+          "false_positives": 2,
+          "false_negatives": 2,
+          "precision": {
+            "correct": 13,
+            "n": 15,
+            "rate": 0.8667,
+            "wilson_95": [
+              0.6212,
+              0.9626
+            ]
+          },
+          "recall": {
+            "correct": 13,
+            "n": 15,
+            "rate": 0.8667,
+            "wilson_95": [
+              0.6212,
+              0.9626
+            ]
+          },
+          "f1": 0.8667,
+          "f1_interval_95": [
+            0.7143,
+            1.0
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 10,
+          "false_positives": 0,
+          "false_negatives": 3,
+          "precision": {
+            "correct": 10,
+            "n": 10,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7225,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 10,
+            "n": 13,
+            "rate": 0.7692,
+            "wilson_95": [
+              0.4974,
+              0.9182
+            ]
+          },
+          "f1": 0.8696,
+          "f1_interval_95": [
+            0.5455,
+            1.0
+          ]
+        },
+        "cv_skill_levels": {
+          "correct": 26,
+          "n": 27,
+          "rate": 0.963,
+          "wilson_95": [
+            0.8172,
+            0.9934
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 99,
+          "n": 99,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9626,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {}
+      },
+      "repeatability": {
+        "correct": 30,
+        "n": 30,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8865,
+          1.0
+        ]
+      }
+    }
+  },
+  "errors": {
+    "1.0.0": [
+      "JD-T01 MISSED exp 'Python' in '- 4+ years' professional experience with Python'",
+      "JD-T01 MISSED skill 'FastAPI' in '- Sound knowledge of FastAPI or Flask'",
+      "JD-T01 MISSED skill 'Flask' in '- Sound knowledge of FastAPI or Flask'",
+      "JD-T01 MISSED skill 'PostgreSQL' in '- PostgreSQL, Redis and Git'",
+      "JD-T01 MISSED skill 'Redis' in '- PostgreSQL, Redis and Git'",
+      "JD-T01 MISSED skill 'Git' in '- PostgreSQL, Redis and Git'",
+      "JD-T01 MISSED skill 'Java' in '- You don't have to know Java'",
+      "JD-T01 MISSED skill 'Rust' in '- Some exposure to Rust'",
+      "JD-T01 MISSED exp 'Docker' in '- Over two years of Docker'",
+      "JD-T01 GROUP missing ['ANY(FastAPI, Flask)', 'required']",
+      "JD-T01 GROUP missing ['ALL(PostgreSQL, Redis, Git)', 'required']",
+      "JD-T01 SECTION missing 'What you'll need'",
+      "JD-T01 SECTION missing 'What would impress us'",
+      "JD-T02 MISSED skill 'C' in '- C or C++, and Linux'",
+      "JD-T02 MISSED skill 'C++' in '- C or C++, and Linux'",
+      "JD-T02 MISSED skill 'Linux' in '- C or C++, and Linux'",
+      "JD-T02 MISSED edu 'bachelor' in '- Bachelor of Engineering in Electronics'",
+      "JD-T02 MISSED exp 'role:software development' in '- At least 24 months in a software development role'",
+      "JD-T02 MISSED skill 'PLC Programming' in '- Familiar with PLC programming'",
+      "JD-T02 MISSED skill 'Python' in '- Python, provided that you join the tooling group'",
+      "JD-T02 GROUP missing ['ALL(ANY(C, C++), Linux)', 'required']",
+      "JD-T02 SECTION missing 'Mandatory skills'",
+      "JD-T02 SECTION missing 'Advantages'",
+      "JD-T03 priority skill 'JavaScript': wanted ['unspecified'] {}; got required cond=None None None",
+      "JD-T03 MISSED skill 'Node.js' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 MISSED skill 'Python' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 MISSED skill 'GraphQL' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 MISSED exp 'role:similar role' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 GROUP missing ['ANY(Node.js, Python)', 'unspecified']",
+      "JD-T04 priority skill 'TypeScript': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T04 priority/depth skill 'SQL': wanted ['required'] {'depth': 'knowledge'}; got unspecified cond=None None None",
+      "JD-T04 MISSED exp 'Web Development' in '- Seven years of web development'",
+      "JD-T04 MISSED skill 'CI/CD' in '- CI/CD would be a bonus'",
+      "JD-T04 SECTION missing 'Our tech stack'",
+      "JD-T04 SECTION missing 'Candidate requirements'",
+      "JD-T04 SECTION missing 'Extras'",
+      "JD-T05 MISSED exp 'Kubernetes' in '* **Kubernetes** in production (2-4 years)'",
+      "JD-T05 MISSED skill 'Terraform' in '* Infrastructure as code with Terraform and either Ansible or Helm'",
+      "JD-T05 MISSED skill 'Ansible' in '* Infrastructure as code with Terraform and either Ansible or Helm'",
+      "JD-T05 MISSED skill 'Helm' in '* Infrastructure as code with Terraform and either Ansible or Helm'",
+      "JD-T05 priority cert 'CKA': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T05 MISSED other 'security clearance' in '* On customer sites only: security clearance'",
+      "JD-T05 MISSED skill 'Prometheus' in '* Prometheus & Grafana'",
+      "JD-T05 MISSED skill 'Grafana' in '* Prometheus & Grafana'",
+      "JD-T05 MISSED exp 'Microsoft Azure' in '* Minimum 12 months with Azure'",
+      "JD-T05 GROUP missing ['ALL(Terraform, ANY(Ansible, Helm))', 'required']",
+      "JD-T05 GROUP missing ['ALL(Prometheus, Grafana)', 'preferred']",
+      "JD-T05 SECTION missing '**Requirements:**'",
+      "JD-T05 SECTION missing '**Nice-to-haves:**'",
+      "JD-T06 condition cert 'AWS': wanted ['required'] {'cond': 'if assigned to the public cloud team'}; got required cond=None None None",
+      "JD-T07 level skill 'SQL': wanted ['required'] {'level': 'expert'}; got required cond=None None None",
+      "JD-T07 MISSED skill 'Power BI' in 'Power BI; Tableau not needed'",
+      "JD-T07 MISSED skill 'Tableau' in 'Power BI; Tableau not needed'",
+      "JD-T07 MISSED skill 'Python' in 'Ideally some Python'",
+      "JD-T07 MISSED other 'Comfortable presenting' in 'Comfortable presenting to senior managers'",
+      "JD-T07 SECTION missing 'Skills & Experience'",
+      "JD-T08 EXTRA work_experience 'two years of experience' preferred",
+      "JD-T08 EXTRA other 'We would love it if you also have' unspecified",
+      "JD-T08 EXTRA technical_skill 'Airflow' required",
+      "JD-T08 priority edu 'master': wanted ['unspecified'] {'field': 'Statistics'}; got preferred cond=None None None",
+      "JD-T08 level skill 'Machine Learning': wanted ['unspecified'] {'level': 'basic'}; got unspecified cond=None None None",
+      "JD-T08 priority skill 'Apache Spark': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T08 MISSED exp 'Apache Airflow' in '- A minimum of six months with Airflow'",
+      "JD-T08 SECTION missing 'We would love it if you also have'",
+      "JD-T09 EXTRA technical_skill 'QA' required",
+      "JD-T09 EXTRA other 'Not needed' not_required",
+      "JD-T09 MISSED exp 'Quality Assurance' in '- QA background of 3 to 5 years'",
+      "JD-T09 priority cert 'ISTQB Foundation': wanted ['preferred'] {}; got required cond=None None None",
+      "JD-T09 priority/condition skill 'JavaScript': wanted ['preferred'] {'cond': 'for front-end projects'}; got required cond=None None None",
+      "JD-T09 priority edu '-': wanted ['not_required'] {}; got required cond=None None None",
+      "JD-T09 SECTION missing 'Could-haves'",
+      "JD-T10 EXTRA certification 'National Diploma in Mechanical Engineering or equivalent experience' required",
+      "JD-T10 MISSED edu 'diploma' in '- National Diploma in Mechanical Engineering or equivalent experience'",
+      "JD-T10 MISSED exp 'equivalent' in '- National Diploma in Mechanical Engineering or equivalent experience'",
+      "JD-T10 condition/depth skill 'Lean Manufacturing': wanted ['required'] {'depth': 'knowledge', 'cond': 'depending on the plant'}; got required cond=None None None",
+      "JD-T10 GROUP missing ['ANY(edu, exp:equivalent)', 'required']",
+      "JD-T11 EXTRA domain_knowledge 'financial reporting' required",
+      "JD-T11 MISSED exp 'Financial Reporting' in '2. Minimum five (5) years of experience in financial reporting'",
+      "JD-T11 GROUP missing ['ANY(cert:ACCA, cert:CIMA)', 'required']",
+      "JD-T12 EXTRA domain_knowledge 'Bookkeeping' required",
+      "JD-T12 EXTRA other 'Part-qualified AAT' preferred",
+      "JD-T12 EXTRA domain_knowledge 'payroll' preferred",
+      "JD-T12 subject exp 'Bookkeeping': wanted ['required'] {'min': '12'}; got required cond=None (1.0, None, 'general') None",
+      "JD-T12 level skill 'QuickBooks': wanted ['required'] {'level': 'intermediate'}; got required cond=None None None",
+      "JD-T12 MISSED cert 'AAT' in '- Part-qualified AAT'",
+      "JD-T12 condition skill 'Payroll': wanted ['preferred'] {'cond': 'whenever the payroll clerk is on leave'}; got preferred cond=None None None",
+      "JD-T13 MISSED exp 'role:personal assistant' in 'The successful candidate will have worked as a personal assistant for five years or longer, will be proficient in Microsoft Office and will handle calendar management with discretion. Shorthand is optional. Knowledge of Italian is desirable. Applicants who will support the Milan office must speak Italian fluently.'",
+      "JD-T13 MISSED other 'Shorthand' in 'The successful candidate will have worked as a personal assistant for five years or longer, will be proficient in Microsoft Office and will handle calendar management with discretion. Shorthand is optional. Knowledge of Italian is desirable. Applicants who will support the Milan office must speak Italian fluently.'",
+      "JD-T13 condition lang 'Italian': wanted ['required'] {'cond': 'Applicants who will support the Milan office'}; got required cond=None None None",
+      "JD-T14 EXTRA other 'Would be nice' required",
+      "JD-T14 EXTRA technical_skill 'SAP' required",
+      "JD-T14 EXTRA other 'Our promise' required",
+      "JD-T14 EXTRA technical_skill 'Zendesk' required",
+      "JD-T14 level skill 'Microsoft Excel': wanted ['required'] {'level': 'basic'}; got required cond=None None None",
+      "JD-T14 MISSED skill 'Microsoft Word' in '- Basic Excel, Word and Outlook'",
+      "JD-T14 MISSED exp 'SAP' in '- One year or less of SAP'",
+      "JD-T14 GROUP missing ['ALL(Microsoft Excel, Microsoft Word, Microsoft Outlook)', 'required']",
+      "JD-T14 SECTION missing 'Would be nice'",
+      "JD-T14 SECTION missing 'Our promise'",
+      "JD-T15 EXTRA other '2+ years in B2B sales' required",
+      "JD-T15 EXTRA other 'German, should you cover the Swiss region' required",
+      "JD-T15 MISSED exp 'role:B2B sales' in '• 2+ years in B2B sales'",
+      "JD-T15 MISSED lang 'German' in '• German, should you cover the Swiss region'",
+      "JD-T15 priority skill 'Negotiation': wanted ['preferred'] {}; got required cond=None None None",
+      "JD-T15 priority skill 'Presentation Skills': wanted ['preferred'] {}; got required cond=None None None",
+      "JD-T15 priority skill 'Lead Generation': wanted ['preferred'] {}; got required cond=None None None",
+      "JD-T15 GROUP missing ['ANY(Negotiation, Presentation Skills, Lead Generation)', 'preferred']",
+      "JD-T15 GROUP extra (('ANY', frozenset({'Presentation Skills', 'Negotiation'})), 'required')",
+      "JD-T16 EXTRA other 'Benefits package' preferred",
+      "JD-T16 EXTRA other 'Company car and Spanish lessons' preferred",
+      "JD-T16 MISSED exp 'Account Management' in '- Account management for a minimum of four years'",
+      "JD-T16 priority skill 'Leadership': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T16 priority skill 'Communication': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T16 MISSED skill 'Market Research' in '- Market research is not something we expect'",
+      "JD-T16 depth skill 'Customer Relationship Management': wanted ['preferred'] {'depth': 'familiarity'}; got preferred cond=None None None",
+      "JD-T16 GROUP missing ['ALL(Leadership, Communication)', 'required']",
+      "JD-T16 GROUP extra (('ALL', frozenset({'Leadership', 'Communication'})), 'unspecified')",
+      "JD-T16 SECTION missing 'Skills required'",
+      "JD-T16 SECTION missing 'Benefits package'",
+      "JD-T17 condition other 'Willing to relocate': wanted ['required'] {'cond': 'if the northern project is awarded'}; got required cond=None None None",
+      "JD-T18 EXTRA certification 'NVQ or Higher National Diploma in Construction' unspecified",
+      "JD-T18 EXTRA other 'Has produced site drawings for three years' unspecified",
+      "JD-T18 priority skill 'AutoCAD': wanted ['unspecified'] {}; got preferred cond=None None None",
+      "JD-T18 MISSED edu 'vocational' in '- NVQ or Higher National Diploma in Construction'",
+      "JD-T18 MISSED exp 'role:site drawings' in '- Has produced site drawings for three years'",
+      "JD-T19 EXTRA certification 'Diploma in Nursing' required",
+      "JD-T19 MISSED edu 'diploma' in '- Diploma in Nursing'",
+      "JD-T19 condition skill 'Phlebotomy': wanted ['required'] {'cond': 'only needed in the outpatient clinic'}; got required cond=None None None",
+      "JD-T20 priority skill 'Microsoft Excel': wanted ['not_required'] {}; got required cond=None None None",
+      "JD-T20 priority skill 'Microsoft PowerPoint': wanted ['not_required'] {}; got required cond=None None None",
+      "JD-T20 priority/level lang 'English': wanted ['unspecified'] {'level': 'fluent'}; got preferred cond=None None None",
+      "JD-T20 GROUP extra (('ANY', frozenset({'Microsoft PowerPoint', 'Microsoft Excel'})), 'required')",
+      "CV-T01 LEVEL ['React', 'intermediate', 'listed']: ('listed', '')",
+      "CV-T01 LEVEL ['Docker', 'novice', 'listed']: ('listed', '')",
+      "CV-T01 LEVEL ['Rust', 'learning', 'learning_only']: None",
+      "CV-T01 LEVEL ['PostgreSQL', 'competent', 'listed']: None",
+      "CV-T01 EDU missing ('bachelor', 'Software Engineering', 'Greystone University', 'completed')",
+      "CV-T01 EDU extra ('bachelor', '-', 'Greystone University', 'completed')",
+      "CV-T02 LEVEL ['Vue.js', 'strong', 'listed']: ('listed', '')",
+      "CV-T02 LEVEL ['Python', 'familiar', 'uncertain']: ('listed', '')",
+      "CV-T03 LEVEL ['Terraform', 'expert', 'listed']: ('certified', '')",
+      "CV-T03 LEVEL ['Ansible', 'working knowledge', 'listed']: ('listed', '')",
+      "CV-T03 EDU missing ('higher_diploma', 'Computer Networks', 'Bayview College', 'completed')",
+      "CV-T03 EDU extra ('higher_diploma', '-', 'Bayview College', 'completed')",
+      "CV-T03 CERT missing ('CKA', 'in_progress')",
+      "CV-T03 CERT missing ('AWS Solutions Architect', 'expired')",
+      "CV-T03 CERT extra ('CKA: 1 of 2 exams passed', 'unknown')",
+      "CV-T03 CERT extra ('AWS Solutions Architect certification - no longer valid', 'completed')",
+      "CV-T04 LEVEL ['Power BI', 'Expert', 'listed']: ('listed', '')",
+      "CV-T04 LEVEL ['R', 'Elementary', 'listed']: ('listed', '')",
+      "CV-T04 LEVEL ['Python', 'Intermediate', 'listed']: ('listed', '')",
+      "CV-T05 LEVEL ['Python', 'beginner', 'listed']: ('uncertain', '')",
+      "CV-T05 LEVEL ['Selenium', 'advanced', 'listed']: None",
+      "CV-T05 CERT missing ('ISTQB Foundation', 'exam_passed')",
+      "CV-T05 CERT missing ('ISTQB Advanced', 'in_progress')",
+      "CV-T06 EDU missing ('bachelor', 'Accountancy and Taxation', 'Harrow University', 'completed')",
+      "CV-T06 EDU extra ('bachelor', '-', 'Harrow University', 'completed')",
+      "CV-T06 CERT missing ('CIMA', 'in_progress')",
+      "CV-T06 CERT extra ('CIMA - passed 5 out of 16 papers', 'unknown')",
+      "CV-T07 LEVEL ['Microsoft Word', 'good', 'listed']: None",
+      "CV-T07 LEVEL ['Microsoft Outlook', 'good', 'listed']: None",
+      "CV-T07 LEVEL ['Google Workspace', 'learning', 'learning_only']: None",
+      "CV-T07 EDU missing ('diploma', 'Office Administration', 'Lakeside College', 'ongoing')",
+      "CV-T07 EDU extra ('diploma', 'Office Administration', 'Lakeside College', 'unknown')",
+      "CV-T08 LEVEL ['HubSpot', 'Intermediate', 'listed']: ('listed', '')",
+      "CV-T08 EDU missing ('bachelor', 'Marketing', 'Redhill University', 'completed')",
+      "CV-T08 EDU extra ('bachelor', '-', '-', 'completed')",
+      "CV-T08 CERT missing ('Salesforce Certified Administrator', 'completed')",
+      "CV-T09 LEVEL ['SolidWorks', 'beginner', 'listed']: ('listed', '')",
+      "CV-T09 EDU missing ('bachelor', 'Civil Engineering', 'Southmere University', 'completed')",
+      "CV-T09 EDU extra ('bachelor', 'Engineering', 'Civil Engineering', 'completed')",
+      "CV-T10 LEVEL ['Phlebotomy', 'intermediate', 'listed']: None",
+      "CV-T10 LEVEL ['Wound Care', 'advanced', 'listed']: None",
+      "CV-T10 EDU missing ('diploma', 'Nursing', 'Bayview School of Nursing', 'completed')",
+      "CV-T10 EDU extra ('diploma', '-', 'Bayview School of Nursing', 'completed')",
+      "CV-T10 CERT missing ('NMC registration', 'completed')",
+      "CV-T10 CERT missing ('Basic Life Support', 'expired')"
+    ],
+    "1.1.0": [
+      "JD-T01 MISSED skill 'Rust' in '- Some exposure to Rust'",
+      "JD-T01 priority exp 'Docker': wanted ['preferred'] {'min': '24', 'type': 'skill_specific'}; got unspecified cond=None (2.0, None, 'skill_specific') None",
+      "JD-T01 SECTION missing 'What would impress us'",
+      "JD-T01 SECTION extra ('unclassified', 304)",
+      "JD-T02 EXTRA other 'Assembly language is of no importance to us' required",
+      "JD-T02 priority skill 'PLC Programming': wanted ['preferred'] {'depth': 'familiarity'}; got unspecified cond=None None depth='familiarity' level=None validity=None completion=None",
+      "JD-T02 priority skill 'Python': wanted ['preferred'] {'cond': 'provided that you join the tooling group'}; got unspecified cond=provided that you join the tooling group None None",
+      "JD-T02 SECTION missing 'Advantages'",
+      "JD-T02 SECTION extra ('unclassified', 212)",
+      "JD-T03 priority skill 'JavaScript': wanted ['unspecified'] {}; got required cond=None None None",
+      "JD-T03 MISSED skill 'Node.js' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 MISSED skill 'Python' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 MISSED skill 'GraphQL' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 MISSED exp 'role:similar role' in 'You will build customer portals with a team of six. You should be comfortable with JavaScript, and you must have shipped production code in React. Backend work happens in Node.js or Python - either is fine. Kubernetes isn't required. It would be great if you knew GraphQL. Three years in a similar role is the minimum we expect. We pay well, provide a MacBook and send people to AWS conferences.'",
+      "JD-T03 GROUP missing ['ANY(Node.js, Python)', 'unspecified']",
+      "JD-T04 SECTION missing 'Extras'",
+      "JD-T04 SECTION extra ('unclassified', 309)",
+      "JD-T05 condition other 'security clearance': wanted ['required'] {'cond': 'On customer sites only'}; got required cond=None None None",
+      "JD-T07 priority exp 'Financial Analysis': wanted ['unspecified'] {'min': '24', 'type': 'skill_specific'}; got required cond=None (2.0, None, 'skill_specific') depth='practical' level=None validity=None completion=None",
+      "JD-T07 SECTION extra ('skills', 205)",
+      "JD-T08 EXTRA education 'a bachelor's degree' unspecified",
+      "JD-T08 EXTRA work_experience 'two years of experience' unspecified",
+      "JD-T08 EXTRA other 'We would love it' unspecified",
+      "JD-T08 priority skill 'Apache Spark': wanted ['preferred'] {}; got unspecified cond=None None depth='practical' level=None validity=None completion=None",
+      "JD-T08 priority exp 'Apache Airflow': wanted ['preferred'] {'min': '6'}; got required cond=None (0.5, None, 'skill_specific') None",
+      "JD-T08 GROUP extra (('ANY', frozenset({\"?a bachelor's degree\", 'edu'})), 'unspecified')",
+      "JD-T08 SECTION missing 'We would love it if you also have'",
+      "JD-T09 priority cert 'ISTQB Foundation': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T09 priority/condition skill 'JavaScript': wanted ['preferred'] {'cond': 'for front-end projects'}; got unspecified cond=None None None",
+      "JD-T09 SECTION missing 'Could-haves'",
+      "JD-T09 SECTION extra ('unclassified', 123)",
+      "JD-T09 SECTION extra ('skills', 203)",
+      "JD-T12 EXTRA domain_knowledge 'payroll' preferred",
+      "JD-T12 condition skill 'Payroll': wanted ['preferred'] {'cond': 'whenever the payroll clerk is on leave'}; got preferred cond=None None None",
+      "JD-T13 MISSED other 'Shorthand' in 'The successful candidate will have worked as a personal assistant for five years or longer, will be proficient in Microsoft Office and will handle calendar management with discretion. Shorthand is optional. Knowledge of Italian is desirable. Applicants who will support the Milan office must speak Italian fluently.'",
+      "JD-T13 condition lang 'Italian': wanted ['required'] {'cond': 'Applicants who will support the Milan office'}; got required cond=None None None",
+      "JD-T14 EXTRA other 'Our promise' preferred",
+      "JD-T14 MISSED skill 'Microsoft Word' in '- Basic Excel, Word and Outlook'",
+      "JD-T14 GROUP missing ['ALL(Microsoft Excel, Microsoft Word, Microsoft Outlook)', 'required']",
+      "JD-T14 SECTION missing 'Would be nice'",
+      "JD-T14 SECTION missing 'Our promise'",
+      "JD-T14 SECTION extra ('skills', 142)",
+      "JD-T15 condition lang 'German': wanted ['required'] {'cond': 'should you cover the Swiss region'}; got required cond=None None None",
+      "JD-T16 priority skill 'Market Research': wanted ['not_required'] {}; got required cond=None None None",
+      "JD-T18 priority skill 'AutoCAD': wanted ['unspecified'] {}; got preferred cond=None None None",
+      "JD-T19 condition skill 'Phlebotomy': wanted ['required'] {'cond': 'only needed in the outpatient clinic'}; got required cond=None None None",
+      "JD-T20 priority lang 'English': wanted ['unspecified'] {'level': 'fluent'}; got preferred cond=None None depth=None level='Fluent' validity=None completion=None",
+      "CV-T01 LEVEL ['Rust', 'learning', 'learning_only']: ('listed', '')",
+      "CV-T07 EDU missing ('diploma', 'Office Administration', 'Lakeside College', 'ongoing')",
+      "CV-T07 EDU extra ('diploma', 'Office Administration', 'Lakeside College', 'unknown')",
+      "CV-T08 CERT missing ('Salesforce Certified Administrator', 'completed')",
+      "CV-T09 EDU missing ('bachelor', 'Civil Engineering', 'Southmere University', 'completed')",
+      "CV-T09 EDU extra ('bachelor', 'Engineering', 'Civil Engineering', 'completed')",
+      "CV-T10 CERT missing ('NMC registration', 'completed')",
+      "CV-T10 CERT missing ('Basic Life Support', 'expired')"
+    ]
+  }
+}

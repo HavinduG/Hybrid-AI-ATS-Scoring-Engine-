@@ -11,10 +11,12 @@ from fastapi import APIRouter, File, Form, Query, Request, UploadFile
 from starlette.concurrency import run_in_threadpool
 
 from ats_engine.api.routes.documents import ERROR_RESPONSES, read_limited
+from ats_engine.compatibility.analyzer import CompatibilityAnalyzer
 from ats_engine.core.config import Settings
 from ats_engine.core.errors import InvalidInputError, ResourceLimitExceededError
 from ats_engine.core.logging import get_logger
 from ats_engine.core.privacy import fingerprint
+from ats_engine.domain.compatibility import ATSCompatibilityReport
 from ats_engine.domain.job import JobDescriptionInput
 from ats_engine.domain.matching import CandidateJobMatchReport
 from ats_engine.domain.semantic import HybridMatchReport, MatchingMode
@@ -75,10 +77,19 @@ async def analyze(  # noqa: PLR0917 - FastAPI passes the parameters by name
     finally:
         await file.close()
     job = JobDescriptionInput(text=job_description, title=job_title)
+    analyzer: CompatibilityAnalyzer = request.app.state.compatibility_analyzer
     async with request.app.state.parse_semaphore:
-        document = await run_in_threadpool(parser.parse_upload, file.filename, content)
+        # Parse and probe once, as the scoring endpoints do: the probe shows hidden text.
+        read = await run_in_threadpool(analyzer.read_upload, file.filename, content)
+        if isinstance(read, ATSCompatibilityReport):
+            # Unreadable: the parser raises the same error as before this endpoint had a probe.
+            await run_in_threadpool(parser.parse_upload, file.filename, content)
+            raise InvalidInputError("The document could not be read.")
+    document, found = read[0], read[1]
     async with request.app.state.extract_semaphore:
-        report = await run_in_threadpool(service.analyze, document, job, reference_date, mode)
+        report = await run_in_threadpool(
+            service.analyze, document, job, reference_date, mode, found
+        )
     logger.info(
         "matching completed",
         extra={

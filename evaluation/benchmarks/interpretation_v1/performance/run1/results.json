@@ -1,0 +1,258 @@
+{
+ "note": "One fresh process per policy. Timed: the whole /api/v1/scoring/analyze request (first = cold, then ``--runs`` warm ones), the matching stage reported by /api/v1/matching/analyze, and the interpretation work inside the confirmation guard (reading, interpreting, reconsidering) per request. Small, medium and large synthetic CVs against 3, 10 and 25 requirements. The semantic advisory is off. Results are never replaced. ",
+ "machine": {
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.1"
+ },
+ "runs": 10,
+ "before": {
+  "documents": {
+   "small_cv_3_req": {
+    "requirements": 3,
+    "first_ms": 3041.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 2791.69,
+     "p95": 2952.67,
+     "max": 3040.84
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 2.19,
+     "p95": 2.35,
+     "max": 2.46
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 0.01,
+     "p95": 0.01,
+     "max": 0.01
+    }
+   },
+   "medium_cv_10_req": {
+    "requirements": 10,
+    "first_ms": 2944.1,
+    "warm_ms": {
+     "n": 10,
+     "median": 3020.2,
+     "p95": 3062.2,
+     "max": 3146.9
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 4.88,
+     "p95": 5.43,
+     "max": 5.54
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 0.02,
+     "p95": 0.02,
+     "max": 0.03
+    }
+   },
+   "large_cv_25_req": {
+    "requirements": 25,
+    "first_ms": 4082.8,
+    "warm_ms": {
+     "n": 10,
+     "median": 3900.96,
+     "p95": 4002.45,
+     "max": 4008.46
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 7.47,
+     "p95": 8.64,
+     "max": 8.95
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 0.06,
+     "p95": 0.07,
+     "max": 0.24
+    }
+   },
+   "large_cv_3_req": {
+    "requirements": 3,
+    "first_ms": 3981.5,
+    "warm_ms": {
+     "n": 10,
+     "median": 3962.39,
+     "p95": 4208.8,
+     "max": 5380.32
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 5.24,
+     "p95": 5.55,
+     "max": 5.96
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 0.01,
+     "p95": 0.02,
+     "max": 0.03
+    }
+   },
+   "small_cv_25_req": {
+    "requirements": 25,
+    "first_ms": 2800.8,
+    "warm_ms": {
+     "n": 10,
+     "median": 2690.31,
+     "p95": 2705.08,
+     "max": 2748.2
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 4.95,
+     "p95": 5.39,
+     "max": 6.14
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 0.02,
+     "p95": 0.02,
+     "max": 0.02
+    }
+   }
+  },
+  "memory_mb": {
+   "before": {
+    "working_set": 64.1,
+    "peak": 64.1
+   },
+   "after": {
+    "working_set": 77.5,
+    "peak": 77.7
+   }
+  },
+  "process_seconds": 366.6
+ },
+ "after": {
+  "documents": {
+   "small_cv_3_req": {
+    "requirements": 3,
+    "first_ms": 2851.0,
+    "warm_ms": {
+     "n": 10,
+     "median": 2688.03,
+     "p95": 2838.23,
+     "max": 2869.69
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 2.3,
+     "p95": 2.51,
+     "max": 2.83
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 1.04,
+     "p95": 1.12,
+     "max": 1.63
+    }
+   },
+   "medium_cv_10_req": {
+    "requirements": 10,
+    "first_ms": 2963.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 2940.67,
+     "p95": 3010.96,
+     "max": 3030.0
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 5.4,
+     "p95": 5.53,
+     "max": 5.75
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 4.9,
+     "p95": 5.11,
+     "max": 5.19
+    }
+   },
+   "large_cv_25_req": {
+    "requirements": 25,
+    "first_ms": 3969.2,
+    "warm_ms": {
+     "n": 10,
+     "median": 3969.03,
+     "p95": 4067.39,
+     "max": 4099.72
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 8.71,
+     "p95": 9.13,
+     "max": 9.42
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 20.75,
+     "p95": 22.6,
+     "max": 22.78
+    }
+   },
+   "large_cv_3_req": {
+    "requirements": 3,
+    "first_ms": 4819.1,
+    "warm_ms": {
+     "n": 10,
+     "median": 4119.55,
+     "p95": 4991.9,
+     "max": 5462.93
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 4.83,
+     "p95": 6.33,
+     "max": 8.03
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 1.58,
+     "p95": 2.3,
+     "max": 2.34
+    }
+   },
+   "small_cv_25_req": {
+    "requirements": 25,
+    "first_ms": 3977.8,
+    "warm_ms": {
+     "n": 10,
+     "median": 1466.45,
+     "p95": 3142.13,
+     "max": 3705.72
+    },
+    "matching_components_ms": {
+     "n": 10,
+     "median": 2.18,
+     "p95": 2.64,
+     "max": 5.05
+    },
+    "interpretation_ms": {
+     "n": 10,
+     "median": 1.59,
+     "p95": 2.06,
+     "max": 5.88
+    }
+   }
+  },
+  "memory_mb": {
+   "before": {
+    "working_set": 64.2,
+    "peak": 64.2
+   },
+   "after": {
+    "working_set": 77.2,
+    "peak": 77.4
+   }
+  },
+  "process_seconds": 349.9
+ }
+}

@@ -48,6 +48,15 @@ class SectionsConfig(_Strict):
     max_heading_chars: PosInt
 
 
+class CorrectionsConfig(_Strict):
+    """Step 8.5. The two parts can be switched on separately to compare them."""
+
+    job_statements: bool  # headings, priorities, conditions, nested groups, completeness
+    cv_records: bool  # stated skill levels, subject-first degrees, certificates in prose and exams
+    # Step 8.6: more date forms, bracketed job types, stated length of internships.
+    experience: bool = False
+
+
 class ExtractionConfig(_Strict):
     config_version: str
     description: str = ""
@@ -58,6 +67,7 @@ class ExtractionConfig(_Strict):
     fuzzy: FuzzyConfig
     skills: SkillsConfig
     sections: SectionsConfig
+    corrections: CorrectionsConfig | None = None  # None: the rules of configuration 1.0.0
 
     @model_validator(mode="after")
     def _check_version(self) -> ExtractionConfig:

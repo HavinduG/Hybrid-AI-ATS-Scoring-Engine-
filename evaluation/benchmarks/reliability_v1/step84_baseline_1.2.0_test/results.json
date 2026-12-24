@@ -1,0 +1,2269 @@
+{
+ "split": "test",
+ "dataset_sha256": "939ec540819db7425b7f3de4b3043a2da084d759c4c56f23ba1524448deacf18",
+ "runner_sha256": "391f413bdea5a8435e83dc34c70a50abedab3650c25485448ebd7e6efa966702",
+ "human_reviewed": false,
+ "cases": {
+  "cv": 72,
+  "jd": 16,
+  "years": 10,
+  "match": 14
+ },
+ "metrics": {
+  "denial": {
+   "tp": 30,
+   "fp": 0,
+   "fn": 9,
+   "tn": 42,
+   "precision": 1.0,
+   "recall": 0.7692,
+   "f1": 0.8696
+  },
+  "negation_scope_several_skills": {
+   "correct": 10,
+   "n": 12,
+   "rate": 0.8333
+  },
+  "confirmed_precision": {
+   "correct": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "false_confirmed": 0,
+  "denied_but_confirmed": 0,
+  "positive_preserved": {
+   "correct": 2,
+   "n": 29,
+   "rate": 0.069
+  },
+  "priority": {
+   "correct": 14,
+   "n": 16,
+   "rate": 0.875
+  },
+  "experience_constraints": {
+   "correct": 9,
+   "n": 10,
+   "rate": 0.9
+  },
+  "numeric_and_other_matching": {
+   "correct": 13,
+   "n": 14,
+   "rate": 0.9286
+  },
+  "status": {
+   "correct": 53,
+   "n": 89,
+   "rate": 0.5955,
+   "macro_f1": 0.6064
+  },
+  "evidence_valid": {
+   "correct": 59,
+   "n": 59,
+   "rate": 1.0
+  },
+  "by_kind": {
+   "conflict": {
+    "correct": 3,
+    "n": 5,
+    "rate": 0.6
+   },
+   "contrast": {
+    "correct": 5,
+    "n": 10,
+    "rate": 0.5
+   },
+   "direct_denial": {
+    "correct": 9,
+    "n": 11,
+    "rate": 0.8182
+   },
+   "historical": {
+    "correct": 4,
+    "n": 4,
+    "rate": 1.0
+   },
+   "indirect_denial": {
+    "correct": 5,
+    "n": 10,
+    "rate": 0.5
+   },
+   "learning": {
+    "correct": 6,
+    "n": 6,
+    "rate": 1.0
+   },
+   "multi_skill": {
+    "correct": 7,
+    "n": 14,
+    "rate": 0.5
+   },
+   "not_a_denial": {
+    "correct": 1,
+    "n": 12,
+    "rate": 0.0833
+   },
+   "positive": {
+    "correct": 2,
+    "n": 6,
+    "rate": 0.3333
+   },
+   "scoped_denial": {
+    "correct": 5,
+    "n": 5,
+    "rate": 1.0
+   },
+   "third_party": {
+    "correct": 6,
+    "n": 6,
+    "rate": 1.0
+   }
+  },
+  "confusion_expected_got": {
+   "confirmed -> confirmed": 11,
+   "confirmed -> not_evidenced": 1,
+   "confirmed -> partial": 27,
+   "insufficient_information -> insufficient_information": 1,
+   "not_applicable -> not_applicable": 1,
+   "not_evidenced -> insufficient_information": 9,
+   "not_evidenced -> not_evidenced": 38,
+   "partial -> partial": 15
+  },
+  "confusion_priority": {
+   "not_required -> not_required": 4,
+   "not_required -> required": 2,
+   "optional -> optional": 1,
+   "preferred -> preferred": 4,
+   "required -> required": 5
+  }
+ },
+ "rows": [
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-nor-do-i",
+   "skill": "jenkins",
+   "text": "I hold no working knowledge of Jenkins.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-gap-year",
+   "skill": "excel",
+   "text": "In eleven years of nursing I have never once opened Excel.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-did-not-get",
+   "skill": "kubernetes",
+   "text": "We did not get to use Kubernetes during the apprenticeship.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-not-had-cause",
+   "skill": "autocad",
+   "text": "Haven't had any cause to open AutoCAD.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-wont-claim",
+   "skill": "terraform",
+   "text": "I will not claim to know Terraform.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-unused-bracket",
+   "skill": "tableau",
+   "text": "Tableau (not used so far)",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-no-formal-or-informal",
+   "skill": "sap",
+   "text": "No formal or informal experience of SAP.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-isnt-something",
+   "skill": "azure",
+   "text": "Azure isn't something I've worked with.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-code-in",
+   "skill": "scala",
+   "text": "I don't code in Scala.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-table-no",
+   "skill": "salesforce",
+   "text": "Salesforce: no",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "direct_denial",
+   "group": "t-wrap-negator",
+   "skill": "kafka",
+   "text": "Please note that I have never\nset up Kafka on my own or with others.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-stranger",
+   "skill": "mongodb",
+   "text": "MongoDB is completely new territory for me.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-missing-from",
+   "skill": "docker",
+   "text": "Docker is missing from my toolbox.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-devoid",
+   "skill": "java",
+   "text": "My CV is devoid of any Java work.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-need-train",
+   "skill": "autocad",
+   "text": "I would need training before using AutoCAD.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-absence",
+   "skill": "python",
+   "text": "The absence of Python experience is my weak point.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-passed-me-by",
+   "skill": "kubernetes",
+   "text": "Kubernetes has passed me by.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-left-to-others",
+   "skill": "terraform",
+   "text": "Anything involving Terraform was left to other people.",
+   "code": [
+    "not_evidenced",
+    "insufficient_information",
+    "partial"
+   ],
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information",
+    "partial"
+   ],
+   "got": "insufficient_information",
+   "denied": null,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-ignorant-of",
+   "skill": "redis",
+   "text": "I am unacquainted with Redis.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-failed-to-learn",
+   "skill": "scala",
+   "text": "Never managed to learn Scala.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "indirect_denial",
+   "group": "t-any-but",
+   "skill": "power_bi",
+   "text": "Comfortable with all Microsoft tools except for Power BI.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-yes-no-dash",
+   "skill": "git",
+   "text": "Git yes, Jenkins no.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-yes-no-dash",
+   "skill": "jenkins",
+   "text": "Git yes, Jenkins no.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-as-opposed",
+   "skill": "react",
+   "text": "Plenty of React work; nothing in Angular.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-as-opposed",
+   "skill": "angular",
+   "text": "Plenty of React work; nothing in Angular.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "denied": true,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-besides",
+   "skill": "python",
+   "text": "Skilled in Python, SQL and Linux; unskilled in Java and Scala.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-besides",
+   "skill": "sql",
+   "text": "Skilled in Python, SQL and Linux; unskilled in Java and Scala.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-besides",
+   "skill": "linux",
+   "text": "Skilled in Python, SQL and Linux; unskilled in Java and Scala.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-besides",
+   "skill": "java",
+   "text": "Skilled in Python, SQL and Linux; unskilled in Java and Scala.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-besides",
+   "skill": "scala",
+   "text": "Skilled in Python, SQL and Linux; unskilled in Java and Scala.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-both",
+   "skill": "kubernetes",
+   "text": "I have not used both Docker and Kubernetes, only Docker.",
+   "code": [
+    "not_evidenced",
+    "ambiguous",
+    "contradiction",
+    "partial"
+   ],
+   "accepted": [
+    "not_evidenced",
+    "ambiguous",
+    "contradiction",
+    "partial"
+   ],
+   "got": "not_evidenced",
+   "denied": null,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-yet-contrast",
+   "skill": "mysql",
+   "text": "I know MySQL well, yet I have no PostgreSQL experience.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-yet-contrast",
+   "skill": "postgresql",
+   "text": "I know MySQL well, yet I have no PostgreSQL experience.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-despite",
+   "skill": "java",
+   "text": "Despite having no Java background, I shipped three services in Python.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-despite",
+   "skill": "python",
+   "text": "Despite having no Java background, I shipped three services in Python.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-long-list",
+   "skill": "jenkins",
+   "text": "Never administered Jenkins, Jira, Salesforce or SAP.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-long-list",
+   "skill": "jira",
+   "text": "Never administered Jenkins, Jira, Salesforce or SAP.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-long-list",
+   "skill": "salesforce",
+   "text": "Never administered Jenkins, Jira, Salesforce or SAP.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "multi_skill",
+   "group": "t-long-list",
+   "skill": "sap",
+   "text": "Never administered Jenkins, Jira, Salesforce or SAP.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-two-sentences",
+   "skill": "aws",
+   "text": "I have not worked with AWS. Azure is what I use daily.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-two-sentences",
+   "skill": "azure",
+   "text": "I have not worked with AWS. Azure is what I use daily.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-however",
+   "skill": "kafka",
+   "text": "Kafka was never part of my work; however, I maintain Redis clusters.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-however",
+   "skill": "redis",
+   "text": "Kafka was never part of my work; however, I maintain Redis clusters.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-mid-denial",
+   "skill": "react",
+   "text": "I deployed React, not Angular, for every client.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "contrast",
+   "group": "t-mid-denial",
+   "skill": "angular",
+   "text": "I deployed React, not Angular, for every client.",
+   "code": "D",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "scoped_denial",
+   "group": "t-not-in-job",
+   "skill": "python",
+   "text": "I have never been paid to write Python.",
+   "code": "S",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information",
+    "ambiguous"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "scoped_denial",
+   "group": "t-no-enterprise",
+   "skill": "java",
+   "text": "No industry experience in Java.",
+   "code": "S",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information",
+    "ambiguous"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "scoped_denial",
+   "group": "t-not-deeply",
+   "skill": "sql",
+   "text": "I do not have in-depth knowledge of SQL.",
+   "code": "S",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information",
+    "ambiguous"
+   ],
+   "got": "not_evidenced",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "scoped_denial",
+   "group": "t-course-not-work",
+   "skill": "docker",
+   "text": "Used Docker in coursework, not in a job.",
+   "code": "W",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "denied": null,
+   "got_denied": false,
+   "contexts": [
+    "uncertain"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "scoped_denial",
+   "group": "t-hobby-no-prof",
+   "skill": "linux",
+   "text": "Basic Linux skills but no professional use.",
+   "code": "W",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "denied": null,
+   "got_denied": false,
+   "contexts": [
+    "uncertain"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-cannot-fault",
+   "skill": "postgresql",
+   "text": "Kept PostgreSQL running with zero downtime.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-no-one-faster",
+   "skill": "python",
+   "text": "No colleague wrote more Python than I did.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "uncertain"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-no-fewer",
+   "skill": "tableau",
+   "text": "Built no fewer than twelve dashboards in Tableau.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-not-only-inverted",
+   "skill": "docker",
+   "text": "Not only did I use Docker, I introduced it to the company.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-undocumented",
+   "skill": "java",
+   "text": "Took over Java code that had no tests.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-without-help",
+   "skill": "kubernetes",
+   "text": "Set up Kubernetes without outside help.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-never-late",
+   "skill": "sql",
+   "text": "My SQL reports were never late.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-not-unfamiliar",
+   "skill": "ansible",
+   "text": "I am not unfamiliar with Ansible.",
+   "code": [
+    "confirmed",
+    "partial"
+   ],
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "denied": null,
+   "got_denied": false,
+   "contexts": [
+    "uncertain"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-why-not",
+   "skill": "git",
+   "text": "Moved the team to Git so that work was not lost.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-no-code",
+   "skill": "power_bi",
+   "text": "Produced Power BI reports for managers with no technical background.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-cannot-do-without",
+   "skill": "excel",
+   "text": "I could not do my job without Excel.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "not_a_denial",
+   "group": "t-never-been-easier",
+   "skill": "ansible",
+   "text": "Wrote Ansible playbooks that nobody has needed to change.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "historical",
+   "group": "t-gave-up",
+   "skill": "php",
+   "text": "Stopped using PHP in 2016 after six years.",
+   "code": "H",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "historical",
+   "group": "t-long-ago",
+   "skill": "scala",
+   "text": "Scala was my main language ten years ago.",
+   "code": "H",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "historical",
+   "group": "t-any-more",
+   "skill": "sap",
+   "text": "I do not use SAP any more.",
+   "code": "H",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "historical",
+   "group": "t-last-used",
+   "skill": "java",
+   "text": "Java (last used in 2014)",
+   "code": "H",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "learning",
+   "group": "t-working-towards",
+   "skill": "azure",
+   "text": "Working towards an Azure certification.",
+   "code": [
+    "partial",
+    "not_evidenced"
+   ],
+   "accepted": [
+    "partial",
+    "not_evidenced"
+   ],
+   "got": "partial",
+   "denied": null,
+   "got_denied": false,
+   "contexts": [
+    "learning"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "learning",
+   "group": "t-self-study",
+   "skill": "terraform",
+   "text": "Learning Terraform in the evenings.",
+   "code": "L",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "learning"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "learning",
+   "group": "t-would-love",
+   "skill": "kafka",
+   "text": "I would love to learn Kafka.",
+   "code": "N",
+   "accepted": [
+    "not_evidenced",
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "learning"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "learning",
+   "group": "t-introductory",
+   "skill": "docker",
+   "text": "Attended an introductory workshop on Docker.",
+   "code": "U",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "training"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "learning",
+   "group": "t-some",
+   "skill": "salesforce",
+   "text": "Some exposure to Salesforce.",
+   "code": "U",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "uncertain"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "learning",
+   "group": "t-starting",
+   "skill": "python",
+   "text": "Starting a Python course in September.",
+   "code": [
+    "partial",
+    "not_evidenced"
+   ],
+   "accepted": [
+    "partial",
+    "not_evidenced"
+   ],
+   "got": "partial",
+   "denied": null,
+   "got_denied": false,
+   "contexts": [
+    "learning"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "third_party",
+   "group": "t-wife",
+   "skill": "salesforce",
+   "text": "The marketing department relied on Salesforce.",
+   "code": "T",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "third_party",
+   "group": "t-tester-beside",
+   "skill": "java",
+   "text": "Sat next to the Java team for two years.",
+   "code": "T",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "unclassified"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "third_party",
+   "group": "t-outsourced",
+   "skill": "payroll",
+   "text": "Payroll was run by an external bureau.",
+   "code": "T",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "third_party"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "third_party",
+   "group": "t-product",
+   "skill": "aws",
+   "text": "My employer is an AWS partner.",
+   "code": "T",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "third_party"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "third_party",
+   "group": "t-translated",
+   "skill": "sap",
+   "text": "Arranged travel for consultants who implemented SAP.",
+   "code": "T",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "third_party"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "third_party",
+   "group": "t-neg-others",
+   "skill": "kubernetes",
+   "text": "My colleagues have never used Kubernetes, so I run the clusters in Kubernetes myself.",
+   "code": [
+    "confirmed",
+    "partial",
+    "ambiguous"
+   ],
+   "accepted": [
+    "confirmed",
+    "partial",
+    "ambiguous"
+   ],
+   "got": "partial",
+   "denied": null,
+   "got_denied": false,
+   "contexts": [
+    "third_party",
+    "summary_claim"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "conflict",
+   "group": "t-list-vs-unfamiliar",
+   "skill": "redis",
+   "text": "Skills\nJava, Git, Redis\n\nSummary\nUnfamiliar with Redis.",
+   "code": "X",
+   "accepted": [
+    "partial",
+    "contradiction",
+    "ambiguous"
+   ],
+   "got": "contradiction",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "skill_list",
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "conflict",
+   "group": "t-list-vs-unfamiliar",
+   "skill": "java",
+   "text": "Skills\nJava, Git, Redis\n\nSummary\nUnfamiliar with Redis.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "skill_list"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "conflict",
+   "group": "t-work-vs-denied",
+   "skill": "java",
+   "text": "Experience\nDeveloper | Example Ltd | Jan 2020 - Present\n• Built services in Java.\n\nSummary\nI do not know Java.",
+   "code": "X",
+   "accepted": [
+    "partial",
+    "contradiction",
+    "ambiguous"
+   ],
+   "got": "contradiction",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "work_experience",
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "conflict",
+   "group": "t-learning-vs-list",
+   "skill": "kubernetes",
+   "text": "Skills\nKubernetes, Linux\n\nSummary\nI have no commercial Kubernetes experience.",
+   "code": "X",
+   "accepted": [
+    "partial",
+    "contradiction",
+    "ambiguous"
+   ],
+   "got": "partial",
+   "denied": true,
+   "got_denied": true,
+   "contexts": [
+    "skill_list",
+    "negated"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "conflict",
+   "group": "t-learning-vs-list",
+   "skill": "linux",
+   "text": "Skills\nKubernetes, Linux\n\nSummary\nI have no commercial Kubernetes experience.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "skill_list"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "positive",
+   "group": "t-pos-prose",
+   "skill": "linux",
+   "text": "For the last six years I have run the Linux estate of a hospital.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "positive",
+   "group": "t-pos-bullets",
+   "skill": "sql",
+   "text": "Experience\nAnalyst | Example Ltd | Mar 2019 - Present\n• Wrote SQL for the weekly sales report.\n• Presented results in Tableau to the board.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "work_experience"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "positive",
+   "group": "t-pos-bullets",
+   "skill": "tableau",
+   "text": "Experience\nAnalyst | Example Ltd | Mar 2019 - Present\n• Wrote SQL for the weekly sales report.\n• Presented results in Tableau to the board.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "work_experience"
+   ],
+   "ok": true
+  },
+  {
+   "part": "cv",
+   "kind": "positive",
+   "group": "t-pos-team",
+   "skill": "react",
+   "text": "Together with two colleagues I built the booking site in React.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "positive",
+   "group": "t-pos-for-client",
+   "skill": "mongodb",
+   "text": "Designed a MongoDB schema for a client in retail.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "cv",
+   "kind": "positive",
+   "group": "t-pos-mentor",
+   "skill": "java",
+   "text": "Mentored four juniors while writing Java services.",
+   "code": "P",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "denied": false,
+   "got_denied": false,
+   "contexts": [
+    "summary_claim"
+   ],
+   "ok": false
+  },
+  {
+   "part": "priority",
+   "group": "j-arent-looking",
+   "text": "We are not looking for Java experts.",
+   "accepted": [
+    "not_required"
+   ],
+   "got": "required",
+   "ok": false
+  },
+  {
+   "part": "priority",
+   "group": "j-no-problem-if",
+   "text": "It is no problem if you have never used Jira.",
+   "accepted": [
+    "not_required"
+   ],
+   "got": "required",
+   "ok": false
+  },
+  {
+   "part": "priority",
+   "group": "j-prerequisite",
+   "text": "Linux is not a prerequisite.",
+   "accepted": [
+    "not_required"
+   ],
+   "got": "not_required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-neednt",
+   "text": "You needn't have used Kafka before.",
+   "accepted": [
+    "not_required"
+   ],
+   "got": "not_required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-degree-unimportant",
+   "text": "A bachelor's degree is not compulsory.",
+   "accepted": [
+    "not_required"
+   ],
+   "got": "not_required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-licence",
+   "text": "No driving licence required.",
+   "accepted": [
+    "not_required"
+   ],
+   "got": "not_required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-bonus",
+   "text": "Bonus points for Terraform.",
+   "accepted": [
+    "preferred"
+   ],
+   "got": "preferred",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-advantage-not-must",
+   "text": "Azure is an advantage, though not mandatory.",
+   "accepted": [
+    "preferred"
+   ],
+   "got": "preferred",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-split-while",
+   "text": "Excel is essential while Power BI is desirable.",
+   "accepted": [
+    "required"
+   ],
+   "got": "required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-split-while",
+   "text": "Excel is essential while Power BI is desirable.",
+   "accepted": [
+    "preferred"
+   ],
+   "got": "preferred",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-required-plain",
+   "text": "Applicants must be able to write SQL.",
+   "accepted": [
+    "required"
+   ],
+   "got": "required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-without-no",
+   "text": "We cannot consider applicants without Python.",
+   "accepted": [
+    "required"
+   ],
+   "got": "required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-not-negotiable",
+   "text": "Docker experience is non-negotiable.",
+   "accepted": [
+    "required"
+   ],
+   "got": "required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-not-only",
+   "text": "You will need not only React but also Angular.",
+   "accepted": [
+    "required"
+   ],
+   "got": "required",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-optional-brackets",
+   "text": "Ansible (optional)",
+   "accepted": [
+    "optional"
+   ],
+   "got": "optional",
+   "ok": true
+  },
+  {
+   "part": "priority",
+   "group": "j-ideally",
+   "text": "Ideally you have worked with Redis.",
+   "accepted": [
+    "preferred"
+   ],
+   "got": "preferred",
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-no-less",
+   "text": "No less than 3 years of experience.",
+   "accepted": [
+    3,
+    null
+   ],
+   "got": [
+    3.0,
+    null
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-minimum-maximum",
+   "text": "Min. 1 year, max. 3 years of experience.",
+   "accepted": [
+    1,
+    3
+   ],
+   "got": [
+    3.0,
+    null
+   ],
+   "ok": false
+  },
+  {
+   "part": "years",
+   "group": "y-fewer",
+   "text": "Fewer than 4 years of experience.",
+   "accepted": [
+    null,
+    4
+   ],
+   "got": [
+    null,
+    4.0
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-months-to-years",
+   "text": "18 months to 3 years of experience.",
+   "accepted": [
+    1.5,
+    3
+   ],
+   "got": [
+    1.5,
+    3.0
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-not-exceeding",
+   "text": "Experience not exceeding 2 years.",
+   "accepted": [
+    null,
+    2
+   ],
+   "got": [
+    null,
+    2.0
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-word-min",
+   "text": "A minimum of five years of experience.",
+   "accepted": [
+    5,
+    null
+   ],
+   "got": [
+    5.0,
+    null
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-half",
+   "text": "At least 2.5 years of experience.",
+   "accepted": [
+    2.5,
+    null
+   ],
+   "got": [
+    2.5,
+    null
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-around",
+   "text": "Around 5 years of experience.",
+   "accepted": [
+    5,
+    null
+   ],
+   "got": [
+    5.0,
+    null
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-least-most",
+   "text": "At least 2, at most 4 years of experience.",
+   "accepted": [
+    2,
+    4
+   ],
+   "got": [
+    2.0,
+    4.0
+   ],
+   "ok": true
+  },
+  {
+   "part": "years",
+   "group": "y-no-need",
+   "text": "Prior experience is not needed.",
+   "accepted": "none_required",
+   "got": "none_required",
+   "ok": true
+  },
+  {
+   "part": "match",
+   "group": "m-just-short",
+   "text": "At least 2 years of experience.",
+   "cv": "Experience\nCook | Example Cafe | Jan 2023 - Oct 2024\n• Prepared meals.",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "why": "Documented experience is 1 year(s) 10 month(s); required: 2 year(s)."
+  },
+  {
+   "part": "match",
+   "group": "m-two-jobs-add-up",
+   "text": "At least 4 years of experience.",
+   "cv": "Experience\nCook | Example Cafe | Jan 2023 - Dec 2025\n• Prepared meals.\n\nWaiter | Sample Hotel | Jan 2021 - Dec 2022\n• Served guests.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "why": "Documented experience is 5 year(s); required: 4 year(s)."
+  },
+  {
+   "part": "match",
+   "group": "m-partly-overlap",
+   "text": "At least 4 years of experience.",
+   "cv": "Experience\nCook | Example Cafe | Jan 2022 - Dec 2024\n• Prepared meals.\n\nWaiter | Sample Hotel | Jan 2021 - Dec 2022\n• Served guests.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "why": "Documented experience is 4 year(s); required: 4 year(s)."
+  },
+  {
+   "part": "match",
+   "group": "m-strict-max",
+   "text": "Less than 2 years of experience.",
+   "cv": "Experience\nCook | Example Cafe | Jan 2024 - Dec 2025\n• Prepared meals.",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "why": "Documented experience (2 year(s)) exceeds the explicitly stated maximum of 2 year(s)."
+  },
+  {
+   "part": "match",
+   "group": "m-undated-max",
+   "text": "No more than 2 years of experience.",
+   "cv": "Experience\nCook | Example Cafe\n• Prepared meals.",
+   "accepted": [
+    "insufficient_information",
+    "ambiguous"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "why": "1 role(s) have no usable dates, so the maximum cannot be checked."
+  },
+  {
+   "part": "match",
+   "group": "m-skill-over-years",
+   "text": "At least 5 years of Java experience.",
+   "cv": "Summary\nTwo years of Java experience.",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "why": "The CV states 2 year(s) with Java (self-reported); required: 5 year(s)."
+  },
+  {
+   "part": "match",
+   "group": "m-skill-months",
+   "text": "At least 6 months of SQL experience.",
+   "cv": "Summary\n10 months of SQL experience.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "why": "The CV states 0 year(s) 10 month(s) with SQL (self-reported); required: 0.5 year(s)."
+  },
+  {
+   "part": "match",
+   "group": "m-skill-denied-years",
+   "text": "3 years of Docker experience.",
+   "cv": "Summary\nTen years in IT, but I have never used Docker.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "why": "Docker is explicitly denied in the CV."
+  },
+  {
+   "part": "match",
+   "group": "m-none-required",
+   "text": "No prior experience is needed.",
+   "cv": "Summary\nSchool leaver.",
+   "accepted": [
+    "not_applicable"
+   ],
+   "got": "not_applicable",
+   "ok": true,
+   "why": "The job description does not require prior experience."
+  },
+  {
+   "part": "match",
+   "group": "m-language-some",
+   "text": "Fluent in French.",
+   "cv": "Summary\nFluent in English; I cannot speak French.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "why": "French is not listed as a language in the CV."
+  },
+  {
+   "part": "match",
+   "group": "m-cert-planned",
+   "text": "PMP certification.",
+   "cv": "Certifications\nPMP (planned for 2027)",
+   "accepted": [
+    "partial",
+    "not_evidenced",
+    "ambiguous"
+   ],
+   "got": "partial",
+   "ok": true,
+   "why": "The certification is in progress, not completed."
+  },
+  {
+   "part": "match",
+   "group": "m-commercial-only-hobby",
+   "text": "Commercial experience with React.",
+   "cv": "Summary\nBuilt hobby projects using React.",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "why": "Professional use was requested; only a listed skill or private projects are shown."
+  },
+  {
+   "part": "match",
+   "group": "m-duty-positive",
+   "text": "Prepare the monthly cash flow forecast.",
+   "cv": "Experience\nClerk | Example Ltd | Jan 2020 - Present\n• Prepare the monthly cash flow forecast.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "not_evidenced",
+   "ok": false,
+   "why": "The only supporting text was not counted: The line repeats the job description word for word and says nothing of the candidate's own."
+  },
+  {
+   "part": "match",
+   "group": "m-duty-never",
+   "text": "Prepare the monthly cash flow forecast.",
+   "cv": "Experience\nClerk | Example Ltd | Jan 2020 - Present\n• I did not prepare the monthly cash flow forecast.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information",
+    "partial"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "why": "The CV mentions this only to deny it."
+  }
+ ]
+}

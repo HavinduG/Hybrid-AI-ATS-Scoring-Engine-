@@ -1,0 +1,1146 @@
+{
+ "labels": "engine author, provisional",
+ "cases_sha256": "cf8abe555f07b410c528f67ec2974995b3c73811c5074ca3ad2265ee38537be3",
+ "engine": "src/ats_engine",
+ "matching_config_sha256": "21cc485d4ff7e0d30ccaadb0456de8a1abd0082a2dfffec35bdd5cf2ce67a686",
+ "accepted": "75/82",
+ "metrics": {
+  "decisions": 82,
+  "confirmed_precision": 100.0,
+  "confirmed_recall": 81.25,
+  "confirmed_f1": 89.66,
+  "false_confirmed": 0,
+  "denied_but_confirmed": 0,
+  "false_downgrade": 6,
+  "confirmed_downgraded": 6,
+  "macro_f1": 94.03,
+  "insufficient_information_rate": 21.95,
+  "partial_rate": 21.95,
+  "confirmation_coverage": 32.93,
+  "abstention_rate": 21.95,
+  "positives_preserved": "26/35"
+ },
+ "evidence": {
+  "valid": 53,
+  "total": 53
+ },
+ "by_kind": {
+  "clear_positive": "11/12",
+  "skills_list": "6/8",
+  "explicit_denial": "8/8",
+  "indirect_denial": "7/7",
+  "learning": "6/6",
+  "historical": "4/5",
+  "third_party": "7/7",
+  "mixed": "7/8",
+  "ambiguous": "7/8",
+  "numeric": "5/6",
+  "optional": "5/5",
+  "qualification": "2/2"
+ },
+ "rows": [
+  {
+   "id": "C001",
+   "kind": "clear_positive",
+   "requirement": "Experience with Python.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Maintained a Python service that invoices 300 customers.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Python is used in described work or project activity."
+  },
+  {
+   "id": "C002",
+   "kind": "clear_positive",
+   "requirement": "Experience with PostgreSQL.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Tuned slow PostgreSQL queries and planned the yearly upgrade.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "PostgreSQL is used in described work or project activity."
+  },
+  {
+   "id": "C003",
+   "kind": "clear_positive",
+   "requirement": "Tableau reporting.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Monthly sales dashboards in Tableau for the board.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Tableau is used in described work or project activity."
+  },
+  {
+   "id": "C004",
+   "kind": "clear_positive",
+   "requirement": "Experience with Ansible.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Server setup was automated with Ansible.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Ansible is used in described work or project activity."
+  },
+  {
+   "id": "C005",
+   "kind": "clear_positive",
+   "requirement": "Experience with React.",
+   "cv": "Projects\nRecipe planner\n• Front end written in React, hosted on a home server.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "React is used in described work or project activity."
+  },
+  {
+   "id": "C006",
+   "kind": "clear_positive",
+   "requirement": "Experience with Jira.",
+   "cv": "Summary\nI run our sprint planning in Jira.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Jira is stated in the CV without a described use."
+  },
+  {
+   "id": "C007",
+   "kind": "clear_positive",
+   "requirement": "Experience with Docker.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Cut release time in half by moving builds into Docker.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Docker is used in described work or project activity."
+  },
+  {
+   "id": "C008",
+   "kind": "clear_positive",
+   "requirement": "Experience with Salesforce.",
+   "cv": "Summary\nSales administrator who keeps customer records in Salesforce.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "insufficient_information",
+   "ok": false,
+   "denied": false,
+   "why": "Salesforce is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C009",
+   "kind": "clear_positive",
+   "requirement": "Experience with Kubernetes.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• On call for twelve Kubernetes clusters.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Kubernetes is used in described work or project activity."
+  },
+  {
+   "id": "C010",
+   "kind": "clear_positive",
+   "requirement": "Experience with Excel.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Reconciled supplier statements using Excel pivot tables.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Microsoft Excel is used in described work or project activity."
+  },
+  {
+   "id": "C011",
+   "kind": "clear_positive",
+   "requirement": "Experience with Git.",
+   "cv": "Summary\nEverything I write goes through Git.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Git is stated in the CV without a described use."
+  },
+  {
+   "id": "C012",
+   "kind": "clear_positive",
+   "requirement": "Good SQL skills.",
+   "cv": "Summary\nSolid SQL, gained over six years in banking.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "SQL is stated in the CV without a described use."
+  },
+  {
+   "id": "C013",
+   "kind": "skills_list",
+   "requirement": "Knowledge of Linux.",
+   "cv": "Technical Skills\nLinux, Bash, Git",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Linux is stated in the CV without a described use."
+  },
+  {
+   "id": "C014",
+   "kind": "skills_list",
+   "requirement": "Power BI.",
+   "cv": "Skills\n• Power BI\n• Excel",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Power BI is stated in the CV without a described use."
+  },
+  {
+   "id": "C015",
+   "kind": "skills_list",
+   "requirement": "Experience with Java.",
+   "cv": "Core Skills\nLanguages: Java, Kotlin",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "ok": false,
+   "denied": false,
+   "why": "Practical experience was requested; the CV states the skill but describes no use of it."
+  },
+  {
+   "id": "C016",
+   "kind": "skills_list",
+   "requirement": "Knowledge of SAP.",
+   "cv": "Skills\nSystem | Level\nSAP | Intermediate\nExcel | Advanced",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "SAP is stated in the CV without a described use."
+  },
+  {
+   "id": "C017",
+   "kind": "skills_list",
+   "requirement": "Commercial AWS experience.",
+   "cv": "Technical Skills\nAWS, Terraform",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Professional use was requested; only a listed skill or private projects are shown."
+  },
+  {
+   "id": "C018",
+   "kind": "skills_list",
+   "requirement": "Experience with AutoCAD.",
+   "cv": "Skills: AutoCAD, Revit",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "ok": false,
+   "denied": false,
+   "why": "Practical experience was requested; the CV states the skill but describes no use of it."
+  },
+  {
+   "id": "C019",
+   "kind": "skills_list",
+   "requirement": "Experience with MongoDB.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Stack: Node.js, MongoDB, Redis",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "MongoDB is used in described work or project activity."
+  },
+  {
+   "id": "C020",
+   "kind": "skills_list",
+   "requirement": "Advanced Python.",
+   "cv": "Skills\nPython (beginner)",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "The level stated in the CV is below the level asked for."
+  },
+  {
+   "id": "C021",
+   "kind": "explicit_denial",
+   "requirement": "Experience with Angular.",
+   "cv": "Summary\nI have not worked with Angular.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "Angular is explicitly denied in the CV."
+  },
+  {
+   "id": "C022",
+   "kind": "explicit_denial",
+   "requirement": "Experience with Kafka.",
+   "cv": "Summary\nNo Kafka so far.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "Apache Kafka is explicitly denied in the CV."
+  },
+  {
+   "id": "C023",
+   "kind": "explicit_denial",
+   "requirement": "Experience with Terraform.",
+   "cv": "Summary\nTerraform: never used",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "Terraform is explicitly denied in the CV."
+  },
+  {
+   "id": "C024",
+   "kind": "explicit_denial",
+   "requirement": "Experience with Java.",
+   "cv": "Summary\nPython developer without any Java experience.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "Java is explicitly denied in the CV."
+  },
+  {
+   "id": "C025",
+   "kind": "explicit_denial",
+   "requirement": "Experience with Excel.",
+   "cv": "Summary\nI can't use Excel.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "Microsoft Excel is explicitly denied in the CV."
+  },
+  {
+   "id": "C026",
+   "kind": "explicit_denial",
+   "requirement": "Experience with PHP.",
+   "cv": "Summary\nNeither PHP nor Ruby has been part of my work.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "PHP is explicitly denied in the CV."
+  },
+  {
+   "id": "C027",
+   "kind": "explicit_denial",
+   "requirement": "Experience with Jenkins.",
+   "cv": "Summary\nI did not touch Jenkins in that job.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "Jenkins is explicitly denied in the CV."
+  },
+  {
+   "id": "C028",
+   "kind": "explicit_denial",
+   "requirement": "Experience with Docker.",
+   "cv": "Skills\nDocker\n\nSummary\nI have never used Docker.",
+   "accepted": [
+    "contradiction",
+    "ambiguous"
+   ],
+   "got": "contradiction",
+   "ok": true,
+   "denied": true,
+   "why": "The CV both states and denies Docker; the statements need clarification."
+  },
+  {
+   "id": "C029",
+   "kind": "indirect_denial",
+   "requirement": "Experience with Scala.",
+   "cv": "Summary\nScala is a closed book to me.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "The CV mentions this only as an indirect denial."
+  },
+  {
+   "id": "C030",
+   "kind": "indirect_denial",
+   "requirement": "Experience with Azure.",
+   "cv": "Summary\nMy cloud experience stops short of Azure.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "The CV mentions this only as an indirect denial."
+  },
+  {
+   "id": "C031",
+   "kind": "indirect_denial",
+   "requirement": "Experience with Redis.",
+   "cv": "Summary\nI have yet to open the Redis manual.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "Redis is explicitly denied in the CV."
+  },
+  {
+   "id": "C032",
+   "kind": "indirect_denial",
+   "requirement": "Experience with SAP.",
+   "cv": "Summary\nSAP would be a first for me.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": true,
+   "why": "SAP is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C033",
+   "kind": "indirect_denial",
+   "requirement": "Experience with Kubernetes.",
+   "cv": "Summary\nKubernetes is where my knowledge ends.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": true,
+   "why": "Kubernetes is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C034",
+   "kind": "indirect_denial",
+   "requirement": "Experience with Power BI.",
+   "cv": "Summary\nYou will not find Power BI on my list of strengths.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information",
+    "partial"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": true,
+   "why": "Power BI is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C035",
+   "kind": "indirect_denial",
+   "requirement": "Experience with Tableau.",
+   "cv": "Summary\nGood with Excel; for Tableau I would have to ask a colleague.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": true,
+   "why": "The CV mentions this only as an indirect denial."
+  },
+  {
+   "id": "C036",
+   "kind": "learning",
+   "requirement": "Experience with Rust.",
+   "cv": "Summary\nWorking through a Rust textbook in the evenings.",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Only learning is shown, not the candidate's own use."
+  },
+  {
+   "id": "C037",
+   "kind": "learning",
+   "requirement": "Professional AWS experience.",
+   "cv": "Summary\nEnrolled in an AWS course that starts in spring.",
+   "accepted": [
+    "partial",
+    "not_evidenced"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "AWS is described as being learned."
+  },
+  {
+   "id": "C038",
+   "kind": "learning",
+   "requirement": "Experience with React.",
+   "cv": "Summary\nSelf-teaching React at the moment.",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Only learning is shown."
+  },
+  {
+   "id": "C039",
+   "kind": "learning",
+   "requirement": "Experience with Terraform.",
+   "cv": "Summary\nTerraform is next on my study plan.",
+   "accepted": [
+    "partial",
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Terraform is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C040",
+   "kind": "learning",
+   "requirement": "Experience with SQL.",
+   "cv": "Education\nOnline course in SQL, 2024",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "SQL is supported by education or training only."
+  },
+  {
+   "id": "C041",
+   "kind": "learning",
+   "requirement": "Experience with Python.",
+   "cv": "Summary\nHope to pick up Python this year.",
+   "accepted": [
+    "partial",
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": false,
+   "why": "The CV mentions this only as a plan."
+  },
+  {
+   "id": "C042",
+   "kind": "historical",
+   "requirement": "Experience with Java.",
+   "cv": "Summary\nWrote Java from 2009 to 2014.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Java is stated in the CV without a described use."
+  },
+  {
+   "id": "C043",
+   "kind": "historical",
+   "requirement": "Experience with PHP.",
+   "cv": "Summary\nIn an earlier career I built PHP shops.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "PHP is stated in the CV without a described use."
+  },
+  {
+   "id": "C044",
+   "kind": "historical",
+   "requirement": "Experience with AutoCAD.",
+   "cv": "Summary\nAutoCAD draughtsman until 2016.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "ok": false,
+   "denied": false,
+   "why": "Practical experience was requested; the CV states the skill but describes no use of it."
+  },
+  {
+   "id": "C045",
+   "kind": "historical",
+   "requirement": "Current experience with SAP.",
+   "cv": "Summary\nIt has been eight years since I last used SAP.",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Practical experience was requested; the CV states the skill but describes no use of it."
+  },
+  {
+   "id": "C046",
+   "kind": "historical",
+   "requirement": "Experience with Jenkins.",
+   "cv": "Experience\nEngineer | Old Ltd | Jan 2010 - Dec 2013\n• Set up Jenkins for nightly builds.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Jenkins is used in described work or project activity."
+  },
+  {
+   "id": "C047",
+   "kind": "third_party",
+   "requirement": "Experience with Kubernetes.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• The platform team looks after Kubernetes.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Kubernetes is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C048",
+   "kind": "third_party",
+   "requirement": "Experience with Salesforce.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Clients kept their data in Salesforce.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Salesforce is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C049",
+   "kind": "third_party",
+   "requirement": "Experience with Python.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Recruited four Python engineers.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Python is attributed to other people, not the candidate."
+  },
+  {
+   "id": "C050",
+   "kind": "third_party",
+   "requirement": "Experience with Tableau.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Received weekly Tableau reports from head office.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "The CV shows only passive contact, not the candidate's own use."
+  },
+  {
+   "id": "C051",
+   "kind": "third_party",
+   "requirement": "Hands-on Angular experience.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Shared an office with the Angular team.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "The CV shows only passive contact, not the candidate's own use."
+  },
+  {
+   "id": "C052",
+   "kind": "third_party",
+   "requirement": "Experience with Docker.",
+   "cv": "Summary\nMy brother swears by Docker.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Docker is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C053",
+   "kind": "third_party",
+   "requirement": "Experience with Java.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Translated manuals for a Java vendor.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "The CV shows only other people's work, not the candidate's own use."
+  },
+  {
+   "id": "C054",
+   "kind": "mixed",
+   "requirement": "Experience with Git.",
+   "cv": "Summary\nGit every day, Jenkins never.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "insufficient_information",
+   "ok": false,
+   "denied": false,
+   "why": "Git is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C055",
+   "kind": "mixed",
+   "requirement": "Experience with Jenkins.",
+   "cv": "Summary\nGit every day, Jenkins never.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": false,
+   "why": "Jenkins is explicitly denied in the CV."
+  },
+  {
+   "id": "C056",
+   "kind": "mixed",
+   "requirement": "Experience with Azure.",
+   "cv": "Summary\nAll my cloud work was on AWS rather than Azure.",
+   "accepted": [
+    "not_evidenced",
+    "insufficient_information"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": false,
+   "why": "The CV mentions this only as an indirect denial."
+  },
+  {
+   "id": "C057",
+   "kind": "mixed",
+   "requirement": "Experience with AWS.",
+   "cv": "Summary\nAll my cloud work was on AWS rather than Azure.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "AWS is stated in the CV without a described use."
+  },
+  {
+   "id": "C058",
+   "kind": "mixed",
+   "requirement": "Experience with React.",
+   "cv": "Summary\nStarted in Angular but moved to React in 2020 and stayed.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "React is stated in the CV without a described use."
+  },
+  {
+   "id": "C059",
+   "kind": "mixed",
+   "requirement": "Production AWS experience.",
+   "cv": "Summary\nUsed AWS for study projects, not in production.",
+   "accepted": [
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "AWS is described with limited or uncertain wording."
+  },
+  {
+   "id": "C060",
+   "kind": "mixed",
+   "requirement": "Experience with Python.",
+   "cv": "Summary\nI am no statistician, but I script daily in Python.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Python is stated in the CV without a described use."
+  },
+  {
+   "id": "C061",
+   "kind": "mixed",
+   "requirement": "Experience with Kafka.",
+   "cv": "Summary\nDeployed Redis; only read about Kafka.",
+   "accepted": [
+    "insufficient_information",
+    "not_evidenced",
+    "partial"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Apache Kafka is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C062",
+   "kind": "ambiguous",
+   "requirement": "Experience with Docker.",
+   "cv": "Summary\nDocker, obviously.",
+   "accepted": [
+    "insufficient_information",
+    "confirmed"
+   ],
+   "got": "partial",
+   "ok": false,
+   "denied": false,
+   "why": "Practical experience was requested; the CV states the skill but describes no use of it."
+  },
+  {
+   "id": "C063",
+   "kind": "ambiguous",
+   "requirement": "Experience with Kubernetes.",
+   "cv": "Summary\nKubernetes will matter more every year.",
+   "accepted": [
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Kubernetes is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C064",
+   "kind": "ambiguous",
+   "requirement": "Experience with Python.",
+   "cv": "Summary\nPython versus R is an old debate.",
+   "accepted": [
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Python is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C065",
+   "kind": "ambiguous",
+   "requirement": "Experience with SAP.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• The SAP migration took place during my time there.",
+   "accepted": [
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "SAP is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C066",
+   "kind": "ambiguous",
+   "requirement": "Experience with Linux.",
+   "cv": "Summary\nBig fan of Linux.",
+   "accepted": [
+    "insufficient_information"
+   ],
+   "got": "insufficient_information",
+   "ok": true,
+   "denied": false,
+   "why": "Linux is mentioned, but the text does not say that the candidate has or used it."
+  },
+  {
+   "id": "C067",
+   "kind": "ambiguous",
+   "requirement": "Experience with Jira.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Tickets arrived through Jira.",
+   "accepted": [
+    "insufficient_information",
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Jira is used in described work or project activity."
+  },
+  {
+   "id": "C068",
+   "kind": "ambiguous",
+   "requirement": "Experience with SQL.",
+   "cv": "Summary\nNot a stranger to SQL.",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Practical experience was requested; the CV states the skill but describes no use of it."
+  },
+  {
+   "id": "C069",
+   "kind": "ambiguous",
+   "requirement": "Experience with Ansible.",
+   "cv": "Summary\nFew people here know Ansible better than I do.",
+   "accepted": [
+    "confirmed",
+    "partial"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Ansible is described with limited or uncertain wording."
+  },
+  {
+   "id": "C070",
+   "kind": "numeric",
+   "requirement": "Three years of professional Python experience.",
+   "cv": "Technical Skills\nPython",
+   "accepted": [
+    "partial",
+    "insufficient_information",
+    "ambiguous"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Python is present, but no duration is stated for it."
+  },
+  {
+   "id": "C071",
+   "kind": "numeric",
+   "requirement": "At least 5 years of Java experience.",
+   "cv": "Summary\n7 years of Java experience.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "The CV states 7 year(s) with Java (self-reported); required: 5 year(s)."
+  },
+  {
+   "id": "C072",
+   "kind": "numeric",
+   "requirement": "At least 5 years of Java experience.",
+   "cv": "Summary\n2 years of Java experience.",
+   "accepted": [
+    "partial",
+    "not_evidenced"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "The CV states 2 year(s) with Java (self-reported); required: 5 year(s)."
+  },
+  {
+   "id": "C073",
+   "kind": "numeric",
+   "requirement": "At least 2 years of Docker experience.",
+   "cv": "Experience\nEngineer | Example Ltd | Jan 2021 - Dec 2024\n• Ran Docker in production.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "partial",
+   "ok": false,
+   "denied": false,
+   "why": "Docker is used in roles spanning 4 year(s), but the CV does not state how long the skill itself was used."
+  },
+  {
+   "id": "C074",
+   "kind": "numeric",
+   "requirement": "Minimum 4 years of Tableau experience.",
+   "cv": "Experience\nAnalyst | Example Ltd | Jan 2024 - Dec 2024\n• Built Tableau dashboards.",
+   "accepted": [
+    "partial",
+    "not_evidenced"
+   ],
+   "got": "partial",
+   "ok": true,
+   "denied": false,
+   "why": "Tableau is used in roles spanning 1 year(s), but the CV does not state how long the skill itself was used."
+  },
+  {
+   "id": "C075",
+   "kind": "numeric",
+   "requirement": "2 to 4 years of SQL experience.",
+   "cv": "Summary\nSQL (3 years)",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "SQL is stated in the CV without a described use."
+  },
+  {
+   "id": "C076",
+   "kind": "optional",
+   "requirement": "Docker is a plus.",
+   "cv": "Summary\nOffice worker.",
+   "accepted": [
+    "not_evidenced"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": false,
+   "why": "No evidence of Docker was found in the CV."
+  },
+  {
+   "id": "C077",
+   "kind": "optional",
+   "requirement": "Docker is nice to have.",
+   "cv": "Experience\nOfficer | Example Ltd | Jan 2021 - Present\n• Packaged services with Docker.",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "Docker is used in described work or project activity."
+  },
+  {
+   "id": "C078",
+   "kind": "optional",
+   "requirement": "Java is not required.",
+   "cv": "Summary\nI have never used Java.",
+   "accepted": [
+    "not_applicable"
+   ],
+   "got": "not_applicable",
+   "ok": true,
+   "denied": false,
+   "why": "The job description says this is not required."
+  },
+  {
+   "id": "C079",
+   "kind": "optional",
+   "requirement": "Not only React but also Angular is needed.",
+   "cv": "Skills\nReact",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "React is stated in the CV without a described use."
+  },
+  {
+   "id": "C080",
+   "kind": "optional",
+   "requirement": "Not only React but also Angular is needed.",
+   "cv": "Skills\nReact",
+   "accepted": [
+    "not_evidenced",
+    "related"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": false,
+   "why": "No evidence of Angular was found in the CV."
+  },
+  {
+   "id": "C081",
+   "kind": "qualification",
+   "requirement": "PMP certification.",
+   "cv": "Certifications\nPMP, exam booked for March 2027",
+   "accepted": [
+    "partial",
+    "not_evidenced",
+    "ambiguous"
+   ],
+   "got": "not_evidenced",
+   "ok": true,
+   "denied": false,
+   "why": "The certification is only planned or booked."
+  },
+  {
+   "id": "C082",
+   "kind": "qualification",
+   "requirement": "PMP certification.",
+   "cv": "Certifications\nProject Management Professional (PMP), 2022",
+   "accepted": [
+    "confirmed"
+   ],
+   "got": "confirmed",
+   "ok": true,
+   "denied": false,
+   "why": "The certification is listed as completed (not verified)."
+  }
+ ]
+}

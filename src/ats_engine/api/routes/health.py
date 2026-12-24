@@ -27,6 +27,7 @@ class ReadinessResponse(BaseModel):
     scoring_algorithm_version: str
     matching_config_version: str
     compatibility_config_version: str
+    extraction_config_version: str
     calibration_status: str
     human_reviewed: bool
     experimental: Literal[True] = True
@@ -60,6 +61,7 @@ async def readiness(request: Request) -> ReadinessResponse:
         scoring_algorithm_version=config.algorithm_version,
         matching_config_version=settings.matching_config_version,
         compatibility_config_version=settings.compatibility_config_version,
+        extraction_config_version=settings.extraction_config_version,
         calibration_status=config.calibration.status.value,
         human_reviewed=config.calibration.human_reviewed,
         components=detect_capabilities(settings),
